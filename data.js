@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T15:10:37.899+08:00",
+  "updatedAt": "2026-11-29T15:20:08.259+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17.1,
-    "feelsLikeC": 14.1,
-    "humidity": 35,
-    "windKph": 6.9,
+    "tempC": 17,
+    "feelsLikeC": 14.3,
+    "humidity": 37,
+    "windKph": 6.2,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T15:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T15:10:37.899+08:00",
+    "observedAt": "2026-11-29T15:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T15:20:08.260+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "千年吴哥里的青春来信",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739587.shtml",
+        "publishedAt": "2026-11-29T15:10:30.000+08:00"
+      },
+      {
+        "title": "竞逐黄浦江畔 2026高百接力赛总决赛上海开跑",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739580.shtml",
+        "publishedAt": "2026-11-29T15:08:56.000+08:00"
+      },
       {
         "title": "今年上海口岸出入境人员数突破4000万人次",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“一带一路”视野下喀什地区城市形象与国际传播工作会议在京举行",
         "url": "https://www.chinanews.com.cn/ydyl/2026/11-29/10739589.shtml",
         "publishedAt": "2026-11-29T14:53:19.000+08:00"
-      },
-      {
-        "title": "广西开展婴幼儿食品抽查 从源头使用AI监管质量",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739588.shtml",
-        "publishedAt": "2026-11-29T14:52:43.000+08:00"
-      },
-      {
-        "title": "粤超在广州收官 深圳队全胜夺冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739585.shtml",
-        "publishedAt": "2026-11-29T14:52:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T15:10:03.051+08:00",
+    "fetchedAt": "2026-11-29T15:20:02.916+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T15:10:36.597+08:00",
+      "fetchedAt": "2026-11-29T15:20:06.916+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T20:10:37.000+08:00"
+          "resetAt": "2026-11-29T20:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T15:10:36.842+08:00",
+      "fetchedAt": "2026-11-29T15:20:07.137+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T15:10:36.851+08:00",
+      "fetchedAt": "2026-11-29T15:20:07.145+08:00",
       "error": null
     }
   }
