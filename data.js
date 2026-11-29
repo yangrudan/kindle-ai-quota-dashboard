@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T05:50:08.895+08:00",
+  "updatedAt": "2026-11-30T06:00:07.879+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 8.2,
     "feelsLikeC": 5.8,
     "humidity": 83,
-    "windKph": 8.4,
+    "windKph": 8.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T05:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T05:50:08.895+08:00",
+    "observedAt": "2026-11-30T06:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T06:00:07.879+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "神舟二十三号载人飞船返回舱成功着陆",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739792.shtml",
+        "publishedAt": "2026-11-30T05:52:16.000+08:00"
+      },
+      {
+        "title": "航天员张志远、黎家盈、齐尚·阿里身体状态良好，神舟二十三号返回任务取得圆满成功",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739791.shtml",
+        "publishedAt": "2026-11-30T05:45:48.000+08:00"
+      },
       {
         "title": "神舟二十三号载人飞船返回舱舱门打开",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739790.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "神舟二十三号载人飞船返回舱主伞打开",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739788.shtml",
         "publishedAt": "2026-11-30T05:09:52.000+08:00"
-      },
-      {
-        "title": "神舟二十三号载人飞船返回舱与推进舱分离，张志远、黎家盈、齐尚·阿里3名航天员正式踏上归途",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739787.shtml",
-        "publishedAt": "2026-11-30T04:58:49.000+08:00"
-      },
-      {
-        "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
-        "publishedAt": "2026-11-30T04:33:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T05:50:03.295+08:00",
+    "fetchedAt": "2026-11-30T06:00:02.915+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T05:50:07.218+08:00",
+      "fetchedAt": "2026-11-30T06:00:06.645+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T10:50:08.000+08:00"
+          "resetAt": "2026-11-30T11:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T05:50:07.570+08:00",
+      "fetchedAt": "2026-11-30T06:00:06.895+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T05:50:07.579+08:00",
+      "fetchedAt": "2026-11-30T06:00:06.902+08:00",
       "error": null
     }
   }
