@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T11:50:37.683+08:00",
+  "updatedAt": "2026-11-29T12:00:38.229+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15,
-    "feelsLikeC": 12.3,
-    "humidity": 39,
+    "tempC": 15.2,
+    "feelsLikeC": 12.6,
+    "humidity": 38,
     "windKph": 8,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T11:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T11:50:37.683+08:00",
+    "observedAt": "2026-11-29T12:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T12:00:38.229+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "在“世界佤乡”云南沧源为幸福“加码”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739529.shtml",
+        "publishedAt": "2026-11-29T11:51:41.000+08:00"
+      },
+      {
+        "title": "文艺并重、素养为先 2027年艺术类专业省级统考陆续开考",
+        "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739535.shtml",
+        "publishedAt": "2026-11-29T11:47:13.000+08:00"
+      },
       {
         "title": "第二届“川超”眉山队2比0胜资阳队",
         "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739528.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "三亚文旅市场持续升温 迎来暖冬“黄金窗口”",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739519.shtml",
         "publishedAt": "2026-11-29T11:22:43.000+08:00"
-      },
-      {
-        "title": "中国驻多米尼加使馆发言人“四问”美国驻多大使涉华错误言论",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739521.shtml",
-        "publishedAt": "2026-11-29T11:22:31.000+08:00"
-      },
-      {
-        "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
-        "publishedAt": "2026-11-29T11:20:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T11:50:02.960+08:00",
+    "fetchedAt": "2026-11-29T12:00:02.898+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T11:50:36.543+08:00",
+      "fetchedAt": "2026-11-29T12:00:36.741+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T16:50:37.000+08:00"
+          "resetAt": "2026-11-29T17:00:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T11:50:36.769+08:00",
+      "fetchedAt": "2026-11-29T12:00:37.060+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T11:50:36.778+08:00",
+      "fetchedAt": "2026-11-29T12:00:37.069+08:00",
       "error": null
     }
   }
