@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T10:50:09.198+08:00",
+  "updatedAt": "2026-11-29T11:00:38.350+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13.7,
-    "feelsLikeC": 10.9,
-    "humidity": 43,
-    "windKph": 7.8,
+    "tempC": 14,
+    "feelsLikeC": 11.2,
+    "humidity": 42,
+    "windKph": 8.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T10:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T10:50:09.198+08:00",
+    "observedAt": "2026-11-29T11:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T11:00:38.350+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml",
+        "publishedAt": "2026-11-29T10:53:48.000+08:00"
+      },
+      {
+        "title": "以赛为媒激活“雁阵效应” 福建宁德第二届乡村创业大赛决赛举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739513.shtml",
+        "publishedAt": "2026-11-29T10:47:51.000+08:00"
+      },
       {
         "title": "警惕慢病叠加带状疱疹感染风险：“带状疱疹科普·声入万家行动”在北京启动",
         "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739512.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "黑龙江铁力：游客鹿野仙踪邂逅森林精灵",
         "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739496.shtml",
         "publishedAt": "2026-11-29T10:22:44.000+08:00"
-      },
-      {
-        "title": "气温波动 脑卒中患者增多 抓住4.5小时黄金救治时间",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739509.shtml",
-        "publishedAt": "2026-11-29T10:21:44.000+08:00"
-      },
-      {
-        "title": "“南客北上”，“冰雪+”释放消费热动能",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739508.shtml",
-        "publishedAt": "2026-11-29T10:18:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T10:50:03.062+08:00",
+    "fetchedAt": "2026-11-29T11:00:03.272+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T10:50:07.648+08:00",
+      "fetchedAt": "2026-11-29T11:00:36.840+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T15:50:08.000+08:00"
+          "resetAt": "2026-11-29T16:00:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T10:50:07.896+08:00",
+      "fetchedAt": "2026-11-29T11:00:37.091+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T10:50:07.900+08:00",
+      "fetchedAt": "2026-11-29T11:00:37.099+08:00",
       "error": null
     }
   }
