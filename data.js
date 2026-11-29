@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T18:30:39.279+08:00",
+  "updatedAt": "2026-11-29T18:40:38.364+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T18:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T18:30:39.279+08:00",
+    "fetchedAt": "2026-11-29T18:40:38.364+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "厦门：传统民俗“送王船”举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739683.shtml",
+        "publishedAt": "2026-11-29T18:30:22.000+08:00"
+      },
+      {
+        "title": "尘封多年“法帖之祖”迎新展陈空间 肃府本刻石亮相甘博",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739679.shtml",
+        "publishedAt": "2026-11-29T18:28:24.000+08:00"
+      },
       {
         "title": "巴基斯坦宣布：向沙特阿拉伯派遣部队",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美媒曝：伊朗曾用“星链”协助打击美军，马斯克怒了",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739688.shtml",
         "publishedAt": "2026-11-29T18:23:02.000+08:00"
-      },
-      {
-        "title": "再陷丑闻 日媒曝高市早苗涉嫌违规收受政治献金",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739687.shtml",
-        "publishedAt": "2026-11-29T18:20:08.000+08:00"
-      },
-      {
-        "title": "巴基斯坦军方宣布向沙特阿拉伯派兵",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739662.shtml",
-        "publishedAt": "2026-11-29T18:15:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T18:30:04.101+08:00",
+    "fetchedAt": "2026-11-29T18:40:02.989+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T18:30:37.714+08:00",
+      "fetchedAt": "2026-11-29T18:40:36.774+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T23:30:39.000+08:00"
+          "resetAt": "2026-11-29T23:40:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T18:30:38.112+08:00",
+      "fetchedAt": "2026-11-29T18:40:37.186+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T18:30:38.119+08:00",
+      "fetchedAt": "2026-11-29T18:40:37.195+08:00",
       "error": null
     }
   }
