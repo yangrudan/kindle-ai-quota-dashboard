@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T17:30:10.525+08:00",
+  "updatedAt": "2026-11-29T17:40:08.989+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T17:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T17:30:10.525+08:00",
+    "fetchedAt": "2026-11-29T17:40:08.989+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "湖北成立联合调查组 对公安县丹水河受污染情况展开调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739658.shtml",
-        "publishedAt": "2026-11-29T17:26:57.000+08:00"
+        "title": "“三能杭警”汇聚热血力量：以平凡之举，托举生命之重",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739621.shtml",
+        "publishedAt": "2026-11-29T17:37:48.000+08:00"
       },
       {
-        "title": "广西谋划五年新局：五个关键词勾勒八桂未来",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739647.shtml",
-        "publishedAt": "2026-11-29T17:24:43.000+08:00"
+        "title": "“穗商百姓提案”联络站共建启动 穗商同心献良策",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739612.shtml",
+        "publishedAt": "2026-11-29T17:36:28.000+08:00"
       },
       {
-        "title": "（走进中国乡村）三峡菊花香飘四海",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739633.shtml",
-        "publishedAt": "2026-11-29T17:23:45.000+08:00"
+        "title": "2026中国（广西）—东盟心血管病学术会议在南宁举行",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-29/10739614.shtml",
+        "publishedAt": "2026-11-29T17:33:31.000+08:00"
+      },
+      {
+        "title": "2026年全国大众冰雪季暨湖南省百万人上冰活动在长沙启幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739604.shtml",
+        "publishedAt": "2026-11-29T17:33:17.000+08:00"
       },
       {
         "title": "中国海警位中国黄岩岛领海及周边区域执法巡查",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739657.shtml",
-        "publishedAt": "2026-11-29T17:19:41.000+08:00"
-      },
-      {
-        "title": "中国人民解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739654.shtml",
-        "publishedAt": "2026-11-29T17:15:00.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739660.shtml",
+        "publishedAt": "2026-11-29T17:32:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T17:30:04.651+08:00",
+    "fetchedAt": "2026-11-29T17:40:03.257+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T17:30:08.970+08:00",
+      "fetchedAt": "2026-11-29T17:40:07.525+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T22:30:10.000+08:00"
+          "resetAt": "2026-11-29T22:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T17:30:09.295+08:00",
+      "fetchedAt": "2026-11-29T17:40:07.793+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T17:30:09.303+08:00",
+      "fetchedAt": "2026-11-29T17:40:07.803+08:00",
       "error": null
     }
   }
