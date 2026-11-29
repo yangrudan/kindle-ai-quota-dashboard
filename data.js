@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T10:30:38.403+08:00",
+  "updatedAt": "2026-11-29T10:40:38.347+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T10:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T10:30:38.404+08:00",
+    "fetchedAt": "2026-11-29T10:40:38.347+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "警惕慢病叠加带状疱疹感染风险：“带状疱疹科普·声入万家行动”在北京启动",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739512.shtml",
+        "publishedAt": "2026-11-29T10:38:31.000+08:00"
+      },
+      {
+        "title": "青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739510.shtml",
+        "publishedAt": "2026-11-29T10:29:38.000+08:00"
+      },
       {
         "title": "黑龙江铁力：游客鹿野仙踪邂逅森林精灵",
         "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739496.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“南客北上”，“冰雪+”释放消费热动能",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739508.shtml",
         "publishedAt": "2026-11-29T10:18:18.000+08:00"
-      },
-      {
-        "title": "没痛感不代表安全 专家提示这些症状或是早期胃癌危险信号",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739507.shtml",
-        "publishedAt": "2026-11-29T10:17:44.000+08:00"
-      },
-      {
-        "title": "岭南邱氏脾胃流派传承工作室在穗揭牌 梳理岭南湿热病机",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739504.shtml",
-        "publishedAt": "2026-11-29T10:16:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T10:30:03.175+08:00",
+    "fetchedAt": "2026-11-29T10:40:03.115+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T10:30:37.214+08:00",
+      "fetchedAt": "2026-11-29T10:40:36.963+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T15:30:38.000+08:00"
+          "resetAt": "2026-11-29T15:40:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T10:30:37.447+08:00",
+      "fetchedAt": "2026-11-29T10:40:37.347+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T10:30:37.456+08:00",
+      "fetchedAt": "2026-11-29T10:40:37.356+08:00",
       "error": null
     }
   }
