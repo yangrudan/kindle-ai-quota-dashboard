@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T11:00:38.350+08:00",
+  "updatedAt": "2026-11-29T11:10:09.282+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T11:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T11:00:38.350+08:00",
+    "fetchedAt": "2026-11-29T11:10:09.282+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "星火照亮征程 军旅舞剧《我是一个兵》南昌首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml",
+        "publishedAt": "2026-11-29T10:59:24.000+08:00"
+      },
+      {
+        "title": "捐笔爱心款、扫个充电桩……银行卡竟被月月扣保费→",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739518.shtml",
+        "publishedAt": "2026-11-29T10:59:08.000+08:00"
+      },
       {
         "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "警惕慢病叠加带状疱疹感染风险：“带状疱疹科普·声入万家行动”在北京启动",
         "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739512.shtml",
         "publishedAt": "2026-11-29T10:38:31.000+08:00"
-      },
-      {
-        "title": "青藏铁路护路员旦增旺堆：铁路通了 就是家乡的希望通了",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739510.shtml",
-        "publishedAt": "2026-11-29T10:29:38.000+08:00"
-      },
-      {
-        "title": "黑龙江铁力：游客鹿野仙踪邂逅森林精灵",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739496.shtml",
-        "publishedAt": "2026-11-29T10:22:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T11:00:03.272+08:00",
+    "fetchedAt": "2026-11-29T11:10:03.280+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T11:00:36.840+08:00",
+      "fetchedAt": "2026-11-29T11:10:08.005+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T16:00:38.000+08:00"
+          "resetAt": "2026-11-29T16:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T11:00:37.091+08:00",
+      "fetchedAt": "2026-11-29T11:10:08.257+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T11:00:37.099+08:00",
+      "fetchedAt": "2026-11-29T11:10:08.265+08:00",
       "error": null
     }
   }
