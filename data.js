@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T17:50:38.740+08:00",
+  "updatedAt": "2026-11-29T18:00:37.961+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.8,
-    "feelsLikeC": 10.6,
-    "humidity": 59,
+    "tempC": 12.5,
+    "feelsLikeC": 10.4,
+    "humidity": 60,
     "windKph": 6,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T17:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T17:50:38.740+08:00",
+    "observedAt": "2026-11-29T18:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T18:00:37.961+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "专家学者江西南昌共探国家生态文明试验区建设",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739627.shtml",
+        "publishedAt": "2026-11-29T17:45:48.000+08:00"
+      },
       {
         "title": "学界聚首西安 共探中亚与环里海区域发展新路径",
         "url": "https://www.chinanews.com.cn/ydyl/2026/11-29/10739625.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026中国（广西）—东盟心血管病学术会议在南宁举行",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-29/10739614.shtml",
         "publishedAt": "2026-11-29T17:33:31.000+08:00"
-      },
-      {
-        "title": "2026年全国大众冰雪季暨湖南省百万人上冰活动在长沙启幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739604.shtml",
-        "publishedAt": "2026-11-29T17:33:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T17:50:03.144+08:00",
+    "fetchedAt": "2026-11-29T18:00:03.058+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T17:50:37.182+08:00",
+      "fetchedAt": "2026-11-29T18:00:36.706+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T22:50:38.000+08:00"
+          "resetAt": "2026-11-29T23:00:37.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T17:50:37.456+08:00",
+      "fetchedAt": "2026-11-29T18:00:36.970+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T17:50:37.465+08:00",
+      "fetchedAt": "2026-11-29T18:00:36.978+08:00",
       "error": null
     }
   }
