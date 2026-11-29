@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T09:30:08.068+08:00",
+  "updatedAt": "2026-11-29T09:40:38.158+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T09:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T09:30:08.068+08:00",
+    "fetchedAt": "2026-11-29T09:40:38.159+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国台办发言人就台湾地区“九合一”选举结果答记者问",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739485.shtml",
+        "publishedAt": "2026-11-29T09:27:21.000+08:00"
+      },
+      {
+        "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml",
+        "publishedAt": "2026-11-29T09:24:47.000+08:00"
+      },
+      {
+        "title": "国有可移动革命文物达151万余件/套",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739486.shtml",
+        "publishedAt": "2026-11-29T09:22:37.000+08:00"
+      },
       {
         "title": "中国队晋级2027年世界棒球12强赛",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211912.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "俄媒：俄罗斯堪察加半岛发生6.2级地震",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739482.shtml",
         "publishedAt": "2026-11-29T09:06:22.000+08:00"
-      },
-      {
-        "title": "不幸确诊“胃癌之王”，只因忽视这些早期信号！",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739481.shtml",
-        "publishedAt": "2026-11-29T09:00:24.000+08:00"
-      },
-      {
-        "title": "美国纽约举行第100届梅西百货感恩节大游行",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211908.shtml",
-        "publishedAt": "2026-11-29T08:54:52.000+08:00"
-      },
-      {
-        "title": "陕西兴平一民办小学“卖惨骗捐”：4人被逮捕 5人被立案审查",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739477.shtml",
-        "publishedAt": "2026-11-29T08:47:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T09:30:02.953+08:00",
+    "fetchedAt": "2026-11-29T09:40:03.322+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:06.806+08:00",
+      "fetchedAt": "2026-11-29T09:40:36.692+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T14:30:07.000+08:00"
+          "resetAt": "2026-11-29T14:40:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T09:30:07.077+08:00",
+      "fetchedAt": "2026-11-29T09:40:36.964+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T09:30:07.080+08:00",
+      "fetchedAt": "2026-11-29T09:40:36.971+08:00",
       "error": null
     }
   }
