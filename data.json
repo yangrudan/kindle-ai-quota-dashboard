@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T15:20:08.259+08:00",
+  "updatedAt": "2026-11-29T15:30:38.729+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17,
-    "feelsLikeC": 14.3,
-    "humidity": 37,
-    "windKph": 6.2,
+    "tempC": 16.9,
+    "feelsLikeC": 14.4,
+    "humidity": 39,
+    "windKph": 5.4,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T15:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T15:20:08.260+08:00",
+    "observedAt": "2026-11-29T15:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T15:30:38.729+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "宁夏银川冬日骑行渐“热” 环湖绿道串起一城湖色",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739597.shtml",
+        "publishedAt": "2026-11-29T15:22:26.000+08:00"
+      },
+      {
+        "title": "全国中小学校长齐聚河南郑州研讨AI赋能教育",
+        "url": "https://www.chinanews.com.cn/edu/2026/11-29/10739596.shtml",
+        "publishedAt": "2026-11-29T15:21:22.000+08:00"
+      },
+      {
+        "title": "开启基础科研新征程 李政道研究所迎来建所十周年",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739595.shtml",
+        "publishedAt": "2026-11-29T15:17:52.000+08:00"
+      },
+      {
+        "title": "广西融水苗族芦笙斗马节开幕 民俗IP赋能文旅发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739593.shtml",
+        "publishedAt": "2026-11-29T15:16:32.000+08:00"
+      },
+      {
         "title": "千年吴哥里的青春来信",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739587.shtml",
         "publishedAt": "2026-11-29T15:10:30.000+08:00"
-      },
-      {
-        "title": "竞逐黄浦江畔 2026高百接力赛总决赛上海开跑",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739580.shtml",
-        "publishedAt": "2026-11-29T15:08:56.000+08:00"
-      },
-      {
-        "title": "今年上海口岸出入境人员数突破4000万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739591.shtml",
-        "publishedAt": "2026-11-29T14:54:55.000+08:00"
-      },
-      {
-        "title": "全国营养配餐员总决赛在江苏扬州举行 60名选手同台比拼“营养经”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739590.shtml",
-        "publishedAt": "2026-11-29T14:54:05.000+08:00"
-      },
-      {
-        "title": "“一带一路”视野下喀什地区城市形象与国际传播工作会议在京举行",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/11-29/10739589.shtml",
-        "publishedAt": "2026-11-29T14:53:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T15:20:02.916+08:00",
+    "fetchedAt": "2026-11-29T15:30:02.415+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T15:20:06.916+08:00",
+      "fetchedAt": "2026-11-29T15:30:37.110+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T20:20:08.000+08:00"
+          "resetAt": "2026-11-29T20:30:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T15:20:07.137+08:00",
+      "fetchedAt": "2026-11-29T15:30:37.397+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T15:20:07.145+08:00",
+      "fetchedAt": "2026-11-29T15:30:37.406+08:00",
       "error": null
     }
   }
