@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T11:30:07.938+08:00",
+  "updatedAt": "2026-11-29T11:40:08.434+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T11:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T11:30:07.938+08:00",
+    "fetchedAt": "2026-11-29T11:40:08.434+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "第二届“川超”眉山队2比0胜资阳队",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739528.shtml",
+        "publishedAt": "2026-11-29T11:26:09.000+08:00"
+      },
       {
         "title": "河北滦州：一“丑”扭出乡土韵 40载守得“秧歌春”",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739520.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海南官员谈自贸港机遇：多项政策能“同时享、组合用”",
         "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739524.shtml",
         "publishedAt": "2026-11-29T11:20:57.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）贵州妥乐：千年银杏树 游客来赏金",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739526.shtml",
-        "publishedAt": "2026-11-29T11:19:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T11:30:02.929+08:00",
+    "fetchedAt": "2026-11-29T11:40:03.236+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T11:30:06.807+08:00",
+      "fetchedAt": "2026-11-29T11:40:06.888+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T16:30:07.000+08:00"
+          "resetAt": "2026-11-29T16:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T11:30:07.022+08:00",
+      "fetchedAt": "2026-11-29T11:40:07.097+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T11:30:07.027+08:00",
+      "fetchedAt": "2026-11-29T11:40:07.106+08:00",
       "error": null
     }
   }
