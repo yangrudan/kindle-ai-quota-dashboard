@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T17:10:08.723+08:00",
+  "updatedAt": "2026-11-29T17:20:10.212+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13.7,
-    "feelsLikeC": 11.6,
-    "humidity": 55,
+    "tempC": 13.3,
+    "feelsLikeC": 11.2,
+    "humidity": 57,
     "windKph": 6.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T17:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T17:10:08.724+08:00",
+    "observedAt": "2026-11-29T17:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T17:20:10.212+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国人民解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739654.shtml",
+        "publishedAt": "2026-11-29T17:15:00.000+08:00"
+      },
       {
         "title": "菲律宾航空一架客机因故障紧急降落 马尼拉机场跑道临时关闭",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739644.shtml",
@@ -38,14 +43,9 @@
         "title": "退役18年，他依然没下哨！",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739646.shtml",
         "publishedAt": "2026-11-29T16:50:15.000+08:00"
-      },
-      {
-        "title": "初冬时节 南京莫愁湖色彩斑斓铺展园林画卷",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739642.shtml",
-        "publishedAt": "2026-11-29T16:42:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T17:10:02.918+08:00",
+    "fetchedAt": "2026-11-29T17:20:04.422+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T17:10:07.245+08:00",
+      "fetchedAt": "2026-11-29T17:20:08.990+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T22:10:08.000+08:00"
+          "resetAt": "2026-11-29T22:20:10.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T17:10:07.618+08:00",
+      "fetchedAt": "2026-11-29T17:20:09.317+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T17:10:07.626+08:00",
+      "fetchedAt": "2026-11-29T17:20:09.322+08:00",
       "error": null
     }
   }
