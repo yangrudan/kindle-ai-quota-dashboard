@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T06:40:08.750+08:00",
+  "updatedAt": "2026-11-30T06:50:37.739+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 8.1,
-    "feelsLikeC": 5.7,
+    "feelsLikeC": 5.8,
     "humidity": 83,
-    "windKph": 8.4,
+    "windKph": 8.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T06:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T06:40:08.750+08:00",
+    "observedAt": "2026-11-30T06:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T06:50:37.740+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
+        "publishedAt": "2026-11-30T06:43:53.000+08:00"
+      },
       {
         "title": "搭乘神舟二十三号载人飞船返回的3名航天员安全顺利出舱",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“天宫”的神秘礼物揭晓！",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml",
         "publishedAt": "2026-11-30T06:11:41.000+08:00"
-      },
-      {
-        "title": "来自香港的航天员黎家盈已经出舱",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739797.shtml",
-        "publishedAt": "2026-11-30T06:09:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T06:40:03.346+08:00",
+    "fetchedAt": "2026-11-30T06:50:02.569+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T06:40:07.187+08:00",
+      "fetchedAt": "2026-11-30T06:50:36.404+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T11:40:08.000+08:00"
+          "resetAt": "2026-11-30T11:50:37.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T06:40:07.521+08:00",
+      "fetchedAt": "2026-11-30T06:50:36.711+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T06:40:07.529+08:00",
+      "fetchedAt": "2026-11-30T06:50:36.714+08:00",
       "error": null
     }
   }
