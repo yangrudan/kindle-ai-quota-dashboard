@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T16:50:38.602+08:00",
+  "updatedAt": "2026-11-29T17:00:08.220+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 14.3,
-    "feelsLikeC": 12.2,
-    "humidity": 53,
-    "windKph": 5.6,
-    "windDir": "东风",
+    "tempC": 13.7,
+    "feelsLikeC": 11.6,
+    "humidity": 55,
+    "windKph": 6.1,
+    "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T16:45:00.000+08:00",
-    "fetchedAt": "2026-11-29T16:50:38.602+08:00",
+    "observedAt": "2026-11-29T17:00:00.000+08:00",
+    "fetchedAt": "2026-11-29T17:00:08.221+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "川渝特高压交流工程四川段完成首次“体检”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739602.shtml",
+        "publishedAt": "2026-11-29T16:56:19.000+08:00"
+      },
+      {
+        "title": "退役18年，他依然没下哨！",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739646.shtml",
+        "publishedAt": "2026-11-29T16:50:15.000+08:00"
+      },
+      {
+        "title": "初冬时节 南京莫愁湖色彩斑斓铺展园林画卷",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739642.shtml",
+        "publishedAt": "2026-11-29T16:42:55.000+08:00"
+      },
       {
         "title": "中原首个“量超智融合计算系统”上线",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml",
@@ -28,24 +43,9 @@
         "title": "12月新规，一起来看",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml",
         "publishedAt": "2026-11-29T16:28:42.000+08:00"
-      },
-      {
-        "title": "“血压升高”标准更新了 如何预防、自测记住这几点",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739637.shtml",
-        "publishedAt": "2026-11-29T16:23:42.000+08:00"
-      },
-      {
-        "title": "400多款文创产品亮相青海西宁",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739630.shtml",
-        "publishedAt": "2026-11-29T16:23:12.000+08:00"
-      },
-      {
-        "title": "南京大屠杀幸存者缺席的家祭：记忆传承永不停止",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739611.shtml",
-        "publishedAt": "2026-11-29T16:07:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T16:50:03.329+08:00",
+    "fetchedAt": "2026-11-29T17:00:02.593+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T16:50:37.304+08:00",
+      "fetchedAt": "2026-11-29T17:00:06.946+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T21:50:38.000+08:00"
+          "resetAt": "2026-11-29T22:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T16:50:37.555+08:00",
+      "fetchedAt": "2026-11-29T17:00:07.236+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T16:50:37.560+08:00",
+      "fetchedAt": "2026-11-29T17:00:07.243+08:00",
       "error": null
     }
   }
