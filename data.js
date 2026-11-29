@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T04:30:08.837+08:00",
+  "updatedAt": "2026-11-30T04:40:07.957+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-11-30T04:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T04:30:08.837+08:00",
+    "fetchedAt": "2026-11-30T04:40:07.957+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "神舟二十三号载人飞船轨道舱与返回舱分离",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739786.shtml",
+        "publishedAt": "2026-11-30T04:33:40.000+08:00"
+      },
       {
         "title": "直播外链：神舟二十三号载人飞船返回东风着陆场",
         "url": "https://www.chinanews.com.cn/iframe/2026/11-30/10739785.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "神舟二十三号载人飞船顺利撤离空间站组合体",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739782.shtml",
         "publishedAt": "2026-11-29T23:52:04.000+08:00"
-      },
-      {
-        "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
-        "publishedAt": "2026-11-29T23:02:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T04:30:02.739+08:00",
+    "fetchedAt": "2026-11-30T04:40:03.138+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T04:30:07.365+08:00",
+      "fetchedAt": "2026-11-30T04:40:06.811+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T09:30:08.000+08:00"
+          "resetAt": "2026-11-30T09:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T04:30:07.613+08:00",
+      "fetchedAt": "2026-11-30T04:40:07.045+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T04:30:07.622+08:00",
+      "fetchedAt": "2026-11-30T04:40:07.055+08:00",
       "error": null
     }
   }
