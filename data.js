@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T14:10:08.476+08:00",
+  "updatedAt": "2026-11-29T14:20:09.251+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.9,
-    "feelsLikeC": 13.8,
-    "humidity": 35,
+    "tempC": 17,
+    "feelsLikeC": 13.9,
+    "humidity": 34,
     "windKph": 7.4,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T14:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T14:10:08.477+08:00",
+    "observedAt": "2026-11-29T14:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T14:20:09.252+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广西非遗走进香港校园 共话桂港文化传承",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739573.shtml",
+        "publishedAt": "2026-11-29T14:09:54.000+08:00"
+      },
+      {
+        "title": "近500名粤港澳青少年剑客齐聚江门“以赛会友”",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739572.shtml",
+        "publishedAt": "2026-11-29T14:04:18.000+08:00"
+      },
       {
         "title": "斯诺克英锦赛：常冰玉赢下“中国德比”率先晋级16强",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739559.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "第十届“强网杯”全国网络安全挑战赛线下总决赛河南郑州开赛",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739556.shtml",
         "publishedAt": "2026-11-29T14:00:46.000+08:00"
-      },
-      {
-        "title": "全国200名水上项目好手齐聚广州逐波竞速",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739554.shtml",
-        "publishedAt": "2026-11-29T13:59:58.000+08:00"
-      },
-      {
-        "title": "历时5个多月、700余场比赛 2026上海市街镇足球超级联赛落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739553.shtml",
-        "publishedAt": "2026-11-29T13:59:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T14:10:03.147+08:00",
+    "fetchedAt": "2026-11-29T14:20:04.238+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T14:10:07.089+08:00",
+      "fetchedAt": "2026-11-29T14:20:07.972+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T19:10:08.000+08:00"
+          "resetAt": "2026-11-29T19:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T14:10:07.475+08:00",
+      "fetchedAt": "2026-11-29T14:20:08.265+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T14:10:07.480+08:00",
+      "fetchedAt": "2026-11-29T14:20:08.272+08:00",
       "error": null
     }
   }
