@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T13:20:07.872+08:00",
+  "updatedAt": "2026-11-29T13:30:10.856+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.4,
-    "feelsLikeC": 13.4,
-    "humidity": 36,
-    "windKph": 7.6,
+    "tempC": 16.6,
+    "feelsLikeC": 13.5,
+    "humidity": 35,
+    "windKph": 7.5,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T13:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T13:20:07.872+08:00",
+    "observedAt": "2026-11-29T13:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T13:30:10.856+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "歼-35A将首次真机静态展示！释放怎样的信号？",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
+        "publishedAt": "2026-11-29T13:23:34.000+08:00"
+      },
+      {
+        "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
+        "publishedAt": "2026-11-29T13:17:27.000+08:00"
+      },
       {
         "title": "加快培育新材料领域人才力量",
         "url": "https://www.chinanews.com.cn/ll/2026/11-29/10739549.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "国际乒联混团世界杯中国队取得“开门红”",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739545.shtml",
         "publishedAt": "2026-11-29T12:30:25.000+08:00"
-      },
-      {
-        "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml",
-        "publishedAt": "2026-11-29T12:26:43.000+08:00"
-      },
-      {
-        "title": "20余名缅甸华裔青年博主在云南普洱探寻茶咖交融文旅新貌",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739540.shtml",
-        "publishedAt": "2026-11-29T12:25:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T13:20:02.386+08:00",
+    "fetchedAt": "2026-11-29T13:30:05.774+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T13:20:06.361+08:00",
+      "fetchedAt": "2026-11-29T13:30:09.555+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T18:20:07.000+08:00"
+          "resetAt": "2026-11-29T18:30:10.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T13:20:06.747+08:00",
+      "fetchedAt": "2026-11-29T13:30:09.867+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T13:20:06.754+08:00",
+      "fetchedAt": "2026-11-29T13:30:09.871+08:00",
       "error": null
     }
   }
