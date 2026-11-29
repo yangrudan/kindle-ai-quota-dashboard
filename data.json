@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:30:07.931+08:00",
+  "updatedAt": "2026-11-29T12:40:41.540+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T12:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T12:30:07.931+08:00",
+    "fetchedAt": "2026-11-29T12:40:41.540+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国际乒联混团世界杯中国队取得“开门红”",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739545.shtml",
+        "publishedAt": "2026-11-29T12:30:25.000+08:00"
+      },
+      {
+        "title": "八国外长发联合声明 呼吁巴勒斯坦于2027年第一季度举行选举",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739544.shtml",
+        "publishedAt": "2026-11-29T12:26:43.000+08:00"
+      },
+      {
+        "title": "20余名缅甸华裔青年博主在云南普洱探寻茶咖交融文旅新貌",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739540.shtml",
+        "publishedAt": "2026-11-29T12:25:49.000+08:00"
+      },
       {
         "title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
@@ -28,24 +43,9 @@
         "title": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
         "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739541.shtml",
         "publishedAt": "2026-11-29T12:16:08.000+08:00"
-      },
-      {
-        "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml",
-        "publishedAt": "2026-11-29T12:10:32.000+08:00"
-      },
-      {
-        "title": "巴西帕尔梅拉斯队第四次夺得南美解放者杯冠军",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739530.shtml",
-        "publishedAt": "2026-11-29T12:10:02.000+08:00"
-      },
-      {
-        "title": "美国加州突发5级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml",
-        "publishedAt": "2026-11-29T12:07:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T12:30:02.706+08:00",
+    "fetchedAt": "2026-11-29T12:40:06.148+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T12:30:06.387+08:00",
+      "fetchedAt": "2026-11-29T12:40:39.959+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T17:30:07.000+08:00"
+          "resetAt": "2026-11-29T17:40:41.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T12:30:06.648+08:00",
+      "fetchedAt": "2026-11-29T12:40:40.248+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T12:30:06.657+08:00",
+      "fetchedAt": "2026-11-29T12:40:40.257+08:00",
       "error": null
     }
   }
