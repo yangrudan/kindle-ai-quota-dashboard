@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T18:40:38.364+08:00",
+  "updatedAt": "2026-11-29T18:50:38.331+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12,
-    "feelsLikeC": 9.9,
-    "humidity": 62,
-    "windKph": 5.9,
+    "tempC": 11.7,
+    "feelsLikeC": 9.6,
+    "humidity": 64,
+    "windKph": 5.7,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T18:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T18:40:38.364+08:00",
+    "observedAt": "2026-11-29T18:45:00.000+08:00",
+    "fetchedAt": "2026-11-29T18:50:38.332+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新一届云南省委领导班子亮相",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739695.shtml",
+        "publishedAt": "2026-11-29T18:38:29.000+08:00"
+      },
+      {
+        "title": "新一届湖南省委常委选举产生",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739693.shtml",
+        "publishedAt": "2026-11-29T18:36:29.000+08:00"
+      },
       {
         "title": "厦门：传统民俗“送王船”举行",
         "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739683.shtml",
@@ -33,19 +43,9 @@
         "title": "巴基斯坦宣布：向沙特阿拉伯派遣部队",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739689.shtml",
         "publishedAt": "2026-11-29T18:25:02.000+08:00"
-      },
-      {
-        "title": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739682.shtml",
-        "publishedAt": "2026-11-29T18:24:42.000+08:00"
-      },
-      {
-        "title": "美媒曝：伊朗曾用“星链”协助打击美军，马斯克怒了",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739688.shtml",
-        "publishedAt": "2026-11-29T18:23:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T18:40:02.989+08:00",
+    "fetchedAt": "2026-11-29T18:50:03.396+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T18:40:36.774+08:00",
+      "fetchedAt": "2026-11-29T18:50:36.838+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T23:40:38.000+08:00"
+          "resetAt": "2026-11-29T23:50:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T18:40:37.186+08:00",
+      "fetchedAt": "2026-11-29T18:50:37.089+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T18:40:37.195+08:00",
+      "fetchedAt": "2026-11-29T18:50:37.097+08:00",
       "error": null
     }
   }
