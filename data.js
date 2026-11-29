@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T23:00:37.917+08:00",
+  "updatedAt": "2026-11-29T23:10:09.691+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-29T23:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T23:00:37.917+08:00",
+    "fetchedAt": "2026-11-29T23:10:09.691+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
+        "publishedAt": "2026-11-29T23:02:03.000+08:00"
+      },
+      {
+        "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
+        "publishedAt": "2026-11-29T22:59:05.000+08:00"
+      },
       {
         "title": "张明敏香港首办个人演唱会 唱响《我的中国心》",
         "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739777.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "国际乒联混团世界杯成都开赛 中国队一日双赛轻松晋级",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml",
         "publishedAt": "2026-11-29T22:31:34.000+08:00"
-      },
-      {
-        "title": "广西第十一届残运会暨第六届特奥会首金诞生",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739771.shtml",
-        "publishedAt": "2026-11-29T22:03:58.000+08:00"
-      },
-      {
-        "title": "【百万庄小课堂】冰雪季当心：寒冷环境警惕代谢“收支错位”",
-        "url": "http://www.chinanews.com.cn/shipin/cns/2026/11-29/news1076339.shtml",
-        "publishedAt": "2026-11-29T22:02:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T23:00:02.860+08:00",
+    "fetchedAt": "2026-11-29T23:10:04.853+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T23:00:36.567+08:00",
+      "fetchedAt": "2026-11-29T23:10:08.340+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T04:00:37.000+08:00"
+          "resetAt": "2026-11-30T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T23:00:36.865+08:00",
+      "fetchedAt": "2026-11-29T23:10:08.583+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T23:00:36.874+08:00",
+      "fetchedAt": "2026-11-29T23:10:08.592+08:00",
       "error": null
     }
   }
