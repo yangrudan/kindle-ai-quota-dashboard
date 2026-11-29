@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T21:10:09.852+08:00",
+  "updatedAt": "2026-11-29T21:20:11.507+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.5,
-    "feelsLikeC": 7.7,
-    "humidity": 76,
+    "tempC": 9.2,
+    "feelsLikeC": 7.4,
+    "humidity": 78,
     "windKph": 4.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T21:00:00.000+08:00",
-    "fetchedAt": "2026-11-29T21:10:09.852+08:00",
+    "observedAt": "2026-11-29T21:15:00.000+08:00",
+    "fetchedAt": "2026-11-29T21:20:11.507+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "港科大举办无人机汇演和晚宴庆祝35周年校庆",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739752.shtml",
+        "publishedAt": "2026-11-29T21:11:27.000+08:00"
+      },
+      {
+        "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
+        "publishedAt": "2026-11-29T21:10:47.000+08:00"
+      },
       {
         "title": "中国计算机学会计算机博物馆在浙江东阳开馆",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2026年粤港澳大湾区匹克球公开赛广州站开赛",
         "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739746.shtml",
         "publishedAt": "2026-11-29T20:56:52.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）贵州水城：农民画讲述幸福故事",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739745.shtml",
-        "publishedAt": "2026-11-29T20:56:02.000+08:00"
-      },
-      {
-        "title": "财经调查丨耗资数千万元村民仍挑水 惠民饮水工程成“纯摆设”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739747.shtml",
-        "publishedAt": "2026-11-29T20:55:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T21:10:03.689+08:00",
+    "fetchedAt": "2026-11-29T21:20:03.179+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T21:10:08.086+08:00",
+      "fetchedAt": "2026-11-29T21:20:09.296+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T02:10:09.000+08:00"
+          "resetAt": "2026-11-30T02:20:11.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T21:10:08.573+08:00",
+      "fetchedAt": "2026-11-29T21:20:09.565+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T21:10:08.581+08:00",
+      "fetchedAt": "2026-11-29T21:20:09.574+08:00",
       "error": null
     }
   }
