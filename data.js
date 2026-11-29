@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T12:20:09.739+08:00",
+  "updatedAt": "2026-11-29T12:30:07.931+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.5,
-    "feelsLikeC": 12.8,
-    "humidity": 38,
-    "windKph": 8,
+    "tempC": 15.7,
+    "feelsLikeC": 13,
+    "humidity": 37,
+    "windKph": 7.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T12:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T12:20:09.739+08:00",
+    "observedAt": "2026-11-29T12:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T12:30:07.931+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“考生雇人假报名挤走对手”，“公考围岗”如何治？",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739539.shtml",
+        "publishedAt": "2026-11-29T12:18:04.000+08:00"
+      },
+      {
+        "title": "1100余个项目涉资产规模近7万亿 央企专业化整合再提速",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739541.shtml",
+        "publishedAt": "2026-11-29T12:16:08.000+08:00"
+      },
       {
         "title": "受厄尔尼诺与洪灾双重冲击 南非水果出口承压",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739533.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美国加州突发5级地震",
         "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739538.shtml",
         "publishedAt": "2026-11-29T12:07:36.000+08:00"
-      },
-      {
-        "title": "中国维和直升机分队120名官兵荣获“和平荣誉勋章”",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739537.shtml",
-        "publishedAt": "2026-11-29T12:06:00.000+08:00"
-      },
-      {
-        "title": "那4米不能占！消防通道上锁酿悲剧 勿给生命通道设“堵局”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739536.shtml",
-        "publishedAt": "2026-11-29T11:53:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T12:20:04.136+08:00",
+    "fetchedAt": "2026-11-29T12:30:02.706+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T12:20:08.071+08:00",
+      "fetchedAt": "2026-11-29T12:30:06.387+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T17:20:09.000+08:00"
+          "resetAt": "2026-11-29T17:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T12:20:08.335+08:00",
+      "fetchedAt": "2026-11-29T12:30:06.648+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T12:20:08.344+08:00",
+      "fetchedAt": "2026-11-29T12:30:06.657+08:00",
       "error": null
     }
   }
