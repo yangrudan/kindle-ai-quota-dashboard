@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T21:20:11.507+08:00",
+  "updatedAt": "2026-11-29T21:30:09.354+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.2,
-    "feelsLikeC": 7.4,
-    "humidity": 78,
-    "windKph": 4.5,
+    "tempC": 9,
+    "feelsLikeC": 7.2,
+    "humidity": 79,
+    "windKph": 4.7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T21:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T21:20:11.507+08:00",
+    "observedAt": "2026-11-29T21:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T21:30:09.354+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "港科大举办无人机汇演和晚宴庆祝35周年校庆",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739752.shtml",
-        "publishedAt": "2026-11-29T21:11:27.000+08:00"
+        "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
+        "publishedAt": "2026-11-29T21:23:04.000+08:00"
       },
       {
-        "title": "新一届云南省委领导班子选举产生 莫高义当选省委书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739751.shtml",
-        "publishedAt": "2026-11-29T21:10:47.000+08:00"
+        "title": "“我们衢州见”2026中美民间友好交流活动在北京举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml",
+        "publishedAt": "2026-11-29T21:22:16.000+08:00"
       },
       {
-        "title": "中国计算机学会计算机博物馆在浙江东阳开馆",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739749.shtml",
-        "publishedAt": "2026-11-29T21:02:05.000+08:00"
+        "title": "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739757.shtml",
+        "publishedAt": "2026-11-29T21:21:18.000+08:00"
       },
       {
-        "title": "美食文旅节目《寻味山海》在北京昌平觅燕山栗林好风味",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739748.shtml",
-        "publishedAt": "2026-11-29T20:57:22.000+08:00"
+        "title": "全国24支醒狮队伍齐聚广州争夺狮王桂冠",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739754.shtml",
+        "publishedAt": "2026-11-29T21:20:20.000+08:00"
       },
       {
-        "title": "2026年粤港澳大湾区匹克球公开赛广州站开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739746.shtml",
-        "publishedAt": "2026-11-29T20:56:52.000+08:00"
+        "title": "良法善治·回响｜把法律交给人民",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739750.shtml",
+        "publishedAt": "2026-11-29T21:19:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T21:20:03.179+08:00",
+    "fetchedAt": "2026-11-29T21:30:03.179+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T21:20:09.296+08:00",
+      "fetchedAt": "2026-11-29T21:30:07.650+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T02:20:11.000+08:00"
+          "resetAt": "2026-11-30T02:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T21:20:09.565+08:00",
+      "fetchedAt": "2026-11-29T21:30:07.967+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T21:20:09.574+08:00",
+      "fetchedAt": "2026-11-29T21:30:07.976+08:00",
       "error": null
     }
   }
