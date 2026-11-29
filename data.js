@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T19:30:08.820+08:00",
+  "updatedAt": "2026-11-29T19:40:10.468+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-11-29T19:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T19:30:08.820+08:00",
+    "fetchedAt": "2026-11-29T19:40:10.468+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东风着陆场将首次迎回外籍航天员 目前各项准备工作已就绪",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
-        "publishedAt": "2026-11-29T19:27:48.000+08:00"
+        "title": "冬日北京演艺经济掀起消费热浪",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739674.shtml",
+        "publishedAt": "2026-11-29T19:39:06.000+08:00"
       },
       {
-        "title": "暴雪大暴雪！这里局地新增积雪50厘米！",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739715.shtml",
-        "publishedAt": "2026-11-29T19:25:42.000+08:00"
+        "title": "水务领域人工智能体深圳同台“比武”秀能力",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739675.shtml",
+        "publishedAt": "2026-11-29T19:39:00.000+08:00"
       },
       {
-        "title": "香港举行“粤剧日” 推广粤剧艺术",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-29/1211972.shtml",
-        "publishedAt": "2026-11-29T19:21:07.000+08:00"
+        "title": "北京南中轴文博集群将用上绿色集中供能",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739669.shtml",
+        "publishedAt": "2026-11-29T19:38:34.000+08:00"
       },
       {
-        "title": "陈茂波：内地企业出海模式正在转变，香港可全方位支援",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739709.shtml",
-        "publishedAt": "2026-11-29T19:17:09.000+08:00"
+        "title": "广西南宁集中推介25幅地块 面向房企释放投资机遇",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739666.shtml",
+        "publishedAt": "2026-11-29T19:37:20.000+08:00"
       },
       {
-        "title": "中缅边境云南西双版纳：一位民警的三十年坚守",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml",
-        "publishedAt": "2026-11-29T19:15:07.000+08:00"
+        "title": "中国核电领域首个自主可控三维工厂设计软件“核枢龙宸”发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
+        "publishedAt": "2026-11-29T19:35:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T19:30:03.401+08:00",
+    "fetchedAt": "2026-11-29T19:40:02.880+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T19:30:07.178+08:00",
+      "fetchedAt": "2026-11-29T19:40:08.578+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T00:30:08.000+08:00"
+          "resetAt": "2026-11-30T00:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T19:30:07.581+08:00",
+      "fetchedAt": "2026-11-29T19:40:08.866+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T19:30:07.589+08:00",
+      "fetchedAt": "2026-11-29T19:40:08.875+08:00",
       "error": null
     }
   }
