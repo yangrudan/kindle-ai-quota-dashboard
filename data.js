@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T16:40:08.522+08:00",
+  "updatedAt": "2026-11-29T16:50:38.602+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.1,
-    "feelsLikeC": 13.1,
-    "humidity": 50,
-    "windKph": 5.2,
+    "tempC": 14.3,
+    "feelsLikeC": 12.2,
+    "humidity": 53,
+    "windKph": 5.6,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-11-29T16:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T16:40:08.522+08:00",
+    "observedAt": "2026-11-29T16:45:00.000+08:00",
+    "fetchedAt": "2026-11-29T16:50:38.602+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中原首个“量超智融合计算系统”上线",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739632.shtml",
+        "publishedAt": "2026-11-29T16:33:16.000+08:00"
+      },
       {
         "title": "12月新规，一起来看",
         "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739641.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "南京大屠杀幸存者缺席的家祭：记忆传承永不停止",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739611.shtml",
         "publishedAt": "2026-11-29T16:07:21.000+08:00"
-      },
-      {
-        "title": "短道速滑世界巡回赛上海站：荷兰队夺得2000米混合接力金牌",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739624.shtml",
-        "publishedAt": "2026-11-29T16:06:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T16:40:02.491+08:00",
+    "fetchedAt": "2026-11-29T16:50:03.329+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T16:40:06.639+08:00",
+      "fetchedAt": "2026-11-29T16:50:37.304+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T21:40:08.000+08:00"
+          "resetAt": "2026-11-29T21:50:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T16:40:06.984+08:00",
+      "fetchedAt": "2026-11-29T16:50:37.555+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T16:40:06.994+08:00",
+      "fetchedAt": "2026-11-29T16:50:37.560+08:00",
       "error": null
     }
   }
