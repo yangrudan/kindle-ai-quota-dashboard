@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T21:40:09.926+08:00",
+  "updatedAt": "2026-11-29T21:50:09.688+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9,
-    "feelsLikeC": 7.2,
-    "humidity": 79,
+    "tempC": 8.7,
+    "feelsLikeC": 6.9,
+    "humidity": 81,
     "windKph": 4.7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T21:30:00.000+08:00",
-    "fetchedAt": "2026-11-29T21:40:09.927+08:00",
+    "observedAt": "2026-11-29T21:45:00.000+08:00",
+    "fetchedAt": "2026-11-29T21:50:09.689+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "韩红获颁香港“行政长官社区服务奖状”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-29/10739761.shtml",
+        "publishedAt": "2026-11-29T21:40:07.000+08:00"
+      },
+      {
+        "title": "“人工智能 +” 战略：一道加法题，云南怎么做？",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739760.shtml",
+        "publishedAt": "2026-11-29T21:36:51.000+08:00"
+      },
+      {
+        "title": "海外华文媒体探访云南和顺古镇 冀把侨乡故事讲给世界听",
+        "url": "https://www.chinanews.com.cn/hr/2026/11-29/10739759.shtml",
+        "publishedAt": "2026-11-29T21:34:18.000+08:00"
+      },
       {
         "title": "东西问·知味东方丨泰国总理阿努廷深圳夜吃潮汕砂锅粥，烟火气里见乡土情怀",
         "url": "https://www.chinanews.com.cn/dxw/2026/11-29/10739739.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "“星润童心”慈善项目落地广州市天河区启慧学校",
         "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739756.shtml",
         "publishedAt": "2026-11-29T21:23:04.000+08:00"
-      },
-      {
-        "title": "“我们衢州见”2026中美民间友好交流活动在北京举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739755.shtml",
-        "publishedAt": "2026-11-29T21:22:16.000+08:00"
-      },
-      {
-        "title": "美国杜立特突袭者协会董事：冀以“杜立特情谊”为纽带促美中友谊",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-29/10739757.shtml",
-        "publishedAt": "2026-11-29T21:21:18.000+08:00"
-      },
-      {
-        "title": "全国24支醒狮队伍齐聚广州争夺狮王桂冠",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739754.shtml",
-        "publishedAt": "2026-11-29T21:20:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T21:40:04.357+08:00",
+    "fetchedAt": "2026-11-29T21:50:04.066+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T21:40:08.493+08:00",
+      "fetchedAt": "2026-11-29T21:50:08.121+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T02:40:09.000+08:00"
+          "resetAt": "2026-11-30T02:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T21:40:08.794+08:00",
+      "fetchedAt": "2026-11-29T21:50:08.402+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T21:40:08.798+08:00",
+      "fetchedAt": "2026-11-29T21:50:08.407+08:00",
       "error": null
     }
   }
