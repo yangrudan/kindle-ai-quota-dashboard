@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T10:20:07.979+08:00",
+  "updatedAt": "2026-11-29T10:30:38.403+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.9,
-    "feelsLikeC": 10.1,
-    "humidity": 47,
-    "windKph": 6.6,
+    "tempC": 13.3,
+    "feelsLikeC": 10.4,
+    "humidity": 45,
+    "windKph": 7.4,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-11-29T10:15:00.000+08:00",
-    "fetchedAt": "2026-11-29T10:20:07.979+08:00",
+    "observedAt": "2026-11-29T10:30:00.000+08:00",
+    "fetchedAt": "2026-11-29T10:30:38.404+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冬季寒潮来袭 这份预防冻伤和冻伤正确处理方法请收藏↓",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739506.shtml",
-        "publishedAt": "2026-11-29T10:09:03.000+08:00"
+        "title": "黑龙江铁力：游客鹿野仙踪邂逅森林精灵",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739496.shtml",
+        "publishedAt": "2026-11-29T10:22:44.000+08:00"
       },
       {
-        "title": "金观平：稳资本市场就是稳发展大局",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml",
-        "publishedAt": "2026-11-29T10:04:11.000+08:00"
+        "title": "气温波动 脑卒中患者增多 抓住4.5小时黄金救治时间",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739509.shtml",
+        "publishedAt": "2026-11-29T10:21:44.000+08:00"
       },
       {
-        "title": "2026-2027羽超联赛常规赛：厦门银行胜瑞昌李宁羽球学院",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739493.shtml",
-        "publishedAt": "2026-11-29T10:02:39.000+08:00"
+        "title": "“南客北上”，“冰雪+”释放消费热动能",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739508.shtml",
+        "publishedAt": "2026-11-29T10:18:18.000+08:00"
       },
       {
-        "title": "新疆伊宁六星街：奏响民族团结最美和声",
-        "url": "https://www.chinanews.com.cn/mz/2026/11-29/10739503.shtml",
-        "publishedAt": "2026-11-29T10:00:41.000+08:00"
+        "title": "没痛感不代表安全 专家提示这些症状或是早期胃癌危险信号",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-29/10739507.shtml",
+        "publishedAt": "2026-11-29T10:17:44.000+08:00"
       },
       {
-        "title": "校园限定美景 东南大学“最美200米”梧桐景观如约登场",
-        "url": "https://www.chinanews.com.cn/tp/2026/11-29/10739495.shtml",
-        "publishedAt": "2026-11-29T09:59:03.000+08:00"
+        "title": "岭南邱氏脾胃流派传承工作室在穗揭牌 梳理岭南湿热病机",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739504.shtml",
+        "publishedAt": "2026-11-29T10:16:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-29T10:20:02.587+08:00",
+    "fetchedAt": "2026-11-29T10:30:03.175+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-29T10:20:06.443+08:00",
+      "fetchedAt": "2026-11-29T10:30:37.214+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-29T15:20:07.000+08:00"
+          "resetAt": "2026-11-29T15:30:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-29T10:20:06.683+08:00",
+      "fetchedAt": "2026-11-29T10:30:37.447+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-29T10:20:06.692+08:00",
+      "fetchedAt": "2026-11-29T10:30:37.456+08:00",
       "error": null
     }
   }
