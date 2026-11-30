@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:00:09.375+08:00",
+  "updatedAt": "2026-11-30T15:10:08.053+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T15:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T15:00:09.375+08:00",
+    "fetchedAt": "2026-11-30T15:10:08.053+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "国际知名攀岩选手齐聚广州 赛场上展开巅峰对决",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740080.shtml",
+        "publishedAt": "2026-11-30T15:03:22.000+08:00"
+      },
+      {
+        "title": "2026年全国英式橄榄球赛在广州举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740074.shtml",
+        "publishedAt": "2026-11-30T14:55:38.000+08:00"
+      },
+      {
+        "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740077.shtml",
+        "publishedAt": "2026-11-30T14:54:54.000+08:00"
+      },
+      {
+        "title": "让法治精神春风化雨深入人心——贯彻习近平法治思想推动新时代法治宣传教育开创新局面",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740069.shtml",
+        "publishedAt": "2026-11-30T14:53:00.000+08:00"
+      },
+      {
         "title": "交通运输部：明年邮轮无目的地海上游有望实现常态化运营",
         "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740078.shtml",
         "publishedAt": "2026-11-30T14:51:37.000+08:00"
-      },
-      {
-        "title": "邕州海关2026年12月份“关领导接待日”公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740076.shtml",
-        "publishedAt": "2026-11-30T14:47:27.000+08:00"
-      },
-      {
-        "title": "美太空探索技术公司称《华盛顿邮报》报道失实，要求撤稿道歉",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740073.shtml",
-        "publishedAt": "2026-11-30T14:40:59.000+08:00"
-      },
-      {
-        "title": "学在云端、“侨”聚苍洱：播撒中华文化种子，联结四海华裔童心",
-        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10740071.shtml",
-        "publishedAt": "2026-11-30T14:40:25.000+08:00"
-      },
-      {
-        "title": "新疆“朋友圈”越做越大丨真相",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740064.shtml",
-        "publishedAt": "2026-11-30T14:40:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T15:00:03.478+08:00",
+    "fetchedAt": "2026-11-30T15:10:02.879+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T15:00:07.406+08:00",
+      "fetchedAt": "2026-11-30T15:10:06.696+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T15:00:07.685+08:00",
+      "fetchedAt": "2026-11-30T15:10:07.016+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T15:00:07.690+08:00",
+      "fetchedAt": "2026-11-30T15:10:07.021+08:00",
       "error": null
     }
   }
