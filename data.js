@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T09:10:08.239+08:00",
+  "updatedAt": "2026-11-30T09:20:07.615+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13.9,
-    "feelsLikeC": 12.5,
-    "humidity": 68,
-    "windKph": 6.1,
+    "tempC": 14.7,
+    "feelsLikeC": 13.4,
+    "humidity": 66,
+    "windKph": 5.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T09:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T09:10:08.239+08:00",
+    "observedAt": "2026-11-30T09:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T09:20:07.615+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "建设银行举办2026年私人银行专业技能竞赛",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739825.shtml",
-        "publishedAt": "2026-11-30T09:01:23.000+08:00"
+        "title": "【中新画报】跟着候鸟飞“阅”大美河山",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211989.shtml",
+        "publishedAt": "2026-11-30T09:15:08.000+08:00"
       },
       {
-        "title": "一笔华人捐款背后的生死营救",
-        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10739826.shtml",
-        "publishedAt": "2026-11-30T09:00:51.000+08:00"
+        "title": "三星堆金面具“掉渣” 用前沿技术为文物找“病根”寻“解药”",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10739832.shtml",
+        "publishedAt": "2026-11-30T09:14:45.000+08:00"
       },
       {
-        "title": "国际刑警组织第九十四届全体大会今天在香港开幕",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739824.shtml",
-        "publishedAt": "2026-11-30T08:57:42.000+08:00"
+        "title": "外媒关注中国粮食丰收与农业科技创新——中国“粮”方惠及世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739831.shtml",
+        "publishedAt": "2026-11-30T09:12:39.000+08:00"
       },
       {
-        "title": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211981.shtml",
-        "publishedAt": "2026-11-30T08:47:47.000+08:00"
+        "title": "带上一只毛绒小羊，和多国市长逛喀什 接力开启跨国文化“创意赛”｜新闻会客厅",
+        "url": "http://www.chinanews.com.cn/gj/shipin/2026/11-30/news1076347.shtml",
+        "publishedAt": "2026-11-30T09:10:28.000+08:00"
       },
       {
-        "title": "微短剧，老年人也需“防沉迷”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739822.shtml",
-        "publishedAt": "2026-11-30T08:39:29.000+08:00"
+        "title": "AI时代，青年让文化遗产“活”起来",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739829.shtml",
+        "publishedAt": "2026-11-30T09:07:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T09:10:02.321+08:00",
+    "fetchedAt": "2026-11-30T09:20:02.421+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T09:10:06.716+08:00",
+      "fetchedAt": "2026-11-30T09:20:06.186+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T14:10:08.000+08:00"
+          "resetAt": "2026-11-30T14:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T09:10:07.016+08:00",
+      "fetchedAt": "2026-11-30T09:20:06.584+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T09:10:07.025+08:00",
+      "fetchedAt": "2026-11-30T09:20:06.591+08:00",
       "error": null
     }
   }
