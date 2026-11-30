@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T10:50:38.410+08:00",
+  "updatedAt": "2026-11-30T11:00:08.689+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 18.9,
-    "feelsLikeC": 17.7,
-    "humidity": 53,
-    "windKph": 7.5,
+    "tempC": 19.4,
+    "feelsLikeC": 18.3,
+    "humidity": 52,
+    "windKph": 7.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T10:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T10:50:38.410+08:00",
+    "observedAt": "2026-11-30T11:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T11:00:08.689+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "韩国一中学发生持刀袭击事件：校外人员闯入办公室行凶致3人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739945.shtml",
+        "publishedAt": "2026-11-30T10:53:31.000+08:00"
+      },
+      {
+        "title": "知识获取方式变了，大学课堂怎么变",
+        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739944.shtml",
+        "publishedAt": "2026-11-30T10:51:44.000+08:00"
+      },
+      {
+        "title": "群里敢说，教室沉默：学生只是“社恐”吗",
+        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739941.shtml",
+        "publishedAt": "2026-11-30T10:48:18.000+08:00"
+      },
+      {
+        "title": "防蓝光眼镜能预防近视？叶黄素喷雾能护眼？……是真是假？",
+        "url": "https://www.chinanews.com.cn/life/2026/11-30/10739942.shtml",
+        "publishedAt": "2026-11-30T10:48:12.000+08:00"
+      },
+      {
         "title": "由“林公堤”“林公井”想到的（金台随笔）",
         "url": "https://www.chinanews.com.cn/ll/2026/11-30/10739921.shtml",
         "publishedAt": "2026-11-30T10:43:26.000+08:00"
-      },
-      {
-        "title": "选课季，大学生在“求”一门什么样的课",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739938.shtml",
-        "publishedAt": "2026-11-30T10:41:50.000+08:00"
-      },
-      {
-        "title": "“想要一个深圳”背后的创新之道（人民时评）",
-        "url": "https://www.chinanews.com.cn/ll/2026/11-30/10739929.shtml",
-        "publishedAt": "2026-11-30T10:40:04.000+08:00"
-      },
-      {
-        "title": "前10月我国完成营业性货运量480.1亿吨 同比增长2.2%",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739937.shtml",
-        "publishedAt": "2026-11-30T10:39:10.000+08:00"
-      },
-      {
-        "title": "AI把“情绪价值”拉满，你是否还能独立思考与判断",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739930.shtml",
-        "publishedAt": "2026-11-30T10:36:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T10:50:03.223+08:00",
+    "fetchedAt": "2026-11-30T11:00:02.700+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T10:50:36.840+08:00",
+      "fetchedAt": "2026-11-30T11:00:07.237+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T10:50:37.064+08:00",
+      "fetchedAt": "2026-11-30T11:00:07.458+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T10:50:37.070+08:00",
+      "fetchedAt": "2026-11-30T11:00:07.467+08:00",
       "error": null
     }
   }
