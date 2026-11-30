@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:30:09.822+08:00",
+  "updatedAt": "2026-11-30T12:40:11.936+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T12:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T12:30:09.822+08:00",
+    "fetchedAt": "2026-11-30T12:40:11.936+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "内塔尼亚胡为躲罢免“服软”：“总理你来当，但我先干几个月”；对手：拒绝！",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740000.shtml",
+        "publishedAt": "2026-11-30T12:39:04.000+08:00"
+      },
+      {
+        "title": "航天员张志远、黎家盈、齐尚·阿里平安抵达北京",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739999.shtml",
+        "publishedAt": "2026-11-30T12:30:44.000+08:00"
+      },
       {
         "title": "联合国教科文组织第21届非遗大会在厦门举办 李书磊宣读习近平主席贺信并发表主旨演讲",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739998.shtml",
@@ -33,19 +43,9 @@
         "title": "美国阿拉斯加附近海域发生7.4级地震 美方发布海啸预警",
         "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739996.shtml",
         "publishedAt": "2026-11-30T12:00:36.000+08:00"
-      },
-      {
-        "title": "A股午评：近4800只个股飘红，三大指数集体大涨，科创综指大涨超5%",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739995.shtml",
-        "publishedAt": "2026-11-30T11:51:16.000+08:00"
-      },
-      {
-        "title": "教育部发布《素养框架》，培养学生安全、规范应用人工智能",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739984.shtml",
-        "publishedAt": "2026-11-30T11:50:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T12:30:04.328+08:00",
+    "fetchedAt": "2026-11-30T12:40:05.124+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T12:30:08.342+08:00",
+      "fetchedAt": "2026-11-30T12:40:10.210+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T12:30:08.583+08:00",
+      "fetchedAt": "2026-11-30T12:40:10.483+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T12:30:08.586+08:00",
+      "fetchedAt": "2026-11-30T12:40:10.493+08:00",
       "error": null
     }
   }
