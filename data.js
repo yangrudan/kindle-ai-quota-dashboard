@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T09:40:08.707+08:00",
+  "updatedAt": "2026-11-30T09:50:10.268+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.5,
-    "feelsLikeC": 14.2,
-    "humidity": 63,
-    "windKph": 6.1,
+    "tempC": 16.2,
+    "feelsLikeC": 14.9,
+    "humidity": 61,
+    "windKph": 6.3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T09:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T09:40:08.707+08:00",
+    "observedAt": "2026-11-30T09:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T09:50:10.269+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "巴基斯坦民众热议巴航天员太空之旅 期待中巴合作新篇",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739851.shtml",
-        "publishedAt": "2026-11-30T09:31:28.000+08:00"
+        "title": "50公里76道障碍 斯巴达勇士赛惠州站上演山海两栖挑战",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739866.shtml",
+        "publishedAt": "2026-11-30T09:41:23.000+08:00"
       },
       {
-        "title": "大连外国语大学欧美同学会召开第三次会员大会",
-        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739838.shtml",
-        "publishedAt": "2026-11-30T09:29:04.000+08:00"
+        "title": "A股周一开盘：超3200只个股飘红，沪指低开，深指高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739868.shtml",
+        "publishedAt": "2026-11-30T09:40:05.000+08:00"
       },
       {
-        "title": "23只ETF集中获批 权益类产品供给提速",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739848.shtml",
-        "publishedAt": "2026-11-30T09:28:06.000+08:00"
+        "title": "12月起，这些新规将影响你我生活！",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739865.shtml",
+        "publishedAt": "2026-11-30T09:39:39.000+08:00"
       },
       {
-        "title": "香港媒体高度关注航天员黎家盈返回地球",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739846.shtml",
-        "publishedAt": "2026-11-30T09:26:54.000+08:00"
+        "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739864.shtml",
+        "publishedAt": "2026-11-30T09:39:29.000+08:00"
       },
       {
-        "title": "《习近平的文化情缘》（土耳其语版）在土耳其主流媒体播出",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739834.shtml",
-        "publishedAt": "2026-11-30T09:26:08.000+08:00"
+        "title": "免疫力长期低下，癌症风险会升高！记住“3做2不做”增强免疫力",
+        "url": "https://www.chinanews.com.cn/jk/2026/11-30/10739854.shtml",
+        "publishedAt": "2026-11-30T09:36:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T09:40:03.037+08:00",
+    "fetchedAt": "2026-11-30T09:50:04.860+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T09:40:06.396+08:00",
+      "fetchedAt": "2026-11-30T09:50:08.746+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T09:40:06.638+08:00",
+      "fetchedAt": "2026-11-30T09:50:09.012+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T09:40:06.647+08:00",
+      "fetchedAt": "2026-11-30T09:50:09.022+08:00",
       "error": null
     }
   }
