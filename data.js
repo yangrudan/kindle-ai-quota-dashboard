@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T10:30:08.094+08:00",
+  "updatedAt": "2026-11-30T10:40:09.459+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T10:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T10:30:08.094+08:00",
+    "fetchedAt": "2026-11-30T10:40:09.459+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "金观平：中国经济优势正被重新定义",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739902.shtml",
-        "publishedAt": "2026-11-30T10:23:47.000+08:00"
+        "title": "挑战自我 探索未知 第四届“不止于攀登”活动收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739909.shtml",
+        "publishedAt": "2026-11-30T10:34:36.000+08:00"
       },
       {
-        "title": "跨越25年的“汉语桥”，给世界青年带来了什么",
-        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10739919.shtml",
-        "publishedAt": "2026-11-30T10:23:21.000+08:00"
+        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739924.shtml",
+        "publishedAt": "2026-11-30T10:34:02.000+08:00"
       },
       {
-        "title": "国际乒联混团世界杯：中国队战胜印度队",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212010.shtml",
-        "publishedAt": "2026-11-30T10:22:00.000+08:00"
+        "title": "成渝铁路重庆至江津段改造工程新金家岩隧道贯通",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739911.shtml",
+        "publishedAt": "2026-11-30T10:31:05.000+08:00"
       },
       {
-        "title": "王旭任天津市委副书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739914.shtml",
-        "publishedAt": "2026-11-30T10:20:37.000+08:00"
+        "title": "2026珠港澳交响音乐会在珠海奏响",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739910.shtml",
+        "publishedAt": "2026-11-30T10:30:21.000+08:00"
       },
       {
-        "title": "韩国已故“满分学霸”涉嫌AI作弊 警方扣押手机展开调查",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739898.shtml",
-        "publishedAt": "2026-11-30T10:19:43.000+08:00"
+        "title": "中尼旅游联合推介会在加德满都举行",
+        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10739913.shtml",
+        "publishedAt": "2026-11-30T10:29:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T10:30:02.558+08:00",
+    "fetchedAt": "2026-11-30T10:40:03.037+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T10:30:06.868+08:00",
+      "fetchedAt": "2026-11-30T10:40:07.921+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T10:30:07.191+08:00",
+      "fetchedAt": "2026-11-30T10:40:08.240+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T10:30:07.199+08:00",
+      "fetchedAt": "2026-11-30T10:40:08.249+08:00",
       "error": null
     }
   }
