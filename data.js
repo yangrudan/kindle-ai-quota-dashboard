@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T13:20:07.546+08:00",
+  "updatedAt": "2026-11-30T13:30:37.413+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.3,
-    "feelsLikeC": 21.7,
-    "humidity": 38,
-    "windKph": 8.7,
-    "windDir": "南风",
+    "tempC": 23.6,
+    "feelsLikeC": 21.8,
+    "humidity": 37,
+    "windKph": 8.6,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T13:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T13:20:07.546+08:00",
+    "observedAt": "2026-11-30T13:30:00.000+08:00",
+    "fetchedAt": "2026-11-30T13:30:37.413+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "水利部：全国重点河湖基本生态流量达标率稳定在90%以上",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739977.shtml",
-        "publishedAt": "2026-11-30T13:09:16.000+08:00"
+        "title": "广东省新增11款已完成登记的生成式人工智能服务",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739981.shtml",
+        "publishedAt": "2026-11-30T13:26:25.000+08:00"
       },
       {
-        "title": "规范AI学习边界！中小学生人工智能素养框架正式发布",
-        "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740011.shtml",
-        "publishedAt": "2026-11-30T13:07:08.000+08:00"
+        "title": "五年捐赠近两万辆单车，哈啰携手中国乡村发展基金会书写“小而美”民生援助新篇",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740016.shtml",
+        "publishedAt": "2026-11-30T13:23:15.000+08:00"
       },
       {
-        "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740010.shtml",
-        "publishedAt": "2026-11-30T13:05:12.000+08:00"
+        "title": "11月中国非制造业景气水平保持平稳",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740014.shtml",
+        "publishedAt": "2026-11-30T13:22:21.000+08:00"
       },
       {
-        "title": "马斯克现身海湖庄园与特朗普同框合照：两人面带微笑，竖起大拇指",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740009.shtml",
-        "publishedAt": "2026-11-30T13:03:52.000+08:00"
+        "title": "严子怡获2026世界田联年度女子希望之星奖",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740013.shtml",
+        "publishedAt": "2026-11-30T13:21:25.000+08:00"
       },
       {
-        "title": "新车上牌“一件事”网办 5项公安交管新措施明起实施",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740008.shtml",
-        "publishedAt": "2026-11-30T13:02:26.000+08:00"
+        "title": "世预赛两连败 中国男篮致歉",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739978.shtml",
+        "publishedAt": "2026-11-30T13:19:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T13:20:02.702+08:00",
+    "fetchedAt": "2026-11-30T13:30:02.485+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T13:20:06.315+08:00",
+      "fetchedAt": "2026-11-30T13:30:35.900+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T13:20:06.603+08:00",
+      "fetchedAt": "2026-11-30T13:30:36.182+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T13:20:06.607+08:00",
+      "fetchedAt": "2026-11-30T13:30:36.192+08:00",
       "error": null
     }
   }
