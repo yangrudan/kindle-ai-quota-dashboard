@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T16:40:38.202+08:00",
+  "updatedAt": "2026-11-30T16:50:37.983+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20,
-    "feelsLikeC": 19.3,
-    "humidity": 54,
-    "windKph": 5.4,
+    "tempC": 19.1,
+    "feelsLikeC": 18.3,
+    "humidity": 56,
+    "windKph": 5.8,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T16:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T16:40:38.202+08:00",
+    "observedAt": "2026-11-30T16:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T16:50:37.983+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "直播海报：U17世界杯中国VS塞尔维亚 陪国少冲击16强！",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740138.shtml",
+        "publishedAt": "2026-11-30T16:46:20.000+08:00"
+      },
+      {
+        "title": "邂逅初冬浪漫 南京玄武湖畔银杏树“披”金装入画来",
+        "url": "https://www.chinanews.com.cn/tp/2026/11-30/10740132.shtml",
+        "publishedAt": "2026-11-30T16:45:52.000+08:00"
+      },
+      {
+        "title": "印度发生交通事故 致26人死亡12人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml",
+        "publishedAt": "2026-11-30T16:34:59.000+08:00"
+      },
+      {
+        "title": "中国海空军多型参展装备陆续飞抵珠海",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740131.shtml",
+        "publishedAt": "2026-11-30T16:32:11.000+08:00"
+      },
+      {
         "title": "外国人“想要一个深圳”，究竟想要什么？",
         "url": "https://www.chinanews.com.cn/ll/2026/11-30/10740092.shtml",
         "publishedAt": "2026-11-30T16:25:09.000+08:00"
-      },
-      {
-        "title": "F1卡塔尔大奖赛正赛：安东内利夺冠",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212071.shtml",
-        "publishedAt": "2026-11-30T16:19:20.000+08:00"
-      },
-      {
-        "title": "《生物制造产业发展“十五五”规划》发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740127.shtml",
-        "publishedAt": "2026-11-30T16:15:20.000+08:00"
-      },
-      {
-        "title": "郭士强：输球主要怪我 第六窗口期我们必须全胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740124.shtml",
-        "publishedAt": "2026-11-30T16:14:22.000+08:00"
-      },
-      {
-        "title": "（经济观察）绿电赋能县域转型 东北产粮大县“换道超车”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml",
-        "publishedAt": "2026-11-30T16:13:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T16:40:02.859+08:00",
+    "fetchedAt": "2026-11-30T16:50:03.071+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T16:40:36.600+08:00",
+      "fetchedAt": "2026-11-30T16:50:36.417+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 15,
+          "usedPct": 24,
           "resetAt": "2026-11-30T19:37:27.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 28,
+          "usedPct": 30,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T16:40:36.864+08:00",
+      "fetchedAt": "2026-11-30T16:50:36.718+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T16:40:36.872+08:00",
+      "fetchedAt": "2026-11-30T16:50:36.727+08:00",
       "error": null
     }
   }
