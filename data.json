@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30T14:50:09.548+08:00",
+  "updatedAt": "2026-11-30T15:00:09.375+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24,
+    "tempC": 23.7,
     "feelsLikeC": 22.4,
-    "humidity": 36,
-    "windKph": 6.8,
+    "humidity": 37,
+    "windKph": 5.6,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T14:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T14:50:09.549+08:00",
+    "observedAt": "2026-11-30T15:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T15:00:09.375+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "交通运输部：明年邮轮无目的地海上游有望实现常态化运营",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740078.shtml",
+        "publishedAt": "2026-11-30T14:51:37.000+08:00"
+      },
+      {
+        "title": "邕州海关2026年12月份“关领导接待日”公告",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740076.shtml",
+        "publishedAt": "2026-11-30T14:47:27.000+08:00"
+      },
       {
         "title": "美太空探索技术公司称《华盛顿邮报》报道失实，要求撤稿道歉",
         "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740073.shtml",
@@ -33,19 +43,9 @@
         "title": "新疆“朋友圈”越做越大丨真相",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740064.shtml",
         "publishedAt": "2026-11-30T14:40:25.000+08:00"
-      },
-      {
-        "title": "农工党新疆区委会举办2026年第5期新疆民主党派学习教育大讲堂",
-        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10740072.shtml",
-        "publishedAt": "2026-11-30T14:38:39.000+08:00"
-      },
-      {
-        "title": "交通运输部：全国规划建设零碳公路运输通道超3.5万公里",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740062.shtml",
-        "publishedAt": "2026-11-30T14:33:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T14:50:03.557+08:00",
+    "fetchedAt": "2026-11-30T15:00:03.478+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T14:50:08.083+08:00",
+      "fetchedAt": "2026-11-30T15:00:07.406+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T14:50:08.388+08:00",
+      "fetchedAt": "2026-11-30T15:00:07.685+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T14:50:08.396+08:00",
+      "fetchedAt": "2026-11-30T15:00:07.690+08:00",
       "error": null
     }
   }
