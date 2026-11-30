@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T16:10:40.556+08:00",
+  "updatedAt": "2026-11-30T16:20:08.093+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.7,
-    "feelsLikeC": 21.2,
-    "humidity": 49,
-    "windKph": 4.7,
+    "tempC": 21,
+    "feelsLikeC": 20.4,
+    "humidity": 51,
+    "windKph": 4.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T16:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T16:10:40.556+08:00",
+    "observedAt": "2026-11-30T16:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T16:20:08.094+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "工业和信息化部等四部门印发《生物制造产业发展“十五五”规划》",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740127.shtml",
+        "publishedAt": "2026-11-30T16:15:20.000+08:00"
+      },
+      {
+        "title": "郭士强：输球主要怪我 第六窗口期我们必须全胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740124.shtml",
+        "publishedAt": "2026-11-30T16:14:22.000+08:00"
+      },
+      {
+        "title": "（经济观察）绿电赋能县域转型 东北产粮大县“换道超车”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml",
+        "publishedAt": "2026-11-30T16:13:32.000+08:00"
+      },
+      {
+        "title": "从指尖到田间：一张“小保单”的乡土抵达",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740121.shtml",
+        "publishedAt": "2026-11-30T16:06:36.000+08:00"
+      },
+      {
         "title": "中国农业发展银行北京市分行副行长马瑜接受审查调查",
         "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740084.shtml",
         "publishedAt": "2026-11-30T16:01:35.000+08:00"
-      },
-      {
-        "title": "印度总理莫迪：毒品成瘾已成印度青年面临的一大挑战",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740120.shtml",
-        "publishedAt": "2026-11-30T16:00:01.000+08:00"
-      },
-      {
-        "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740089.shtml",
-        "publishedAt": "2026-11-30T15:57:59.000+08:00"
-      },
-      {
-        "title": "全球具身智能黑客松深圳站：选手两天提交150个复杂任务",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740118.shtml",
-        "publishedAt": "2026-11-30T15:57:39.000+08:00"
-      },
-      {
-        "title": "沈阳金融博物馆建馆20年：展陈为窗 传播金融文化",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740117.shtml",
-        "publishedAt": "2026-11-30T15:56:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T16:10:02.755+08:00",
+    "fetchedAt": "2026-11-30T16:20:02.904+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 0,
+          "usedPct": 100,
           "resetAt": "2026-12-01T08:00:00.000+08:00",
-          "detailText": "剩余 1 / 1 AIC"
+          "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T16:10:38.824+08:00",
+      "fetchedAt": "2026-11-30T16:20:06.478+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T16:10:39.222+08:00",
+      "fetchedAt": "2026-11-30T16:20:06.827+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T16:10:39.231+08:00",
+      "fetchedAt": "2026-11-30T16:20:06.835+08:00",
       "error": null
     }
   }
