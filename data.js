@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T14:10:10.107+08:00",
+  "updatedAt": "2026-11-30T14:20:08.987+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 23.9,
-    "feelsLikeC": 22.1,
+    "feelsLikeC": 22.2,
     "humidity": 36,
-    "windKph": 7.9,
+    "windKph": 7.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T14:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T14:10:10.107+08:00",
+    "observedAt": "2026-11-30T14:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T14:20:08.987+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "奥运会前倒数第二次练兵，国乒需要“归零”起步",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740056.shtml",
-        "publishedAt": "2026-11-30T14:08:05.000+08:00"
+        "title": "融资保证金比例下限降低至80% A股重要调整30日起实施",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740059.shtml",
+        "publishedAt": "2026-11-30T14:17:36.000+08:00"
       },
       {
-        "title": "香港葵青区体育节收官 凝聚社区力量推广全民运动",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740037.shtml",
-        "publishedAt": "2026-11-30T14:08:05.000+08:00"
+        "title": "从“各管一段”到“共守一线” 甘肃林电共治守护陇原绿色",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740043.shtml",
+        "publishedAt": "2026-11-30T14:17:06.000+08:00"
       },
       {
-        "title": "“吾城吾歌”（第四季）启动歌会在深圳唱响",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740038.shtml",
-        "publishedAt": "2026-11-30T14:07:57.000+08:00"
+        "title": "近200名粤港澳选手汕尾参加航海模型赛事",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740039.shtml",
+        "publishedAt": "2026-11-30T14:16:50.000+08:00"
       },
       {
-        "title": "助力全民科学素质提升 第十二届全国科普讲解大赛落幕",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740036.shtml",
-        "publishedAt": "2026-11-30T14:07:09.000+08:00"
+        "title": "狮子洋通道衔接段南中大桥完成桥面基层浇筑",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740048.shtml",
+        "publishedAt": "2026-11-30T14:15:48.000+08:00"
       },
       {
-        "title": "中国足球年轻一代能否打破“淘汰赛全败”的魔咒",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740054.shtml",
-        "publishedAt": "2026-11-30T14:06:39.000+08:00"
+        "title": "香港弦乐团海南首演 促琼港民众“心联通”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740050.shtml",
+        "publishedAt": "2026-11-30T14:14:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T14:10:03.663+08:00",
+    "fetchedAt": "2026-11-30T14:20:03.351+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T14:10:08.146+08:00",
+      "fetchedAt": "2026-11-30T14:20:07.560+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 31,
+          "usedPct": 46,
           "resetAt": "2026-11-30T14:37:04.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 20,
+          "usedPct": 23,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T14:10:08.524+08:00",
+      "fetchedAt": "2026-11-30T14:20:07.987+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T14:10:08.532+08:00",
+      "fetchedAt": "2026-11-30T14:20:07.997+08:00",
       "error": null
     }
   }
