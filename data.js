@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T14:20:08.987+08:00",
+  "updatedAt": "2026-11-30T14:30:08.489+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.9,
-    "feelsLikeC": 22.2,
+    "tempC": 24,
+    "feelsLikeC": 22.4,
     "humidity": 36,
-    "windKph": 7.5,
-    "windDir": "西南风",
+    "windKph": 6.8,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T14:15:00.000+08:00",
-    "fetchedAt": "2026-11-30T14:20:08.987+08:00",
+    "observedAt": "2026-11-30T14:30:00.000+08:00",
+    "fetchedAt": "2026-11-30T14:30:08.489+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "融资保证金比例下限降低至80% A股重要调整30日起实施",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740059.shtml",
-        "publishedAt": "2026-11-30T14:17:36.000+08:00"
+        "title": "行进的海岸线｜向海图强筑“蓝色粮仓” 钦州大蚝借平陆运河扬帆远航",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740032.shtml",
+        "publishedAt": "2026-11-30T14:28:46.000+08:00"
       },
       {
-        "title": "从“各管一段”到“共守一线” 甘肃林电共治守护陇原绿色",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740043.shtml",
-        "publishedAt": "2026-11-30T14:17:06.000+08:00"
+        "title": "新《城市轨道交通运营管理规定》明年3月1日起施行",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740068.shtml",
+        "publishedAt": "2026-11-30T14:28:12.000+08:00"
       },
       {
-        "title": "近200名粤港澳选手汕尾参加航海模型赛事",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740039.shtml",
-        "publishedAt": "2026-11-30T14:16:50.000+08:00"
+        "title": "最强厄尔尼诺将影响中国 交通运输部回应应对举措",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740061.shtml",
+        "publishedAt": "2026-11-30T14:27:10.000+08:00"
       },
       {
-        "title": "狮子洋通道衔接段南中大桥完成桥面基层浇筑",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740048.shtml",
-        "publishedAt": "2026-11-30T14:15:48.000+08:00"
+        "title": "“中新”话“七彩” 幸福“心联通”",
+        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10740055.shtml",
+        "publishedAt": "2026-11-30T14:26:12.000+08:00"
       },
       {
-        "title": "香港弦乐团海南首演 促琼港民众“心联通”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10740050.shtml",
-        "publishedAt": "2026-11-30T14:14:15.000+08:00"
+        "title": "韩国一中学发生持刀伤人事件 1人心脏骤停",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740060.shtml",
+        "publishedAt": "2026-11-30T14:26:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T14:20:03.351+08:00",
+    "fetchedAt": "2026-11-30T14:30:03.029+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T14:20:07.560+08:00",
+      "fetchedAt": "2026-11-30T14:30:06.700+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 46,
+          "usedPct": 56,
           "resetAt": "2026-11-30T14:37:04.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 23,
+          "usedPct": 24,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T14:20:07.987+08:00",
+      "fetchedAt": "2026-11-30T14:30:07.009+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T14:20:07.997+08:00",
+      "fetchedAt": "2026-11-30T14:30:07.013+08:00",
       "error": null
     }
   }
