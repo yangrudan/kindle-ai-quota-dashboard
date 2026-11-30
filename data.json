@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:30:11.223+08:00",
+  "updatedAt": "2026-11-30T17:40:09.320+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T17:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T17:30:11.223+08:00",
+    "fetchedAt": "2026-11-30T17:40:09.321+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "前10月中国营业性货运量同比增2.2%",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740174.shtml",
+        "publishedAt": "2026-11-30T17:34:24.000+08:00"
+      },
+      {
+        "title": "用一杯葡萄美酒，醉美在云南香格里拉",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740173.shtml",
+        "publishedAt": "2026-11-30T17:33:24.000+08:00"
+      },
+      {
+        "title": "经纬之间，浙江服装产业如何“裁出”新意？",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740172.shtml",
+        "publishedAt": "2026-11-30T17:28:18.000+08:00"
+      },
+      {
+        "title": "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740154.shtml",
+        "publishedAt": "2026-11-30T17:27:28.000+08:00"
+      },
+      {
         "title": "中缅边民共饮一江水共叙胞波情",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740171.shtml",
         "publishedAt": "2026-11-30T17:26:06.000+08:00"
-      },
-      {
-        "title": "探索破解中国式居家养老困局 海港人寿发布“乐养宜家”居家养老服务体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740167.shtml",
-        "publishedAt": "2026-11-30T17:24:30.000+08:00"
-      },
-      {
-        "title": "中国贸促会：9月全球经贸摩擦指数环比小幅回升 印度居首",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740168.shtml",
-        "publishedAt": "2026-11-30T17:18:41.000+08:00"
-      },
-      {
-        "title": "减少跨工具搬运素材，豆包工作独家接入即梦插件与即梦短剧插件",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740164.shtml",
-        "publishedAt": "2026-11-30T17:10:11.000+08:00"
-      },
-      {
-        "title": "县域流通短板加速补齐 消费供给扩容提质",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740143.shtml",
-        "publishedAt": "2026-11-30T17:09:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T17:30:03.029+08:00",
+    "fetchedAt": "2026-11-30T17:40:03.312+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T17:30:09.655+08:00",
+      "fetchedAt": "2026-11-30T17:40:07.419+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 65,
+          "usedPct": 69,
           "resetAt": "2026-11-30T19:37:27.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 36,
+          "usedPct": 37,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T17:30:09.860+08:00",
+      "fetchedAt": "2026-11-30T17:40:07.567+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T17:30:09.866+08:00",
+      "fetchedAt": "2026-11-30T17:40:07.577+08:00",
       "error": null
     }
   }
