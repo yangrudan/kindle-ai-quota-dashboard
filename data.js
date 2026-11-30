@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T15:40:08.079+08:00",
+  "updatedAt": "2026-11-30T15:50:10.352+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.7,
-    "feelsLikeC": 21.8,
-    "humidity": 43,
-    "windKph": 5.1,
+    "tempC": 22.3,
+    "feelsLikeC": 21.6,
+    "humidity": 46,
+    "windKph": 4.7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T15:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T15:40:08.079+08:00",
+    "observedAt": "2026-11-30T15:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T15:50:10.353+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "外交部：台湾是中国的一个省，没有什么“总统选举”",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740108.shtml",
-        "publishedAt": "2026-11-30T15:33:56.000+08:00"
+        "title": "中国驻棉兰总领馆提醒领区中国公民注意防范火山喷发及洪涝等自然灾害",
+        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10740075.shtml",
+        "publishedAt": "2026-11-30T15:45:58.000+08:00"
       },
       {
-        "title": "外交部：所谓中国卫星同恐怖袭击相关的说法纯属捕风捉影",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740107.shtml",
-        "publishedAt": "2026-11-30T15:31:54.000+08:00"
+        "title": "市场监管总局公布5起打击劣质低价典型案例",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740094.shtml",
+        "publishedAt": "2026-11-30T15:42:46.000+08:00"
       },
       {
-        "title": "24小时发90条动态，马斯克集中发文批美国国际开发署：“洗钱”、搞政权更迭",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740106.shtml",
-        "publishedAt": "2026-11-30T15:30:18.000+08:00"
+        "title": "朝鲜劳动党总书记、国务委员长金正恩将访华 中方介绍相关情况",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740105.shtml",
+        "publishedAt": "2026-11-30T15:40:12.000+08:00"
       },
       {
-        "title": "中国贸促会：10月累计签发各类证书同比增长7.26%",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740093.shtml",
-        "publishedAt": "2026-11-30T15:27:09.000+08:00"
+        "title": "中方回应西班牙大选结果：愿推动中西全面战略伙伴关系稳定发展",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740111.shtml",
+        "publishedAt": "2026-11-30T15:39:28.000+08:00"
       },
       {
-        "title": "外交部：愿推动中西全面战略伙伴关系稳定发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740102.shtml",
-        "publishedAt": "2026-11-30T15:24:19.000+08:00"
+        "title": "A股连续大涨，成交额再破2万亿",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740112.shtml",
+        "publishedAt": "2026-11-30T15:38:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T15:40:03.004+08:00",
+    "fetchedAt": "2026-11-30T15:50:03.652+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T15:40:06.774+08:00",
+      "fetchedAt": "2026-11-30T15:50:08.486+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T15:40:07.019+08:00",
+      "fetchedAt": "2026-11-30T15:50:08.771+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T15:40:07.029+08:00",
+      "fetchedAt": "2026-11-30T15:50:08.780+08:00",
       "error": null
     }
   }
