@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T13:30:37.413+08:00",
+  "updatedAt": "2026-11-30T13:40:38.316+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-11-30T13:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T13:30:37.413+08:00",
+    "fetchedAt": "2026-11-30T13:40:38.316+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "网络直播间里热闹相亲竟是剧本诈骗 26人被刑拘",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740023.shtml",
+        "publishedAt": "2026-11-30T13:36:17.000+08:00"
+      },
+      {
+        "title": "国际刑警组织第94届全体大会在香港开幕",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/11-30/1212050.shtml",
+        "publishedAt": "2026-11-30T13:31:25.000+08:00"
+      },
       {
         "title": "广东省新增11款已完成登记的生成式人工智能服务",
         "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739981.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "11月中国非制造业景气水平保持平稳",
         "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740014.shtml",
         "publishedAt": "2026-11-30T13:22:21.000+08:00"
-      },
-      {
-        "title": "严子怡获2026世界田联年度女子希望之星奖",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10740013.shtml",
-        "publishedAt": "2026-11-30T13:21:25.000+08:00"
-      },
-      {
-        "title": "世预赛两连败 中国男篮致歉",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739978.shtml",
-        "publishedAt": "2026-11-30T13:19:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T13:30:02.485+08:00",
+    "fetchedAt": "2026-11-30T13:40:03.173+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T13:30:35.900+08:00",
+      "fetchedAt": "2026-11-30T13:40:36.928+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T13:30:36.182+08:00",
+      "fetchedAt": "2026-11-30T13:40:37.190+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T13:30:36.192+08:00",
+      "fetchedAt": "2026-11-30T13:40:37.200+08:00",
       "error": null
     }
   }
