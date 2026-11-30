@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T16:00:08.426+08:00",
+  "updatedAt": "2026-11-30T16:10:40.556+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T16:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T16:00:08.426+08:00",
+    "fetchedAt": "2026-11-30T16:10:40.556+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "联合国教科文组织第21届非遗大会开幕 外交部介绍情况",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740113.shtml",
-        "publishedAt": "2026-11-30T15:50:49.000+08:00"
+        "title": "中国农业发展银行北京市分行副行长马瑜接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740084.shtml",
+        "publishedAt": "2026-11-30T16:01:35.000+08:00"
       },
       {
-        "title": "国风舞剧《永乐未央》四度进京 以艺术活化芮城千年文脉",
-        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740116.shtml",
-        "publishedAt": "2026-11-30T15:50:17.000+08:00"
+        "title": "印度总理莫迪：毒品成瘾已成印度青年面临的一大挑战",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740120.shtml",
+        "publishedAt": "2026-11-30T16:00:01.000+08:00"
       },
       {
-        "title": "“会运动”更要“吃对饭”，金龙鱼丰益堂以赛事场景探索大健康新表达",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740114.shtml",
-        "publishedAt": "2026-11-30T15:48:35.000+08:00"
+        "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740089.shtml",
+        "publishedAt": "2026-11-30T15:57:59.000+08:00"
       },
       {
-        "title": "中国驻棉兰总领馆提醒领区中国公民注意防范火山喷发及洪涝等自然灾害",
-        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10740075.shtml",
-        "publishedAt": "2026-11-30T15:45:58.000+08:00"
+        "title": "全球具身智能黑客松深圳站：选手两天提交150个复杂任务",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740118.shtml",
+        "publishedAt": "2026-11-30T15:57:39.000+08:00"
       },
       {
-        "title": "市场监管总局公布5起打击劣质低价典型案例",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740094.shtml",
-        "publishedAt": "2026-11-30T15:42:46.000+08:00"
+        "title": "沈阳金融博物馆建馆20年：展陈为窗 传播金融文化",
+        "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740117.shtml",
+        "publishedAt": "2026-11-30T15:56:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T16:00:02.865+08:00",
+    "fetchedAt": "2026-11-30T16:10:02.755+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 100,
+          "usedPct": 0,
           "resetAt": "2026-12-01T08:00:00.000+08:00",
-          "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
+          "detailText": "剩余 1 / 1 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T16:00:06.875+08:00",
+      "fetchedAt": "2026-11-30T16:10:38.824+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T16:00:07.206+08:00",
+      "fetchedAt": "2026-11-30T16:10:39.222+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T16:00:07.215+08:00",
+      "fetchedAt": "2026-11-30T16:10:39.231+08:00",
       "error": null
     }
   }
