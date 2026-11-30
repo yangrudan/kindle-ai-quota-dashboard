@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T11:40:38.726+08:00",
+  "updatedAt": "2026-11-30T11:50:08.346+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20.5,
-    "feelsLikeC": 19.5,
-    "humidity": 48,
-    "windKph": 8.4,
+    "tempC": 21,
+    "feelsLikeC": 20,
+    "humidity": 47,
+    "windKph": 8.6,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T11:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T11:40:38.726+08:00",
+    "observedAt": "2026-11-30T11:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T11:50:08.346+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "美国阿拉斯加附近海域发生7.4级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml",
-        "publishedAt": "2026-11-30T11:33:37.000+08:00"
+        "title": "广州“攀登计划·红雁”赋能多地非公党组织带头人队伍建设",
+        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739990.shtml",
+        "publishedAt": "2026-11-30T11:45:57.000+08:00"
       },
       {
-        "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml",
-        "publishedAt": "2026-11-30T11:31:47.000+08:00"
+        "title": "外媒：巴基斯坦西南部矿工车辆遇袭 11人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739994.shtml",
+        "publishedAt": "2026-11-30T11:45:05.000+08:00"
       },
       {
-        "title": "适老化改造设计师：先“问诊”再“开方”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739980.shtml",
-        "publishedAt": "2026-11-30T11:30:43.000+08:00"
+        "title": "中国—东盟自贸区3.0版如何赋能区域数字经济增长？",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10739989.shtml",
+        "publishedAt": "2026-11-30T11:45:05.000+08:00"
       },
       {
-        "title": "突发：拉特群岛附近发生7.2级左右地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739982.shtml",
-        "publishedAt": "2026-11-30T11:30:41.000+08:00"
+        "title": "大家人寿发布服务品牌“大家有福”",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739988.shtml",
+        "publishedAt": "2026-11-30T11:42:57.000+08:00"
       },
       {
-        "title": "红星照耀中国丨 “红色沃土”花繁叶茂 育出乡村振兴“新硕果”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739975.shtml",
-        "publishedAt": "2026-11-30T11:29:59.000+08:00"
+        "title": "第四届“嘉庚论坛”在上海举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739987.shtml",
+        "publishedAt": "2026-11-30T11:41:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T11:40:03.482+08:00",
+    "fetchedAt": "2026-11-30T11:50:02.943+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T11:40:37.288+08:00",
+      "fetchedAt": "2026-11-30T11:50:06.970+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T11:40:37.597+08:00",
+      "fetchedAt": "2026-11-30T11:50:07.364+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T11:40:37.604+08:00",
+      "fetchedAt": "2026-11-30T11:50:07.368+08:00",
       "error": null
     }
   }
