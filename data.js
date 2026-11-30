@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T09:50:10.268+08:00",
+  "updatedAt": "2026-11-30T10:00:38.371+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.2,
-    "feelsLikeC": 14.9,
-    "humidity": 61,
-    "windKph": 6.3,
+    "tempC": 17,
+    "feelsLikeC": 15.7,
+    "humidity": 58,
+    "windKph": 6.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T09:45:00.000+08:00",
-    "fetchedAt": "2026-11-30T09:50:10.269+08:00",
+    "observedAt": "2026-11-30T10:00:00.000+08:00",
+    "fetchedAt": "2026-11-30T10:00:38.371+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "50公里76道障碍 斯巴达勇士赛惠州站上演山海两栖挑战",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739866.shtml",
-        "publishedAt": "2026-11-30T09:41:23.000+08:00"
+        "title": "纪念红军长征胜利90周年暨湾区青少年美术作品展开幕",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739856.shtml",
+        "publishedAt": "2026-11-30T09:50:03.000+08:00"
       },
       {
-        "title": "A股周一开盘：超3200只个股飘红，沪指低开，深指高开",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739868.shtml",
-        "publishedAt": "2026-11-30T09:40:05.000+08:00"
+        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739877.shtml",
+        "publishedAt": "2026-11-30T09:49:37.000+08:00"
       },
       {
-        "title": "12月起，这些新规将影响你我生活！",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739865.shtml",
-        "publishedAt": "2026-11-30T09:39:39.000+08:00"
+        "title": "石榴花开 美美与共——吉林市开展“石榴花开映吉航·结对交融促同心”结亲交友活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/11-30/10739853.shtml",
+        "publishedAt": "2026-11-30T09:47:55.000+08:00"
       },
       {
-        "title": "国家统计局服务业调查中心首席统计师霍丽慧解读2026年11月中国采购经理指数",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739864.shtml",
-        "publishedAt": "2026-11-30T09:39:29.000+08:00"
+        "title": "明星带货，不一定真的是明星带货",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739875.shtml",
+        "publishedAt": "2026-11-30T09:46:17.000+08:00"
       },
       {
-        "title": "免疫力长期低下，癌症风险会升高！记住“3做2不做”增强免疫力",
-        "url": "https://www.chinanews.com.cn/jk/2026/11-30/10739854.shtml",
-        "publishedAt": "2026-11-30T09:36:02.000+08:00"
+        "title": "美国通胀的火，烧到黄金身上",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739841.shtml",
+        "publishedAt": "2026-11-30T09:46:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T09:50:04.860+08:00",
+    "fetchedAt": "2026-11-30T10:00:03.247+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T09:50:08.746+08:00",
+      "fetchedAt": "2026-11-30T10:00:36.910+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T09:50:09.012+08:00",
+      "fetchedAt": "2026-11-30T10:00:37.271+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T09:50:09.022+08:00",
+      "fetchedAt": "2026-11-30T10:00:37.282+08:00",
       "error": null
     }
   }
