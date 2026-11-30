@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30T12:10:10.099+08:00",
+  "updatedAt": "2026-11-30T12:20:08.577+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.5,
-    "feelsLikeC": 20.4,
-    "humidity": 45,
-    "windKph": 8.8,
+    "tempC": 22,
+    "feelsLikeC": 20.8,
+    "humidity": 44,
+    "windKph": 8.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T12:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T12:10:10.099+08:00",
+    "observedAt": "2026-11-30T12:15:00.000+08:00",
+    "fetchedAt": "2026-11-30T12:20:08.578+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-11-30T11:49:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T12:10:03.160+08:00",
+    "fetchedAt": "2026-11-30T12:20:03.036+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T12:10:07.610+08:00",
+      "fetchedAt": "2026-11-30T12:20:07.249+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T12:10:07.972+08:00",
+      "fetchedAt": "2026-11-30T12:20:07.396+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T12:10:07.976+08:00",
+      "fetchedAt": "2026-11-30T12:20:07.405+08:00",
       "error": null
     }
   }
