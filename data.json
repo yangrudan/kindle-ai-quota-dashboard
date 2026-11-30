@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:30:08.483+08:00",
+  "updatedAt": "2026-11-30T11:40:38.726+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T11:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T11:30:08.483+08:00",
+    "fetchedAt": "2026-11-30T11:40:38.726+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "工信部：10月户均流量25.28GB创新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml",
-        "publishedAt": "2026-11-30T11:27:10.000+08:00"
+        "title": "美国阿拉斯加附近海域发生7.4级地震",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml",
+        "publishedAt": "2026-11-30T11:33:37.000+08:00"
       },
       {
-        "title": "第二届新时代党的基层组织建设研讨会在京举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
-        "publishedAt": "2026-11-30T11:20:06.000+08:00"
+        "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml",
+        "publishedAt": "2026-11-30T11:31:47.000+08:00"
       },
       {
-        "title": "水利部：全面推行河长制十年来累计清理河湖库“四乱”问题31.5万个",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739970.shtml",
-        "publishedAt": "2026-11-30T11:19:32.000+08:00"
+        "title": "适老化改造设计师：先“问诊”再“开方”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739980.shtml",
+        "publishedAt": "2026-11-30T11:30:43.000+08:00"
       },
       {
-        "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml",
-        "publishedAt": "2026-11-30T11:18:20.000+08:00"
+        "title": "突发：拉特群岛附近发生7.2级左右地震",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739982.shtml",
+        "publishedAt": "2026-11-30T11:30:41.000+08:00"
       },
       {
-        "title": "全国近百名选手齐聚深汕特别合作区扬桨竞逐",
-        "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739963.shtml",
-        "publishedAt": "2026-11-30T11:17:38.000+08:00"
+        "title": "红星照耀中国丨 “红色沃土”花繁叶茂 育出乡村振兴“新硕果”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739975.shtml",
+        "publishedAt": "2026-11-30T11:29:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T11:30:03.140+08:00",
+    "fetchedAt": "2026-11-30T11:40:03.482+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T11:30:06.813+08:00",
+      "fetchedAt": "2026-11-30T11:40:37.288+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T11:30:07.114+08:00",
+      "fetchedAt": "2026-11-30T11:40:37.597+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T11:30:07.123+08:00",
+      "fetchedAt": "2026-11-30T11:40:37.604+08:00",
       "error": null
     }
   }
