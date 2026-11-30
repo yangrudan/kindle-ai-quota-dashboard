@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T08:40:09.101+08:00",
+  "updatedAt": "2026-11-30T08:50:08.028+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.2,
-    "feelsLikeC": 10.4,
-    "humidity": 73,
-    "windKph": 7.1,
+    "tempC": 13,
+    "feelsLikeC": 11.5,
+    "humidity": 71,
+    "windKph": 6.3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T08:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T08:40:09.101+08:00",
+    "observedAt": "2026-11-30T08:45:00.000+08:00",
+    "fetchedAt": "2026-11-30T08:50:08.028+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "微短剧，老年人也需“防沉迷”",
+        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739822.shtml",
+        "publishedAt": "2026-11-30T08:39:29.000+08:00"
+      },
       {
         "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
         "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739821.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "拿什么捆住恶意差评的“黑手”",
         "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739817.shtml",
         "publishedAt": "2026-11-30T07:59:47.000+08:00"
-      },
-      {
-        "title": "神二十三飞船返回舱成功着陆 首次中外航天员联合飞行顺利完成",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211977.shtml",
-        "publishedAt": "2026-11-30T07:53:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T08:40:03.263+08:00",
+    "fetchedAt": "2026-11-30T08:50:02.908+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T08:40:07.610+08:00",
+      "fetchedAt": "2026-11-30T08:50:06.604+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T13:40:08.000+08:00"
+          "resetAt": "2026-11-30T13:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T08:40:07.967+08:00",
+      "fetchedAt": "2026-11-30T08:50:06.892+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T08:40:07.970+08:00",
+      "fetchedAt": "2026-11-30T08:50:06.901+08:00",
       "error": null
     }
   }
