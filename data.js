@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T09:00:37.864+08:00",
+  "updatedAt": "2026-11-30T09:10:08.239+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 13.8,
+    "tempC": 13.9,
     "feelsLikeC": 12.5,
-    "humidity": 69,
-    "windKph": 5.9,
+    "humidity": 68,
+    "windKph": 6.1,
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-11-30T09:00:00.000+08:00",
-    "fetchedAt": "2026-11-30T09:00:37.864+08:00",
+    "fetchedAt": "2026-11-30T09:10:08.239+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "建设银行举办2026年私人银行专业技能竞赛",
+        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739825.shtml",
+        "publishedAt": "2026-11-30T09:01:23.000+08:00"
+      },
+      {
+        "title": "一笔华人捐款背后的生死营救",
+        "url": "https://www.chinanews.com.cn/hr/2026/11-30/10739826.shtml",
+        "publishedAt": "2026-11-30T09:00:51.000+08:00"
+      },
+      {
+        "title": "国际刑警组织第九十四届全体大会今天在香港开幕",
+        "url": "https://www.chinanews.com.cn/dwq/2026/11-30/10739824.shtml",
+        "publishedAt": "2026-11-30T08:57:42.000+08:00"
+      },
       {
         "title": "意大利队2比1击败西班牙队 实现戴维斯杯四连冠",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/11-30/1211981.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "微短剧，老年人也需“防沉迷”",
         "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739822.shtml",
         "publishedAt": "2026-11-30T08:39:29.000+08:00"
-      },
-      {
-        "title": "全国大部天气晴朗干燥 南方多地将挑战12月最暖纪录",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739821.shtml",
-        "publishedAt": "2026-11-30T08:34:47.000+08:00"
-      },
-      {
-        "title": "巴基斯坦出兵增援沙特 “伊斯兰版北约”机制迎来实战检验",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739820.shtml",
-        "publishedAt": "2026-11-30T08:29:19.000+08:00"
-      },
-      {
-        "title": "公安部网安局发布依法严厉打击黑客犯罪10起典型案例",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739819.shtml",
-        "publishedAt": "2026-11-30T08:06:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T09:00:03.316+08:00",
+    "fetchedAt": "2026-11-30T09:10:02.321+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T09:00:36.617+08:00",
+      "fetchedAt": "2026-11-30T09:10:06.716+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-11-30T14:00:37.000+08:00"
+          "resetAt": "2026-11-30T14:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T09:00:36.894+08:00",
+      "fetchedAt": "2026-11-30T09:10:07.016+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T09:00:36.897+08:00",
+      "fetchedAt": "2026-11-30T09:10:07.025+08:00",
       "error": null
     }
   }
