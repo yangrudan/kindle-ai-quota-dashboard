@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:30:38.921+08:00",
+  "updatedAt": "2026-12-01T19:40:09.788+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T19:30:38.921+08:00",
+    "fetchedAt": "2026-12-01T19:40:09.788+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "青藏高原铁路开启防寒御寒工作 确保冬运畅通",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740809.shtml",
-        "publishedAt": "2026-12-01T19:23:01.000+08:00"
+        "title": "宁夏举办志愿服务主题宣传交流活动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740821.shtml",
+        "publishedAt": "2026-12-01T19:29:51.000+08:00"
       },
       {
-        "title": "泉州启动“一县一品”直播助农兴文旅暨“跨境出海季”系列活动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740813.shtml",
-        "publishedAt": "2026-12-01T19:22:54.000+08:00"
+        "title": "湖北三峡地区鸟类名录添新成员苍头燕雀",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740819.shtml",
+        "publishedAt": "2026-12-01T19:29:19.000+08:00"
       },
       {
-        "title": "曲阳石雕当代作品研究展亮相河北美术馆",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740806.shtml",
-        "publishedAt": "2026-12-01T19:22:02.000+08:00"
+        "title": "报告：2026年中国游戏市场实际销售收入有望超3700亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740817.shtml",
+        "publishedAt": "2026-12-01T19:28:05.000+08:00"
       },
       {
-        "title": "浙江工商业分时电价政策显效 电力供需平衡形势明显改善",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740808.shtml",
-        "publishedAt": "2026-12-01T19:21:56.000+08:00"
+        "title": "东西问丨从好好吃饭到天下大同，“中餐”申遗成功并非偶然",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-01/10740787.shtml",
+        "publishedAt": "2026-12-01T19:27:03.000+08:00"
       },
       {
-        "title": "一条老街、一匹壮锦、一瀑山水，文化如何成为广西兴边富民的“持久动能”？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740801.shtml",
-        "publishedAt": "2026-12-01T19:14:02.000+08:00"
+        "title": "粤港将签东江水供水新协议 基本水价3年间每年减1.27%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740816.shtml",
+        "publishedAt": "2026-12-01T19:25:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T19:30:03.313+08:00",
+    "fetchedAt": "2026-12-01T19:40:04.715+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T19:30:37.270+08:00",
+      "fetchedAt": "2026-12-01T19:40:08.417+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T00:30:38.000+08:00"
+          "resetAt": "2026-12-02T00:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:30:37.729+08:00",
+      "fetchedAt": "2026-12-01T19:40:08.700+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T19:30:37.738+08:00",
+      "fetchedAt": "2026-12-01T19:40:08.709+08:00",
       "error": null
     }
   }
