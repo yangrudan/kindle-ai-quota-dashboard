@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T14:40:39.072+08:00",
+  "updatedAt": "2026-12-01T14:50:08.742+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.2,
-    "feelsLikeC": 22.3,
+    "tempC": 23.1,
+    "feelsLikeC": 22.2,
     "humidity": 42,
-    "windKph": 4.7,
+    "windKph": 5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T14:40:39.073+08:00",
+    "observedAt": "2026-12-01T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T14:50:08.742+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江温州三垟湿地“瓯柑集”：生态农产成特色IP",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740563.shtml",
-        "publishedAt": "2026-12-01T14:32:51.000+08:00"
+        "title": "钱锺书杨绛伉俪捐赠展亮相中国国家博物馆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740568.shtml",
+        "publishedAt": "2026-12-01T14:45:48.000+08:00"
       },
       {
-        "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml",
-        "publishedAt": "2026-12-01T14:30:05.000+08:00"
+        "title": "见证七秩群文根脉 重庆举办全国优秀群众文艺作品展演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740567.shtml",
+        "publishedAt": "2026-12-01T14:45:36.000+08:00"
       },
       {
-        "title": "2026年十大流行语公布！",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740583.shtml",
-        "publishedAt": "2026-12-01T14:22:46.000+08:00"
+        "title": "从香港到澳门双城接力 见证中国网球巡回赛改革之年的进阶路",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740566.shtml",
+        "publishedAt": "2026-12-01T14:43:23.000+08:00"
       },
       {
-        "title": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740581.shtml",
-        "publishedAt": "2026-12-01T14:15:48.000+08:00"
+        "title": "第21届中国经济论坛：推动经济持续向新向优向好发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740565.shtml",
+        "publishedAt": "2026-12-01T14:42:27.000+08:00"
       },
       {
-        "title": "赋能近21亿人口 中国—东盟自贸区3.0版新在哪？",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740579.shtml",
-        "publishedAt": "2026-12-01T14:12:30.000+08:00"
+        "title": "打破展馆边界！重庆国际博览中心如何以“会展+”拥抱多元新可能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740564.shtml",
+        "publishedAt": "2026-12-01T14:37:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T14:40:02.788+08:00",
+    "fetchedAt": "2026-12-01T14:50:02.566+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T14:40:37.710+08:00",
+      "fetchedAt": "2026-12-01T14:50:07.179+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T14:40:37.986+08:00",
+      "fetchedAt": "2026-12-01T14:50:07.412+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T14:40:37.995+08:00",
+      "fetchedAt": "2026-12-01T14:50:07.421+08:00",
       "error": null
     }
   }
