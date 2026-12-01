@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T15:30:09.474+08:00",
+  "updatedAt": "2026-12-01T15:40:08.930+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T15:30:09.474+08:00",
+    "fetchedAt": "2026-12-01T15:40:08.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“我的南京”和平主题展在澳门举行",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740609.shtml",
-        "publishedAt": "2026-12-01T15:28:06.000+08:00"
+        "title": "“中餐”申遗成功！我国第46个列入联合国教科文组织非遗名录名册的项目来了！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740660.shtml",
+        "publishedAt": "2026-12-01T15:36:20.000+08:00"
       },
       {
-        "title": "日本将“南京大屠杀”展陈资料改为“南京事件” 外交部：历史定论不容歪曲模糊",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740650.shtml",
-        "publishedAt": "2026-12-01T15:26:46.000+08:00"
+        "title": "中方批驳长崎将南京大屠杀改称“南京事件”：残暴罪行不容歪曲模糊",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740659.shtml",
+        "publishedAt": "2026-12-01T15:36:04.000+08:00"
       },
       {
-        "title": "中国空军歼-16飞抵珠海",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212214.shtml",
-        "publishedAt": "2026-12-01T15:26:02.000+08:00"
+        "title": "上海地铁票价时隔21年调整 12月1日起实施",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740620.shtml",
+        "publishedAt": "2026-12-01T15:35:04.000+08:00"
       },
       {
-        "title": "“中餐”列入人类非物质文化遗产代表作名录",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740647.shtml",
-        "publishedAt": "2026-12-01T15:24:56.000+08:00"
+        "title": "中国空间站第十一批科学实验样品顺利返回并交付研究",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740658.shtml",
+        "publishedAt": "2026-12-01T15:32:48.000+08:00"
       },
       {
-        "title": "12月1日“农产品批发价格200指数”比昨天上升0.07个点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740630.shtml",
-        "publishedAt": "2026-12-01T15:23:30.000+08:00"
+        "title": "虎林大米推介会走进昆明 拓展西南市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740610.shtml",
+        "publishedAt": "2026-12-01T15:32:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T15:30:03.254+08:00",
+    "fetchedAt": "2026-12-01T15:40:02.946+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T15:30:07.689+08:00",
+      "fetchedAt": "2026-12-01T15:40:07.299+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 31,
+          "usedPct": 34,
           "resetAt": "2026-12-01T19:29:24.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 57,
+          "usedPct": 58,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:30:07.928+08:00",
+      "fetchedAt": "2026-12-01T15:40:07.567+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T15:30:07.931+08:00",
+      "fetchedAt": "2026-12-01T15:40:07.570+08:00",
       "error": null
     }
   }
