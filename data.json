@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T07:10:37.960+08:00",
+  "updatedAt": "2026-12-02T07:20:38.253+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.1,
-    "feelsLikeC": 9,
-    "humidity": 93,
-    "windKph": 5.8,
+    "tempC": 10.5,
+    "feelsLikeC": 9.4,
+    "humidity": 92,
+    "windKph": 5.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T07:10:37.960+08:00",
+    "observedAt": "2026-12-02T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T07:20:38.253+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "沃伦·巴菲特去世 终年96岁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741063.shtml",
+        "publishedAt": "2026-12-02T07:14:38.000+08:00"
+      },
+      {
+        "title": "如何培养学生做AI的主人",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741062.shtml",
+        "publishedAt": "2026-12-02T07:13:12.000+08:00"
+      },
+      {
+        "title": "14岁被父母订下婚约后逃离家庭，一张保护令兜住她的安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741061.shtml",
+        "publishedAt": "2026-12-02T07:07:59.000+08:00"
+      },
       {
         "title": "欧盟向海地追加450万欧元人道主义援助",
         "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741055.shtml",
@@ -28,24 +43,9 @@
         "title": "南非第三季度GDP环比增长0.4% 多家机构上调预期",
         "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741054.shtml",
         "publishedAt": "2026-12-02T06:57:49.000+08:00"
-      },
-      {
-        "title": "舒默连任美国国会参议院民主党领袖",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741053.shtml",
-        "publishedAt": "2026-12-02T06:57:09.000+08:00"
-      },
-      {
-        "title": "业界人士：国际社会对柬埔寨旅游业信心逐渐增强",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741052.shtml",
-        "publishedAt": "2026-12-02T06:56:37.000+08:00"
-      },
-      {
-        "title": "12月2日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-02/10741060.shtml",
-        "publishedAt": "2026-12-02T06:54:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T07:10:02.570+08:00",
+    "fetchedAt": "2026-12-02T07:20:03.077+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T07:10:36.243+08:00",
+      "fetchedAt": "2026-12-02T07:20:36.856+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T12:10:37.000+08:00"
+          "resetAt": "2026-12-02T12:20:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T07:10:36.557+08:00",
+      "fetchedAt": "2026-12-02T07:20:37.140+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T07:10:36.567+08:00",
+      "fetchedAt": "2026-12-02T07:20:37.149+08:00",
       "error": null
     }
   }
