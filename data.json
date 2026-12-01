@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:30:07.890+08:00",
+  "updatedAt": "2026-12-02T06:40:07.896+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-02T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T06:30:07.891+08:00",
+    "fetchedAt": "2026-12-02T06:40:07.896+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗放话若再开战将瞄准美方经济目标 特朗普：已无意与伊达成协议",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741056.shtml",
+        "publishedAt": "2026-12-02T06:36:52.000+08:00"
+      },
       {
         "title": "中国产业发展失衡？事实恰恰相反",
         "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741051.shtml",
@@ -38,14 +43,9 @@
         "title": "世界艾滋病日：织密“服务网”“关爱网”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741048.shtml",
         "publishedAt": "2026-12-02T01:31:41.000+08:00"
-      },
-      {
-        "title": "“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml",
-        "publishedAt": "2026-12-02T01:18:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T06:30:02.559+08:00",
+    "fetchedAt": "2026-12-02T06:40:02.939+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T06:30:06.382+08:00",
+      "fetchedAt": "2026-12-02T06:40:06.633+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T11:30:07.000+08:00"
+          "resetAt": "2026-12-02T11:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T06:30:06.889+08:00",
+      "fetchedAt": "2026-12-02T06:40:06.829+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T06:30:06.897+08:00",
+      "fetchedAt": "2026-12-02T06:40:06.839+08:00",
       "error": null
     }
   }
