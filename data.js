@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T23:10:08.573+08:00",
+  "updatedAt": "2026-12-01T23:20:38.043+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.4,
-    "feelsLikeC": 13.5,
+    "tempC": 13.3,
+    "feelsLikeC": 13.4,
     "humidity": 83,
-    "windKph": 0.6,
-    "windDir": "北风",
+    "windKph": 0.4,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-01T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T23:10:08.573+08:00",
+    "observedAt": "2026-12-01T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T23:20:38.043+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "成龙圆梦护林人功夫寻“猫” 纪录片《熊猫守护故事》将播",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10741007.shtml",
-        "publishedAt": "2026-12-01T23:00:46.000+08:00"
+        "title": "人才观察：浙江偏远山区县何以留住青年？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741021.shtml",
+        "publishedAt": "2026-12-01T23:18:07.000+08:00"
       },
       {
-        "title": "“狗试穿婴儿衣服后退货”上热搜，商家回应",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740983.shtml",
-        "publishedAt": "2026-12-01T22:52:54.000+08:00"
+        "title": "盘活集体产业空间 北京丰台发布“三库一策双平台”招商服务体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741014.shtml",
+        "publishedAt": "2026-12-01T23:16:39.000+08:00"
       },
       {
-        "title": "多部门协同发力 江西南昌优化营商环境助力经济发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741006.shtml",
-        "publishedAt": "2026-12-01T22:51:18.000+08:00"
+        "title": "917项文旅产品“定制”新年 上海启动2027文旅新春季",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741012.shtml",
+        "publishedAt": "2026-12-01T23:14:23.000+08:00"
       },
       {
-        "title": "全国象棋民间棋王争霸赛陕西决赛启幕 22名棋手角逐“棋王”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741005.shtml",
-        "publishedAt": "2026-12-01T22:50:44.000+08:00"
+        "title": "全国台企联换届 宋涛冀新一届理监事会继往开来、再接再厉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740949.shtml",
+        "publishedAt": "2026-12-01T23:14:07.000+08:00"
       },
       {
-        "title": "习言道｜让中朝传统友好“百尺竿头更进一步”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740985.shtml",
-        "publishedAt": "2026-12-01T22:47:08.000+08:00"
+        "title": "泰国内阁批准延长对最不发达国家免税待遇6年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10741013.shtml",
+        "publishedAt": "2026-12-01T23:13:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T23:10:03.313+08:00",
+    "fetchedAt": "2026-12-01T23:20:02.434+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T23:10:07.103+08:00",
+      "fetchedAt": "2026-12-01T23:20:36.526+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T04:10:08.000+08:00"
+          "resetAt": "2026-12-02T04:20:37.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T23:10:07.378+08:00",
+      "fetchedAt": "2026-12-01T23:20:36.822+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T23:10:07.382+08:00",
+      "fetchedAt": "2026-12-01T23:20:36.830+08:00",
       "error": null
     }
   }
