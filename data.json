@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T22:10:38.928+08:00",
+  "updatedAt": "2026-12-01T22:20:08.234+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.7,
+    "tempC": 13.6,
     "feelsLikeC": 13.3,
     "humidity": 82,
-    "windKph": 3.4,
-    "windDir": "东风",
+    "windKph": 2.7,
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-01T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T22:10:38.929+08:00",
+    "observedAt": "2026-12-01T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T22:20:08.234+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香港沙田马场新进场枢纽揭幕 冀吸引海内外旅客",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740953.shtml",
-        "publishedAt": "2026-12-01T22:04:31.000+08:00"
+        "title": "“山海交响·福聚宁德”——海外华文媒体宁德行启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740954.shtml",
+        "publishedAt": "2026-12-01T22:15:26.000+08:00"
       },
       {
-        "title": "古城飘饼香：三代人守一味，一块饼传一城",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740952.shtml",
-        "publishedAt": "2026-12-01T22:04:15.000+08:00"
+        "title": "破解堵点、激活产业！渔船“木改钢”跑出升级加速度",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740982.shtml",
+        "publishedAt": "2026-12-01T22:13:32.000+08:00"
       },
       {
-        "title": "云南力争用4年时间让残疾人辅助器具适配率超过88%",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740951.shtml",
-        "publishedAt": "2026-12-01T22:03:37.000+08:00"
+        "title": "街巷、古寺披金装 长沙银杏迎观赏热潮",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740960.shtml",
+        "publishedAt": "2026-12-01T22:13:18.000+08:00"
       },
       {
-        "title": "聚焦心理现实题材创作 电影《我的世界没有我》研讨会举办",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740947.shtml",
-        "publishedAt": "2026-12-01T22:00:33.000+08:00"
+        "title": "探访四川西昌600余年历史的建昌古城 古韵街巷焕新生",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740959.shtml",
+        "publishedAt": "2026-12-01T22:12:20.000+08:00"
       },
       {
-        "title": "联合国官员谈“中餐”申遗成功：中国的实践为世界提供范本",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740948.shtml",
-        "publishedAt": "2026-12-01T22:00:29.000+08:00"
+        "title": "广东侨乡新会迎来茶枝柑采摘加工旺季",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740958.shtml",
+        "publishedAt": "2026-12-01T22:11:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T22:10:03.235+08:00",
+    "fetchedAt": "2026-12-01T22:20:03.147+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:37.495+08:00",
+      "fetchedAt": "2026-12-01T22:20:06.710+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T03:10:38.000+08:00"
+          "resetAt": "2026-12-02T03:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T22:10:37.879+08:00",
+      "fetchedAt": "2026-12-01T22:20:07.005+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T22:10:37.883+08:00",
+      "fetchedAt": "2026-12-01T22:20:07.013+08:00",
       "error": null
     }
   }
