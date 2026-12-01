@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T21:00:09.806+08:00",
+  "updatedAt": "2026-12-01T21:10:07.537+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T21:00:09.806+08:00",
+    "fetchedAt": "2026-12-01T21:10:07.538+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "师徒穿梭一千公里，中老铁路见真情",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740879.shtml",
-        "publishedAt": "2026-12-01T20:45:03.000+08:00"
+        "title": "从秦东沃土走向全球餐桌 渭南特色农食产品扬帆出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740880.shtml",
+        "publishedAt": "2026-12-01T21:08:38.000+08:00"
       },
       {
-        "title": "台股11月累计总开户数创新高 投资人结构年轻化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740877.shtml",
-        "publishedAt": "2026-12-01T20:43:57.000+08:00"
+        "title": "12月1日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-01/10740927.shtml",
+        "publishedAt": "2026-12-01T21:07:04.000+08:00"
       },
       {
-        "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740891.shtml",
-        "publishedAt": "2026-12-01T20:43:01.000+08:00"
+        "title": "年代史诗剧《瓦猫》开机 倪妮窦骁领衔国际阵容 诠释烽火爱情",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740926.shtml",
+        "publishedAt": "2026-12-01T21:05:54.000+08:00"
       },
       {
-        "title": "气象专家解读近期中国大部地区“异常偏暖”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740889.shtml",
-        "publishedAt": "2026-12-01T20:42:51.000+08:00"
+        "title": "菲律宾制造业连续三个月收缩 11月PMI降至七个月来最低",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740888.shtml",
+        "publishedAt": "2026-12-01T21:01:52.000+08:00"
       },
       {
-        "title": "2026中国国际竹产业交易博览会在四川青神开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740856.shtml",
-        "publishedAt": "2026-12-01T20:42:05.000+08:00"
+        "title": "“湖南常德石门桔子含致癌物”不实（2026·12·01）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740912.shtml",
+        "publishedAt": "2026-12-01T20:59:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T21:00:03.254+08:00",
+    "fetchedAt": "2026-12-01T21:10:02.796+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T21:00:08.036+08:00",
+      "fetchedAt": "2026-12-01T21:10:06.285+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T02:00:09.000+08:00"
+          "resetAt": "2026-12-02T02:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T21:00:08.466+08:00",
+      "fetchedAt": "2026-12-01T21:10:06.517+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T21:00:08.476+08:00",
+      "fetchedAt": "2026-12-01T21:10:06.525+08:00",
       "error": null
     }
   }
