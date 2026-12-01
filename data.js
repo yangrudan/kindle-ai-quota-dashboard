@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T13:00:09.338+08:00",
+  "updatedAt": "2026-12-01T13:10:38.829+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-01T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T13:00:09.338+08:00",
+    "fetchedAt": "2026-12-01T13:10:38.829+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "埃及前总理沙拉夫：中国治理理念为化解全球多重赤字打开新视野",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740528.shtml",
+        "publishedAt": "2026-12-01T12:53:52.000+08:00"
+      },
       {
         "title": "问题食品如何第一时间召回？这份新规守护“舌尖上的安全”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740535.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "江河保护治理格局实现整体性重构（权威发布）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740532.shtml",
         "publishedAt": "2026-12-01T12:22:08.000+08:00"
-      },
-      {
-        "title": "同心致远，共赴中国—东盟“3.0之约”（和音）",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740530.shtml",
-        "publishedAt": "2026-12-01T12:20:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T13:00:02.571+08:00",
+    "fetchedAt": "2026-12-01T13:10:02.386+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T13:00:07.717+08:00",
+      "fetchedAt": "2026-12-01T13:10:36.982+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T13:00:08.030+08:00",
+      "fetchedAt": "2026-12-01T13:10:37.397+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T13:00:08.037+08:00",
+      "fetchedAt": "2026-12-01T13:10:37.403+08:00",
       "error": null
     }
   }
