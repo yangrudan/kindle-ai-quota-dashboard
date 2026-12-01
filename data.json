@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T20:20:09.218+08:00",
+  "updatedAt": "2026-12-01T20:30:08.564+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.8,
-    "feelsLikeC": 14,
-    "humidity": 76,
-    "windKph": 7.1,
+    "tempC": 14.6,
+    "feelsLikeC": 13.8,
+    "humidity": 77,
+    "windKph": 6.5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T20:20:09.218+08:00",
+    "observedAt": "2026-12-01T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T20:30:08.564+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "专家：中国—东盟自贸区3.0版上线，将持续释放产业红利",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740867.shtml",
-        "publishedAt": "2026-12-01T20:12:27.000+08:00"
+        "title": "广西白龙核电项目3、4号机组工程用海预审通过",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740875.shtml",
+        "publishedAt": "2026-12-01T20:23:14.000+08:00"
       },
       {
-        "title": "南南合作助力提升农业韧性 太平洋岛国代表组团赴琼考察",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740864.shtml",
-        "publishedAt": "2026-12-01T20:11:49.000+08:00"
+        "title": "奥运冠军黄东萍入职母校华侨大学",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740874.shtml",
+        "publishedAt": "2026-12-01T20:22:18.000+08:00"
       },
       {
-        "title": "辽宁唯一国家级重大应用场景落地沈阳 校地企对症攻关破解产业技术难题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740862.shtml",
-        "publishedAt": "2026-12-01T20:10:53.000+08:00"
+        "title": "2026上合组织青年创业加速营在上合示范区举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740873.shtml",
+        "publishedAt": "2026-12-01T20:21:22.000+08:00"
       },
       {
-        "title": "第四届广东林业博览会开幕 签约金额超193亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740861.shtml",
-        "publishedAt": "2026-12-01T20:08:55.000+08:00"
+        "title": "亚洲体育律师协会将落户香港",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740872.shtml",
+        "publishedAt": "2026-12-01T20:20:30.000+08:00"
       },
       {
-        "title": "港澳研学从业者看好河南研学市场 期待加强合作",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740860.shtml",
-        "publishedAt": "2026-12-01T20:08:49.000+08:00"
+        "title": "尼泊尔今年接待国际游客数量有望创历史新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740863.shtml",
+        "publishedAt": "2026-12-01T20:15:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T20:20:03.139+08:00",
+    "fetchedAt": "2026-12-01T20:30:02.627+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T20:20:07.841+08:00",
+      "fetchedAt": "2026-12-01T20:30:07.010+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T01:20:09.000+08:00"
+          "resetAt": "2026-12-02T01:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T20:20:08.101+08:00",
+      "fetchedAt": "2026-12-01T20:30:07.369+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T20:20:08.111+08:00",
+      "fetchedAt": "2026-12-01T20:30:07.378+08:00",
       "error": null
     }
   }
