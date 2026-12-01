@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T21:50:39.811+08:00",
+  "updatedAt": "2026-12-01T22:00:38.639+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.8,
-    "feelsLikeC": 13.4,
-    "humidity": 81,
-    "windKph": 3.9,
+    "tempC": 13.7,
+    "feelsLikeC": 13.3,
+    "humidity": 82,
+    "windKph": 3.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T21:50:39.812+08:00",
+    "observedAt": "2026-12-01T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-01T22:00:38.639+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "哈萨克斯坦多地将迎降温 局地夜间气温或低至零下36℃",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740950.shtml",
-        "publishedAt": "2026-12-01T21:42:16.000+08:00"
+        "title": "黄仁勋事件冲击台企信心 11月台湾PMI与NMI双双下滑",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740940.shtml",
+        "publishedAt": "2026-12-01T21:52:23.000+08:00"
       },
       {
-        "title": "讲好中国工业故事 部校共建工业文化传播中心在沪启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740923.shtml",
-        "publishedAt": "2026-12-01T21:38:08.000+08:00"
+        "title": "中国商务部回应美国发布中国商业风险提示",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740939.shtml",
+        "publishedAt": "2026-12-01T21:50:09.000+08:00"
       },
       {
-        "title": "中国萝北至俄罗斯阿穆尔捷特浮箱固冰通道加紧架设",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740922.shtml",
-        "publishedAt": "2026-12-01T21:37:16.000+08:00"
+        "title": "中国供应链优势令日本车灯龙头直言会输",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740944.shtml",
+        "publishedAt": "2026-12-01T21:48:56.000+08:00"
       },
       {
-        "title": "从医五十余载老中医：让海外患者同样享受到中医技术",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740920.shtml",
-        "publishedAt": "2026-12-01T21:37:12.000+08:00"
+        "title": "瑞再研究院：AI投资扩大风险敞口 全球非寿险保费增速有望回升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740935.shtml",
+        "publishedAt": "2026-12-01T21:48:34.000+08:00"
       },
       {
-        "title": "（粤港澳大湾区）“读懂中国”嘉宾聚焦大湾区：开放协同为世界经济提供新启示",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740919.shtml",
-        "publishedAt": "2026-12-01T21:34:46.000+08:00"
+        "title": "引大济岷工程初步设计报告获水利部批复",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740931.shtml",
+        "publishedAt": "2026-12-01T21:47:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T21:50:03.984+08:00",
+    "fetchedAt": "2026-12-01T22:00:03.115+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T21:50:38.370+08:00",
+      "fetchedAt": "2026-12-01T22:00:37.084+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T02:50:39.000+08:00"
+          "resetAt": "2026-12-02T03:00:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T21:50:38.623+08:00",
+      "fetchedAt": "2026-12-01T22:00:37.385+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T21:50:38.632+08:00",
+      "fetchedAt": "2026-12-01T22:00:37.393+08:00",
       "error": null
     }
   }
