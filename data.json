@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T18:40:10.072+08:00",
+  "updatedAt": "2026-12-01T18:50:40.266+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.2,
-    "feelsLikeC": 16.2,
-    "humidity": 67,
-    "windKph": 9.2,
+    "tempC": 16.9,
+    "feelsLikeC": 15.8,
+    "humidity": 68,
+    "windKph": 9.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T18:40:10.072+08:00",
+    "observedAt": "2026-12-01T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T18:50:40.266+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月1日起 一批国家标准将实施",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740811.shtml",
+        "publishedAt": "2026-12-01T18:43:18.000+08:00"
+      },
+      {
+        "title": "胡昌升当选中共西藏自治区委员会书记",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740810.shtml",
+        "publishedAt": "2026-12-01T18:42:02.000+08:00"
+      },
+      {
+        "title": "（乡村行·看振兴）福建永安：高山食用菌采收旺 生态循环产业链拓宽致富路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740769.shtml",
+        "publishedAt": "2026-12-01T18:33:16.000+08:00"
+      },
       {
         "title": "“中餐”申遗成功 外国嘉宾品尝了解中国美食",
         "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740799.shtml",
@@ -28,24 +43,9 @@
         "title": "苏翊鸣谈重返“雪飞天”：期待在梦想开始的地方发挥出自己的水平",
         "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740804.shtml",
         "publishedAt": "2026-12-01T18:30:44.000+08:00"
-      },
-      {
-        "title": "古法炭煨“佛跳墙” 闽菜珍馐誉四方",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740739.shtml",
-        "publishedAt": "2026-12-01T18:18:09.000+08:00"
-      },
-      {
-        "title": "中国空间站第十一批科学实验样品返回 中巴合作蓝藻等交付科学家",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740792.shtml",
-        "publishedAt": "2026-12-01T18:10:03.000+08:00"
-      },
-      {
-        "title": "外交部：单方面免签政策常见问题解答",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740791.shtml",
-        "publishedAt": "2026-12-01T18:05:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T18:40:04.120+08:00",
+    "fetchedAt": "2026-12-01T18:50:03.090+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T18:40:08.704+08:00",
+      "fetchedAt": "2026-12-01T18:50:37.462+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T18:40:08.867+08:00",
+      "fetchedAt": "2026-12-01T18:50:37.756+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T18:40:08.873+08:00",
+      "fetchedAt": "2026-12-01T18:50:37.762+08:00",
       "error": null
     }
   }
