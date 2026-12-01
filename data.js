@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T10:40:11.130+08:00",
+  "updatedAt": "2026-12-01T10:50:10.890+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.3,
-    "feelsLikeC": 19,
-    "humidity": 56,
-    "windKph": 2.7,
+    "tempC": 19.9,
+    "feelsLikeC": 19.7,
+    "humidity": 54,
+    "windKph": 2.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-01T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T10:40:11.130+08:00",
+    "observedAt": "2026-12-01T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T10:50:10.890+08:00",
     "error": null
   },
   "news": {
@@ -23,6 +23,11 @@ window.DASH_DATA = {
         "title": "初中生搭乘同学电动车发生交通事故 法院这样判",
         "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml",
         "publishedAt": "2026-12-01T10:35:46.000+08:00"
+      },
+      {
+        "title": "浴室门突然卡死，女子呼吸困难......家里有它快自查",
+        "url": "https://www.chinanews.com.cn/life/2026/12-01/10740456.shtml",
+        "publishedAt": "2026-12-01T10:35:34.000+08:00"
       },
       {
         "title": "广东校园食堂的“AI守门人”：当技术“不讲情面”，守护才最有温度",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "个税专项附加扣除信息确认今天开始！操作教程来了",
         "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740449.shtml",
         "publishedAt": "2026-12-01T10:25:39.000+08:00"
-      },
-      {
-        "title": "“你我心里响的是同一段旋律”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740450.shtml",
-        "publishedAt": "2026-12-01T10:25:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T10:40:03.390+08:00",
+    "fetchedAt": "2026-12-01T10:50:02.773+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T10:40:09.593+08:00",
+      "fetchedAt": "2026-12-01T10:50:09.252+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
+          "usedPct": 21,
           "resetAt": "2026-12-01T14:14:45.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 37,
+          "usedPct": 40,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T10:40:09.789+08:00",
+      "fetchedAt": "2026-12-01T10:50:09.579+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T10:40:09.795+08:00",
+      "fetchedAt": "2026-12-01T10:50:09.588+08:00",
       "error": null
     }
   }
