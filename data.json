@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:30:08.012+08:00",
+  "updatedAt": "2026-12-02T01:40:08.485+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T01:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T01:30:08.013+08:00",
+    "fetchedAt": "2026-12-02T01:40:08.485+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中餐申遗成功：一日三餐皆是非遗传承 | 文化中国行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741050.shtml",
+        "publishedAt": "2026-12-02T01:35:17.000+08:00"
+      },
+      {
+        "title": "银发经济新算法：不只兜底，也要拉动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741049.shtml",
+        "publishedAt": "2026-12-02T01:33:19.000+08:00"
+      },
+      {
+        "title": "世界艾滋病日：织密“服务网”“关爱网”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741048.shtml",
+        "publishedAt": "2026-12-02T01:31:41.000+08:00"
+      },
       {
         "title": "“不开票不用报税”“白条能抵成本”？别让这些“习惯性操作”变成偷税！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741047.shtml",
@@ -28,24 +43,9 @@
         "title": "如何一眼看清买的是不是“贴牌”食品？新规明确",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741046.shtml",
         "publishedAt": "2026-12-02T01:15:22.000+08:00"
-      },
-      {
-        "title": "“中餐”申遗成功！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741045.shtml",
-        "publishedAt": "2026-12-02T01:13:16.000+08:00"
-      },
-      {
-        "title": "一纸混动配额，治不好欧洲车企的“转型焦虑”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741044.shtml",
-        "publishedAt": "2026-12-02T01:11:30.000+08:00"
-      },
-      {
-        "title": "中餐申遗成功！一餐通山海 看美食如何搭起文明交流之桥",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741043.shtml",
-        "publishedAt": "2026-12-02T01:09:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T01:30:02.479+08:00",
+    "fetchedAt": "2026-12-02T01:40:03.058+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T01:30:06.814+08:00",
+      "fetchedAt": "2026-12-02T01:40:07.218+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T06:30:07.000+08:00"
+          "resetAt": "2026-12-02T06:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T01:30:07.060+08:00",
+      "fetchedAt": "2026-12-02T01:40:07.457+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T01:30:07.065+08:00",
+      "fetchedAt": "2026-12-02T01:40:07.466+08:00",
       "error": null
     }
   }
