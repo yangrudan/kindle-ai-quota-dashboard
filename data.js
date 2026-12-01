@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T22:30:14.109+08:00",
+  "updatedAt": "2026-12-01T22:40:08.859+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-01T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T22:30:14.109+08:00",
+    "fetchedAt": "2026-12-01T22:40:08.859+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江最大机场扩容升级 多项智能化服务亮相",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740979.shtml",
-        "publishedAt": "2026-12-01T22:20:28.000+08:00"
+        "title": "近半数作品融入AI创作 上海集中展映优秀公益广告作品",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740988.shtml",
+        "publishedAt": "2026-12-01T22:29:49.000+08:00"
       },
       {
-        "title": "俄方宣布驱逐丹麦驻俄国防武官",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740970.shtml",
-        "publishedAt": "2026-12-01T22:20:00.000+08:00"
+        "title": "东西问丨赛义德：为何这部译著能在阿拉伯国家形成“现象级”传播效应？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-01/10740980.shtml",
+        "publishedAt": "2026-12-01T22:24:10.000+08:00"
       },
       {
-        "title": "小小轴承连世界 河北馆陶擦亮“中国轻工轴承之乡”名片",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740961.shtml",
-        "publishedAt": "2026-12-01T22:19:28.000+08:00"
+        "title": "河南一门亲戚三人相继捐献造血干细胞救人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740974.shtml",
+        "publishedAt": "2026-12-01T22:23:40.000+08:00"
       },
       {
-        "title": "河南郑州：银杏落叶铺就“黄金步道”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740962.shtml",
-        "publishedAt": "2026-12-01T22:18:44.000+08:00"
+        "title": "酒泉新观：戈壁的风凭什么造出一座“谷”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740976.shtml",
+        "publishedAt": "2026-12-01T22:22:40.000+08:00"
       },
       {
-        "title": "中国科研人员发现蜘蛛新属 含五个新种",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740975.shtml",
-        "publishedAt": "2026-12-01T22:18:32.000+08:00"
+        "title": "新疆昌吉州加速推动AI在千行百业中充分应用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740971.shtml",
+        "publishedAt": "2026-12-01T22:21:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T22:30:08.089+08:00",
+    "fetchedAt": "2026-12-01T22:40:02.811+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T22:30:12.837+08:00",
+      "fetchedAt": "2026-12-01T22:40:07.592+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T03:30:14.000+08:00"
+          "resetAt": "2026-12-02T03:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T22:30:13.065+08:00",
+      "fetchedAt": "2026-12-01T22:40:07.800+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T22:30:13.069+08:00",
+      "fetchedAt": "2026-12-01T22:40:07.804+08:00",
       "error": null
     }
   }
