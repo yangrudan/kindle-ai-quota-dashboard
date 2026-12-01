@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T23:50:09.042+08:00",
+  "updatedAt": "2026-12-02T00:00:08.230+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.9,
-    "feelsLikeC": 13,
-    "humidity": 84,
-    "windKph": 0.4,
-    "windDir": "西北风",
+    "tempC": 12.7,
+    "feelsLikeC": 12.7,
+    "humidity": 85,
+    "windKph": 0.5,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-01T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T23:50:09.042+08:00",
+    "observedAt": "2026-12-02T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T00:00:08.231+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "北京短池世锦赛首日诞生六项世界纪录 中国女队摘一银一铜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741032.shtml",
+        "publishedAt": "2026-12-01T23:48:35.000+08:00"
+      },
+      {
+        "title": "2026世界闽南语金曲颁奖盛典厦门举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741031.shtml",
+        "publishedAt": "2026-12-01T23:47:55.000+08:00"
+      },
+      {
+        "title": "2比4，世界杯赛场，U17国足错失历史性突破",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741030.shtml",
+        "publishedAt": "2026-12-01T23:47:19.000+08:00"
+      },
+      {
+        "title": "普京：俄近期首要任务是启动新一轮投资周期",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10741033.shtml",
+        "publishedAt": "2026-12-01T23:46:37.000+08:00"
+      },
+      {
         "title": "首届超级智能体大赛（中国·广州）各奖项揭晓",
         "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741028.shtml",
         "publishedAt": "2026-12-01T23:36:10.000+08:00"
-      },
-      {
-        "title": "《长城保护条例》施行20周年——“我们与长城的故事”系列活动在河北秦皇岛举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741029.shtml",
-        "publishedAt": "2026-12-01T23:35:18.000+08:00"
-      },
-      {
-        "title": "AI内容生态大会：在浙江温州龙湾看见“人”的作用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10741027.shtml",
-        "publishedAt": "2026-12-01T23:30:16.000+08:00"
-      },
-      {
-        "title": "当文化“新三样”驶入深水区 游戏出海的下半场拼什么？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741026.shtml",
-        "publishedAt": "2026-12-01T23:29:24.000+08:00"
-      },
-      {
-        "title": "\"读懂中国”会场关注AI：为中医药创新提供新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741025.shtml",
-        "publishedAt": "2026-12-01T23:28:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T23:50:02.976+08:00",
+    "fetchedAt": "2026-12-02T00:00:02.833+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T23:50:07.353+08:00",
+      "fetchedAt": "2026-12-02T00:00:06.741+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T04:50:08.000+08:00"
+          "resetAt": "2026-12-02T05:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T23:50:07.896+08:00",
+      "fetchedAt": "2026-12-02T00:00:07.144+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T23:50:07.904+08:00",
+      "fetchedAt": "2026-12-02T00:00:07.153+08:00",
       "error": null
     }
   }
