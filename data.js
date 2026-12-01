@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T21:20:08.441+08:00",
+  "updatedAt": "2026-12-01T21:30:08.965+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.2,
-    "feelsLikeC": 13.7,
-    "humidity": 79,
-    "windKph": 4.7,
+    "tempC": 14,
+    "feelsLikeC": 13.6,
+    "humidity": 80,
+    "windKph": 4.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T21:20:08.441+08:00",
+    "observedAt": "2026-12-01T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T21:30:08.965+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重庆发布“渝法护商”体系 法治护航经营主体",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740899.shtml",
-        "publishedAt": "2026-12-01T21:16:49.000+08:00"
+        "title": "今年新疆霍尔果斯口岸通行中欧（中亚）班列突破9000列",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-01/10740902.shtml",
+        "publishedAt": "2026-12-01T21:28:35.000+08:00"
       },
       {
-        "title": "巴西东北部枪击案致8死2伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740934.shtml",
-        "publishedAt": "2026-12-01T21:16:21.000+08:00"
+        "title": "中老铁路跨境物流企业联盟在昆明成立",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740901.shtml",
+        "publishedAt": "2026-12-01T21:27:07.000+08:00"
       },
       {
-        "title": "甲醇双燃料动力滚装船“连荣”轮完成保税绿色甲醇加注作业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740896.shtml",
-        "publishedAt": "2026-12-01T21:16:17.000+08:00"
+        "title": "（乡村行·看振兴）火车头变民宿 江西上犹跑出乡村振兴新动能",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740900.shtml",
+        "publishedAt": "2026-12-01T21:27:01.000+08:00"
       },
       {
-        "title": "十届“读懂中国”：从认知读懂走向世界共处",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740917.shtml",
-        "publishedAt": "2026-12-01T21:15:39.000+08:00"
+        "title": "揽西湖古韵 侨界新生代赴杭解锁跨境传播新机遇",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740928.shtml",
+        "publishedAt": "2026-12-01T21:24:17.000+08:00"
       },
       {
-        "title": "粤桂产销对接 “桂品”加速“入湾”“出海”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740895.shtml",
-        "publishedAt": "2026-12-01T21:14:57.000+08:00"
+        "title": "东西问·知味东方丨“中餐”入遗：世界为什么爱上这席东方滋味？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-01/10740913.shtml",
+        "publishedAt": "2026-12-01T21:23:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T21:20:02.910+08:00",
+    "fetchedAt": "2026-12-01T21:30:03.579+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T21:20:06.889+08:00",
+      "fetchedAt": "2026-12-01T21:30:07.584+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T02:20:08.000+08:00"
+          "resetAt": "2026-12-02T02:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T21:20:07.258+08:00",
+      "fetchedAt": "2026-12-01T21:30:07.937+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T21:20:07.268+08:00",
+      "fetchedAt": "2026-12-01T21:30:07.946+08:00",
       "error": null
     }
   }
