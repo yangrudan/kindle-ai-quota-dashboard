@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T20:10:09.711+08:00",
+  "updatedAt": "2026-12-01T20:20:09.218+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.1,
-    "feelsLikeC": 14.2,
-    "humidity": 75,
-    "windKph": 7.7,
+    "tempC": 14.8,
+    "feelsLikeC": 14,
+    "humidity": 76,
+    "windKph": 7.1,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T20:10:09.711+08:00",
+    "observedAt": "2026-12-01T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T20:20:09.218+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026“一带一路”金枢纽暨“创新浙江·浙中出海”网络国际传播活动举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740849.shtml",
-        "publishedAt": "2026-12-01T20:06:17.000+08:00"
+        "title": "专家：中国—东盟自贸区3.0版上线，将持续释放产业红利",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740867.shtml",
+        "publishedAt": "2026-12-01T20:12:27.000+08:00"
       },
       {
-        "title": "丁肇中实验室发布最新成果 90岁诺奖得主丁肇中重返桑梓",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740848.shtml",
-        "publishedAt": "2026-12-01T20:05:53.000+08:00"
+        "title": "南南合作助力提升农业韧性 太平洋岛国代表组团赴琼考察",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740864.shtml",
+        "publishedAt": "2026-12-01T20:11:49.000+08:00"
       },
       {
-        "title": "四川省凉山州委原副书记、州长罗凉清被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740866.shtml",
-        "publishedAt": "2026-12-01T20:04:47.000+08:00"
+        "title": "辽宁唯一国家级重大应用场景落地沈阳 校地企对症攻关破解产业技术难题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740862.shtml",
+        "publishedAt": "2026-12-01T20:10:53.000+08:00"
       },
       {
-        "title": "《苏州市阳澄湖水源水质保护条例》再修订 蟹农盼好水出好蟹",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740847.shtml",
-        "publishedAt": "2026-12-01T20:04:39.000+08:00"
+        "title": "第四届广东林业博览会开幕 签约金额超193亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740861.shtml",
+        "publishedAt": "2026-12-01T20:08:55.000+08:00"
       },
       {
-        "title": "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212265.shtml",
-        "publishedAt": "2026-12-01T20:04:14.000+08:00"
+        "title": "港澳研学从业者看好河南研学市场 期待加强合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740860.shtml",
+        "publishedAt": "2026-12-01T20:08:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T20:10:03.792+08:00",
+    "fetchedAt": "2026-12-01T20:20:03.139+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T20:10:08.121+08:00",
+      "fetchedAt": "2026-12-01T20:20:07.841+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T01:10:09.000+08:00"
+          "resetAt": "2026-12-02T01:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T20:10:08.489+08:00",
+      "fetchedAt": "2026-12-01T20:20:08.101+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T20:10:08.498+08:00",
+      "fetchedAt": "2026-12-01T20:20:08.111+08:00",
       "error": null
     }
   }
