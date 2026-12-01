@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T13:20:09.617+08:00",
+  "updatedAt": "2026-12-01T13:30:40.102+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.1,
-    "feelsLikeC": 22.9,
-    "humidity": 43,
-    "windKph": 1.8,
+    "tempC": 23.2,
+    "feelsLikeC": 22.8,
+    "humidity": 42,
+    "windKph": 2.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T13:20:09.617+08:00",
+    "observedAt": "2026-12-01T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T13:30:40.102+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "技能人才评价行政法规拟出台 剑指“山寨证书”等乱象",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740544.shtml",
+        "publishedAt": "2026-12-01T13:21:33.000+08:00"
+      },
       {
         "title": "名额排到2027年！“老幼共托”火了，一园兼顾一老一小",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740543.shtml",
@@ -38,14 +43,9 @@
         "title": "识破“假外包+超龄用工”免责陷阱 法院依法维护超龄劳动者工伤保障权益",
         "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740542.shtml",
         "publishedAt": "2026-12-01T13:11:33.000+08:00"
-      },
-      {
-        "title": "AI广告引发公众反感，根源何在",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740541.shtml",
-        "publishedAt": "2026-12-01T13:09:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T13:20:03.059+08:00",
+    "fetchedAt": "2026-12-01T13:30:04.280+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T13:20:08.188+08:00",
+      "fetchedAt": "2026-12-01T13:30:38.523+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T13:20:08.544+08:00",
+      "fetchedAt": "2026-12-01T13:30:38.769+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T13:20:08.553+08:00",
+      "fetchedAt": "2026-12-01T13:30:38.778+08:00",
       "error": null
     }
   }
