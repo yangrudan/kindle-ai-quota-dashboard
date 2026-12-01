@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T17:40:09.320+08:00",
+  "updatedAt": "2026-12-01T09:20:08.536+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17.2,
-    "feelsLikeC": 16.3,
-    "humidity": 62,
-    "windKph": 6.1,
+    "tempC": 15.3,
+    "feelsLikeC": 14.8,
+    "humidity": 69,
+    "windKph": 2.6,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-11-30T17:30:00.000+08:00",
-    "fetchedAt": "2026-11-30T17:40:09.321+08:00",
+    "observedAt": "2026-12-01T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T09:20:08.536+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "前10月中国营业性货运量同比增2.2%",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740174.shtml",
-        "publishedAt": "2026-11-30T17:34:24.000+08:00"
+        "title": "“小城良方”里，有他们真实经历的“投影”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740389.shtml",
+        "publishedAt": "2026-12-01T09:11:05.000+08:00"
       },
       {
-        "title": "用一杯葡萄美酒，醉美在云南香格里拉",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740173.shtml",
-        "publishedAt": "2026-11-30T17:33:24.000+08:00"
+        "title": "3.0版正式生效！东博会如何接招？",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740390.shtml",
+        "publishedAt": "2026-12-01T09:10:01.000+08:00"
       },
       {
-        "title": "经纬之间，浙江服装产业如何“裁出”新意？",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740172.shtml",
-        "publishedAt": "2026-11-30T17:28:18.000+08:00"
+        "title": "“想回东北了”刷屏 年轻人重新打量东北",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740388.shtml",
+        "publishedAt": "2026-12-01T09:07:03.000+08:00"
       },
       {
-        "title": "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
-        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740154.shtml",
-        "publishedAt": "2026-11-30T17:27:28.000+08:00"
+        "title": "爱沙尼亚关闭对俄罗斯陆路口岸，大批民众赶在最后时刻跨境探亲",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740387.shtml",
+        "publishedAt": "2026-12-01T09:03:23.000+08:00"
       },
       {
-        "title": "中缅边民共饮一江水共叙胞波情",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740171.shtml",
-        "publishedAt": "2026-11-30T17:26:06.000+08:00"
+        "title": "两晋文物汇聚南京 从“衣冠南渡”看文脉赓续",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740384.shtml",
+        "publishedAt": "2026-12-01T08:58:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-11-30T17:40:03.312+08:00",
+    "fetchedAt": "2026-12-01T09:20:02.788+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 100,
-          "resetAt": "2026-12-01T08:00:00.000+08:00",
-          "detailText": "基础额度已用尽 · 超额 15 / 100 AIC"
+          "usedPct": 0,
+          "resetAt": "2027-01-01T08:00:00.000+08:00",
+          "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-11-30T17:40:07.419+08:00",
+      "fetchedAt": "2026-12-01T09:20:08.213+08:00",
       "error": null
     },
     "codex": {
@@ -69,8 +69,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 69,
-          "resetAt": "2026-11-30T19:37:27.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-01T14:14:45.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-11-30T17:40:07.567+08:00",
+      "fetchedAt": "2026-12-01T09:20:07.339+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-11-30T17:40:07.577+08:00",
+      "fetchedAt": "2026-12-01T09:20:07.349+08:00",
       "error": null
     }
   }
