@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T00:30:13.573+08:00",
+  "updatedAt": "2026-12-02T00:40:38.390+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-02T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T00:30:13.574+08:00",
+    "fetchedAt": "2026-12-02T00:40:38.390+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国－东盟自贸区3.0版释放经贸合作新动能",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741035.shtml",
+        "publishedAt": "2026-12-02T00:34:48.000+08:00"
+      },
       {
         "title": "广电总局部署微短剧专项治理 切实解决低俗化等问题",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2比4，世界杯赛场，U17国足错失历史性突破",
         "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741030.shtml",
         "publishedAt": "2026-12-01T23:47:19.000+08:00"
-      },
-      {
-        "title": "普京：俄近期首要任务是启动新一轮投资周期",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10741033.shtml",
-        "publishedAt": "2026-12-01T23:46:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T00:30:07.705+08:00",
+    "fetchedAt": "2026-12-02T00:40:02.890+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T00:30:12.285+08:00",
+      "fetchedAt": "2026-12-02T00:40:37.156+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T05:30:13.000+08:00"
+          "resetAt": "2026-12-02T05:40:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T00:30:12.542+08:00",
+      "fetchedAt": "2026-12-02T00:40:37.375+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T00:30:12.552+08:00",
+      "fetchedAt": "2026-12-02T00:40:37.383+08:00",
       "error": null
     }
   }
