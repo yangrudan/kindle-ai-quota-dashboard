@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T11:50:39.083+08:00",
+  "updatedAt": "2026-12-01T12:00:13.443+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.7,
-    "feelsLikeC": 21.9,
-    "humidity": 48,
-    "windKph": 2.3,
-    "windDir": "西南风",
+    "tempC": 22.1,
+    "feelsLikeC": 22.3,
+    "humidity": 47,
+    "windKph": 2.1,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-01T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T11:50:39.083+08:00",
+    "observedAt": "2026-12-01T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-01T12:00:13.444+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "四大方向发力！《铁路标准化发展“十五五”规划》发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740505.shtml",
+        "publishedAt": "2026-12-01T11:54:08.000+08:00"
+      },
+      {
+        "title": "A股午评：超3900只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740524.shtml",
+        "publishedAt": "2026-12-01T11:51:14.000+08:00"
+      },
       {
         "title": "“长征”为名，永不止步（人民论坛）",
         "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740520.shtml",
@@ -33,19 +43,9 @@
         "title": "拾光纪·读者、受众在哪里，“宣传报道的触角就要伸向哪里”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740512.shtml",
         "publishedAt": "2026-12-01T11:47:26.000+08:00"
-      },
-      {
-        "title": "感染了HIV≠得了艾滋病 很多人至今没分清",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740522.shtml",
-        "publishedAt": "2026-12-01T11:42:26.000+08:00"
-      },
-      {
-        "title": "云南谋求新跨越 这手“明牌”如何出新出彩？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740511.shtml",
-        "publishedAt": "2026-12-01T11:35:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T11:50:03.288+08:00",
+    "fetchedAt": "2026-12-01T12:00:02.935+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T11:50:37.430+08:00",
+      "fetchedAt": "2026-12-01T12:00:11.981+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T11:50:37.726+08:00",
+      "fetchedAt": "2026-12-01T12:00:12.279+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T11:50:37.731+08:00",
+      "fetchedAt": "2026-12-01T12:00:12.282+08:00",
       "error": null
     }
   }
