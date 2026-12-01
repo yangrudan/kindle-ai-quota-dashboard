@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T15:00:39.453+08:00",
+  "updatedAt": "2026-12-01T15:10:09.599+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T15:00:39.453+08:00",
+    "fetchedAt": "2026-12-01T15:10:09.599+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "初冬时节 重庆中央公园银杏尽染金黄引游客",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740596.shtml",
-        "publishedAt": "2026-12-01T14:57:14.000+08:00"
+        "title": "“千团出海”步履不停 中国企业海外参展版图持续扩展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740615.shtml",
+        "publishedAt": "2026-12-01T15:08:03.000+08:00"
       },
       {
-        "title": "从严惩处！团伙用“空气币”诈骗老年人等2000多万获刑",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740574.shtml",
-        "publishedAt": "2026-12-01T14:55:48.000+08:00"
+        "title": "“粤港澳大湾区国际人工智能与机器人高峰会2026”在港开幕 聚焦AI产业发展趋势",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740593.shtml",
+        "publishedAt": "2026-12-01T15:07:17.000+08:00"
       },
       {
-        "title": "多地立法明确艾滋病“双轨告知”制度",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740604.shtml",
-        "publishedAt": "2026-12-01T14:53:38.000+08:00"
+        "title": "九三学社长春中医药大学委员会与吉林省老年大学联合开展健康公益讲座",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740592.shtml",
+        "publishedAt": "2026-12-01T15:06:47.000+08:00"
       },
       {
-        "title": "独生女担忧97岁老人独居安全强送养老院，法院出具人身安全保护令",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740573.shtml",
-        "publishedAt": "2026-12-01T14:49:48.000+08:00"
+        "title": "智能体深度入局 企业加速拥抱人机协同",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740613.shtml",
+        "publishedAt": "2026-12-01T15:06:25.000+08:00"
       },
       {
-        "title": "轰-6K可洲际打击、直-20F反潜能力强，这两款参展军机值得关注",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740571.shtml",
-        "publishedAt": "2026-12-01T14:47:34.000+08:00"
+        "title": "粤港澳学者与业界共议：创意艺术怎样以文明互鉴讲好中国故事？",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740589.shtml",
+        "publishedAt": "2026-12-01T15:05:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T15:00:02.718+08:00",
+    "fetchedAt": "2026-12-01T15:10:02.645+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T15:00:37.740+08:00",
+      "fetchedAt": "2026-12-01T15:10:08.401+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 8,
+          "usedPct": 31,
           "resetAt": "2026-12-01T19:29:24.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 54,
+          "usedPct": 57,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T15:00:38.093+08:00",
+      "fetchedAt": "2026-12-01T15:10:08.621+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T15:00:38.102+08:00",
+      "fetchedAt": "2026-12-01T15:10:08.630+08:00",
       "error": null
     }
   }
