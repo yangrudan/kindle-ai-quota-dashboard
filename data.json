@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T09:20:08.536+08:00",
+  "updatedAt": "2026-12-01T09:30:08.518+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 15.3,
-    "feelsLikeC": 14.8,
-    "humidity": 69,
-    "windKph": 2.6,
+    "tempC": 16.2,
+    "feelsLikeC": 15.8,
+    "humidity": 66,
+    "windKph": 2.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-01T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T09:20:08.536+08:00",
+    "observedAt": "2026-12-01T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T09:30:08.518+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“小城良方”里，有他们真实经历的“投影”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740389.shtml",
-        "publishedAt": "2026-12-01T09:11:05.000+08:00"
+        "title": "74亿元产业链的启示：一枚地理标志果的突围之路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740400.shtml",
+        "publishedAt": "2026-12-01T09:22:44.000+08:00"
       },
       {
-        "title": "3.0版正式生效！东博会如何接招？",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740390.shtml",
-        "publishedAt": "2026-12-01T09:10:01.000+08:00"
+        "title": "项目占比45.3% 民企因何青睐虚拟电厂",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740393.shtml",
+        "publishedAt": "2026-12-01T09:19:54.000+08:00"
       },
       {
-        "title": "“想回东北了”刷屏 年轻人重新打量东北",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740388.shtml",
-        "publishedAt": "2026-12-01T09:07:03.000+08:00"
+        "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml",
+        "publishedAt": "2026-12-01T09:19:18.000+08:00"
       },
       {
-        "title": "爱沙尼亚关闭对俄罗斯陆路口岸，大批民众赶在最后时刻跨境探亲",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740387.shtml",
-        "publishedAt": "2026-12-01T09:03:23.000+08:00"
+        "title": "用人单位没有存放档案资质，员工的档案哪里存放？人社部解答",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740386.shtml",
+        "publishedAt": "2026-12-01T09:18:16.000+08:00"
       },
       {
-        "title": "两晋文物汇聚南京 从“衣冠南渡”看文脉赓续",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740384.shtml",
-        "publishedAt": "2026-12-01T08:58:35.000+08:00"
+        "title": "（寻味中华｜技艺）苗族银饰：千锤万錾 银上花开",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740391.shtml",
+        "publishedAt": "2026-12-01T09:15:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T09:20:02.788+08:00",
+    "fetchedAt": "2026-12-01T09:30:02.844+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T09:20:08.213+08:00",
+      "fetchedAt": "2026-12-01T09:30:08.218+08:00",
       "error": null
     },
     "codex": {
@@ -69,7 +69,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
+          "usedPct": 1,
           "resetAt": "2026-12-01T14:14:45.000+08:00"
         },
         {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T09:20:07.339+08:00",
+      "fetchedAt": "2026-12-01T09:30:07.300+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T09:20:07.349+08:00",
+      "fetchedAt": "2026-12-01T09:30:07.307+08:00",
       "error": null
     }
   }
