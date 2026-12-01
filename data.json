@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T16:10:09.765+08:00",
+  "updatedAt": "2026-12-01T16:20:11.504+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.4,
-    "feelsLikeC": 21,
-    "humidity": 52,
+    "tempC": 20.8,
+    "feelsLikeC": 20.4,
+    "humidity": 54,
     "windKph": 5.2,
-    "windDir": "东风",
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-01T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T16:10:09.765+08:00",
+    "observedAt": "2026-12-01T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T16:20:11.505+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "稳市机制提信心 不止“国家队”进场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740685.shtml",
-        "publishedAt": "2026-12-01T16:09:00.000+08:00"
+        "title": "阿联酋驻华大使馆举行国庆招待会 寄望阿中合作“乘势而上”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740695.shtml",
+        "publishedAt": "2026-12-01T16:19:13.000+08:00"
       },
       {
-        "title": "受权发布丨习近平：在纪念朱德同志诞辰140周年座谈会上的讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740682.shtml",
-        "publishedAt": "2026-12-01T16:02:46.000+08:00"
+        "title": "巴西各界人士期待巴中经贸合作迈上新台阶",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740671.shtml",
+        "publishedAt": "2026-12-01T16:18:59.000+08:00"
       },
       {
-        "title": "中共中央举行纪念朱德同志诞辰140周年座谈会 习近平发表重要讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740678.shtml",
-        "publishedAt": "2026-12-01T16:01:40.000+08:00"
+        "title": "睡大觉别睡断片 最难拿捏的就是度",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740698.shtml",
+        "publishedAt": "2026-12-01T16:17:30.000+08:00"
       },
       {
-        "title": "四川凉山邛海初冬如画 成群候鸟引游人",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212238.shtml",
-        "publishedAt": "2026-12-01T15:59:58.000+08:00"
+        "title": "房地产地方债，风险防线更牢",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740697.shtml",
+        "publishedAt": "2026-12-01T16:16:12.000+08:00"
       },
       {
-        "title": "宁夏葡萄酒推行“一瓶一码”溯源 50家以上酒庄将实现数字化升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740668.shtml",
-        "publishedAt": "2026-12-01T15:59:04.000+08:00"
+        "title": "外媒聚焦“中餐”申遗成功：中国饮食文化丰富多样，影响力遍及全球",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740694.shtml",
+        "publishedAt": "2026-12-01T16:14:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T16:10:03.210+08:00",
+    "fetchedAt": "2026-12-01T16:20:03.100+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T16:10:07.228+08:00",
+      "fetchedAt": "2026-12-01T16:20:09.601+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T16:10:07.640+08:00",
+      "fetchedAt": "2026-12-01T16:20:09.974+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T16:10:07.650+08:00",
+      "fetchedAt": "2026-12-01T16:20:09.978+08:00",
       "error": null
     }
   }
