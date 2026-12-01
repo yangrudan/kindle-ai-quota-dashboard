@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T22:20:08.234+08:00",
+  "updatedAt": "2026-12-01T22:30:14.109+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.6,
-    "feelsLikeC": 13.3,
-    "humidity": 82,
-    "windKph": 2.7,
+    "tempC": 13.5,
+    "feelsLikeC": 13.4,
+    "humidity": 83,
+    "windKph": 1.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-01T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T22:20:08.234+08:00",
+    "observedAt": "2026-12-01T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T22:30:14.109+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“山海交响·福聚宁德”——海外华文媒体宁德行启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740954.shtml",
-        "publishedAt": "2026-12-01T22:15:26.000+08:00"
+        "title": "浙江最大机场扩容升级 多项智能化服务亮相",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740979.shtml",
+        "publishedAt": "2026-12-01T22:20:28.000+08:00"
       },
       {
-        "title": "破解堵点、激活产业！渔船“木改钢”跑出升级加速度",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740982.shtml",
-        "publishedAt": "2026-12-01T22:13:32.000+08:00"
+        "title": "俄方宣布驱逐丹麦驻俄国防武官",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740970.shtml",
+        "publishedAt": "2026-12-01T22:20:00.000+08:00"
       },
       {
-        "title": "街巷、古寺披金装 长沙银杏迎观赏热潮",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740960.shtml",
-        "publishedAt": "2026-12-01T22:13:18.000+08:00"
+        "title": "小小轴承连世界 河北馆陶擦亮“中国轻工轴承之乡”名片",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740961.shtml",
+        "publishedAt": "2026-12-01T22:19:28.000+08:00"
       },
       {
-        "title": "探访四川西昌600余年历史的建昌古城 古韵街巷焕新生",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740959.shtml",
-        "publishedAt": "2026-12-01T22:12:20.000+08:00"
+        "title": "河南郑州：银杏落叶铺就“黄金步道”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740962.shtml",
+        "publishedAt": "2026-12-01T22:18:44.000+08:00"
       },
       {
-        "title": "广东侨乡新会迎来茶枝柑采摘加工旺季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740958.shtml",
-        "publishedAt": "2026-12-01T22:11:36.000+08:00"
+        "title": "中国科研人员发现蜘蛛新属 含五个新种",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740975.shtml",
+        "publishedAt": "2026-12-01T22:18:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T22:20:03.147+08:00",
+    "fetchedAt": "2026-12-01T22:30:08.089+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:06.710+08:00",
+      "fetchedAt": "2026-12-01T22:30:12.837+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T03:20:08.000+08:00"
+          "resetAt": "2026-12-02T03:30:14.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T22:20:07.005+08:00",
+      "fetchedAt": "2026-12-01T22:30:13.065+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T22:20:07.013+08:00",
+      "fetchedAt": "2026-12-01T22:30:13.069+08:00",
       "error": null
     }
   }
