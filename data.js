@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T14:50:08.742+08:00",
+  "updatedAt": "2026-12-01T15:00:39.453+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.1,
-    "feelsLikeC": 22.2,
-    "humidity": 42,
-    "windKph": 5,
+    "tempC": 22.9,
+    "feelsLikeC": 21.9,
+    "humidity": 43,
+    "windKph": 5.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-01T14:50:08.742+08:00",
+    "observedAt": "2026-12-01T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-01T15:00:39.453+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "钱锺书杨绛伉俪捐赠展亮相中国国家博物馆",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740568.shtml",
-        "publishedAt": "2026-12-01T14:45:48.000+08:00"
+        "title": "初冬时节 重庆中央公园银杏尽染金黄引游客",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740596.shtml",
+        "publishedAt": "2026-12-01T14:57:14.000+08:00"
       },
       {
-        "title": "见证七秩群文根脉 重庆举办全国优秀群众文艺作品展演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740567.shtml",
-        "publishedAt": "2026-12-01T14:45:36.000+08:00"
+        "title": "从严惩处！团伙用“空气币”诈骗老年人等2000多万获刑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740574.shtml",
+        "publishedAt": "2026-12-01T14:55:48.000+08:00"
       },
       {
-        "title": "从香港到澳门双城接力 见证中国网球巡回赛改革之年的进阶路",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740566.shtml",
-        "publishedAt": "2026-12-01T14:43:23.000+08:00"
+        "title": "多地立法明确艾滋病“双轨告知”制度",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740604.shtml",
+        "publishedAt": "2026-12-01T14:53:38.000+08:00"
       },
       {
-        "title": "第21届中国经济论坛：推动经济持续向新向优向好发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740565.shtml",
-        "publishedAt": "2026-12-01T14:42:27.000+08:00"
+        "title": "独生女担忧97岁老人独居安全强送养老院，法院出具人身安全保护令",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740573.shtml",
+        "publishedAt": "2026-12-01T14:49:48.000+08:00"
       },
       {
-        "title": "打破展馆边界！重庆国际博览中心如何以“会展+”拥抱多元新可能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740564.shtml",
-        "publishedAt": "2026-12-01T14:37:55.000+08:00"
+        "title": "轰-6K可洲际打击、直-20F反潜能力强，这两款参展军机值得关注",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740571.shtml",
+        "publishedAt": "2026-12-01T14:47:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T14:50:02.566+08:00",
+    "fetchedAt": "2026-12-01T15:00:02.718+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T14:50:07.179+08:00",
+      "fetchedAt": "2026-12-01T15:00:37.740+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T14:50:07.412+08:00",
+      "fetchedAt": "2026-12-01T15:00:38.093+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T14:50:07.421+08:00",
+      "fetchedAt": "2026-12-01T15:00:38.102+08:00",
       "error": null
     }
   }
