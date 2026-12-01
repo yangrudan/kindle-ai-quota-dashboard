@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:30:08.518+08:00",
+  "updatedAt": "2026-12-01T09:40:39.765+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-01T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T09:30:08.518+08:00",
+    "fetchedAt": "2026-12-01T09:40:39.765+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "74亿元产业链的启示：一枚地理标志果的突围之路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740400.shtml",
-        "publishedAt": "2026-12-01T09:22:44.000+08:00"
+        "title": "12月1日人民币对美元中间价报6.7069 上调11个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740398.shtml",
+        "publishedAt": "2026-12-01T09:33:17.000+08:00"
       },
       {
-        "title": "项目占比45.3% 民企因何青睐虚拟电厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740393.shtml",
-        "publishedAt": "2026-12-01T09:19:54.000+08:00"
+        "title": "一根毛线，织出全球生意",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740404.shtml",
+        "publishedAt": "2026-12-01T09:32:17.000+08:00"
       },
       {
-        "title": "全国多地气温超25℃，为什么大家叫它“坏回暖”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740395.shtml",
-        "publishedAt": "2026-12-01T09:19:18.000+08:00"
+        "title": "湖北恩施通报“两家火锅店共建窝点涉嫌加工回收油”：3人被刑事拘留",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740394.shtml",
+        "publishedAt": "2026-12-01T09:31:21.000+08:00"
       },
       {
-        "title": "用人单位没有存放档案资质，员工的档案哪里存放？人社部解答",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740386.shtml",
-        "publishedAt": "2026-12-01T09:18:16.000+08:00"
+        "title": "关于艾滋病，这些真相值得被看见 | 世界艾滋病日",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740403.shtml",
+        "publishedAt": "2026-12-01T09:31:07.000+08:00"
       },
       {
-        "title": "（寻味中华｜技艺）苗族银饰：千锤万錾 银上花开",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740391.shtml",
-        "publishedAt": "2026-12-01T09:15:44.000+08:00"
+        "title": "第一观察｜习近平主席贺信传递非遗保护传承利用的中国智慧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740399.shtml",
+        "publishedAt": "2026-12-01T09:25:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T09:30:02.844+08:00",
+    "fetchedAt": "2026-12-01T09:40:03.494+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T09:30:08.218+08:00",
+      "fetchedAt": "2026-12-01T09:40:39.431+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T09:30:07.300+08:00",
+      "fetchedAt": "2026-12-01T09:40:38.589+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T09:30:07.307+08:00",
+      "fetchedAt": "2026-12-01T09:40:38.598+08:00",
       "error": null
     }
   }
