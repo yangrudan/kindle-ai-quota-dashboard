@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T23:00:38.208+08:00",
+  "updatedAt": "2026-12-01T23:10:08.573+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-01T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T23:00:38.208+08:00",
+    "fetchedAt": "2026-12-01T23:10:08.573+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "成龙圆梦护林人功夫寻“猫” 纪录片《熊猫守护故事》将播",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10741007.shtml",
+        "publishedAt": "2026-12-01T23:00:46.000+08:00"
+      },
       {
         "title": "“狗试穿婴儿衣服后退货”上热搜，商家回应",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740983.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜让中朝传统友好“百尺竿头更进一步”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740985.shtml",
         "publishedAt": "2026-12-01T22:47:08.000+08:00"
-      },
-      {
-        "title": "浙江新报告艾滋病感染者数量连续7年下降",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741003.shtml",
-        "publishedAt": "2026-12-01T22:46:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T23:00:02.728+08:00",
+    "fetchedAt": "2026-12-01T23:10:03.313+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T23:00:36.576+08:00",
+      "fetchedAt": "2026-12-01T23:10:07.103+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T04:00:37.000+08:00"
+          "resetAt": "2026-12-02T04:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T23:00:36.854+08:00",
+      "fetchedAt": "2026-12-01T23:10:07.378+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T23:00:36.861+08:00",
+      "fetchedAt": "2026-12-01T23:10:07.382+08:00",
       "error": null
     }
   }
