@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T18:00:09.512+08:00",
+  "updatedAt": "2026-12-01T18:10:08.576+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T18:00:09.512+08:00",
+    "fetchedAt": "2026-12-01T18:10:08.576+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外交部：单方面免签政策常见问题解答",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740791.shtml",
+        "publishedAt": "2026-12-01T18:05:50.000+08:00"
+      },
+      {
+        "title": "热播剧带火杭州于谦祠 到访人流明显上涨",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740773.shtml",
+        "publishedAt": "2026-12-01T18:00:14.000+08:00"
+      },
+      {
+        "title": "王沪宁会见台企联第七届会员代表大会代表",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740785.shtml",
+        "publishedAt": "2026-12-01T18:00:06.000+08:00"
+      },
+      {
+        "title": "“大衣哥”朱之文的“流量往事”：踏平坎坷，歌声不歇",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740775.shtml",
+        "publishedAt": "2026-12-01T17:59:14.000+08:00"
+      },
+      {
         "title": "筒里藏岁月 一酵出酸香 云南德昂酸茶流淌千年茶脉",
         "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740747.shtml",
         "publishedAt": "2026-12-01T17:53:32.000+08:00"
-      },
-      {
-        "title": "中方将对49国单方面免签政策延期至2028年底 名单公布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740780.shtml",
-        "publishedAt": "2026-12-01T17:49:05.000+08:00"
-      },
-      {
-        "title": "中方决定将对49国单方面免签政策延长至2028年底",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740766.shtml",
-        "publishedAt": "2026-12-01T17:45:45.000+08:00"
-      },
-      {
-        "title": "八百年甲路伞，搭上拼多多进村的快递车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740765.shtml",
-        "publishedAt": "2026-12-01T17:42:59.000+08:00"
-      },
-      {
-        "title": "菊展落幕 四川成都把6000余盆菊花赠市民",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740760.shtml",
-        "publishedAt": "2026-12-01T17:41:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T18:00:03.003+08:00",
+    "fetchedAt": "2026-12-01T18:10:02.605+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T18:00:07.881+08:00",
+      "fetchedAt": "2026-12-01T18:10:06.742+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T18:00:08.209+08:00",
+      "fetchedAt": "2026-12-01T18:10:07.078+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T18:00:08.218+08:00",
+      "fetchedAt": "2026-12-01T18:10:07.086+08:00",
       "error": null
     }
   }
