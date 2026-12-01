@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T20:30:08.564+08:00",
+  "updatedAt": "2026-12-01T20:40:39.826+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.6,
-    "feelsLikeC": 13.8,
-    "humidity": 77,
-    "windKph": 6.5,
+    "tempC": 14.9,
+    "feelsLikeC": 14.2,
+    "humidity": 76,
+    "windKph": 6.4,
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T20:30:08.564+08:00",
+    "fetchedAt": "2026-12-01T20:40:39.826+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广西白龙核电项目3、4号机组工程用海预审通过",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740875.shtml",
-        "publishedAt": "2026-12-01T20:23:14.000+08:00"
+        "title": "丁肇中实验室举行媒体开放日 90岁诺奖得主丁肇中现身",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740854.shtml",
+        "publishedAt": "2026-12-01T20:34:12.000+08:00"
       },
       {
-        "title": "奥运冠军黄东萍入职母校华侨大学",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740874.shtml",
-        "publishedAt": "2026-12-01T20:22:18.000+08:00"
+        "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740885.shtml",
+        "publishedAt": "2026-12-01T20:33:22.000+08:00"
       },
       {
-        "title": "2026上合组织青年创业加速营在上合示范区举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740873.shtml",
-        "publishedAt": "2026-12-01T20:21:22.000+08:00"
+        "title": "烤鸭、牛肝菌、大黄鱼、宫保鸡丁……各国政要爱上“中餐”美食，太会吃了！",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740884.shtml",
+        "publishedAt": "2026-12-01T20:32:50.000+08:00"
       },
       {
-        "title": "亚洲体育律师协会将落户香港",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740872.shtml",
-        "publishedAt": "2026-12-01T20:20:30.000+08:00"
+        "title": "TVB前海总部开幕 辐射全球华语社群",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740876.shtml",
+        "publishedAt": "2026-12-01T20:31:08.000+08:00"
       },
       {
-        "title": "尼泊尔今年接待国际游客数量有望创历史新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740863.shtml",
-        "publishedAt": "2026-12-01T20:15:15.000+08:00"
+        "title": "港铁举办“载造日常”展 退役列车部件以新形式“服务”社区",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740853.shtml",
+        "publishedAt": "2026-12-01T20:29:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T20:30:02.627+08:00",
+    "fetchedAt": "2026-12-01T20:40:04.124+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T20:30:07.010+08:00",
+      "fetchedAt": "2026-12-01T20:40:38.178+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T01:30:08.000+08:00"
+          "resetAt": "2026-12-02T01:40:39.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T20:30:07.369+08:00",
+      "fetchedAt": "2026-12-01T20:40:38.426+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T20:30:07.378+08:00",
+      "fetchedAt": "2026-12-01T20:40:38.436+08:00",
       "error": null
     }
   }
