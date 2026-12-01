@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T20:40:39.826+08:00",
+  "updatedAt": "2026-12-01T20:50:08.512+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.9,
-    "feelsLikeC": 14.2,
-    "humidity": 76,
-    "windKph": 6.4,
+    "tempC": 14.7,
+    "feelsLikeC": 14.1,
+    "humidity": 77,
+    "windKph": 5.8,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T20:40:39.826+08:00",
+    "observedAt": "2026-12-01T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T20:50:08.512+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "丁肇中实验室举行媒体开放日 90岁诺奖得主丁肇中现身",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740854.shtml",
-        "publishedAt": "2026-12-01T20:34:12.000+08:00"
+        "title": "师徒穿梭一千公里，中老铁路见真情",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740879.shtml",
+        "publishedAt": "2026-12-01T20:45:03.000+08:00"
       },
       {
-        "title": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740885.shtml",
-        "publishedAt": "2026-12-01T20:33:22.000+08:00"
+        "title": "台股11月累计总开户数创新高 投资人结构年轻化",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740877.shtml",
+        "publishedAt": "2026-12-01T20:43:57.000+08:00"
       },
       {
-        "title": "烤鸭、牛肝菌、大黄鱼、宫保鸡丁……各国政要爱上“中餐”美食，太会吃了！",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740884.shtml",
-        "publishedAt": "2026-12-01T20:32:50.000+08:00"
+        "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740891.shtml",
+        "publishedAt": "2026-12-01T20:43:01.000+08:00"
       },
       {
-        "title": "TVB前海总部开幕 辐射全球华语社群",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740876.shtml",
-        "publishedAt": "2026-12-01T20:31:08.000+08:00"
+        "title": "气象专家解读近期中国大部地区“异常偏暖”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740889.shtml",
+        "publishedAt": "2026-12-01T20:42:51.000+08:00"
       },
       {
-        "title": "港铁举办“载造日常”展 退役列车部件以新形式“服务”社区",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740853.shtml",
-        "publishedAt": "2026-12-01T20:29:10.000+08:00"
+        "title": "2026中国国际竹产业交易博览会在四川青神开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740856.shtml",
+        "publishedAt": "2026-12-01T20:42:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T20:40:04.124+08:00",
+    "fetchedAt": "2026-12-01T20:50:03.139+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T20:40:38.178+08:00",
+      "fetchedAt": "2026-12-01T20:50:07.188+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T01:40:39.000+08:00"
+          "resetAt": "2026-12-02T01:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T20:40:38.426+08:00",
+      "fetchedAt": "2026-12-01T20:50:07.414+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T20:40:38.436+08:00",
+      "fetchedAt": "2026-12-01T20:50:07.423+08:00",
       "error": null
     }
   }
