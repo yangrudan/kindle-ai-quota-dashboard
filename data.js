@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T10:20:08.721+08:00",
+  "updatedAt": "2026-12-01T10:30:08.040+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 18.6,
-    "feelsLikeC": 18.3,
-    "humidity": 58,
-    "windKph": 2.4,
+    "tempC": 19.3,
+    "feelsLikeC": 19,
+    "humidity": 56,
+    "windKph": 2.7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-01T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T10:20:08.721+08:00",
+    "observedAt": "2026-12-01T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T10:30:08.040+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "铁路部门今起优化客运电子发票服务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740439.shtml",
-        "publishedAt": "2026-12-01T10:10:29.000+08:00"
+        "title": "2026中国版权工作展在日内瓦开展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740428.shtml",
+        "publishedAt": "2026-12-01T10:24:19.000+08:00"
       },
       {
-        "title": "最高法发布老年人权益保护典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740438.shtml",
-        "publishedAt": "2026-12-01T10:09:45.000+08:00"
+        "title": "从报纸、电视到AI“投毒”，日媒对华抹黑套路更隐蔽、更危险",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740448.shtml",
+        "publishedAt": "2026-12-01T10:22:47.000+08:00"
       },
       {
-        "title": "巴黎上诉法院维持萨科齐在卡扎菲献金案中的有罪判决",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740366.shtml",
-        "publishedAt": "2026-12-01T10:09:33.000+08:00"
+        "title": "香港明汇智库举办成立10周年酒会 共话智库行业高质量发展",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740422.shtml",
+        "publishedAt": "2026-12-01T10:22:23.000+08:00"
       },
       {
-        "title": "以科技创新铸就先进制造业",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740435.shtml",
-        "publishedAt": "2026-12-01T10:06:10.000+08:00"
+        "title": "耗资4.8亿，闲置10年 西安秦王二桥为何长期难通车？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740447.shtml",
+        "publishedAt": "2026-12-01T10:22:17.000+08:00"
       },
       {
-        "title": "货币政策收紧改写AI融资前景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740434.shtml",
-        "publishedAt": "2026-12-01T10:06:04.000+08:00"
+        "title": "香港中总港岛东区联络处举行金秋联欢 冀推动地区共融发展",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10740421.shtml",
+        "publishedAt": "2026-12-01T10:21:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T10:20:03.492+08:00",
+    "fetchedAt": "2026-12-01T10:30:02.845+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T10:20:07.161+08:00",
+      "fetchedAt": "2026-12-01T10:30:06.501+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T10:20:07.478+08:00",
+      "fetchedAt": "2026-12-01T10:30:06.713+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T10:20:07.487+08:00",
+      "fetchedAt": "2026-12-01T10:30:06.720+08:00",
       "error": null
     }
   }
