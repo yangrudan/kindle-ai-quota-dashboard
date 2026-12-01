@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T09:40:39.765+08:00",
+  "updatedAt": "2026-12-01T09:50:08.300+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.2,
-    "feelsLikeC": 15.8,
-    "humidity": 66,
-    "windKph": 2.5,
+    "tempC": 17.1,
+    "feelsLikeC": 16.7,
+    "humidity": 63,
+    "windKph": 2.3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-01T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T09:40:39.765+08:00",
+    "observedAt": "2026-12-01T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T09:50:08.300+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月1日人民币对美元中间价报6.7069 上调11个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740398.shtml",
-        "publishedAt": "2026-12-01T09:33:17.000+08:00"
+        "title": "11月份制造业景气水平有所回升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740410.shtml",
+        "publishedAt": "2026-12-01T09:43:45.000+08:00"
       },
       {
-        "title": "一根毛线，织出全球生意",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740404.shtml",
-        "publishedAt": "2026-12-01T09:32:17.000+08:00"
+        "title": "世界杯预选赛：中国男篮重蹈覆辙遭连败",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740409.shtml",
+        "publishedAt": "2026-12-01T09:38:49.000+08:00"
       },
       {
-        "title": "湖北恩施通报“两家火锅店共建窝点涉嫌加工回收油”：3人被刑事拘留",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740394.shtml",
-        "publishedAt": "2026-12-01T09:31:21.000+08:00"
+        "title": "墨西哥东南部发生6.8级地震 多地有震感",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212170.shtml",
+        "publishedAt": "2026-12-01T09:38:27.000+08:00"
       },
       {
-        "title": "关于艾滋病，这些真相值得被看见 | 世界艾滋病日",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-01/10740403.shtml",
-        "publishedAt": "2026-12-01T09:31:07.000+08:00"
+        "title": "两部门印发《铁路标准化发展“十五五”规划》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740402.shtml",
+        "publishedAt": "2026-12-01T09:38:15.000+08:00"
       },
       {
-        "title": "第一观察｜习近平主席贺信传递非遗保护传承利用的中国智慧",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740399.shtml",
-        "publishedAt": "2026-12-01T09:25:44.000+08:00"
+        "title": "U17国足刮起“青春风暴” 中国足球青训初见成效",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740406.shtml",
+        "publishedAt": "2026-12-01T09:35:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T09:40:03.494+08:00",
+    "fetchedAt": "2026-12-01T09:50:03.203+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T09:40:39.431+08:00",
+      "fetchedAt": "2026-12-01T09:50:06.990+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T09:40:38.589+08:00",
+      "fetchedAt": "2026-12-01T09:50:07.234+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T09:40:38.598+08:00",
+      "fetchedAt": "2026-12-01T09:50:07.244+08:00",
       "error": null
     }
   }
