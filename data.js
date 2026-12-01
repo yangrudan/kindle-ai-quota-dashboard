@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T19:00:37.345+08:00",
+  "updatedAt": "2026-12-01T19:10:07.950+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T19:00:37.346+08:00",
+    "fetchedAt": "2026-12-01T19:10:07.950+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月1日起 一批国家标准将实施",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740811.shtml",
-        "publishedAt": "2026-12-01T18:43:18.000+08:00"
+        "title": "“南北和鸣·艺聚同心”：各族青年文艺工作者共促民族文化美美与共",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740793.shtml",
+        "publishedAt": "2026-12-01T19:09:12.000+08:00"
       },
       {
-        "title": "胡昌升当选中共西藏自治区委员会书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740810.shtml",
-        "publishedAt": "2026-12-01T18:42:02.000+08:00"
+        "title": "尼泊尔推出25项措施提振经济",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740777.shtml",
+        "publishedAt": "2026-12-01T19:09:04.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）福建永安：高山食用菌采收旺 生态循环产业链拓宽致富路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740769.shtml",
-        "publishedAt": "2026-12-01T18:33:16.000+08:00"
+        "title": "今年11月北京二手房网签量环比增长超14%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740788.shtml",
+        "publishedAt": "2026-12-01T19:08:38.000+08:00"
       },
       {
-        "title": "“中餐”申遗成功 外国嘉宾品尝了解中国美食",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740799.shtml",
-        "publishedAt": "2026-12-01T18:31:40.000+08:00"
+        "title": "马克龙呼吁特朗普不要干预法国总统选举",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740757.shtml",
+        "publishedAt": "2026-12-01T19:08:26.000+08:00"
       },
       {
-        "title": "苏翊鸣谈重返“雪飞天”：期待在梦想开始的地方发挥出自己的水平",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740804.shtml",
-        "publishedAt": "2026-12-01T18:30:44.000+08:00"
+        "title": "（八闽千姿）炭火慢煨“佛跳墙” 坛启荤香飘四海",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740784.shtml",
+        "publishedAt": "2026-12-01T19:07:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T19:00:02.452+08:00",
+    "fetchedAt": "2026-12-01T19:10:02.795+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T19:00:36.262+08:00",
+      "fetchedAt": "2026-12-01T19:10:06.840+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:00:36.359+08:00",
+      "fetchedAt": "2026-12-01T19:10:06.968+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T19:00:36.369+08:00",
+      "fetchedAt": "2026-12-01T19:10:06.974+08:00",
       "error": null
     }
   }
