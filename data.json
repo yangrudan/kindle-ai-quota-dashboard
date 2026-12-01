@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:30:10.199+08:00",
+  "updatedAt": "2026-12-01T14:40:39.072+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T14:30:10.199+08:00",
+    "fetchedAt": "2026-12-01T14:40:39.073+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "浙江温州三垟湿地“瓯柑集”：生态农产成特色IP",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740563.shtml",
+        "publishedAt": "2026-12-01T14:32:51.000+08:00"
+      },
+      {
+        "title": "乒乓球混团世界杯：中国8-1韩国 收获四连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740587.shtml",
+        "publishedAt": "2026-12-01T14:30:05.000+08:00"
+      },
       {
         "title": "2026年十大流行语公布！",
         "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740583.shtml",
@@ -33,19 +43,9 @@
         "title": "赋能近21亿人口 中国—东盟自贸区3.0版新在哪？",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740579.shtml",
         "publishedAt": "2026-12-01T14:12:30.000+08:00"
-      },
-      {
-        "title": "中老铁路开通五周年 惠及25个国家和地区",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740576.shtml",
-        "publishedAt": "2026-12-01T14:10:38.000+08:00"
-      },
-      {
-        "title": "2026年下半年中小学教师资格考试（面试）将于12月5日至6日举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-01/10740578.shtml",
-        "publishedAt": "2026-12-01T14:10:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T14:30:03.304+08:00",
+    "fetchedAt": "2026-12-01T14:40:02.788+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T14:30:08.664+08:00",
+      "fetchedAt": "2026-12-01T14:40:37.710+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 8,
           "resetAt": "2026-12-01T19:29:24.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 53,
+          "usedPct": 54,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T14:30:08.934+08:00",
+      "fetchedAt": "2026-12-01T14:40:37.986+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T14:30:08.937+08:00",
+      "fetchedAt": "2026-12-01T14:40:37.995+08:00",
       "error": null
     }
   }
