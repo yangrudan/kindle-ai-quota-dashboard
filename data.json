@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T17:10:08.996+08:00",
+  "updatedAt": "2026-12-01T17:20:08.792+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 18.5,
-    "feelsLikeC": 18,
-    "humidity": 61,
-    "windKph": 5.7,
+    "tempC": 18.2,
+    "feelsLikeC": 17.6,
+    "humidity": 62,
+    "windKph": 6.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-01T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T17:10:08.996+08:00",
+    "observedAt": "2026-12-01T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-01T17:20:08.792+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江杭州：侨界新生代西湖漫步感受初冬江南",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740734.shtml",
-        "publishedAt": "2026-12-01T17:04:29.000+08:00"
+        "title": "甘肃省建设投资(控股)集团原副总经理李锁林被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740740.shtml",
+        "publishedAt": "2026-12-01T17:15:52.000+08:00"
       },
       {
-        "title": "湖北武汉：民众赏古刹银杏 邂逅冬季浪漫",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740731.shtml",
-        "publishedAt": "2026-12-01T17:02:51.000+08:00"
+        "title": "绥芬河市前10个月货物贸易进出口总值278.5亿元 同比增长26.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740749.shtml",
+        "publishedAt": "2026-12-01T17:14:38.000+08:00"
       },
       {
-        "title": "四川省政府原党组成员、副省长叶寒冰受贿案一审宣判",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740737.shtml",
-        "publishedAt": "2026-12-01T17:01:17.000+08:00"
+        "title": "世界共享中餐时刻：中华美食圈粉全球",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740719.shtml",
+        "publishedAt": "2026-12-01T17:14:36.000+08:00"
       },
       {
-        "title": "人间至味是中餐",
-        "url": "https://www.chinanews.com.cn/life/2026/12-01/10740738.shtml",
-        "publishedAt": "2026-12-01T16:59:27.000+08:00"
+        "title": "共享非遗之美 共护多元文脉（今日谈）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740717.shtml",
+        "publishedAt": "2026-12-01T17:14:28.000+08:00"
       },
       {
-        "title": "金饰克价重回1100元 抢购潮降温",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740736.shtml",
-        "publishedAt": "2026-12-01T16:59:21.000+08:00"
+        "title": "全面从严治党要“持之以恒” | 读懂二十届五中全会精神①",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740708.shtml",
+        "publishedAt": "2026-12-01T17:14:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T17:10:02.428+08:00",
+    "fetchedAt": "2026-12-01T17:20:03.125+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T17:10:07.512+08:00",
+      "fetchedAt": "2026-12-01T17:20:07.152+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T17:10:07.809+08:00",
+      "fetchedAt": "2026-12-01T17:20:07.459+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T17:10:07.818+08:00",
+      "fetchedAt": "2026-12-01T17:20:07.468+08:00",
       "error": null
     }
   }
