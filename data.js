@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T22:40:08.859+08:00",
+  "updatedAt": "2026-12-01T22:50:08.942+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 13.5,
-    "feelsLikeC": 13.4,
+    "feelsLikeC": 13.5,
     "humidity": 83,
-    "windKph": 1.9,
+    "windKph": 1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-01T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-01T22:40:08.859+08:00",
+    "observedAt": "2026-12-01T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-01T22:50:08.942+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "近半数作品融入AI创作 上海集中展映优秀公益广告作品",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740988.shtml",
-        "publishedAt": "2026-12-01T22:29:49.000+08:00"
+        "title": "浙江新报告艾滋病感染者数量连续7年下降",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741003.shtml",
+        "publishedAt": "2026-12-01T22:46:46.000+08:00"
       },
       {
-        "title": "东西问丨赛义德：为何这部译著能在阿拉伯国家形成“现象级”传播效应？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-01/10740980.shtml",
-        "publishedAt": "2026-12-01T22:24:10.000+08:00"
+        "title": "中国规范地震预警信息第三方播发服务 公益播发不得收费和广告营销",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10741002.shtml",
+        "publishedAt": "2026-12-01T22:45:24.000+08:00"
       },
       {
-        "title": "河南一门亲戚三人相继捐献造血干细胞救人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740974.shtml",
-        "publishedAt": "2026-12-01T22:23:40.000+08:00"
+        "title": "基层血透室开到“家门口” 贵州山区民众看病更便捷",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10741004.shtml",
+        "publishedAt": "2026-12-01T22:42:59.000+08:00"
       },
       {
-        "title": "酒泉新观：戈壁的风凭什么造出一座“谷”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740976.shtml",
-        "publishedAt": "2026-12-01T22:22:40.000+08:00"
+        "title": "2026中国网球巡回赛职业级总决赛澳门开赛 汇聚国内顶尖选手",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-01/10741001.shtml",
+        "publishedAt": "2026-12-01T22:39:41.000+08:00"
       },
       {
-        "title": "新疆昌吉州加速推动AI在千行百业中充分应用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740971.shtml",
-        "publishedAt": "2026-12-01T22:21:20.000+08:00"
+        "title": "青海丹噶尔古城：茶马商都文脉悠长",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10741000.shtml",
+        "publishedAt": "2026-12-01T22:39:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T22:40:02.811+08:00",
+    "fetchedAt": "2026-12-01T22:50:03.646+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T22:40:07.592+08:00",
+      "fetchedAt": "2026-12-01T22:50:07.699+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T03:40:08.000+08:00"
+          "resetAt": "2026-12-02T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T22:40:07.800+08:00",
+      "fetchedAt": "2026-12-01T22:50:07.884+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T22:40:07.804+08:00",
+      "fetchedAt": "2026-12-01T22:50:07.889+08:00",
       "error": null
     }
   }
