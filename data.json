@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T19:20:09.871+08:00",
+  "updatedAt": "2026-12-01T19:30:38.921+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.2,
-    "feelsLikeC": 15.1,
-    "humidity": 71,
-    "windKph": 9.4,
+    "tempC": 15.8,
+    "feelsLikeC": 14.8,
+    "humidity": 72,
+    "windKph": 8.8,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-01T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-01T19:20:09.871+08:00",
+    "observedAt": "2026-12-01T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-01T19:30:38.921+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "青藏高原铁路开启防寒御寒工作 确保冬运畅通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740809.shtml",
+        "publishedAt": "2026-12-01T19:23:01.000+08:00"
+      },
+      {
+        "title": "泉州启动“一县一品”直播助农兴文旅暨“跨境出海季”系列活动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740813.shtml",
+        "publishedAt": "2026-12-01T19:22:54.000+08:00"
+      },
+      {
+        "title": "曲阳石雕当代作品研究展亮相河北美术馆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740806.shtml",
+        "publishedAt": "2026-12-01T19:22:02.000+08:00"
+      },
+      {
+        "title": "浙江工商业分时电价政策显效 电力供需平衡形势明显改善",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740808.shtml",
+        "publishedAt": "2026-12-01T19:21:56.000+08:00"
+      },
+      {
         "title": "一条老街、一匹壮锦、一瀑山水，文化如何成为广西兴边富民的“持久动能”？",
         "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740801.shtml",
         "publishedAt": "2026-12-01T19:14:02.000+08:00"
-      },
-      {
-        "title": "中足联与英超联赛签署合作备忘录 携手推动职业足球交流发展",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740833.shtml",
-        "publishedAt": "2026-12-01T19:13:08.000+08:00"
-      },
-      {
-        "title": "德中分子医学与分子药学学会举办2026年第二期德中学术交流会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740781.shtml",
-        "publishedAt": "2026-12-01T19:12:56.000+08:00"
-      },
-      {
-        "title": "端稳金饭碗、焕发新气象，广西这样写好兴边富民大文章",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-01/10740800.shtml",
-        "publishedAt": "2026-12-01T19:12:54.000+08:00"
-      },
-      {
-        "title": "2026年第5期“百花洲之约”同心联谊交友活动举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-01/10740798.shtml",
-        "publishedAt": "2026-12-01T19:12:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T19:20:03.091+08:00",
+    "fetchedAt": "2026-12-01T19:30:03.313+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T19:20:07.536+08:00",
+      "fetchedAt": "2026-12-01T19:30:37.270+08:00",
       "error": null
     },
     "codex": {
@@ -69,8 +69,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-01T19:29:24.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-02T00:30:38.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:20:08.017+08:00",
+      "fetchedAt": "2026-12-01T19:30:37.729+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T19:20:08.027+08:00",
+      "fetchedAt": "2026-12-01T19:30:37.738+08:00",
       "error": null
     }
   }
