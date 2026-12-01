@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:00:40.590+08:00",
+  "updatedAt": "2026-12-01T14:10:09.854+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-01T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T14:00:40.591+08:00",
+    "fetchedAt": "2026-12-01T14:10:09.854+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（走进中国乡村）老锄头挖出新甜头：浙江山乡甘薯产业升级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740562.shtml",
+        "publishedAt": "2026-12-01T13:57:03.000+08:00"
+      },
       {
         "title": "向上，不止登顶 2026上海中心高塔竞速挑战赛孤独症儿童公益专场温暖举行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740557.shtml",
@@ -38,14 +43,9 @@
         "title": "中国—库克群岛2026年联合海洋科学考察航次开放日在拉罗汤加举办",
         "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740550.shtml",
         "publishedAt": "2026-12-01T13:48:31.000+08:00"
-      },
-      {
-        "title": "8个月制售1万余份虚假报告 一份验资报告牵出造假产业链",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740559.shtml",
-        "publishedAt": "2026-12-01T13:46:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T14:00:03.101+08:00",
+    "fetchedAt": "2026-12-01T14:10:03.553+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T14:00:39.268+08:00",
+      "fetchedAt": "2026-12-01T14:10:08.443+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T14:00:39.540+08:00",
+      "fetchedAt": "2026-12-01T14:10:08.720+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T14:00:39.543+08:00",
+      "fetchedAt": "2026-12-01T14:10:08.729+08:00",
       "error": null
     }
   }
