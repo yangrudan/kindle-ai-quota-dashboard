@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T00:40:38.390+08:00",
+  "updatedAt": "2026-12-02T00:50:08.583+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.3,
-    "feelsLikeC": 12.1,
-    "humidity": 86,
-    "windKph": 0.9,
+    "tempC": 12,
+    "feelsLikeC": 11.8,
+    "humidity": 87,
+    "windKph": 1.1,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-02T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T00:40:38.390+08:00",
+    "observedAt": "2026-12-02T00:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T00:50:08.583+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“中餐”申遗成功！外媒：中餐早已融入世界",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741037.shtml",
+        "publishedAt": "2026-12-02T00:44:49.000+08:00"
+      },
+      {
+        "title": "“承诺落地生根”中国—东盟自贸开启新篇章",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741036.shtml",
+        "publishedAt": "2026-12-02T00:37:00.000+08:00"
+      },
       {
         "title": "中国－东盟自贸区3.0版释放经贸合作新动能",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741035.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "北京短池世锦赛首日诞生六项世界纪录 中国女队摘一银一铜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741032.shtml",
         "publishedAt": "2026-12-01T23:48:35.000+08:00"
-      },
-      {
-        "title": "2026世界闽南语金曲颁奖盛典厦门举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-01/10741031.shtml",
-        "publishedAt": "2026-12-01T23:47:55.000+08:00"
-      },
-      {
-        "title": "2比4，世界杯赛场，U17国足错失历史性突破",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10741030.shtml",
-        "publishedAt": "2026-12-01T23:47:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T00:40:02.890+08:00",
+    "fetchedAt": "2026-12-02T00:50:03.282+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T00:40:37.156+08:00",
+      "fetchedAt": "2026-12-02T00:50:07.218+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T05:40:38.000+08:00"
+          "resetAt": "2026-12-02T05:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T00:40:37.375+08:00",
+      "fetchedAt": "2026-12-02T00:50:07.522+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T00:40:37.383+08:00",
+      "fetchedAt": "2026-12-02T00:50:07.530+08:00",
       "error": null
     }
   }
