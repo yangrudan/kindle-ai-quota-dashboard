@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T17:00:08.990+08:00",
+  "updatedAt": "2026-12-01T17:10:08.996+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-01T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-01T17:00:08.990+08:00",
+    "fetchedAt": "2026-12-01T17:10:08.996+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全国近600名定向爱好者齐聚广东廉江竞速寻点",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740720.shtml",
-        "publishedAt": "2026-12-01T16:54:08.000+08:00"
+        "title": "浙江杭州：侨界新生代西湖漫步感受初冬江南",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740734.shtml",
+        "publishedAt": "2026-12-01T17:04:29.000+08:00"
       },
       {
-        "title": "时隔21年再闯世少赛淘汰赛 中国U17男足为创造历史而战",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-01/10740716.shtml",
-        "publishedAt": "2026-12-01T16:52:56.000+08:00"
+        "title": "湖北武汉：民众赏古刹银杏 邂逅冬季浪漫",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-01/10740731.shtml",
+        "publishedAt": "2026-12-01T17:02:51.000+08:00"
       },
       {
-        "title": "广西加快从“西南边陲”走向“开放前沿”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740715.shtml",
-        "publishedAt": "2026-12-01T16:50:30.000+08:00"
+        "title": "四川省政府原党组成员、副省长叶寒冰受贿案一审宣判",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740737.shtml",
+        "publishedAt": "2026-12-01T17:01:17.000+08:00"
       },
       {
-        "title": "中国－东盟自贸区3.0版升级议定书生效 专家：抵御外部冲击，提升东南亚吸引力",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-01/10740712.shtml",
-        "publishedAt": "2026-12-01T16:49:20.000+08:00"
+        "title": "人间至味是中餐",
+        "url": "https://www.chinanews.com.cn/life/2026/12-01/10740738.shtml",
+        "publishedAt": "2026-12-01T16:59:27.000+08:00"
       },
       {
-        "title": "【理响中国】党性修养是门终身不辍的工夫",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-01/10740725.shtml",
-        "publishedAt": "2026-12-01T16:49:02.000+08:00"
+        "title": "金饰克价重回1100元 抢购潮降温",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740736.shtml",
+        "publishedAt": "2026-12-01T16:59:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-01T17:00:03.226+08:00",
+    "fetchedAt": "2026-12-01T17:10:02.428+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-01T17:00:07.557+08:00",
+      "fetchedAt": "2026-12-01T17:10:07.512+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T17:00:07.840+08:00",
+      "fetchedAt": "2026-12-01T17:10:07.809+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-01T17:00:07.844+08:00",
+      "fetchedAt": "2026-12-01T17:10:07.818+08:00",
       "error": null
     }
   }
