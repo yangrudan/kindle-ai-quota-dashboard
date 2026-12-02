@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T10:50:08.531+08:00",
+  "updatedAt": "2026-12-02T11:00:08.605+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.3,
-    "feelsLikeC": 19.6,
-    "humidity": 66,
-    "windKph": 4.3,
+    "tempC": 19.7,
+    "feelsLikeC": 20,
+    "humidity": 65,
+    "windKph": 4.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T10:50:08.531+08:00",
+    "observedAt": "2026-12-02T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T11:00:08.606+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办回应台陆委会涉张凌赫赴台言论：敦促顺应两岸同胞交流意愿 摒弃政治操弄",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741158.shtml",
-        "publishedAt": "2026-12-02T10:44:43.000+08:00"
+        "title": "卖个闲置被挑刺砍价？小心“到手刀”骗局！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741167.shtml",
+        "publishedAt": "2026-12-02T10:55:34.000+08:00"
       },
       {
-        "title": "台媒曝沈伯洋接受索罗斯巨额补助 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741157.shtml",
-        "publishedAt": "2026-12-02T10:44:31.000+08:00"
+        "title": "白皮书：中国持续强化残疾人权益法治保障",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741165.shtml",
+        "publishedAt": "2026-12-02T10:50:53.000+08:00"
       },
       {
-        "title": "【理响中国·经视图】提升农业综合生产能力和质量效益",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741104.shtml",
-        "publishedAt": "2026-12-02T10:44:29.000+08:00"
+        "title": "当心！这个助眠方法让听力受伤害 | 科普时间",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741166.shtml",
+        "publishedAt": "2026-12-02T10:50:43.000+08:00"
       },
       {
-        "title": "国台办批民进党打压两岸教育交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741156.shtml",
-        "publishedAt": "2026-12-02T10:43:03.000+08:00"
+        "title": "人民币经常项目可兑换30周年结硕果",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741164.shtml",
+        "publishedAt": "2026-12-02T10:50:29.000+08:00"
       },
       {
-        "title": "为国际非遗保护事业贡献中国智慧",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741145.shtml",
-        "publishedAt": "2026-12-02T10:42:35.000+08:00"
+        "title": "【理响中国】保护好、传承好、利用好非物质文化遗产",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741135.shtml",
+        "publishedAt": "2026-12-02T10:48:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T10:50:03.023+08:00",
+    "fetchedAt": "2026-12-02T11:00:02.644+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T10:50:06.910+08:00",
+      "fetchedAt": "2026-12-02T11:00:07.147+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T10:50:07.291+08:00",
+      "fetchedAt": "2026-12-02T11:00:07.467+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T10:50:07.302+08:00",
+      "fetchedAt": "2026-12-02T11:00:07.476+08:00",
       "error": null
     }
   }
