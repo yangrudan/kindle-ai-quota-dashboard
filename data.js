@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:10:07.939+08:00",
+  "updatedAt": "2026-12-02T11:20:08.161+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.7,
-    "feelsLikeC": 20,
-    "humidity": 65,
-    "windKph": 4.6,
+    "tempC": 20.2,
+    "feelsLikeC": 20.5,
+    "humidity": 64,
+    "windKph": 4.8,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:10:07.939+08:00",
+    "observedAt": "2026-12-02T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T11:20:08.161+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民进党对大陆芯片出口管制被批",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741184.shtml",
-        "publishedAt": "2026-12-02T11:05:52.000+08:00"
+        "title": "全国重点实验室大湾区技术转移转化中心将在广州南沙揭牌",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741189.shtml",
+        "publishedAt": "2026-12-02T11:16:39.000+08:00"
       },
       {
-        "title": "周杰伦转发多则中国台北贴文 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741183.shtml",
-        "publishedAt": "2026-12-02T11:05:26.000+08:00"
+        "title": "“蝙蝠侠失去了他的管家”，英国知名演员迈克尔·凯恩去世",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741188.shtml",
+        "publishedAt": "2026-12-02T11:15:53.000+08:00"
       },
       {
-        "title": "首颗“雄安造”卫星已在轨运行超百天 京雄协同迈向“多星批产”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741170.shtml",
-        "publishedAt": "2026-12-02T11:02:46.000+08:00"
+        "title": "发放消费券政策持续加码 上海激活线下多元消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741187.shtml",
+        "publishedAt": "2026-12-02T11:14:03.000+08:00"
       },
       {
-        "title": "国台办回应赖清德造势前现场播放大陆爱国歌曲",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741181.shtml",
-        "publishedAt": "2026-12-02T11:01:36.000+08:00"
+        "title": "五万英魂铺就的渡口丨“史诗长征”·广西篇",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741162.shtml",
+        "publishedAt": "2026-12-02T11:12:55.000+08:00"
       },
       {
-        "title": "中美专家联合随访巴基斯坦术后患者 跨国诊疗闭环在天津完成",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741169.shtml",
-        "publishedAt": "2026-12-02T11:01:36.000+08:00"
+        "title": "轮胎企业集中调价 部分产品涨幅达10%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741194.shtml",
+        "publishedAt": "2026-12-02T11:11:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:10:02.368+08:00",
+    "fetchedAt": "2026-12-02T11:20:02.325+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T11:10:06.457+08:00",
+      "fetchedAt": "2026-12-02T11:20:06.910+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 34,
+          "usedPct": 73,
           "resetAt": "2026-12-02T14:14:21.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 73,
+          "usedPct": 80,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:10:06.709+08:00",
+      "fetchedAt": "2026-12-02T11:20:07.172+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T11:10:06.713+08:00",
+      "fetchedAt": "2026-12-02T11:20:07.177+08:00",
       "error": null
     }
   }
