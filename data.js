@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T16:00:08.894+08:00",
+  "updatedAt": "2026-12-02T16:10:08.601+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T16:00:08.894+08:00",
+    "fetchedAt": "2026-12-02T16:10:08.601+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "我国将实施“人工智能+城市治理”行动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741403.shtml",
+        "publishedAt": "2026-12-02T16:02:58.000+08:00"
+      },
+      {
+        "title": "近观世界｜和声远扬",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741359.shtml",
+        "publishedAt": "2026-12-02T16:02:44.000+08:00"
+      },
+      {
+        "title": "学习新语｜讲好我们正在经历的新时代故事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741354.shtml",
+        "publishedAt": "2026-12-02T16:02:36.000+08:00"
+      },
+      {
+        "title": "金价回落带动黄金饰品消费升温 业内提示避免盲目追涨杀跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741399.shtml",
+        "publishedAt": "2026-12-02T16:00:32.000+08:00"
+      },
+      {
         "title": "交通事故定责凭事实 这几起案例把“谁违法谁担责”说明白了",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741396.shtml",
         "publishedAt": "2026-12-02T15:54:50.000+08:00"
-      },
-      {
-        "title": "台舆论忧优势产业移美 国台办指民进党当局摧毁经济前景",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741393.shtml",
-        "publishedAt": "2026-12-02T15:54:22.000+08:00"
-      },
-      {
-        "title": "巴基斯坦缉毒部队遭袭致6人身亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741364.shtml",
-        "publishedAt": "2026-12-02T15:53:40.000+08:00"
-      },
-      {
-        "title": "外媒：一艘俄罗斯货船在埃及附近海域疑遭袭击后沉没",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741394.shtml",
-        "publishedAt": "2026-12-02T15:48:52.000+08:00"
-      },
-      {
-        "title": "用全球和历史的天平，称出中国经济增速的分量",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741385.shtml",
-        "publishedAt": "2026-12-02T15:48:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T16:00:03.345+08:00",
+    "fetchedAt": "2026-12-02T16:10:02.627+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 6.2,
+          "usedPct": 6.8,
           "resetAt": "2027-01-01T08:00:00.000+08:00",
-          "detailText": "剩余 1408 / 1500 AIC"
+          "detailText": "剩余 1399 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T16:00:07.377+08:00",
+      "fetchedAt": "2026-12-02T16:10:06.946+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T16:00:07.778+08:00",
+      "fetchedAt": "2026-12-02T16:10:07.238+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T16:00:07.787+08:00",
+      "fetchedAt": "2026-12-02T16:10:07.247+08:00",
       "error": null
     }
   }
