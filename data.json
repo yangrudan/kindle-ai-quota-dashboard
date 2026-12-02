@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T14:40:08.237+08:00",
+  "updatedAt": "2026-12-02T14:50:39.383+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 22.2,
-    "feelsLikeC": 22.3,
+    "feelsLikeC": 22.5,
     "humidity": 59,
-    "windKph": 7.2,
+    "windKph": 6.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T14:40:08.237+08:00",
+    "observedAt": "2026-12-02T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T14:50:39.384+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "四川都江堰、东风堰入选水利部首批重要水利遗产",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741333.shtml",
+        "publishedAt": "2026-12-02T14:44:32.000+08:00"
+      },
+      {
+        "title": "东西问丨“中餐”申遗成功，外媒关注折射中华饮食文化跨国界魅力",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-02/10741330.shtml",
+        "publishedAt": "2026-12-02T14:43:16.000+08:00"
+      },
+      {
+        "title": "广东食品安全治理的深层逻辑：让好产品卖出好价钱",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741331.shtml",
+        "publishedAt": "2026-12-02T14:39:30.000+08:00"
+      },
+      {
         "title": "马丁·雅克：“产能过剩”论是贸易保护主义的包装",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741321.shtml",
         "publishedAt": "2026-12-02T14:33:03.000+08:00"
       },
       {
-        "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741305.shtml",
-        "publishedAt": "2026-12-02T14:31:29.000+08:00"
-      },
-      {
-        "title": "以“狗抓兔子”为噱头设赌 沈阳警方铲除“村霸式”涉恶团伙",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741323.shtml",
-        "publishedAt": "2026-12-02T14:31:05.000+08:00"
-      },
-      {
-        "title": "中国官方：分类推进足球、篮球、排球管理体制机制改革",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741317.shtml",
-        "publishedAt": "2026-12-02T14:24:41.000+08:00"
-      },
-      {
-        "title": "滑雪大跳台世界杯（北京站）即将开赛 苏翊鸣等135名顶尖选手参赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741318.shtml",
-        "publishedAt": "2026-12-02T14:24:25.000+08:00"
+        "title": "运-20B、运油-20A在珠海进行场地适应性训练",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212349.shtml",
+        "publishedAt": "2026-12-02T14:31:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T14:40:03.298+08:00",
+    "fetchedAt": "2026-12-02T14:50:02.869+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1444 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T14:40:06.827+08:00",
+      "fetchedAt": "2026-12-02T14:50:36.757+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T14:40:07.113+08:00",
+      "fetchedAt": "2026-12-02T14:50:37.077+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T14:40:07.122+08:00",
+      "fetchedAt": "2026-12-02T14:50:37.087+08:00",
       "error": null
     }
   }
