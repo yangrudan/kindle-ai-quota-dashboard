@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T15:40:09.578+08:00",
+  "updatedAt": "2026-12-02T15:50:09.472+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 22.1,
-    "feelsLikeC": 22.3,
-    "humidity": 62,
-    "windKph": 8.5,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 19.1,
+    "feelsLikeC": 19.6,
+    "humidity": 77,
+    "windKph": 7.4,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T15:40:09.578+08:00",
+    "observedAt": "2026-12-02T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T15:50:09.472+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月2日“农产品批发价格200指数”比昨天下降0.18个点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741378.shtml",
-        "publishedAt": "2026-12-02T15:31:25.000+08:00"
+        "title": "安徽合肥：少年登台唱大戏 国粹薪火进校园",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741380.shtml",
+        "publishedAt": "2026-12-02T15:40:07.000+08:00"
       },
       {
-        "title": "从500强榜单看广东企业实力",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741360.shtml",
-        "publishedAt": "2026-12-02T15:30:25.000+08:00"
+        "title": "整治付费内推、培训贷等，两部门部署毕业生求职安全教育",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741372.shtml",
+        "publishedAt": "2026-12-02T15:39:47.000+08:00"
       },
       {
-        "title": "引入核潜艇？日本右翼的“敲门砖”还是“丧钟”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741379.shtml",
-        "publishedAt": "2026-12-02T15:29:55.000+08:00"
+        "title": "上海历史首次年度入境游客破千万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741376.shtml",
+        "publishedAt": "2026-12-02T15:39:41.000+08:00"
       },
       {
-        "title": "“光彩兴农讲堂”乡村小微企业经营者培训班在丹东举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741356.shtml",
-        "publishedAt": "2026-12-02T15:28:08.000+08:00"
+        "title": "一錾一锤“银”得海外目光 海外华媒走进福建东侨探访畲族银饰制作技艺",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741367.shtml",
+        "publishedAt": "2026-12-02T15:38:21.000+08:00"
       },
       {
-        "title": "国务院国资委公告组建中国特种化工集团",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741369.shtml",
-        "publishedAt": "2026-12-02T15:22:22.000+08:00"
+        "title": "国际锐评丨中国与东盟“3.0之约”将释放哪些红利？",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741388.shtml",
+        "publishedAt": "2026-12-02T15:37:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T15:40:03.268+08:00",
+    "fetchedAt": "2026-12-02T15:50:02.807+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1408 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T15:40:07.900+08:00",
+      "fetchedAt": "2026-12-02T15:50:07.883+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T15:40:08.192+08:00",
+      "fetchedAt": "2026-12-02T15:50:08.185+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T15:40:08.201+08:00",
+      "fetchedAt": "2026-12-02T15:50:08.194+08:00",
       "error": null
     }
   }
