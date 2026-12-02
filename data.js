@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T07:50:37.911+08:00",
+  "updatedAt": "2026-12-02T08:00:08.569+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.6,
-    "feelsLikeC": 10.6,
-    "humidity": 88,
+    "tempC": 12,
+    "feelsLikeC": 11.2,
+    "humidity": 87,
     "windKph": 5.7,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T07:50:37.912+08:00",
+    "observedAt": "2026-12-02T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T08:00:08.569+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京短池游泳世锦赛：余依婷摘女子200米混合泳银牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212276.shtml",
+        "publishedAt": "2026-12-02T07:57:40.000+08:00"
+      },
+      {
+        "title": "网络勾连窃密陷阱大起底之“间谍想要什么”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741070.shtml",
+        "publishedAt": "2026-12-02T07:48:10.000+08:00"
+      },
       {
         "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212268.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "算力超市，让用户省钱又省心",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741066.shtml",
         "publishedAt": "2026-12-02T07:25:48.000+08:00"
-      },
-      {
-        "title": "美媒：“股神”巴菲特去世 享年96岁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741065.shtml",
-        "publishedAt": "2026-12-02T07:23:00.000+08:00"
-      },
-      {
-        "title": "新疆旅游，玩法更多",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741064.shtml",
-        "publishedAt": "2026-12-02T07:21:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T07:50:02.787+08:00",
+    "fetchedAt": "2026-12-02T08:00:02.894+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T07:50:36.548+08:00",
+      "fetchedAt": "2026-12-02T08:00:07.117+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T12:50:37.000+08:00"
+          "resetAt": "2026-12-02T13:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T07:50:36.887+08:00",
+      "fetchedAt": "2026-12-02T08:00:07.456+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T07:50:36.894+08:00",
+      "fetchedAt": "2026-12-02T08:00:07.465+08:00",
       "error": null
     }
   }
