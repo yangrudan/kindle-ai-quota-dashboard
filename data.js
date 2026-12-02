@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T09:40:14.904+08:00",
+  "updatedAt": "2026-12-02T09:50:12.255+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.8,
-    "feelsLikeC": 16.7,
-    "humidity": 73,
-    "windKph": 4.4,
+    "tempC": 17.5,
+    "feelsLikeC": 17.6,
+    "humidity": 71,
+    "windKph": 3.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T09:40:14.904+08:00",
+    "observedAt": "2026-12-02T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T09:50:12.255+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“走出去”，从规模增长到高质量出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741107.shtml",
-        "publishedAt": "2026-12-02T09:36:01.000+08:00"
+        "title": "【这个城市有点潮】内蒙古额济纳：航天员的出发厅，也是到达厅",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212302.shtml",
+        "publishedAt": "2026-12-02T09:48:02.000+08:00"
       },
       {
-        "title": "A股开盘：超2900只个股飘红，三大指数集体高开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741108.shtml",
-        "publishedAt": "2026-12-02T09:35:43.000+08:00"
+        "title": "中国空间站第十一批科学实验样品顺利返回 将开展哪些研究？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741116.shtml",
+        "publishedAt": "2026-12-02T09:45:38.000+08:00"
       },
       {
-        "title": "12月2日央行开展7060亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741102.shtml",
-        "publishedAt": "2026-12-02T09:34:29.000+08:00"
+        "title": "从小众秘境到沿线热门目的地 中老铁路带动老挝旅游城市发展",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-02/10741115.shtml",
+        "publishedAt": "2026-12-02T09:42:08.000+08:00"
       },
       {
-        "title": "财政部将于12月在香港发行90亿元人民币国债",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741099.shtml",
-        "publishedAt": "2026-12-02T09:34:11.000+08:00"
+        "title": "中国—东盟自贸区3.0版升级议定书生效 带来哪些新机遇？",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741113.shtml",
+        "publishedAt": "2026-12-02T09:39:00.000+08:00"
       },
       {
-        "title": "12月2日人民币对美元中间价报6.7079 下调10个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741093.shtml",
-        "publishedAt": "2026-12-02T09:33:25.000+08:00"
+        "title": "超强厄尔尼诺影响正加强，多部门积极应对",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741110.shtml",
+        "publishedAt": "2026-12-02T09:38:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T09:40:03.869+08:00",
+    "fetchedAt": "2026-12-02T09:50:03.359+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T09:40:13.534+08:00",
+      "fetchedAt": "2026-12-02T09:50:10.820+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T09:40:13.717+08:00",
+      "fetchedAt": "2026-12-02T09:50:11.005+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T09:40:13.725+08:00",
+      "fetchedAt": "2026-12-02T09:50:11.015+08:00",
       "error": null
     }
   }
