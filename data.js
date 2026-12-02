@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T17:30:40.323+08:00",
+  "updatedAt": "2026-12-02T17:40:11.687+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T17:30:40.323+08:00",
+    "fetchedAt": "2026-12-02T17:40:11.687+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "别踩坑！交通安全无小事",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741419.shtml",
+        "publishedAt": "2026-12-02T17:34:21.000+08:00"
+      },
+      {
+        "title": "科技赋能精准打非治违 山西部署煤矿三大智能监测系统建设",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741489.shtml",
+        "publishedAt": "2026-12-02T17:33:31.000+08:00"
+      },
+      {
+        "title": "国家主席习近平任免驻外大使",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741488.shtml",
+        "publishedAt": "2026-12-02T17:29:35.000+08:00"
+      },
       {
         "title": "2023年以来山东各级法院受理道交案件40.8万件",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741487.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "我国将实施“人工智能+城市治理”行动",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741436.shtml",
         "publishedAt": "2026-12-02T17:19:12.000+08:00"
-      },
-      {
-        "title": "AI+工业互联网赋能 山东助力专精特新中小企业“智改数转”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741485.shtml",
-        "publishedAt": "2026-12-02T17:18:52.000+08:00"
-      },
-      {
-        "title": "“浙造器械”如何打通医工融合全链？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741484.shtml",
-        "publishedAt": "2026-12-02T17:16:52.000+08:00"
-      },
-      {
-        "title": "受权发布｜中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741483.shtml",
-        "publishedAt": "2026-12-02T17:16:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T17:30:34.103+08:00",
+    "fetchedAt": "2026-12-02T17:40:02.290+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T17:30:38.311+08:00",
+      "fetchedAt": "2026-12-02T17:40:10.652+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T17:30:38.315+08:00",
+      "fetchedAt": "2026-12-02T17:40:10.660+08:00",
       "error": null
     }
   }
