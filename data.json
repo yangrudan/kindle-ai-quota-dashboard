@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T15:10:08.397+08:00",
+  "updatedAt": "2026-12-02T15:20:08.946+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.2,
+    "tempC": 22.1,
     "feelsLikeC": 22.6,
-    "humidity": 59,
-    "windKph": 5.5,
+    "humidity": 60,
+    "windKph": 5.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T15:10:08.398+08:00",
+    "observedAt": "2026-12-02T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T15:20:08.946+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江西上高：凝聚统战力量 奏响招商同心曲",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741346.shtml",
-        "publishedAt": "2026-12-02T15:04:27.000+08:00"
+        "title": "织链托举空天梦 重庆乘风赴苍穹",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741355.shtml",
+        "publishedAt": "2026-12-02T15:14:30.000+08:00"
       },
       {
-        "title": "无人机“空警”上岗 合肥探索城市交通治理新模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741344.shtml",
-        "publishedAt": "2026-12-02T15:03:51.000+08:00"
+        "title": "卢森堡副首相兼外交、外贸大臣贝泰尔将访华并出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741365.shtml",
+        "publishedAt": "2026-12-02T15:13:18.000+08:00"
       },
       {
-        "title": "以色列数千人集会反对依赖阿拉伯裔政党 内塔尼亚胡被指煽动暴力",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741348.shtml",
-        "publishedAt": "2026-12-02T15:03:35.000+08:00"
+        "title": "新疆外贸的“朋友圈”有多大？丨真相",
+        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-02/10741357.shtml",
+        "publishedAt": "2026-12-02T15:13:12.000+08:00"
       },
       {
-        "title": "北京城市图书馆举办京剧非遗展",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212366.shtml",
-        "publishedAt": "2026-12-02T15:03:12.000+08:00"
+        "title": "国务院国资委公告组建中国特种化工集团",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741362.shtml",
+        "publishedAt": "2026-12-02T15:11:44.000+08:00"
       },
       {
-        "title": "采用新能源动力、可联网智能作战，细看航展“无人军团”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741347.shtml",
-        "publishedAt": "2026-12-02T15:02:43.000+08:00"
+        "title": "广东省第八届民族传统体育运动会在中山闭幕 下一届将由汕头承办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741353.shtml",
+        "publishedAt": "2026-12-02T15:11:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T15:10:02.939+08:00",
+    "fetchedAt": "2026-12-02T15:20:02.429+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 5.7,
+          "usedPct": 6.2,
           "resetAt": "2027-01-01T08:00:00.000+08:00",
-          "detailText": "剩余 1416 / 1500 AIC"
+          "detailText": "剩余 1408 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T15:10:06.748+08:00",
+      "fetchedAt": "2026-12-02T15:20:06.695+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T15:10:07.034+08:00",
+      "fetchedAt": "2026-12-02T15:20:06.996+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T15:10:07.038+08:00",
+      "fetchedAt": "2026-12-02T15:20:07.001+08:00",
       "error": null
     }
   }
