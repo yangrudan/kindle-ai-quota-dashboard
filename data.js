@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T15:00:08.573+08:00",
+  "updatedAt": "2026-12-02T15:10:08.397+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T15:00:08.573+08:00",
+    "fetchedAt": "2026-12-02T15:10:08.398+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "再谈张凌赫赴台 国台办要求正视民众期盼",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741339.shtml",
-        "publishedAt": "2026-12-02T14:53:53.000+08:00"
+        "title": "江西上高：凝聚统战力量 奏响招商同心曲",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741346.shtml",
+        "publishedAt": "2026-12-02T15:04:27.000+08:00"
       },
       {
-        "title": "樟树市委统战部召开产业发展暨“两优三新”工作座谈会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741338.shtml",
-        "publishedAt": "2026-12-02T14:53:49.000+08:00"
+        "title": "无人机“空警”上岗 合肥探索城市交通治理新模式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741344.shtml",
+        "publishedAt": "2026-12-02T15:03:51.000+08:00"
       },
       {
-        "title": "“同心渝见——重庆统战文化同心之旅”：寻根行•对台交流之旅",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741340.shtml",
-        "publishedAt": "2026-12-02T14:50:56.000+08:00"
+        "title": "以色列数千人集会反对依赖阿拉伯裔政党 内塔尼亚胡被指煽动暴力",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741348.shtml",
+        "publishedAt": "2026-12-02T15:03:35.000+08:00"
       },
       {
-        "title": "以全社会创新来解“供强需弱”的题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741322.shtml",
-        "publishedAt": "2026-12-02T14:46:52.000+08:00"
+        "title": "北京城市图书馆举办京剧非遗展",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212366.shtml",
+        "publishedAt": "2026-12-02T15:03:12.000+08:00"
       },
       {
-        "title": "12月初罕见大回暖，暗藏断崖式寒潮风险",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741336.shtml",
-        "publishedAt": "2026-12-02T14:45:38.000+08:00"
+        "title": "采用新能源动力、可联网智能作战，细看航展“无人军团”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741347.shtml",
+        "publishedAt": "2026-12-02T15:02:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T15:00:02.951+08:00",
+    "fetchedAt": "2026-12-02T15:10:02.939+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 4.7,
+          "usedPct": 5.7,
           "resetAt": "2027-01-01T08:00:00.000+08:00",
-          "detailText": "剩余 1431 / 1500 AIC"
+          "detailText": "剩余 1416 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T15:00:07.287+08:00",
+      "fetchedAt": "2026-12-02T15:10:06.748+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T15:00:07.570+08:00",
+      "fetchedAt": "2026-12-02T15:10:07.034+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T15:00:07.579+08:00",
+      "fetchedAt": "2026-12-02T15:10:07.038+08:00",
       "error": null
     }
   }
