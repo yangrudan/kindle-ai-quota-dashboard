@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T11:50:08.486+08:00",
+  "updatedAt": "2026-12-02T12:00:38.451+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.4,
-    "feelsLikeC": 21.7,
-    "humidity": 61,
-    "windKph": 5,
+    "tempC": 21.8,
+    "feelsLikeC": 22.2,
+    "humidity": 59,
+    "windKph": 5.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:50:08.486+08:00",
+    "observedAt": "2026-12-02T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T12:00:38.451+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "施耐德电气全球最大母线生产基地落子广州增城",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741226.shtml",
+        "publishedAt": "2026-12-02T11:53:19.000+08:00"
+      },
+      {
+        "title": "个人放弃休年休假 可以要求单位补偿吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741244.shtml",
+        "publishedAt": "2026-12-02T11:51:15.000+08:00"
+      },
       {
         "title": "高危后72小时是阻断“倒计时”，3个月才是完全排除期！这些知识请所有人记牢",
         "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741243.shtml",
@@ -33,19 +43,9 @@
         "title": "中老铁路“站前第一村”：站台咫尺 烟火从容",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741236.shtml",
         "publishedAt": "2026-12-02T11:43:06.000+08:00"
-      },
-      {
-        "title": "2026年“读懂中国”国际会议在广州举办 李书磊宣读习近平主席复信并发表主旨演讲",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741225.shtml",
-        "publishedAt": "2026-12-02T11:42:02.000+08:00"
-      },
-      {
-        "title": "32.98万起，全新红旗H9上市：面向L3架构装进D级轿车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741224.shtml",
-        "publishedAt": "2026-12-02T11:41:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:50:03.132+08:00",
+    "fetchedAt": "2026-12-02T12:00:03.057+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T11:50:07.250+08:00",
+      "fetchedAt": "2026-12-02T12:00:36.865+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:50:07.512+08:00",
+      "fetchedAt": "2026-12-02T12:00:37.195+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T11:50:07.521+08:00",
+      "fetchedAt": "2026-12-02T12:00:37.202+08:00",
       "error": null
     }
   }
