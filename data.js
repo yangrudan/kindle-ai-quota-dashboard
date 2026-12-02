@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T09:20:09.015+08:00",
+  "updatedAt": "2026-12-02T09:30:48.360+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-02T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T09:20:09.015+08:00",
+    "fetchedAt": "2026-12-02T09:30:48.360+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "花样年华不该被医美“绑架”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741092.shtml",
-        "publishedAt": "2026-12-02T09:14:30.000+08:00"
+        "title": "《食品委托生产监督管理办法》施行 坚决杜绝食品“贴牌代工”出事就“甩锅”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741098.shtml",
+        "publishedAt": "2026-12-02T09:24:07.000+08:00"
       },
       {
-        "title": "从“中餐”申遗，读懂非遗保护的价值取向",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741090.shtml",
-        "publishedAt": "2026-12-02T09:12:26.000+08:00"
+        "title": "奥巴马发布合照哀悼巴菲特：财富之外，其品格更受敬重",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741097.shtml",
+        "publishedAt": "2026-12-02T09:23:31.000+08:00"
       },
       {
-        "title": "广西区运会暨残特奥会开幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212294.shtml",
-        "publishedAt": "2026-12-02T09:09:19.000+08:00"
+        "title": "东兴海关关于开展2026年12月份“关领导接待日”的公告",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741096.shtml",
+        "publishedAt": "2026-12-02T09:21:21.000+08:00"
       },
       {
-        "title": "94岁时公布后事安排 沃伦·巴菲特去世",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741088.shtml",
-        "publishedAt": "2026-12-02T09:07:08.000+08:00"
+        "title": "南方多地气温破12月纪录 新疆北部及东北有明显降雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741081.shtml",
+        "publishedAt": "2026-12-02T09:20:22.000+08:00"
       },
       {
-        "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741080.shtml",
-        "publishedAt": "2026-12-02T09:04:10.000+08:00"
+        "title": "遇到气温“过山车” 今冬如何田管？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741095.shtml",
+        "publishedAt": "2026-12-02T09:18:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T09:20:03.128+08:00",
+    "fetchedAt": "2026-12-02T09:30:12.538+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 1.1,
+          "usedPct": 1.3,
           "resetAt": "2027-01-01T08:00:00.000+08:00",
-          "detailText": "剩余 1484 / 1500 AIC"
+          "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T09:20:07.114+08:00",
+      "fetchedAt": "2026-12-02T09:30:46.984+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T09:20:07.346+08:00",
+      "fetchedAt": "2026-12-02T09:30:47.255+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T09:20:07.350+08:00",
+      "fetchedAt": "2026-12-02T09:30:47.265+08:00",
       "error": null
     }
   }
