@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:00:08.605+08:00",
+  "updatedAt": "2026-12-02T11:10:07.939+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:00:08.606+08:00",
+    "fetchedAt": "2026-12-02T11:10:07.939+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "卖个闲置被挑刺砍价？小心“到手刀”骗局！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741167.shtml",
-        "publishedAt": "2026-12-02T10:55:34.000+08:00"
+        "title": "民进党对大陆芯片出口管制被批",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741184.shtml",
+        "publishedAt": "2026-12-02T11:05:52.000+08:00"
       },
       {
-        "title": "白皮书：中国持续强化残疾人权益法治保障",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741165.shtml",
-        "publishedAt": "2026-12-02T10:50:53.000+08:00"
+        "title": "周杰伦转发多则中国台北贴文 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741183.shtml",
+        "publishedAt": "2026-12-02T11:05:26.000+08:00"
       },
       {
-        "title": "当心！这个助眠方法让听力受伤害 | 科普时间",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741166.shtml",
-        "publishedAt": "2026-12-02T10:50:43.000+08:00"
+        "title": "首颗“雄安造”卫星已在轨运行超百天 京雄协同迈向“多星批产”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741170.shtml",
+        "publishedAt": "2026-12-02T11:02:46.000+08:00"
       },
       {
-        "title": "人民币经常项目可兑换30周年结硕果",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741164.shtml",
-        "publishedAt": "2026-12-02T10:50:29.000+08:00"
+        "title": "国台办回应赖清德造势前现场播放大陆爱国歌曲",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741181.shtml",
+        "publishedAt": "2026-12-02T11:01:36.000+08:00"
       },
       {
-        "title": "【理响中国】保护好、传承好、利用好非物质文化遗产",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741135.shtml",
-        "publishedAt": "2026-12-02T10:48:11.000+08:00"
+        "title": "中美专家联合随访巴基斯坦术后患者 跨国诊疗闭环在天津完成",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741169.shtml",
+        "publishedAt": "2026-12-02T11:01:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:00:02.644+08:00",
+    "fetchedAt": "2026-12-02T11:10:02.368+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T11:00:07.147+08:00",
+      "fetchedAt": "2026-12-02T11:10:06.457+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 34,
           "resetAt": "2026-12-02T14:14:21.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 68,
+          "usedPct": 73,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:00:07.467+08:00",
+      "fetchedAt": "2026-12-02T11:10:06.709+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T11:00:07.476+08:00",
+      "fetchedAt": "2026-12-02T11:10:06.713+08:00",
       "error": null
     }
   }
