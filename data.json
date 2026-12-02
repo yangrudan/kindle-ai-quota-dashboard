@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T14:50:39.383+08:00",
+  "updatedAt": "2026-12-02T15:00:08.573+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 22.2,
-    "feelsLikeC": 22.5,
+    "feelsLikeC": 22.6,
     "humidity": 59,
-    "windKph": 6.2,
+    "windKph": 5.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T14:50:39.384+08:00",
+    "observedAt": "2026-12-02T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T15:00:08.573+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "四川都江堰、东风堰入选水利部首批重要水利遗产",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741333.shtml",
-        "publishedAt": "2026-12-02T14:44:32.000+08:00"
+        "title": "再谈张凌赫赴台 国台办要求正视民众期盼",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741339.shtml",
+        "publishedAt": "2026-12-02T14:53:53.000+08:00"
       },
       {
-        "title": "东西问丨“中餐”申遗成功，外媒关注折射中华饮食文化跨国界魅力",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-02/10741330.shtml",
-        "publishedAt": "2026-12-02T14:43:16.000+08:00"
+        "title": "樟树市委统战部召开产业发展暨“两优三新”工作座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741338.shtml",
+        "publishedAt": "2026-12-02T14:53:49.000+08:00"
       },
       {
-        "title": "广东食品安全治理的深层逻辑：让好产品卖出好价钱",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741331.shtml",
-        "publishedAt": "2026-12-02T14:39:30.000+08:00"
+        "title": "“同心渝见——重庆统战文化同心之旅”：寻根行•对台交流之旅",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741340.shtml",
+        "publishedAt": "2026-12-02T14:50:56.000+08:00"
       },
       {
-        "title": "马丁·雅克：“产能过剩”论是贸易保护主义的包装",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741321.shtml",
-        "publishedAt": "2026-12-02T14:33:03.000+08:00"
+        "title": "以全社会创新来解“供强需弱”的题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741322.shtml",
+        "publishedAt": "2026-12-02T14:46:52.000+08:00"
       },
       {
-        "title": "运-20B、运油-20A在珠海进行场地适应性训练",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212349.shtml",
-        "publishedAt": "2026-12-02T14:31:48.000+08:00"
+        "title": "12月初罕见大回暖，暗藏断崖式寒潮风险",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741336.shtml",
+        "publishedAt": "2026-12-02T14:45:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T14:50:02.869+08:00",
+    "fetchedAt": "2026-12-02T15:00:02.951+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 3.8,
+          "usedPct": 4.7,
           "resetAt": "2027-01-01T08:00:00.000+08:00",
-          "detailText": "剩余 1444 / 1500 AIC"
+          "detailText": "剩余 1431 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T14:50:36.757+08:00",
+      "fetchedAt": "2026-12-02T15:00:07.287+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T14:50:37.077+08:00",
+      "fetchedAt": "2026-12-02T15:00:07.570+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T14:50:37.087+08:00",
+      "fetchedAt": "2026-12-02T15:00:07.579+08:00",
       "error": null
     }
   }
