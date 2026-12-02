@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T10:20:08.451+08:00",
+  "updatedAt": "2026-12-02T10:30:08.277+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.6,
-    "feelsLikeC": 18.8,
-    "humidity": 68,
-    "windKph": 3.6,
+    "tempC": 19,
+    "feelsLikeC": 19.2,
+    "humidity": 67,
+    "windKph": 3.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T10:20:08.451+08:00",
+    "observedAt": "2026-12-02T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T10:30:08.278+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普：美国无意寻求与伊朗达成协议",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741112.shtml",
-        "publishedAt": "2026-12-02T10:12:41.000+08:00"
+        "title": "国台办：沈伯洋就是外部势力安插在台湾的一枚棋子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741138.shtml",
+        "publishedAt": "2026-12-02T10:25:00.000+08:00"
       },
       {
-        "title": "美国著名投资人巴菲特去世 终年96岁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741103.shtml",
-        "publishedAt": "2026-12-02T10:11:45.000+08:00"
+        "title": "国台办：民进党当局污蔑抹黑大陆 目的是阻挠两岸同胞走近走亲",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741137.shtml",
+        "publishedAt": "2026-12-02T10:21:14.000+08:00"
       },
       {
-        "title": "南非力争2030年实现艾滋、结核防治资金自主",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741069.shtml",
-        "publishedAt": "2026-12-02T10:11:27.000+08:00"
+        "title": "习近平复信“读懂中国之友”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741131.shtml",
+        "publishedAt": "2026-12-02T10:17:46.000+08:00"
       },
       {
-        "title": "华文媒体探访侨乡 看归侨携手互助发展之路",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741121.shtml",
-        "publishedAt": "2026-12-02T10:09:19.000+08:00"
+        "title": "AI给答案了，为何还要读原始文献？",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741134.shtml",
+        "publishedAt": "2026-12-02T10:16:16.000+08:00"
       },
       {
-        "title": "最高法发布破产审判领域典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741129.shtml",
-        "publishedAt": "2026-12-02T10:06:09.000+08:00"
+        "title": "黄仁勋接受超8小时质询 特朗普：应该让他回到正事上",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741133.shtml",
+        "publishedAt": "2026-12-02T10:14:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T10:20:02.642+08:00",
+    "fetchedAt": "2026-12-02T10:30:02.604+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T10:20:06.595+08:00",
+      "fetchedAt": "2026-12-02T10:30:07.028+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T10:20:06.902+08:00",
+      "fetchedAt": "2026-12-02T10:30:07.325+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T10:20:06.912+08:00",
+      "fetchedAt": "2026-12-02T10:30:07.333+08:00",
       "error": null
     }
   }
