@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T15:20:08.946+08:00",
+  "updatedAt": "2026-12-02T15:30:09.060+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 22.1,
     "feelsLikeC": 22.6,
-    "humidity": 60,
+    "humidity": 61,
     "windKph": 5.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T15:20:08.946+08:00",
+    "observedAt": "2026-12-02T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T15:30:09.060+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "织链托举空天梦 重庆乘风赴苍穹",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741355.shtml",
-        "publishedAt": "2026-12-02T15:14:30.000+08:00"
-      },
-      {
-        "title": "卢森堡副首相兼外交、外贸大臣贝泰尔将访华并出席2026年郑州—卢森堡“空中丝绸之路”国际合作论坛",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741365.shtml",
-        "publishedAt": "2026-12-02T15:13:18.000+08:00"
-      },
-      {
-        "title": "新疆外贸的“朋友圈”有多大？丨真相",
-        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-02/10741357.shtml",
-        "publishedAt": "2026-12-02T15:13:12.000+08:00"
-      },
-      {
         "title": "国务院国资委公告组建中国特种化工集团",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741362.shtml",
-        "publishedAt": "2026-12-02T15:11:44.000+08:00"
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741369.shtml",
+        "publishedAt": "2026-12-02T15:22:22.000+08:00"
       },
       {
-        "title": "广东省第八届民族传统体育运动会在中山闭幕 下一届将由汕头承办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741353.shtml",
-        "publishedAt": "2026-12-02T15:11:40.000+08:00"
+        "title": "江西南昌：省市县侨联开展“法护童心·益起成长”普法助学活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741368.shtml",
+        "publishedAt": "2026-12-02T15:20:12.000+08:00"
+      },
+      {
+        "title": "白鹤、东方白鹳现身 江西鄱阳湖迎来候鸟越冬高峰",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741366.shtml",
+        "publishedAt": "2026-12-02T15:18:22.000+08:00"
+      },
+      {
+        "title": "整治付费内推、培训贷等！两部门部署毕业生求职安全教育",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741370.shtml",
+        "publishedAt": "2026-12-02T15:18:08.000+08:00"
+      },
+      {
+        "title": "前10月我国规模以上互联网企业利润总额同比增长19.9%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741352.shtml",
+        "publishedAt": "2026-12-02T15:16:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T15:20:02.429+08:00",
+    "fetchedAt": "2026-12-02T15:30:02.880+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1408 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T15:20:06.695+08:00",
+      "fetchedAt": "2026-12-02T15:30:06.932+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T15:20:06.996+08:00",
+      "fetchedAt": "2026-12-02T15:30:07.223+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T15:20:07.001+08:00",
+      "fetchedAt": "2026-12-02T15:30:07.230+08:00",
       "error": null
     }
   }
