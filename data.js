@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T13:40:39.148+08:00",
+  "updatedAt": "2026-12-02T13:50:30.158+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.5,
-    "feelsLikeC": 22.3,
-    "humidity": 57,
-    "windKph": 8.7,
+    "tempC": 22.3,
+    "feelsLikeC": 22.1,
+    "humidity": 58,
+    "windKph": 8.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T13:40:39.148+08:00",
+    "observedAt": "2026-12-02T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T13:50:30.158+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "虚构“挂床住院”套取医保基金 五人均被判刑",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741286.shtml",
+        "publishedAt": "2026-12-02T13:41:17.000+08:00"
+      },
+      {
+        "title": "斯诺克英锦赛：赵心童、张安达晋级 中国军团5人跻身16强",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741280.shtml",
+        "publishedAt": "2026-12-02T13:37:02.000+08:00"
+      },
       {
         "title": "曲靖马龙：“五星工程”推动新的社会阶层人士统战工作提质增效",
         "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741278.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "台舆论怒斥日本长崎将把南京大屠杀改称“南京事件”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741276.shtml",
         "publishedAt": "2026-12-02T13:32:20.000+08:00"
-      },
-      {
-        "title": "警方提醒：身份证后4位千万别乱发！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741277.shtml",
-        "publishedAt": "2026-12-02T13:27:54.000+08:00"
-      },
-      {
-        "title": "拍照自带高光？这类美瞳走红，眼科医生提醒→",
-        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741275.shtml",
-        "publishedAt": "2026-12-02T13:21:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T13:40:03.374+08:00",
+    "fetchedAt": "2026-12-02T13:50:08.180+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T13:40:37.656+08:00",
+      "fetchedAt": "2026-12-02T13:50:21.615+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-02T18:40:38.000+08:00"
+          "usedPct": 14,
+          "resetAt": "2026-12-02T18:43:38.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2026-12-09T13:40:38.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T13:40:38.008+08:00",
+      "fetchedAt": "2026-12-02T13:50:22.262+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T13:40:38.018+08:00",
+      "fetchedAt": "2026-12-02T13:50:22.271+08:00",
       "error": null
     }
   }
