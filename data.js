@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T09:50:12.255+08:00",
+  "updatedAt": "2026-12-02T10:00:08.598+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.5,
-    "feelsLikeC": 17.6,
-    "humidity": 71,
-    "windKph": 3.9,
+    "tempC": 18.1,
+    "feelsLikeC": 18.3,
+    "humidity": 69,
+    "windKph": 3.6,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-02T09:50:12.255+08:00",
+    "observedAt": "2026-12-02T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-02T10:00:08.598+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【这个城市有点潮】内蒙古额济纳：航天员的出发厅，也是到达厅",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212302.shtml",
+        "title": "红薯这样吃会让血糖飙升 如何健康食用一文说清",
+        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741119.shtml",
+        "publishedAt": "2026-12-02T09:51:48.000+08:00"
+      },
+      {
+        "title": "千亿级产业如何再跃升？嘉定新城向全市新阶层人士“借智”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741105.shtml",
+        "publishedAt": "2026-12-02T09:50:24.000+08:00"
+      },
+      {
+        "title": "深学细悟全会精神 凝聚新阶力量 勇担时代使命——榆树市新阶联专题学习活动圆满举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741101.shtml",
+        "publishedAt": "2026-12-02T09:48:36.000+08:00"
+      },
+      {
+        "title": "【光明论坛】用红色文化凝心铸魂",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-02/10741114.shtml",
+        "publishedAt": "2026-12-02T09:48:26.000+08:00"
+      },
+      {
+        "title": "一次泡脚，竟致一根脚趾被截......医生提醒→",
+        "url": "https://www.chinanews.com.cn/life/2026/12-02/10741118.shtml",
         "publishedAt": "2026-12-02T09:48:02.000+08:00"
-      },
-      {
-        "title": "中国空间站第十一批科学实验样品顺利返回 将开展哪些研究？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741116.shtml",
-        "publishedAt": "2026-12-02T09:45:38.000+08:00"
-      },
-      {
-        "title": "从小众秘境到沿线热门目的地 中老铁路带动老挝旅游城市发展",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-02/10741115.shtml",
-        "publishedAt": "2026-12-02T09:42:08.000+08:00"
-      },
-      {
-        "title": "中国—东盟自贸区3.0版升级议定书生效 带来哪些新机遇？",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741113.shtml",
-        "publishedAt": "2026-12-02T09:39:00.000+08:00"
-      },
-      {
-        "title": "超强厄尔尼诺影响正加强，多部门积极应对",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741110.shtml",
-        "publishedAt": "2026-12-02T09:38:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T09:50:03.359+08:00",
+    "fetchedAt": "2026-12-02T10:00:03.227+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T09:50:10.820+08:00",
+      "fetchedAt": "2026-12-02T10:00:07.275+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T09:50:11.005+08:00",
+      "fetchedAt": "2026-12-02T10:00:07.447+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T09:50:11.015+08:00",
+      "fetchedAt": "2026-12-02T10:00:07.453+08:00",
       "error": null
     }
   }
