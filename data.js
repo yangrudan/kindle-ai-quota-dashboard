@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T15:30:09.060+08:00",
+  "updatedAt": "2026-12-02T15:40:09.578+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 22.1,
-    "feelsLikeC": 22.6,
-    "humidity": 61,
-    "windKph": 5.2,
+    "feelsLikeC": 22.3,
+    "humidity": 62,
+    "windKph": 8.5,
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T15:30:09.060+08:00",
+    "fetchedAt": "2026-12-02T15:40:09.578+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "12月2日“农产品批发价格200指数”比昨天下降0.18个点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741378.shtml",
+        "publishedAt": "2026-12-02T15:31:25.000+08:00"
+      },
+      {
+        "title": "从500强榜单看广东企业实力",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741360.shtml",
+        "publishedAt": "2026-12-02T15:30:25.000+08:00"
+      },
+      {
+        "title": "引入核潜艇？日本右翼的“敲门砖”还是“丧钟”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741379.shtml",
+        "publishedAt": "2026-12-02T15:29:55.000+08:00"
+      },
+      {
+        "title": "“光彩兴农讲堂”乡村小微企业经营者培训班在丹东举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741356.shtml",
+        "publishedAt": "2026-12-02T15:28:08.000+08:00"
+      },
+      {
         "title": "国务院国资委公告组建中国特种化工集团",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741369.shtml",
         "publishedAt": "2026-12-02T15:22:22.000+08:00"
-      },
-      {
-        "title": "江西南昌：省市县侨联开展“法护童心·益起成长”普法助学活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-02/10741368.shtml",
-        "publishedAt": "2026-12-02T15:20:12.000+08:00"
-      },
-      {
-        "title": "白鹤、东方白鹳现身 江西鄱阳湖迎来候鸟越冬高峰",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-02/10741366.shtml",
-        "publishedAt": "2026-12-02T15:18:22.000+08:00"
-      },
-      {
-        "title": "整治付费内推、培训贷等！两部门部署毕业生求职安全教育",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-02/10741370.shtml",
-        "publishedAt": "2026-12-02T15:18:08.000+08:00"
-      },
-      {
-        "title": "前10月我国规模以上互联网企业利润总额同比增长19.9%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741352.shtml",
-        "publishedAt": "2026-12-02T15:16:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T15:30:02.880+08:00",
+    "fetchedAt": "2026-12-02T15:40:03.268+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1408 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T15:30:06.932+08:00",
+      "fetchedAt": "2026-12-02T15:40:07.900+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T15:30:07.223+08:00",
+      "fetchedAt": "2026-12-02T15:40:08.192+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T15:30:07.230+08:00",
+      "fetchedAt": "2026-12-02T15:40:08.201+08:00",
       "error": null
     }
   }
