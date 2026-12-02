@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:00:08.377+08:00",
+  "updatedAt": "2026-12-02T13:10:08.502+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T13:00:08.377+08:00",
+    "fetchedAt": "2026-12-02T13:10:08.502+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家体育总局：着力推动“三大球”改革振兴",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741263.shtml",
+        "publishedAt": "2026-12-02T13:00:02.000+08:00"
+      },
+      {
+        "title": "国台办回应尊重台湾人民选择言论",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741267.shtml",
+        "publishedAt": "2026-12-02T12:57:24.000+08:00"
+      },
       {
         "title": "台民众盼参与载人航天 国台办表示“期待共圆梦想”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741260.shtml",
@@ -33,19 +43,9 @@
         "title": "一艘移民船在毛里塔尼亚海岸附近倾覆 致上百人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741250.shtml",
         "publishedAt": "2026-12-02T12:52:28.000+08:00"
-      },
-      {
-        "title": "中国官方：依法加强对查封、扣押、冻结等强制措施监督",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741259.shtml",
-        "publishedAt": "2026-12-02T12:52:20.000+08:00"
-      },
-      {
-        "title": "（侨乡新貌）侨乡莆田竞逐匹克球新蓝海",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741258.shtml",
-        "publishedAt": "2026-12-02T12:51:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T13:00:02.637+08:00",
+    "fetchedAt": "2026-12-02T13:10:03.245+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T13:00:06.909+08:00",
+      "fetchedAt": "2026-12-02T13:10:07.108+08:00",
       "error": null
     },
     "codex": {
@@ -70,15 +70,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T18:00:08.000+08:00"
+          "resetAt": "2026-12-02T18:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-09T13:00:08.000+08:00"
+          "resetAt": "2026-12-09T13:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T13:00:07.194+08:00",
+      "fetchedAt": "2026-12-02T13:10:07.351+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T13:00:07.205+08:00",
+      "fetchedAt": "2026-12-02T13:10:07.360+08:00",
       "error": null
     }
   }
