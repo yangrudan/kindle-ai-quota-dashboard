@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:30:10.787+08:00",
+  "updatedAt": "2026-12-02T11:40:08.344+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:30:10.788+08:00",
+    "fetchedAt": "2026-12-02T11:40:08.344+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "让百姓出行更畅通、更有序、更安全",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741220.shtml",
+        "publishedAt": "2026-12-02T11:28:03.000+08:00"
+      },
+      {
+        "title": "跑赢“金九银十”！上海11月二手房网签成交超2.6万套，同比涨15%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741219.shtml",
+        "publishedAt": "2026-12-02T11:26:57.000+08:00"
+      },
       {
         "title": "焦点访谈丨天宫寄回“奋斗、幸福、友谊”礼包 航天合作结出新成果",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741218.shtml",
@@ -33,19 +43,9 @@
         "title": "海外华文媒体沉浸式感受“七彩云南” 乐意为“云品出海”搭桥",
         "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741212.shtml",
         "publishedAt": "2026-12-02T11:24:11.000+08:00"
-      },
-      {
-        "title": "出口大涨65% 中国汽车要“换个活法”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741215.shtml",
-        "publishedAt": "2026-12-02T11:23:57.000+08:00"
-      },
-      {
-        "title": "广州港预计2026-2027产季约有近20万吨智利车厘子抵穗",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741197.shtml",
-        "publishedAt": "2026-12-02T11:22:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:30:03.273+08:00",
+    "fetchedAt": "2026-12-02T11:40:02.492+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T11:30:09.497+08:00",
+      "fetchedAt": "2026-12-02T11:40:07.052+08:00",
       "error": null
     },
     "codex": {
@@ -69,7 +69,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 94,
+          "usedPct": 95,
           "resetAt": "2026-12-02T14:14:21.000+08:00"
         },
         {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:30:09.767+08:00",
+      "fetchedAt": "2026-12-02T11:40:07.327+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T11:30:09.776+08:00",
+      "fetchedAt": "2026-12-02T11:40:07.336+08:00",
       "error": null
     }
   }
