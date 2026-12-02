@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T12:10:09.197+08:00",
+  "updatedAt": "2026-12-02T12:20:08.783+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.8,
-    "feelsLikeC": 22.2,
-    "humidity": 59,
-    "windKph": 5.3,
+    "tempC": 22.2,
+    "feelsLikeC": 22.4,
+    "humidity": 58,
+    "windKph": 5.7,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T12:10:09.197+08:00",
+    "observedAt": "2026-12-02T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T12:20:08.783+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "5美元到万亿商业帝国：“股神”的传奇一生",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741251.shtml",
+        "publishedAt": "2026-12-02T12:10:26.000+08:00"
+      },
+      {
+        "title": "天府数字经济大会：共探私域词元运营新路径",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741238.shtml",
+        "publishedAt": "2026-12-02T12:08:20.000+08:00"
+      },
+      {
+        "title": "“残健同场”办赛，评的不止金牌",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741234.shtml",
+        "publishedAt": "2026-12-02T12:05:43.000+08:00"
+      },
       {
         "title": "大庆钻探1205钻井队再创古龙页岩油新纪录",
         "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741233.shtml",
@@ -28,24 +43,9 @@
         "title": "第四次全国农业普查宣传月在北京启动 现场登记2027年1月1日全面开启",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741232.shtml",
         "publishedAt": "2026-12-02T12:03:11.000+08:00"
-      },
-      {
-        "title": "巴菲特最后一封致股东信：活出配得上讣告的人生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741248.shtml",
-        "publishedAt": "2026-12-02T12:03:09.000+08:00"
-      },
-      {
-        "title": "意大利艺术家用艺术解码福建泰宁乡土记忆",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741231.shtml",
-        "publishedAt": "2026-12-02T12:01:49.000+08:00"
-      },
-      {
-        "title": "北京三中院：涉隐私权及个人信息保护纠纷案件呈阶梯式增长",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741230.shtml",
-        "publishedAt": "2026-12-02T12:00:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T12:10:03.922+08:00",
+    "fetchedAt": "2026-12-02T12:20:03.294+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T12:10:07.748+08:00",
+      "fetchedAt": "2026-12-02T12:20:07.522+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T12:10:08.011+08:00",
+      "fetchedAt": "2026-12-02T12:20:07.860+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T12:10:08.020+08:00",
+      "fetchedAt": "2026-12-02T12:20:07.867+08:00",
       "error": null
     }
   }
