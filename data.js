@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T10:10:38.084+08:00",
+  "updatedAt": "2026-12-02T10:20:08.451+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.1,
-    "feelsLikeC": 18.3,
-    "humidity": 69,
+    "tempC": 18.6,
+    "feelsLikeC": 18.8,
+    "humidity": 68,
     "windKph": 3.6,
-    "windDir": "南风",
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T10:10:38.084+08:00",
+    "observedAt": "2026-12-02T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T10:20:08.451+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741126.shtml",
-        "publishedAt": "2026-12-02T10:01:31.000+08:00"
+        "title": "特朗普：美国无意寻求与伊朗达成协议",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741112.shtml",
+        "publishedAt": "2026-12-02T10:12:41.000+08:00"
       },
       {
-        "title": "澳门完成首批中国外汇交易中心数字货币交易业务",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741125.shtml",
-        "publishedAt": "2026-12-02T10:00:49.000+08:00"
+        "title": "美国著名投资人巴菲特去世 终年96岁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741103.shtml",
+        "publishedAt": "2026-12-02T10:11:45.000+08:00"
       },
       {
-        "title": "《习近平谈治国理政》第五卷阿拉伯文版埃及推介会在开罗举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741111.shtml",
-        "publishedAt": "2026-12-02T10:00:31.000+08:00"
+        "title": "南非力争2030年实现艾滋、结核防治资金自主",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741069.shtml",
+        "publishedAt": "2026-12-02T10:11:27.000+08:00"
       },
       {
-        "title": "中国队2比4不敌塞尔维亚队 无缘U17男足世界杯16强",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212319.shtml",
-        "publishedAt": "2026-12-02T09:59:26.000+08:00"
+        "title": "华文媒体探访侨乡 看归侨携手互助发展之路",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741121.shtml",
+        "publishedAt": "2026-12-02T10:09:19.000+08:00"
       },
       {
-        "title": "虚拟电厂如何参与市场交易？指引来了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741120.shtml",
-        "publishedAt": "2026-12-02T09:54:34.000+08:00"
+        "title": "最高法发布破产审判领域典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741129.shtml",
+        "publishedAt": "2026-12-02T10:06:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T10:10:03.083+08:00",
+    "fetchedAt": "2026-12-02T10:20:02.642+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T10:10:36.616+08:00",
+      "fetchedAt": "2026-12-02T10:20:06.595+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T10:10:36.879+08:00",
+      "fetchedAt": "2026-12-02T10:20:06.902+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T10:10:36.888+08:00",
+      "fetchedAt": "2026-12-02T10:20:06.912+08:00",
       "error": null
     }
   }
