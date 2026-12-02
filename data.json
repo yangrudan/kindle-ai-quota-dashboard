@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:30:09.081+08:00",
+  "updatedAt": "2026-12-02T12:40:09.612+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-02T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T12:30:09.082+08:00",
+    "fetchedAt": "2026-12-02T12:40:09.612+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "495万个智能体“上岗” AI开始自己干活了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml",
+        "publishedAt": "2026-12-02T12:32:29.000+08:00"
+      },
       {
         "title": "联合国教科文组织前总干事：中餐魅力在于文化多元",
         "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741247.shtml",
@@ -38,14 +43,9 @@
         "title": "国台办回应民进党拟改组所谓“内阁”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741253.shtml",
         "publishedAt": "2026-12-02T12:17:40.000+08:00"
-      },
-      {
-        "title": "东西问丨张占江：一株药草，何以融通东西方传统医药？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-02/10741249.shtml",
-        "publishedAt": "2026-12-02T12:15:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T12:30:03.353+08:00",
+    "fetchedAt": "2026-12-02T12:40:04.348+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T12:30:07.556+08:00",
+      "fetchedAt": "2026-12-02T12:40:08.154+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T12:30:07.852+08:00",
+      "fetchedAt": "2026-12-02T12:40:08.538+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T12:30:07.858+08:00",
+      "fetchedAt": "2026-12-02T12:40:08.548+08:00",
       "error": null
     }
   }
