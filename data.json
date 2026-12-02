@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T14:10:07.592+08:00",
+  "updatedAt": "2026-12-02T14:20:37.216+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.2,
-    "feelsLikeC": 22,
+    "tempC": 22.1,
+    "feelsLikeC": 22.1,
     "humidity": 59,
-    "windKph": 8.9,
+    "windKph": 8.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-02T14:10:07.593+08:00",
+    "observedAt": "2026-12-02T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-02T14:20:37.216+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "孩子的疫苗，可以晚几天打吗？少打一针要紧吗？权威解答",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741301.shtml",
+        "publishedAt": "2026-12-02T14:09:38.000+08:00"
+      },
       {
         "title": "中越边境归春河畔焕新颜",
         "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741295.shtml",
@@ -38,14 +43,9 @@
         "title": "近六百年过去，人们为何仍在给于谦写信？",
         "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741292.shtml",
         "publishedAt": "2026-12-02T13:57:50.000+08:00"
-      },
-      {
-        "title": "李强同主要国际经济组织负责人举行“1+10”对话会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741288.shtml",
-        "publishedAt": "2026-12-02T13:55:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T14:10:02.664+08:00",
+    "fetchedAt": "2026-12-02T14:20:02.206+08:00",
     "error": null
   },
   "sources": {
@@ -55,12 +55,12 @@
       "windows": [
         {
           "name": "月度 AIC",
-          "usedPct": 1.9,
+          "usedPct": 2.6,
           "resetAt": "2027-01-01T08:00:00.000+08:00",
-          "detailText": "剩余 1472 / 1500 AIC"
+          "detailText": "剩余 1462 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T14:10:06.267+08:00",
+      "fetchedAt": "2026-12-02T14:20:35.964+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 77,
+          "usedPct": 97,
           "resetAt": "2026-12-02T18:43:38.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 12,
+          "usedPct": 15,
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T14:10:06.575+08:00",
+      "fetchedAt": "2026-12-02T14:20:36.264+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T14:10:06.585+08:00",
+      "fetchedAt": "2026-12-02T14:20:36.267+08:00",
       "error": null
     }
   }
