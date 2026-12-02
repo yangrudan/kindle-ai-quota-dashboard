@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:20:08.161+08:00",
+  "updatedAt": "2026-12-02T11:30:10.787+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.2,
-    "feelsLikeC": 20.5,
-    "humidity": 64,
-    "windKph": 4.8,
+    "tempC": 20.8,
+    "feelsLikeC": 21.2,
+    "humidity": 62,
+    "windKph": 4.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:20:08.161+08:00",
+    "observedAt": "2026-12-02T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T11:30:10.788+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全国重点实验室大湾区技术转移转化中心将在广州南沙揭牌",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-02/10741189.shtml",
-        "publishedAt": "2026-12-02T11:16:39.000+08:00"
+        "title": "焦点访谈丨天宫寄回“奋斗、幸福、友谊”礼包 航天合作结出新成果",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741218.shtml",
+        "publishedAt": "2026-12-02T11:25:29.000+08:00"
       },
       {
-        "title": "“蝙蝠侠失去了他的管家”，英国知名演员迈克尔·凯恩去世",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741188.shtml",
-        "publishedAt": "2026-12-02T11:15:53.000+08:00"
+        "title": "巴西延长中国公民赴巴短期免签政策至2028年底",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741193.shtml",
+        "publishedAt": "2026-12-02T11:24:51.000+08:00"
       },
       {
-        "title": "发放消费券政策持续加码 上海激活线下多元消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741187.shtml",
-        "publishedAt": "2026-12-02T11:14:03.000+08:00"
+        "title": "海外华文媒体沉浸式感受“七彩云南” 乐意为“云品出海”搭桥",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741212.shtml",
+        "publishedAt": "2026-12-02T11:24:11.000+08:00"
       },
       {
-        "title": "五万英魂铺就的渡口丨“史诗长征”·广西篇",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741162.shtml",
-        "publishedAt": "2026-12-02T11:12:55.000+08:00"
+        "title": "出口大涨65% 中国汽车要“换个活法”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741215.shtml",
+        "publishedAt": "2026-12-02T11:23:57.000+08:00"
       },
       {
-        "title": "轮胎企业集中调价 部分产品涨幅达10%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741194.shtml",
-        "publishedAt": "2026-12-02T11:11:43.000+08:00"
+        "title": "广州港预计2026-2027产季约有近20万吨智利车厘子抵穗",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741197.shtml",
+        "publishedAt": "2026-12-02T11:22:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:20:02.325+08:00",
+    "fetchedAt": "2026-12-02T11:30:03.273+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T11:20:06.910+08:00",
+      "fetchedAt": "2026-12-02T11:30:09.497+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 73,
+          "usedPct": 94,
           "resetAt": "2026-12-02T14:14:21.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 80,
+          "usedPct": 83,
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:20:07.172+08:00",
+      "fetchedAt": "2026-12-02T11:30:09.767+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T11:20:07.177+08:00",
+      "fetchedAt": "2026-12-02T11:30:09.776+08:00",
       "error": null
     }
   }
