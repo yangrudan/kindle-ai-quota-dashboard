@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T12:20:08.783+08:00",
+  "updatedAt": "2026-12-02T12:30:09.081+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.2,
-    "feelsLikeC": 22.4,
-    "humidity": 58,
-    "windKph": 5.7,
+    "tempC": 22.4,
+    "feelsLikeC": 22.6,
+    "humidity": 57,
+    "windKph": 6.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T12:20:08.783+08:00",
+    "observedAt": "2026-12-02T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T12:30:09.082+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "5美元到万亿商业帝国：“股神”的传奇一生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741251.shtml",
-        "publishedAt": "2026-12-02T12:10:26.000+08:00"
+        "title": "联合国教科文组织前总干事：中餐魅力在于文化多元",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-02/10741247.shtml",
+        "publishedAt": "2026-12-02T12:21:50.000+08:00"
       },
       {
-        "title": "天府数字经济大会：共探私域词元运营新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741238.shtml",
-        "publishedAt": "2026-12-02T12:08:20.000+08:00"
+        "title": "今年前三季度中国法院审结破产案件1.8万余件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741246.shtml",
+        "publishedAt": "2026-12-02T12:20:20.000+08:00"
       },
       {
-        "title": "“残健同场”办赛，评的不止金牌",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-02/10741234.shtml",
-        "publishedAt": "2026-12-02T12:05:43.000+08:00"
+        "title": "陈玉珍当选金门县长后赴京 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741254.shtml",
+        "publishedAt": "2026-12-02T12:19:38.000+08:00"
       },
       {
-        "title": "大庆钻探1205钻井队再创古龙页岩油新纪录",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741233.shtml",
-        "publishedAt": "2026-12-02T12:04:01.000+08:00"
+        "title": "国台办回应民进党拟改组所谓“内阁”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741253.shtml",
+        "publishedAt": "2026-12-02T12:17:40.000+08:00"
       },
       {
-        "title": "第四次全国农业普查宣传月在北京启动 现场登记2027年1月1日全面开启",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741232.shtml",
-        "publishedAt": "2026-12-02T12:03:11.000+08:00"
+        "title": "东西问丨张占江：一株药草，何以融通东西方传统医药？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-02/10741249.shtml",
+        "publishedAt": "2026-12-02T12:15:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T12:20:03.294+08:00",
+    "fetchedAt": "2026-12-02T12:30:03.353+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T12:20:07.522+08:00",
+      "fetchedAt": "2026-12-02T12:30:07.556+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T12:20:07.860+08:00",
+      "fetchedAt": "2026-12-02T12:30:07.852+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T12:20:07.867+08:00",
+      "fetchedAt": "2026-12-02T12:30:07.858+08:00",
       "error": null
     }
   }
