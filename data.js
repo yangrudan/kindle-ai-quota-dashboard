@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T12:40:09.612+08:00",
+  "updatedAt": "2026-12-02T12:50:08.472+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.4,
+    "tempC": 22.6,
     "feelsLikeC": 22.6,
-    "humidity": 57,
-    "windKph": 6.2,
+    "humidity": 56,
+    "windKph": 6.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T12:40:09.612+08:00",
+    "observedAt": "2026-12-02T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T12:50:08.473+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-02T12:17:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T12:40:04.348+08:00",
+    "fetchedAt": "2026-12-02T12:50:02.778+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T12:40:08.154+08:00",
+      "fetchedAt": "2026-12-02T12:50:06.993+08:00",
       "error": null
     },
     "codex": {
@@ -69,16 +69,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 96,
-          "resetAt": "2026-12-02T14:14:21.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-02T17:50:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 83,
-          "resetAt": "2026-12-03T15:45:32.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-09T12:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T12:40:08.538+08:00",
+      "fetchedAt": "2026-12-02T12:50:07.281+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T12:40:08.548+08:00",
+      "fetchedAt": "2026-12-02T12:50:07.289+08:00",
       "error": null
     }
   }
