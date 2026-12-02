@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T11:40:08.344+08:00",
+  "updatedAt": "2026-12-02T11:50:08.486+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.8,
-    "feelsLikeC": 21.2,
-    "humidity": 62,
-    "windKph": 4.9,
+    "tempC": 21.4,
+    "feelsLikeC": 21.7,
+    "humidity": 61,
+    "windKph": 5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-02T11:40:08.344+08:00",
+    "observedAt": "2026-12-02T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-02T11:50:08.486+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "让百姓出行更畅通、更有序、更安全",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741220.shtml",
-        "publishedAt": "2026-12-02T11:28:03.000+08:00"
+        "title": "高危后72小时是阻断“倒计时”，3个月才是完全排除期！这些知识请所有人记牢",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-02/10741243.shtml",
+        "publishedAt": "2026-12-02T11:46:02.000+08:00"
       },
       {
-        "title": "跑赢“金九银十”！上海11月二手房网签成交超2.6万套，同比涨15%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741219.shtml",
-        "publishedAt": "2026-12-02T11:26:57.000+08:00"
+        "title": "A股午评：超3400只个股上涨，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741242.shtml",
+        "publishedAt": "2026-12-02T11:43:14.000+08:00"
       },
       {
-        "title": "焦点访谈丨天宫寄回“奋斗、幸福、友谊”礼包 航天合作结出新成果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741218.shtml",
-        "publishedAt": "2026-12-02T11:25:29.000+08:00"
+        "title": "中老铁路“站前第一村”：站台咫尺 烟火从容",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741236.shtml",
+        "publishedAt": "2026-12-02T11:43:06.000+08:00"
       },
       {
-        "title": "巴西延长中国公民赴巴短期免签政策至2028年底",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741193.shtml",
-        "publishedAt": "2026-12-02T11:24:51.000+08:00"
+        "title": "2026年“读懂中国”国际会议在广州举办 李书磊宣读习近平主席复信并发表主旨演讲",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741225.shtml",
+        "publishedAt": "2026-12-02T11:42:02.000+08:00"
       },
       {
-        "title": "海外华文媒体沉浸式感受“七彩云南” 乐意为“云品出海”搭桥",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-02/10741212.shtml",
-        "publishedAt": "2026-12-02T11:24:11.000+08:00"
+        "title": "32.98万起，全新红旗H9上市：面向L3架构装进D级轿车",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741224.shtml",
+        "publishedAt": "2026-12-02T11:41:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T11:40:02.492+08:00",
+    "fetchedAt": "2026-12-02T11:50:03.132+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T11:40:07.052+08:00",
+      "fetchedAt": "2026-12-02T11:50:07.250+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T11:40:07.327+08:00",
+      "fetchedAt": "2026-12-02T11:50:07.512+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T11:40:07.336+08:00",
+      "fetchedAt": "2026-12-02T11:50:07.521+08:00",
       "error": null
     }
   }
