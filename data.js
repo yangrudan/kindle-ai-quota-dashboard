@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-02T08:20:09.837+08:00",
+  "updatedAt": "2026-12-02T08:30:08.501+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.4,
-    "feelsLikeC": 11.5,
-    "humidity": 86,
-    "windKph": 6,
+    "tempC": 12.7,
+    "feelsLikeC": 11.8,
+    "humidity": 85,
+    "windKph": 6.1,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T08:20:09.837+08:00",
+    "observedAt": "2026-12-02T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T08:30:08.501+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "科技适老，如何更好满足老人所想所需",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741073.shtml",
+        "publishedAt": "2026-12-02T08:13:57.000+08:00"
+      },
       {
         "title": "北京短池游泳世锦赛：李冰洁摘女子400米自由泳铜牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212279.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-02/1212268.shtml",
         "publishedAt": "2026-12-02T07:40:28.000+08:00"
-      },
-      {
-        "title": "酒后从十四楼抛物 未伤到人也要担责",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-02/10741067.shtml",
-        "publishedAt": "2026-12-02T07:33:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T08:20:02.584+08:00",
+    "fetchedAt": "2026-12-02T08:30:03.327+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@ window.DASH_DATA = {
           "detailText": "剩余 1500 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T08:20:07.308+08:00",
+      "fetchedAt": "2026-12-02T08:30:07.191+08:00",
       "error": null
     },
     "codex": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-02T13:20:08.000+08:00"
+          "resetAt": "2026-12-02T13:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -78,7 +78,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T08:20:07.604+08:00",
+      "fetchedAt": "2026-12-02T08:30:07.455+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T08:20:07.613+08:00",
+      "fetchedAt": "2026-12-02T08:30:07.464+08:00",
       "error": null
     }
   }
