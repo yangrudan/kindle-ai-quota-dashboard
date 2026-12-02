@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-02T09:30:48.360+08:00",
+  "updatedAt": "2026-12-02T09:40:14.904+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.1,
-    "feelsLikeC": 15.9,
-    "humidity": 75,
-    "windKph": 4.7,
+    "tempC": 16.8,
+    "feelsLikeC": 16.7,
+    "humidity": 73,
+    "windKph": 4.4,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-02T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-02T09:30:48.360+08:00",
+    "observedAt": "2026-12-02T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-02T09:40:14.904+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《食品委托生产监督管理办法》施行 坚决杜绝食品“贴牌代工”出事就“甩锅”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741098.shtml",
-        "publishedAt": "2026-12-02T09:24:07.000+08:00"
+        "title": "“走出去”，从规模增长到高质量出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741107.shtml",
+        "publishedAt": "2026-12-02T09:36:01.000+08:00"
       },
       {
-        "title": "奥巴马发布合照哀悼巴菲特：财富之外，其品格更受敬重",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741097.shtml",
-        "publishedAt": "2026-12-02T09:23:31.000+08:00"
+        "title": "A股开盘：超2900只个股飘红，三大指数集体高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741108.shtml",
+        "publishedAt": "2026-12-02T09:35:43.000+08:00"
       },
       {
-        "title": "东兴海关关于开展2026年12月份“关领导接待日”的公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-02/10741096.shtml",
-        "publishedAt": "2026-12-02T09:21:21.000+08:00"
+        "title": "12月2日央行开展7060亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741102.shtml",
+        "publishedAt": "2026-12-02T09:34:29.000+08:00"
       },
       {
-        "title": "南方多地气温破12月纪录 新疆北部及东北有明显降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741081.shtml",
-        "publishedAt": "2026-12-02T09:20:22.000+08:00"
+        "title": "财政部将于12月在香港发行90亿元人民币国债",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741099.shtml",
+        "publishedAt": "2026-12-02T09:34:11.000+08:00"
       },
       {
-        "title": "遇到气温“过山车” 今冬如何田管？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741095.shtml",
-        "publishedAt": "2026-12-02T09:18:42.000+08:00"
+        "title": "12月2日人民币对美元中间价报6.7079 下调10个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741093.shtml",
+        "publishedAt": "2026-12-02T09:33:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-02T09:30:12.538+08:00",
+    "fetchedAt": "2026-12-02T09:40:03.869+08:00",
     "error": null
   },
   "sources": {
@@ -60,7 +60,7 @@
           "detailText": "剩余 1481 / 1500 AIC"
         }
       ],
-      "fetchedAt": "2026-12-02T09:30:46.984+08:00",
+      "fetchedAt": "2026-12-02T09:40:13.534+08:00",
       "error": null
     },
     "codex": {
@@ -78,7 +78,7 @@
           "resetAt": "2026-12-03T15:45:32.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-02T09:30:47.255+08:00",
+      "fetchedAt": "2026-12-02T09:40:13.717+08:00",
       "error": null
     },
     "mimo": {
@@ -97,7 +97,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-02T09:30:47.265+08:00",
+      "fetchedAt": "2026-12-02T09:40:13.725+08:00",
       "error": null
     }
   }
