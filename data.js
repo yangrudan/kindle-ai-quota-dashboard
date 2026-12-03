@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T21:20:40.607+08:00",
+  "updatedAt": "2026-12-03T21:30:39.130+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 15.4,
-    "feelsLikeC": 15.7,
+    "feelsLikeC": 15.6,
     "humidity": 87,
-    "windKph": 4.8,
+    "windKph": 5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T21:20:40.607+08:00",
+    "observedAt": "2026-12-03T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T21:30:39.130+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "湖北襄阳全方位织密乡村民生保障网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742284.shtml",
-        "publishedAt": "2026-12-03T21:15:39.000+08:00"
+        "title": "湖北将迎寒潮雨雪天气 相关部门发布风险提示",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742292.shtml",
+        "publishedAt": "2026-12-03T21:28:36.000+08:00"
       },
       {
-        "title": "评论：“中国确定性”是一种被世界需要的力量",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742275.shtml",
-        "publishedAt": "2026-12-03T21:14:29.000+08:00"
+        "title": "“从算力到片场：AI影视长片制作主题沙龙”在京举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742291.shtml",
+        "publishedAt": "2026-12-03T21:27:24.000+08:00"
       },
       {
-        "title": "破世界纪录！张展硕夺得短池世锦赛男子400米自由泳金牌",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742283.shtml",
-        "publishedAt": "2026-12-03T21:14:23.000+08:00"
+        "title": "海外旅行商探访乌鲁木齐冬季文旅资源",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742252.shtml",
+        "publishedAt": "2026-12-03T21:26:06.000+08:00"
       },
       {
-        "title": "山西热血青年捐献造血干细胞：能救一个人是一件幸福的事",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742272.shtml",
-        "publishedAt": "2026-12-03T21:13:31.000+08:00"
+        "title": "昆明滇池治理成效初显 湿地公园或可重现“万顷晴沙”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742246.shtml",
+        "publishedAt": "2026-12-03T21:25:24.000+08:00"
       },
       {
-        "title": "海外华媒走进福建霞浦：民宿集群如何解锁渔村“共富密码”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742278.shtml",
-        "publishedAt": "2026-12-03T21:13:25.000+08:00"
+        "title": "2026-2027羽超联赛常规赛：青岛仁洲胜江苏羽超",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742243.shtml",
+        "publishedAt": "2026-12-03T21:24:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T21:20:03.117+08:00",
+    "fetchedAt": "2026-12-03T21:30:02.860+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T02:20:40.000+08:00"
+          "resetAt": "2026-12-04T02:30:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T21:20:38.894+08:00",
+      "fetchedAt": "2026-12-03T21:30:37.489+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T21:20:38.904+08:00",
+      "fetchedAt": "2026-12-03T21:30:37.494+08:00",
       "error": null
     }
   }
