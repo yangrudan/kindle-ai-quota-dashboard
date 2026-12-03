@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T16:30:08.823+08:00",
+  "updatedAt": "2026-12-03T16:40:09.313+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T16:30:08.823+08:00",
+    "fetchedAt": "2026-12-03T16:40:09.313+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "哈尔滨医科大学原党委书记张斌被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742041.shtml",
-        "publishedAt": "2026-12-03T16:23:00.000+08:00"
+        "title": "长沙“高效办成一件事”改革办件超105万件",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742062.shtml",
+        "publishedAt": "2026-12-03T16:32:14.000+08:00"
       },
       {
-        "title": "不时不食、水土共生 一方水土怎样养出一方风味？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742053.shtml",
-        "publishedAt": "2026-12-03T16:22:40.000+08:00"
+        "title": "商务部服贸司负责人介绍2026年1-10月服务贸易发展情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742064.shtml",
+        "publishedAt": "2026-12-03T16:31:40.000+08:00"
       },
       {
-        "title": "央企布局战略性新兴产业力度不断增强",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742050.shtml",
-        "publishedAt": "2026-12-03T16:22:30.000+08:00"
+        "title": "气象专家解答广东为何近期暖如初夏",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742061.shtml",
+        "publishedAt": "2026-12-03T16:30:34.000+08:00"
       },
       {
-        "title": "国家税务总局郑州市税务局原督办杨立平接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742039.shtml",
-        "publishedAt": "2026-12-03T16:22:14.000+08:00"
+        "title": "“1+10”对话会突出三大关键词：创新、开放、发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742056.shtml",
+        "publishedAt": "2026-12-03T16:28:20.000+08:00"
       },
       {
-        "title": "织密基层“生育友好”支持网，菲仕兰2026母婴健康科普行动圆满收官",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742046.shtml",
-        "publishedAt": "2026-12-03T16:21:52.000+08:00"
+        "title": "12月3日“农产品批发价格200指数”比昨天下降0.03个点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742059.shtml",
+        "publishedAt": "2026-12-03T16:28:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T16:30:03.379+08:00",
+    "fetchedAt": "2026-12-03T16:40:02.778+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T16:30:07.781+08:00",
+      "fetchedAt": "2026-12-03T16:40:07.531+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T16:30:07.789+08:00",
+      "fetchedAt": "2026-12-03T16:40:07.539+08:00",
       "error": null
     }
   }
