@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T20:30:07.711+08:00",
+  "updatedAt": "2026-12-03T20:40:39.226+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T20:30:07.712+08:00",
+    "fetchedAt": "2026-12-03T20:40:39.226+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问丨短评：开放的中国，自带烟火气",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-03/10742232.shtml",
+        "publishedAt": "2026-12-03T20:28:35.000+08:00"
+      },
+      {
+        "title": "2026国际能源发展论坛（IEDF）在北京开幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742251.shtml",
+        "publishedAt": "2026-12-03T20:27:49.000+08:00"
+      },
       {
         "title": "中国央行将开展8000亿元买断式逆回购操作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742241.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "唐钱婷夺得北京短池世锦赛中国队首金",
         "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742247.shtml",
         "publishedAt": "2026-12-03T20:19:22.000+08:00"
-      },
-      {
-        "title": "侨界新生代走进浙江安吉 探寻美丽乡村蝶变“密码”",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212540.shtml",
-        "publishedAt": "2026-12-03T20:10:12.000+08:00"
-      },
-      {
-        "title": "【好评中国】中安时评 | 消费“热力图”花样翻新，市井烟火长出经济新生态、生活新质感",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10742229.shtml",
-        "publishedAt": "2026-12-03T20:00:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T20:30:02.827+08:00",
+    "fetchedAt": "2026-12-03T20:40:03.438+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
-          "resetAt": "2026-12-03T20:39:22.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-04T01:40:39.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T20:30:06.731+08:00",
+      "fetchedAt": "2026-12-03T20:40:37.920+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T20:30:06.738+08:00",
+      "fetchedAt": "2026-12-03T20:40:37.927+08:00",
       "error": null
     }
   }
