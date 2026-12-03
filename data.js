@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T12:10:07.960+08:00",
+  "updatedAt": "2026-12-03T12:20:07.799+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.2,
-    "feelsLikeC": 21.5,
+    "tempC": 21.3,
+    "feelsLikeC": 21.6,
     "humidity": 70,
-    "windKph": 10.9,
+    "windKph": 10.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T12:10:07.961+08:00",
+    "observedAt": "2026-12-03T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T12:20:07.800+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "鸟蛋“破壳而出”有何秘密？研究揭示具外壳坚硬与内膜弹性双重特性",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741834.shtml",
+        "publishedAt": "2026-12-03T12:06:54.000+08:00"
+      },
       {
         "title": "智利车厘子上岸了！开柜两小时卖八成 全国采购商涌入“抢鲜”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741893.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "从南极冰穹到高原星河",
         "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741886.shtml",
         "publishedAt": "2026-12-03T11:38:04.000+08:00"
-      },
-      {
-        "title": "A股午评：小惊喜日，超4100只个股飘红，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741889.shtml",
-        "publishedAt": "2026-12-03T11:37:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T12:10:02.676+08:00",
+    "fetchedAt": "2026-12-03T12:20:02.731+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T12:10:06.864+08:00",
+      "fetchedAt": "2026-12-03T12:20:06.758+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T12:10:06.867+08:00",
+      "fetchedAt": "2026-12-03T12:20:06.763+08:00",
       "error": null
     }
   }
