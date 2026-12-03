@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T18:30:08.332+08:00",
+  "updatedAt": "2026-12-03T18:40:07.996+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T18:30:08.332+08:00",
+    "fetchedAt": "2026-12-03T18:40:07.996+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国发布新版境外中资企业机构和人员安全管理指南",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742159.shtml",
-        "publishedAt": "2026-12-03T18:20:54.000+08:00"
+        "title": "用镜头给认知投毒，洗不白罪恶历史｜新漫评",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742162.shtml",
+        "publishedAt": "2026-12-03T18:31:57.000+08:00"
       },
       {
-        "title": "深圳出台中国首部聚焦公共数据开放的地方立法",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742160.shtml",
-        "publishedAt": "2026-12-03T18:20:04.000+08:00"
+        "title": "聚焦在探索中突破 “新时代诗歌研讨会”举办",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742163.shtml",
+        "publishedAt": "2026-12-03T18:31:53.000+08:00"
       },
       {
-        "title": "国家卫生健康委发布《优生优育服务规范》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742144.shtml",
-        "publishedAt": "2026-12-03T18:17:50.000+08:00"
+        "title": "市场监管总局通报2026年第三季度全国食品安全监督抽检情况",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742156.shtml",
+        "publishedAt": "2026-12-03T18:31:27.000+08:00"
       },
       {
-        "title": "香港太古坊举办“冬日市集” 带动零售消费",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742140.shtml",
-        "publishedAt": "2026-12-03T18:17:30.000+08:00"
+        "title": "（乡村行·看振兴）广西柳江冬日葡萄错峰上市 特色产业激活乡村振兴动能",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742164.shtml",
+        "publishedAt": "2026-12-03T18:30:59.000+08:00"
       },
       {
-        "title": "国际旅行商实地踩线 江西入境游着力破解“通道效应”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742157.shtml",
-        "publishedAt": "2026-12-03T18:15:16.000+08:00"
+        "title": "南京大屠杀幸存者阮定东去世 在册在世幸存者仅剩19人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742161.shtml",
+        "publishedAt": "2026-12-03T18:25:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T18:30:02.647+08:00",
+    "fetchedAt": "2026-12-03T18:40:02.565+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T18:30:07.435+08:00",
+      "fetchedAt": "2026-12-03T18:40:06.717+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T18:30:07.443+08:00",
+      "fetchedAt": "2026-12-03T18:40:06.723+08:00",
       "error": null
     }
   }
