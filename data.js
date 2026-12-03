@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T18:10:09.690+08:00",
+  "updatedAt": "2026-12-03T18:20:09.468+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.1,
-    "feelsLikeC": 17,
-    "humidity": 81,
-    "windKph": 9.1,
+    "tempC": 17,
+    "feelsLikeC": 16.9,
+    "humidity": 82,
+    "windKph": 8.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T18:10:09.690+08:00",
+    "observedAt": "2026-12-03T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T18:20:09.468+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "三亚：依托亚沙会建立亚洲体育合作网络",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742152.shtml",
+        "publishedAt": "2026-12-03T18:08:51.000+08:00"
+      },
+      {
+        "title": "从赏迹到入戏 文博场馆夜游出圈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742149.shtml",
+        "publishedAt": "2026-12-03T18:07:11.000+08:00"
+      },
       {
         "title": "“志愿同心·益心为公·声动全球”志愿助残演讲比赛成果展示在京举行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742150.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "青海审计晒“十四五”账本 “十五五”将盯紧生态账和民生钱",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742141.shtml",
         "publishedAt": "2026-12-03T18:00:07.000+08:00"
-      },
-      {
-        "title": "西部生态安全屏障如何筑？甘肃“加码”多项特有指标",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742142.shtml",
-        "publishedAt": "2026-12-03T17:59:47.000+08:00"
-      },
-      {
-        "title": "北京通州检方助农民工等讨薪4300余万元 让“辛苦钱”有着落",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742146.shtml",
-        "publishedAt": "2026-12-03T17:59:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T18:10:04.116+08:00",
+    "fetchedAt": "2026-12-03T18:20:02.938+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T18:10:08.505+08:00",
+      "fetchedAt": "2026-12-03T18:20:07.883+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T18:10:08.514+08:00",
+      "fetchedAt": "2026-12-03T18:20:07.887+08:00",
       "error": null
     }
   }
