@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T11:20:37.429+08:00",
+  "updatedAt": "2026-12-03T11:30:07.316+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 21.1,
-    "feelsLikeC": 21.2,
+    "feelsLikeC": 21.3,
     "humidity": 71,
-    "windKph": 11.9,
+    "windKph": 11.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T11:20:37.429+08:00",
+    "observedAt": "2026-12-03T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T11:30:07.316+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "高血压长期吃降压药，会伤肾？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741876.shtml",
-        "publishedAt": "2026-12-03T11:18:29.000+08:00"
+        "title": "南京大屠杀幸存者阮定东去世 登记在册的在世幸存者还剩19位",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741885.shtml",
+        "publishedAt": "2026-12-03T11:29:16.000+08:00"
       },
       {
-        "title": "“全球治理需要这样一次信心重建”——访尼泊尔前总统班达里",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741848.shtml",
-        "publishedAt": "2026-12-03T11:17:57.000+08:00"
+        "title": "江苏油田真6井跻身国家工业遗产 半世纪见证找油报国路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741881.shtml",
+        "publishedAt": "2026-12-03T11:28:42.000+08:00"
       },
       {
-        "title": "同乘发展快车 共享发展机遇（和音）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741830.shtml",
-        "publishedAt": "2026-12-03T11:16:55.000+08:00"
+        "title": "全国象棋民间棋王争霸赛陕西赛区收官 以棋为媒弘扬传统体育文化",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10741875.shtml",
+        "publishedAt": "2026-12-03T11:28:00.000+08:00"
       },
       {
-        "title": "广东布局康复设备产业群 智能新品加速“出海”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741866.shtml",
-        "publishedAt": "2026-12-03T11:15:15.000+08:00"
+        "title": "从“针线活”到“数字岗” 秦岭腹地妇女解锁就业新边界",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741874.shtml",
+        "publishedAt": "2026-12-03T11:27:28.000+08:00"
       },
       {
-        "title": "苏州：初冬“秋色”映姑苏 行道树霜染如花",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212487.shtml",
-        "publishedAt": "2026-12-03T11:13:40.000+08:00"
+        "title": "壹时评：让宪法走进人民群众，让法治融入日常生活",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-03/10741867.shtml",
+        "publishedAt": "2026-12-03T11:26:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T11:20:02.563+08:00",
+    "fetchedAt": "2026-12-03T11:30:02.353+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 73,
+          "usedPct": 74,
           "resetAt": "2026-12-03T14:00:59.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T11:20:36.384+08:00",
+      "fetchedAt": "2026-12-03T11:30:06.111+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T11:20:36.388+08:00",
+      "fetchedAt": "2026-12-03T11:30:06.116+08:00",
       "error": null
     }
   }
