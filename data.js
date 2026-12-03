@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:20:39.539+08:00",
+  "updatedAt": "2026-12-03T23:30:07.883+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 14.9,
-    "feelsLikeC": 14.9,
+    "feelsLikeC": 15,
     "humidity": 90,
-    "windKph": 6.3,
+    "windKph": 6.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:20:39.539+08:00",
+    "observedAt": "2026-12-03T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T23:30:07.883+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "温建飞任浙江义乌市委书记 张锡锋任义乌市代市长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
+        "publishedAt": "2026-12-03T23:24:19.000+08:00"
+      },
+      {
+        "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
+        "publishedAt": "2026-12-03T23:23:43.000+08:00"
+      },
       {
         "title": "清唱剧《我家就在岸上住》唱响冰城",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "河北唐山多点搭建平台助残障人士就业",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
         "publishedAt": "2026-12-03T23:06:04.000+08:00"
-      },
-      {
-        "title": "侨商侨校双向赋能广州国际商业港建设",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742381.shtml",
-        "publishedAt": "2026-12-03T23:05:18.000+08:00"
-      },
-      {
-        "title": "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml",
-        "publishedAt": "2026-12-03T23:04:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:20:02.982+08:00",
+    "fetchedAt": "2026-12-03T23:30:02.447+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T04:20:39.000+08:00"
+          "resetAt": "2026-12-04T04:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:20:37.417+08:00",
+      "fetchedAt": "2026-12-03T23:30:06.871+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T23:20:37.426+08:00",
+      "fetchedAt": "2026-12-03T23:30:06.881+08:00",
       "error": null
     }
   }
