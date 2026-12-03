@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T18:00:10.179+08:00",
+  "updatedAt": "2026-12-03T18:10:09.690+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-03T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T18:00:10.180+08:00",
+    "fetchedAt": "2026-12-03T18:10:09.690+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "建好更要“活起来” 浙江未来社区激活内生动力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742139.shtml",
-        "publishedAt": "2026-12-03T17:55:25.000+08:00"
+        "title": "“志愿同心·益心为公·声动全球”志愿助残演讲比赛成果展示在京举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742150.shtml",
+        "publishedAt": "2026-12-03T18:06:31.000+08:00"
       },
       {
-        "title": "16名藏族患儿在北京接受医疗救助 首批已出院",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742137.shtml",
-        "publishedAt": "2026-12-03T17:51:38.000+08:00"
+        "title": "电视连续剧《轨迹》在重庆开机 以轨道变迁映照山城三十年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742147.shtml",
+        "publishedAt": "2026-12-03T18:00:45.000+08:00"
       },
       {
-        "title": "“读懂中国”会议在穗闭幕 90场活动创历届之最",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742135.shtml",
-        "publishedAt": "2026-12-03T17:46:50.000+08:00"
+        "title": "青海审计晒“十四五”账本 “十五五”将盯紧生态账和民生钱",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742141.shtml",
+        "publishedAt": "2026-12-03T18:00:07.000+08:00"
       },
       {
-        "title": "戴平辉任浙江省湖州市代市长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742132.shtml",
-        "publishedAt": "2026-12-03T17:45:20.000+08:00"
+        "title": "西部生态安全屏障如何筑？甘肃“加码”多项特有指标",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742142.shtml",
+        "publishedAt": "2026-12-03T17:59:47.000+08:00"
       },
       {
-        "title": "首个秋假落幕：“含娃量”仅次于暑假，“隔壁省”成家长首选",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742138.shtml",
-        "publishedAt": "2026-12-03T17:44:12.000+08:00"
+        "title": "北京通州检方助农民工等讨薪4300余万元 让“辛苦钱”有着落",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742146.shtml",
+        "publishedAt": "2026-12-03T17:59:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T18:00:03.799+08:00",
+    "fetchedAt": "2026-12-03T18:10:04.116+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T18:00:09.074+08:00",
+      "fetchedAt": "2026-12-03T18:10:08.505+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T18:00:09.079+08:00",
+      "fetchedAt": "2026-12-03T18:10:08.514+08:00",
       "error": null
     }
   }
