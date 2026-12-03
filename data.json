@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T16:20:10.733+08:00",
+  "updatedAt": "2026-12-03T16:30:08.823+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.5,
-    "feelsLikeC": 18.3,
-    "humidity": 79,
-    "windKph": 11.9,
+    "tempC": 18.2,
+    "feelsLikeC": 18,
+    "humidity": 80,
+    "windKph": 11.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T16:20:10.733+08:00",
+    "observedAt": "2026-12-03T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T16:30:08.823+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "质量标准认证侨智合作联盟在福州成立",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742035.shtml",
-        "publishedAt": "2026-12-03T16:18:31.000+08:00"
+        "title": "哈尔滨医科大学原党委书记张斌被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742041.shtml",
+        "publishedAt": "2026-12-03T16:23:00.000+08:00"
       },
       {
-        "title": "日本民众集会 反对政府增加防卫费等动向",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742042.shtml",
-        "publishedAt": "2026-12-03T16:18:13.000+08:00"
+        "title": "不时不食、水土共生 一方水土怎样养出一方风味？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742053.shtml",
+        "publishedAt": "2026-12-03T16:22:40.000+08:00"
       },
       {
-        "title": "12月6日前中国南方大部气温料较常年同期偏高6℃或以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742034.shtml",
-        "publishedAt": "2026-12-03T16:16:59.000+08:00"
+        "title": "央企布局战略性新兴产业力度不断增强",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742050.shtml",
+        "publishedAt": "2026-12-03T16:22:30.000+08:00"
       },
       {
-        "title": "“暖”出圈！又一国产“神器”海外爆单",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742047.shtml",
-        "publishedAt": "2026-12-03T16:16:55.000+08:00"
+        "title": "国家税务总局郑州市税务局原督办杨立平接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742039.shtml",
+        "publishedAt": "2026-12-03T16:22:14.000+08:00"
       },
       {
-        "title": "成都至奥克兰往返直飞航线复航 系中国中西部唯一直飞新西兰客运航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742031.shtml",
-        "publishedAt": "2026-12-03T16:15:47.000+08:00"
+        "title": "织密基层“生育友好”支持网，菲仕兰2026母婴健康科普行动圆满收官",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742046.shtml",
+        "publishedAt": "2026-12-03T16:21:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T16:20:03.370+08:00",
+    "fetchedAt": "2026-12-03T16:30:03.379+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T16:20:09.483+08:00",
+      "fetchedAt": "2026-12-03T16:30:07.781+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T16:20:09.492+08:00",
+      "fetchedAt": "2026-12-03T16:30:07.789+08:00",
       "error": null
     }
   }
