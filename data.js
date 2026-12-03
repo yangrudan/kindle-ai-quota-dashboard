@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:50:39.500+08:00",
+  "updatedAt": "2026-12-04T00:00:10.883+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.9,
-    "feelsLikeC": 14.9,
+    "tempC": 14.8,
+    "feelsLikeC": 14.8,
     "humidity": 90,
-    "windKph": 6.4,
-    "windDir": "东北风",
+    "windKph": 6.6,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-03T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:50:39.500+08:00",
+    "observedAt": "2026-12-04T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T00:00:10.883+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "流感病毒检测阳性率继续上升 转发收藏这份健康提示",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10742396.shtml",
+        "publishedAt": "2026-12-03T23:48:14.000+08:00"
+      },
       {
         "title": "21岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子……",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "清唱剧《我家就在岸上住》唱响冰城",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
         "publishedAt": "2026-12-03T23:08:44.000+08:00"
-      },
-      {
-        "title": "黎紫书再谈《流俗地》：我接近百分之百地完成了它",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742388.shtml",
-        "publishedAt": "2026-12-03T23:08:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:50:03.406+08:00",
+    "fetchedAt": "2026-12-04T00:00:03.267+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T04:50:39.000+08:00"
+          "resetAt": "2026-12-04T05:00:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:50:37.876+08:00",
+      "fetchedAt": "2026-12-04T00:00:08.752+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T23:50:37.879+08:00",
+      "fetchedAt": "2026-12-04T00:00:08.762+08:00",
       "error": null
     }
   }
