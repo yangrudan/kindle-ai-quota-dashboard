@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T19:20:08.922+08:00",
+  "updatedAt": "2026-12-03T19:30:08.082+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.5,
+    "tempC": 16.4,
     "feelsLikeC": 16.6,
-    "humidity": 83,
-    "windKph": 6.9,
+    "humidity": 84,
+    "windKph": 6.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T19:20:08.923+08:00",
+    "observedAt": "2026-12-03T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T19:30:08.082+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年中国新能源汽车行业用户满意度指数同比持平",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742194.shtml",
+        "publishedAt": "2026-12-03T19:21:09.000+08:00"
+      },
+      {
+        "title": "重庆发布2026重庆民营企业100强榜单 入围门槛增幅创近五年新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742193.shtml",
+        "publishedAt": "2026-12-03T19:20:55.000+08:00"
+      },
+      {
+        "title": "重庆西部陆海新通道中老班列累计运输货值超50亿元",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742188.shtml",
+        "publishedAt": "2026-12-03T19:18:51.000+08:00"
+      },
       {
         "title": "数字场景“扎根”街巷 山东夯实基层善治底座",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742181.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中老铁路开通5年 已运送133个国家和地区出入境人员超103万人次",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742186.shtml",
         "publishedAt": "2026-12-03T19:13:15.000+08:00"
-      },
-      {
-        "title": "守护“夕阳红” 江西靶向整治养老领域突出问题",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742180.shtml",
-        "publishedAt": "2026-12-03T19:12:07.000+08:00"
-      },
-      {
-        "title": "《二十大以来重要文献选编》中册主要篇目介绍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742176.shtml",
-        "publishedAt": "2026-12-03T19:10:03.000+08:00"
-      },
-      {
-        "title": "《二十大以来重要文献选编》中册出版发行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742170.shtml",
-        "publishedAt": "2026-12-03T19:10:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T19:20:03.131+08:00",
+    "fetchedAt": "2026-12-03T19:30:02.684+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T19:20:07.777+08:00",
+      "fetchedAt": "2026-12-03T19:30:06.983+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T19:20:07.784+08:00",
+      "fetchedAt": "2026-12-03T19:30:06.991+08:00",
       "error": null
     }
   }
