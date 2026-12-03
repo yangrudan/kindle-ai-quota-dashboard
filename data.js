@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T21:40:39.237+08:00",
+  "updatedAt": "2026-12-03T21:50:07.923+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.4,
-    "feelsLikeC": 15.6,
-    "humidity": 87,
-    "windKph": 5,
+    "tempC": 15.3,
+    "feelsLikeC": 15.5,
+    "humidity": 88,
+    "windKph": 5.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T21:40:39.237+08:00",
+    "observedAt": "2026-12-03T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T21:50:07.924+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广州：“家书意万重——暨南大学·华南师范大学侨批文化联展”吸引参观者",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742255.shtml",
-        "publishedAt": "2026-12-03T21:34:11.000+08:00"
+        "title": "一批创新平台在光明科学城论坛·2026上落地",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742306.shtml",
+        "publishedAt": "2026-12-03T21:43:53.000+08:00"
       },
       {
-        "title": "福建福州举办侨批主题展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742254.shtml",
-        "publishedAt": "2026-12-03T21:32:08.000+08:00"
+        "title": "中澳姐妹学校云端共上烹饪课 交流美食文化",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742308.shtml",
+        "publishedAt": "2026-12-03T21:43:05.000+08:00"
       },
       {
-        "title": "甘肃陇南：共治聚力十五载 路畅人安映初心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742290.shtml",
-        "publishedAt": "2026-12-03T21:31:52.000+08:00"
+        "title": "浙江成立首个特种机器人安全与创新联合体",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742316.shtml",
+        "publishedAt": "2026-12-03T21:42:27.000+08:00"
       },
       {
-        "title": "山西强化通信领域反诈治理 涉案电话卡数量连续3年下降",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742293.shtml",
-        "publishedAt": "2026-12-03T21:29:14.000+08:00"
+        "title": "2026全球智能制造与电子产品博览会澳门开幕 促科创产业融合发展",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742311.shtml",
+        "publishedAt": "2026-12-03T21:41:59.000+08:00"
       },
       {
-        "title": "第四届中国侨智发展大会在福州开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742253.shtml",
-        "publishedAt": "2026-12-03T21:29:00.000+08:00"
+        "title": "2027年度全国煤炭交易会在山东青岛举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742314.shtml",
+        "publishedAt": "2026-12-03T21:41:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T21:40:03.208+08:00",
+    "fetchedAt": "2026-12-03T21:50:02.665+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T02:40:38.000+08:00"
+          "resetAt": "2026-12-04T02:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T21:40:37.561+08:00",
+      "fetchedAt": "2026-12-03T21:50:06.588+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T21:40:37.570+08:00",
+      "fetchedAt": "2026-12-03T21:50:06.597+08:00",
       "error": null
     }
   }
