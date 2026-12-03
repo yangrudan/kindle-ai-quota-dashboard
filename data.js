@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T09:40:09.020+08:00",
+  "updatedAt": "2026-12-03T09:50:09.465+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.4,
-    "feelsLikeC": 20.9,
-    "humidity": 80,
-    "windKph": 3.3,
+    "tempC": 19.8,
+    "feelsLikeC": 21.3,
+    "humidity": 78,
+    "windKph": 3.7,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-03T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T09:40:09.020+08:00",
+    "observedAt": "2026-12-03T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T09:50:09.465+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "首年青少年志愿服务答卷出炉，“必胜客小红帽计划”开启深化新阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741781.shtml",
-        "publishedAt": "2026-12-03T09:35:18.000+08:00"
+        "title": "中德胰腺外科合作交流活动在波鸿举办",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741790.shtml",
+        "publishedAt": "2026-12-03T09:45:18.000+08:00"
       },
       {
-        "title": "“低门槛兼职”来钱快？当心成为涉诈“帮凶”！",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-03/10741780.shtml",
-        "publishedAt": "2026-12-03T09:32:26.000+08:00"
+        "title": "新疆兵团重点推进家庭医生签约服务和慢性病三色分级管理",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741788.shtml",
+        "publishedAt": "2026-12-03T09:44:32.000+08:00"
       },
       {
-        "title": "AI数字人“卖惨”带货 精准“收割”中老年女性",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741778.shtml",
-        "publishedAt": "2026-12-03T09:29:45.000+08:00"
+        "title": "“杂粮王国”山西挖掘种质宝藏 助特色农产品出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741787.shtml",
+        "publishedAt": "2026-12-03T09:44:04.000+08:00"
       },
       {
-        "title": "12月3日人民币对美元中间价报6.7052 上调27个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741774.shtml",
-        "publishedAt": "2026-12-03T09:26:05.000+08:00"
+        "title": "《在泰中资企业社会责任报告（2026版）》正式发布",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741786.shtml",
+        "publishedAt": "2026-12-03T09:43:28.000+08:00"
       },
       {
-        "title": "国家体育总局明确多元化国家队办队模式 “三大球”为何要单独改革？",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10741776.shtml",
-        "publishedAt": "2026-12-03T09:25:29.000+08:00"
+        "title": "国家知识产权局：中国已建成202家技术与创新支持中心 全球占比10.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741785.shtml",
+        "publishedAt": "2026-12-03T09:42:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T09:40:02.815+08:00",
+    "fetchedAt": "2026-12-03T09:50:02.483+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 33,
+          "usedPct": 38,
           "resetAt": "2026-12-03T14:00:59.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 21,
+          "usedPct": 22,
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T09:40:07.718+08:00",
+      "fetchedAt": "2026-12-03T09:50:08.502+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T09:40:07.724+08:00",
+      "fetchedAt": "2026-12-03T09:50:08.510+08:00",
       "error": null
     }
   }
