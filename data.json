@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T10:50:38.072+08:00",
+  "updatedAt": "2026-12-03T11:00:08.824+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.9,
-    "feelsLikeC": 21.3,
-    "humidity": 73,
-    "windKph": 10.1,
+    "tempC": 21,
+    "feelsLikeC": 21.2,
+    "humidity": 72,
+    "windKph": 11.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T10:50:38.072+08:00",
+    "observedAt": "2026-12-03T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T11:00:08.824+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "胡歌担任首位“生命道路领航员”暨血管健康科普宣传员",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741838.shtml",
-        "publishedAt": "2026-12-03T10:47:40.000+08:00"
+        "title": "新疆兵团加大基本公共服务教育投入 基础教育主要指标高于全国平均水平",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741831.shtml",
+        "publishedAt": "2026-12-03T10:52:44.000+08:00"
       },
       {
-        "title": "高血压患者饮食有哪些要点？这5句话请记住",
-        "url": "https://www.chinanews.com.cn/life/2026/12-03/10741849.shtml",
-        "publishedAt": "2026-12-03T10:46:38.000+08:00"
+        "title": "中餐申遗传佳音 味入英伦寄共情",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741832.shtml",
+        "publishedAt": "2026-12-03T10:51:32.000+08:00"
       },
       {
-        "title": "“品牌中国行”浙江交流活动举行 推动品牌势能转化产业动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741840.shtml",
-        "publishedAt": "2026-12-03T10:46:10.000+08:00"
+        "title": "“石语”青田石雕艺术展在巴黎中国文化中心举办",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741833.shtml",
+        "publishedAt": "2026-12-03T10:50:46.000+08:00"
       },
       {
-        "title": "四川成都：守在楼下的物业，跨界做起“上门养老”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741842.shtml",
-        "publishedAt": "2026-12-03T10:45:39.000+08:00"
+        "title": "民政部：进一步做好岁末年初困难群众兜底保障工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741837.shtml",
+        "publishedAt": "2026-12-03T10:49:42.000+08:00"
       },
       {
-        "title": "琼港澳青年创客营结营 80名青年创客共探自贸港新机遇",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10741844.shtml",
-        "publishedAt": "2026-12-03T10:45:03.000+08:00"
+        "title": "探访成都太升法庭：以穿透式审判助推金融市场有序发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741836.shtml",
+        "publishedAt": "2026-12-03T10:49:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T10:50:03.074+08:00",
+    "fetchedAt": "2026-12-03T11:00:03.018+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T10:50:37.136+08:00",
+      "fetchedAt": "2026-12-03T11:00:07.743+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T10:50:37.142+08:00",
+      "fetchedAt": "2026-12-03T11:00:07.753+08:00",
       "error": null
     }
   }
