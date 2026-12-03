@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:30:08.546+08:00",
+  "updatedAt": "2026-12-03T10:40:08.332+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-03T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T10:30:08.546+08:00",
+    "fetchedAt": "2026-12-03T10:40:08.333+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中餐永远是进行时",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741823.shtml",
-        "publishedAt": "2026-12-03T10:26:16.000+08:00"
+        "title": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741829.shtml",
+        "publishedAt": "2026-12-03T10:35:17.000+08:00"
       },
       {
-        "title": "尼泊尔宣布泥石流灾害中失踪的3915人全部遇难",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741822.shtml",
-        "publishedAt": "2026-12-03T10:25:12.000+08:00"
+        "title": "中国已建成202家技术与创新支持中心 全球数量规模最大",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741827.shtml",
+        "publishedAt": "2026-12-03T10:35:01.000+08:00"
       },
       {
-        "title": "东西问丨五味调和，中餐里的中国世界观",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-03/10741812.shtml",
-        "publishedAt": "2026-12-03T10:23:58.000+08:00"
+        "title": "九三学社抚顺石化公司两支社开展共建交流活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741819.shtml",
+        "publishedAt": "2026-12-03T10:31:41.000+08:00"
       },
       {
-        "title": "七项重点任务 民政部部署做好岁末年初困难群众兜底保障工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741820.shtml",
-        "publishedAt": "2026-12-03T10:22:00.000+08:00"
+        "title": "大连市普兰店区举办“寻美大连·新艺莲城”新的社会阶层人士联谊会非遗主题活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741824.shtml",
+        "publishedAt": "2026-12-03T10:30:29.000+08:00"
       },
       {
-        "title": "网购评价边界如何划定，恶意差评该怎样治理？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741816.shtml",
-        "publishedAt": "2026-12-03T10:19:24.000+08:00"
+        "title": "老外的中文进度条，被中国美食带飞了！",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741807.shtml",
+        "publishedAt": "2026-12-03T10:30:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T10:30:02.853+08:00",
+    "fetchedAt": "2026-12-03T10:40:03.195+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T10:30:06.836+08:00",
+      "fetchedAt": "2026-12-03T10:40:07.305+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T10:30:06.840+08:00",
+      "fetchedAt": "2026-12-03T10:40:07.314+08:00",
       "error": null
     }
   }
