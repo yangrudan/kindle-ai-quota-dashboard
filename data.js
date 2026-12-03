@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T00:50:07.687+08:00",
+  "updatedAt": "2026-12-04T01:00:08.764+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.7,
-    "feelsLikeC": 14.4,
-    "humidity": 90,
-    "windKph": 8.2,
+    "tempC": 14.6,
+    "feelsLikeC": 14.3,
+    "humidity": 91,
+    "windKph": 8.6,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-04T00:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T00:50:07.687+08:00",
+    "observedAt": "2026-12-04T01:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T01:00:08.764+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
+        "publishedAt": "2026-12-04T00:50:58.000+08:00"
+      },
+      {
+        "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
+        "publishedAt": "2026-12-04T00:49:02.000+08:00"
+      },
       {
         "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普否认考虑撤换美防长赫格塞思",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
         "publishedAt": "2026-12-04T00:33:03.000+08:00"
-      },
-      {
-        "title": "理财产品被强制赎回损失近7万元，银行该担责吗？法院判了",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
-        "publishedAt": "2026-12-04T00:32:19.000+08:00"
-      },
-      {
-        "title": "英国提前迎来季节性流感潮 住院患者升至近年同期高位",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml",
-        "publishedAt": "2026-12-03T23:55:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T00:50:02.437+08:00",
+    "fetchedAt": "2026-12-04T01:00:03.037+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T05:50:07.000+08:00"
+          "resetAt": "2026-12-04T06:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T00:50:06.653+08:00",
+      "fetchedAt": "2026-12-04T01:00:07.245+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T00:50:06.659+08:00",
+      "fetchedAt": "2026-12-04T01:00:07.250+08:00",
       "error": null
     }
   }
