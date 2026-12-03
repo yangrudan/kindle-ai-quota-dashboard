@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T15:30:07.838+08:00",
+  "updatedAt": "2026-12-03T15:40:09.036+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-03T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T15:30:07.838+08:00",
+    "fetchedAt": "2026-12-03T15:40:09.036+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "毛宁：日方应立即停止一切侵权挑衅举动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742003.shtml",
-        "publishedAt": "2026-12-03T15:26:39.000+08:00"
+        "title": "把一捧边关土装进背包——一位西藏墨脱16年老兵的最后一次巡逻",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742006.shtml",
+        "publishedAt": "2026-12-03T15:35:05.000+08:00"
       },
       {
-        "title": "“天路”二十年：不同民族乘务员的坚守与接力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741999.shtml",
-        "publishedAt": "2026-12-03T15:26:09.000+08:00"
+        "title": "西藏第十一次党代会报告从民生等八个方面科学部署今后五年重点任务",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742004.shtml",
+        "publishedAt": "2026-12-03T15:34:05.000+08:00"
       },
       {
-        "title": "前10月规上电子信息制造业营收同比增长21.4%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741989.shtml",
-        "publishedAt": "2026-12-03T15:25:47.000+08:00"
+        "title": "华中师范大学发布“禁犬令”：校内所有教学区、食堂、学生宿舍区等场所，全天候禁止携带犬只进入",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742007.shtml",
+        "publishedAt": "2026-12-03T15:32:59.000+08:00"
       },
       {
-        "title": "十多年迭代培育 “神九”咖啡种苗繁育至第五代",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742002.shtml",
-        "publishedAt": "2026-12-03T15:22:22.000+08:00"
+        "title": "校地协同激活创新动能 北大项目组团扎根武汉",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741991.shtml",
+        "publishedAt": "2026-12-03T15:32:43.000+08:00"
       },
       {
-        "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
-        "publishedAt": "2026-12-03T15:21:48.000+08:00"
+        "title": "第29届冬交会开幕 俄罗斯与埃塞俄比亚担任双主宾国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741992.shtml",
+        "publishedAt": "2026-12-03T15:31:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T15:30:02.517+08:00",
+    "fetchedAt": "2026-12-03T15:40:03.468+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 1,
-          "resetAt": "2026-12-03T19:18:05.000+08:00"
+          "resetAt": "2026-12-03T20:39:22.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 30,
-          "resetAt": "2026-12-09T13:43:38.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T15:30:06.445+08:00",
+      "fetchedAt": "2026-12-03T15:40:07.635+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T15:30:06.452+08:00",
+      "fetchedAt": "2026-12-03T15:40:07.639+08:00",
       "error": null
     }
   }
