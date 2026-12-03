@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T19:40:09.214+08:00",
+  "updatedAt": "2026-12-03T19:50:38.540+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.4,
+    "tempC": 16.3,
     "feelsLikeC": 16.6,
     "humidity": 84,
-    "windKph": 6.5,
+    "windKph": 6.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T19:40:09.214+08:00",
+    "observedAt": "2026-12-03T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T19:50:38.540+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "普拉达集团宣布更名为1913集团",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742204.shtml",
-        "publishedAt": "2026-12-03T19:35:24.000+08:00"
+        "title": "降雪后沈阳浑河美如水墨画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742192.shtml",
+        "publishedAt": "2026-12-03T19:43:35.000+08:00"
       },
       {
-        "title": "从国际都市回到高原牧区 两名藏族大学生返乡记",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742203.shtml",
-        "publishedAt": "2026-12-03T19:34:22.000+08:00"
+        "title": "新央企成立，将实控的两家公司涨停",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742211.shtml",
+        "publishedAt": "2026-12-03T19:43:23.000+08:00"
       },
       {
-        "title": "粤港澳大湾区五大机场签备忘录 促加强入境旅游合作",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742200.shtml",
-        "publishedAt": "2026-12-03T19:33:28.000+08:00"
+        "title": "中新健康 | 超3400人服用小林制药问题保健品后就医",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10742207.shtml",
+        "publishedAt": "2026-12-03T19:42:02.000+08:00"
       },
       {
-        "title": "第二届“丹青颂华诞”刀郎农民画展亮相八达岭长城",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742196.shtml",
-        "publishedAt": "2026-12-03T19:32:50.000+08:00"
+        "title": "青海湟中：千人共品冬日暖锅",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742190.shtml",
+        "publishedAt": "2026-12-03T19:41:08.000+08:00"
       },
       {
-        "title": "（经济观察）海南离岛免税销售额突破3000亿元 产业加速升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742201.shtml",
-        "publishedAt": "2026-12-03T19:32:30.000+08:00"
+        "title": "特种化工央企落子 筑牢战略底盘",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742206.shtml",
+        "publishedAt": "2026-12-03T19:37:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T19:40:03.261+08:00",
+    "fetchedAt": "2026-12-03T19:50:02.953+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T19:40:07.500+08:00",
+      "fetchedAt": "2026-12-03T19:50:37.132+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T19:40:07.508+08:00",
+      "fetchedAt": "2026-12-03T19:50:37.137+08:00",
       "error": null
     }
   }
