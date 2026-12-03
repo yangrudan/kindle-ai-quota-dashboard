@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T19:10:37.015+08:00",
+  "updatedAt": "2026-12-03T19:20:08.922+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.6,
-    "feelsLikeC": 16.7,
+    "tempC": 16.5,
+    "feelsLikeC": 16.6,
     "humidity": 83,
-    "windKph": 7.4,
+    "windKph": 6.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T19:10:37.015+08:00",
+    "observedAt": "2026-12-03T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T19:20:08.923+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家发改委围绕基础设施等领域向民企推介46个投资项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742173.shtml",
-        "publishedAt": "2026-12-03T18:53:52.000+08:00"
+        "title": "数字场景“扎根”街巷 山东夯实基层善治底座",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742181.shtml",
+        "publishedAt": "2026-12-03T19:13:21.000+08:00"
       },
       {
-        "title": "2026中国—东盟智库论坛在南宁举行 共商数智创新发展",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742174.shtml",
-        "publishedAt": "2026-12-03T18:52:24.000+08:00"
+        "title": "中老铁路开通5年 已运送133个国家和地区出入境人员超103万人次",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742186.shtml",
+        "publishedAt": "2026-12-03T19:13:15.000+08:00"
       },
       {
-        "title": "22年助学20余万元 长沙退休大学教师把助学“藏”进日常",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742171.shtml",
-        "publishedAt": "2026-12-03T18:51:56.000+08:00"
+        "title": "守护“夕阳红” 江西靶向整治养老领域突出问题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742180.shtml",
+        "publishedAt": "2026-12-03T19:12:07.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）江西万安：统战搭台 荒山种药铺就林下生金路",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10742178.shtml",
-        "publishedAt": "2026-12-03T18:51:28.000+08:00"
+        "title": "《二十大以来重要文献选编》中册主要篇目介绍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742176.shtml",
+        "publishedAt": "2026-12-03T19:10:03.000+08:00"
       },
       {
-        "title": "“哈尔滨冰雪大世界”号高铁开行 打造“移动冰雪名片”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742175.shtml",
-        "publishedAt": "2026-12-03T18:50:50.000+08:00"
+        "title": "《二十大以来重要文献选编》中册出版发行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742170.shtml",
+        "publishedAt": "2026-12-03T19:10:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T19:10:02.313+08:00",
+    "fetchedAt": "2026-12-03T19:20:03.131+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T19:10:35.993+08:00",
+      "fetchedAt": "2026-12-03T19:20:07.777+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T19:10:36.001+08:00",
+      "fetchedAt": "2026-12-03T19:20:07.784+08:00",
       "error": null
     }
   }
