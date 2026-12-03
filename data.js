@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T14:30:09.082+08:00",
+  "updatedAt": "2026-12-03T14:40:37.050+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.5,
-    "feelsLikeC": 21.6,
-    "humidity": 66,
-    "windKph": 10.5,
+    "tempC": 20.6,
+    "feelsLikeC": 20.6,
+    "humidity": 74,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-03T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:30:09.082+08:00",
+    "fetchedAt": "2026-12-03T14:40:37.050+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "央行：将进一步完善人工智能企业融资支持体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741959.shtml",
-        "publishedAt": "2026-12-03T14:25:09.000+08:00"
+        "title": "一专盯酒驾设局碰瓷的黑恶团伙落网 警方拆解作案套路",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-03/10741963.shtml",
+        "publishedAt": "2026-12-03T14:34:28.000+08:00"
       },
       {
-        "title": "台北市影音公会理事长：交流应是双向的",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741940.shtml",
-        "publishedAt": "2026-12-03T14:24:53.000+08:00"
+        "title": "近期南方多地为何暖到“离谱”？中国气象局回应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741954.shtml",
+        "publishedAt": "2026-12-03T14:31:52.000+08:00"
       },
       {
-        "title": "中国“两高”等发布案例 从严惩处安全生产犯罪",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741939.shtml",
-        "publishedAt": "2026-12-03T14:23:43.000+08:00"
+        "title": "纪念粤剧表演艺术家陈小汉逝世十周年专场晚会举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741962.shtml",
+        "publishedAt": "2026-12-03T14:29:14.000+08:00"
       },
       {
-        "title": "30万珍稀候鸟南下广东过冬，藏着何种生态密码？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741948.shtml",
-        "publishedAt": "2026-12-03T14:23:07.000+08:00"
+        "title": "陕西榆林天泽女篮迎来WCBA新征程 老中青搭配重塑阵容",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10741953.shtml",
+        "publishedAt": "2026-12-03T14:28:26.000+08:00"
       },
       {
-        "title": "未获授权却精准催缴 起底停车缴费“中间商”生意经",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741957.shtml",
-        "publishedAt": "2026-12-03T14:23:01.000+08:00"
+        "title": "梨园戏《董生与李氏》亮相联合国教科文组织第21届非遗大会",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741958.shtml",
+        "publishedAt": "2026-12-03T14:27:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:30:03.229+08:00",
+    "fetchedAt": "2026-12-03T14:40:02.700+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:30:07.663+08:00",
+      "fetchedAt": "2026-12-03T14:40:36.154+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T14:30:07.672+08:00",
+      "fetchedAt": "2026-12-03T14:40:36.157+08:00",
       "error": null
     }
   }
