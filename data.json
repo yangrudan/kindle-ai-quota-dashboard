@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:00:08.824+08:00",
+  "updatedAt": "2026-12-03T11:10:08.604+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-03T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T11:00:08.824+08:00",
+    "fetchedAt": "2026-12-03T11:10:08.604+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆兵团加大基本公共服务教育投入 基础教育主要指标高于全国平均水平",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741831.shtml",
-        "publishedAt": "2026-12-03T10:52:44.000+08:00"
+        "title": "“车带蜂群”组合、无人战车 中国航展亮点抢先看",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741863.shtml",
+        "publishedAt": "2026-12-03T11:07:35.000+08:00"
       },
       {
-        "title": "中餐申遗传佳音 味入英伦寄共情",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741832.shtml",
-        "publishedAt": "2026-12-03T10:51:32.000+08:00"
+        "title": "保险出钱、交警出智 警保联动补齐农村道路安全短板",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741860.shtml",
+        "publishedAt": "2026-12-03T11:04:12.000+08:00"
       },
       {
-        "title": "“石语”青田石雕艺术展在巴黎中国文化中心举办",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10741833.shtml",
-        "publishedAt": "2026-12-03T10:50:46.000+08:00"
+        "title": "经济热点快评：50.9%！中国制造“含新量”变“含金量",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741852.shtml",
+        "publishedAt": "2026-12-03T11:03:56.000+08:00"
       },
       {
-        "title": "民政部：进一步做好岁末年初困难群众兜底保障工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741837.shtml",
-        "publishedAt": "2026-12-03T10:49:42.000+08:00"
+        "title": "云岭动态第五十四期",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741813.shtml",
+        "publishedAt": "2026-12-03T11:00:24.000+08:00"
       },
       {
-        "title": "探访成都太升法庭：以穿透式审判助推金融市场有序发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741836.shtml",
-        "publishedAt": "2026-12-03T10:49:14.000+08:00"
+        "title": "巴基斯坦西北部发生爆炸 3名儿童死亡17人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741857.shtml",
+        "publishedAt": "2026-12-03T10:59:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T11:00:03.018+08:00",
+    "fetchedAt": "2026-12-03T11:10:02.880+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T11:00:07.743+08:00",
+      "fetchedAt": "2026-12-03T11:10:07.603+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T11:00:07.753+08:00",
+      "fetchedAt": "2026-12-03T11:10:07.606+08:00",
       "error": null
     }
   }
