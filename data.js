@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T10:40:08.332+08:00",
+  "updatedAt": "2026-12-03T10:50:38.072+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.7,
-    "feelsLikeC": 21.5,
-    "humidity": 74,
-    "windKph": 7.9,
+    "tempC": 20.9,
+    "feelsLikeC": 21.3,
+    "humidity": 73,
+    "windKph": 10.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T10:40:08.333+08:00",
+    "observedAt": "2026-12-03T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T10:50:38.072+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741829.shtml",
-        "publishedAt": "2026-12-03T10:35:17.000+08:00"
+        "title": "胡歌担任首位“生命道路领航员”暨血管健康科普宣传员",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741838.shtml",
+        "publishedAt": "2026-12-03T10:47:40.000+08:00"
       },
       {
-        "title": "中国已建成202家技术与创新支持中心 全球数量规模最大",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741827.shtml",
-        "publishedAt": "2026-12-03T10:35:01.000+08:00"
+        "title": "高血压患者饮食有哪些要点？这5句话请记住",
+        "url": "https://www.chinanews.com.cn/life/2026/12-03/10741849.shtml",
+        "publishedAt": "2026-12-03T10:46:38.000+08:00"
       },
       {
-        "title": "九三学社抚顺石化公司两支社开展共建交流活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741819.shtml",
-        "publishedAt": "2026-12-03T10:31:41.000+08:00"
+        "title": "“品牌中国行”浙江交流活动举行 推动品牌势能转化产业动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741840.shtml",
+        "publishedAt": "2026-12-03T10:46:10.000+08:00"
       },
       {
-        "title": "大连市普兰店区举办“寻美大连·新艺莲城”新的社会阶层人士联谊会非遗主题活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741824.shtml",
-        "publishedAt": "2026-12-03T10:30:29.000+08:00"
+        "title": "四川成都：守在楼下的物业，跨界做起“上门养老”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741842.shtml",
+        "publishedAt": "2026-12-03T10:45:39.000+08:00"
       },
       {
-        "title": "老外的中文进度条，被中国美食带飞了！",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741807.shtml",
-        "publishedAt": "2026-12-03T10:30:05.000+08:00"
+        "title": "琼港澳青年创客营结营 80名青年创客共探自贸港新机遇",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10741844.shtml",
+        "publishedAt": "2026-12-03T10:45:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T10:40:03.195+08:00",
+    "fetchedAt": "2026-12-03T10:50:03.074+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T10:40:07.305+08:00",
+      "fetchedAt": "2026-12-03T10:50:37.136+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T10:40:07.314+08:00",
+      "fetchedAt": "2026-12-03T10:50:37.142+08:00",
       "error": null
     }
   }
