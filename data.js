@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:30:07.883+08:00",
+  "updatedAt": "2026-12-03T23:40:08.151+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:30:07.883+08:00",
+    "fetchedAt": "2026-12-03T23:40:08.151+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "21岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子……",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
+        "publishedAt": "2026-12-03T23:29:01.000+08:00"
+      },
       {
         "title": "温建飞任浙江义乌市委书记 张锡锋任义乌市代市长",
         "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "黎紫书再谈《流俗地》：我接近百分之百地完成了它",
         "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742388.shtml",
         "publishedAt": "2026-12-03T23:08:02.000+08:00"
-      },
-      {
-        "title": "河北唐山多点搭建平台助残障人士就业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
-        "publishedAt": "2026-12-03T23:06:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:30:02.447+08:00",
+    "fetchedAt": "2026-12-03T23:40:02.304+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T04:30:07.000+08:00"
+          "resetAt": "2026-12-04T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:30:06.871+08:00",
+      "fetchedAt": "2026-12-03T23:40:06.894+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T23:30:06.881+08:00",
+      "fetchedAt": "2026-12-03T23:40:06.901+08:00",
       "error": null
     }
   }
