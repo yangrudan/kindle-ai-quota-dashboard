@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:00:37.939+08:00",
+  "updatedAt": "2026-12-04T07:10:39.284+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-04T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T07:00:37.939+08:00",
+    "fetchedAt": "2026-12-04T07:10:39.284+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "埃塞俄比亚修宪 现任总理将出任总统",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742410.shtml",
+        "publishedAt": "2026-12-04T07:06:24.000+08:00"
+      },
+      {
+        "title": "黄仁勋出席美国参议院听证会",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
+        "publishedAt": "2026-12-04T07:04:06.000+08:00"
+      },
+      {
+        "title": "12月4日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-04/10742419.shtml",
+        "publishedAt": "2026-12-04T07:00:08.000+08:00"
+      },
       {
         "title": "大额存单上新了 多家银行官宣开售",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
@@ -28,24 +43,9 @@
         "title": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742408.shtml",
         "publishedAt": "2026-12-04T06:42:07.000+08:00"
-      },
-      {
-        "title": "AI“找”新材料，会取代科学家吗",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
-        "publishedAt": "2026-12-04T06:40:39.000+08:00"
-      },
-      {
-        "title": "多款三四百元的羽绒服卖断货 平价羽绒服热销，质价比靠啥托底？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742406.shtml",
-        "publishedAt": "2026-12-04T06:37:53.000+08:00"
-      },
-      {
-        "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
-        "publishedAt": "2026-12-04T00:50:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T07:00:02.552+08:00",
+    "fetchedAt": "2026-12-04T07:10:02.995+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T12:00:37.000+08:00"
+          "resetAt": "2026-12-04T12:10:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T07:00:36.373+08:00",
+      "fetchedAt": "2026-12-04T07:10:37.585+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T07:00:36.380+08:00",
+      "fetchedAt": "2026-12-04T07:10:37.593+08:00",
       "error": null
     }
   }
