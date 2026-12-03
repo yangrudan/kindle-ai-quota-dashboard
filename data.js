@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T12:00:07.163+08:00",
+  "updatedAt": "2026-12-03T12:10:07.960+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-03T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T12:00:07.164+08:00",
+    "fetchedAt": "2026-12-03T12:10:07.961+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "智利车厘子上岸了！开柜两小时卖八成 全国采购商涌入“抢鲜”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741893.shtml",
+        "publishedAt": "2026-12-03T11:57:51.000+08:00"
+      },
       {
         "title": "财政部有关负责人就“1+10”对话会答记者问",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741890.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "A股午评：小惊喜日，超4100只个股飘红，三大指数集体收涨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741889.shtml",
         "publishedAt": "2026-12-03T11:37:00.000+08:00"
-      },
-      {
-        "title": "“时间的玫瑰——艺术五重奏的交响”活动在三峡大学橘颂音乐厅圆满举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741884.shtml",
-        "publishedAt": "2026-12-03T11:35:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T12:00:02.300+08:00",
+    "fetchedAt": "2026-12-03T12:10:02.676+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T12:00:06.079+08:00",
+      "fetchedAt": "2026-12-03T12:10:06.864+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T12:00:06.084+08:00",
+      "fetchedAt": "2026-12-03T12:10:06.867+08:00",
       "error": null
     }
   }
