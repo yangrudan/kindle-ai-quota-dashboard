@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:30:39.130+08:00",
+  "updatedAt": "2026-12-03T21:40:39.237+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T21:30:39.130+08:00",
+    "fetchedAt": "2026-12-03T21:40:39.237+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "湖北将迎寒潮雨雪天气 相关部门发布风险提示",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742292.shtml",
-        "publishedAt": "2026-12-03T21:28:36.000+08:00"
+        "title": "广州：“家书意万重——暨南大学·华南师范大学侨批文化联展”吸引参观者",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742255.shtml",
+        "publishedAt": "2026-12-03T21:34:11.000+08:00"
       },
       {
-        "title": "“从算力到片场：AI影视长片制作主题沙龙”在京举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742291.shtml",
-        "publishedAt": "2026-12-03T21:27:24.000+08:00"
+        "title": "福建福州举办侨批主题展",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742254.shtml",
+        "publishedAt": "2026-12-03T21:32:08.000+08:00"
       },
       {
-        "title": "海外旅行商探访乌鲁木齐冬季文旅资源",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742252.shtml",
-        "publishedAt": "2026-12-03T21:26:06.000+08:00"
+        "title": "甘肃陇南：共治聚力十五载 路畅人安映初心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742290.shtml",
+        "publishedAt": "2026-12-03T21:31:52.000+08:00"
       },
       {
-        "title": "昆明滇池治理成效初显 湿地公园或可重现“万顷晴沙”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742246.shtml",
-        "publishedAt": "2026-12-03T21:25:24.000+08:00"
+        "title": "山西强化通信领域反诈治理 涉案电话卡数量连续3年下降",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742293.shtml",
+        "publishedAt": "2026-12-03T21:29:14.000+08:00"
       },
       {
-        "title": "2026-2027羽超联赛常规赛：青岛仁洲胜江苏羽超",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742243.shtml",
-        "publishedAt": "2026-12-03T21:24:44.000+08:00"
+        "title": "第四届中国侨智发展大会在福州开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742253.shtml",
+        "publishedAt": "2026-12-03T21:29:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T21:30:02.860+08:00",
+    "fetchedAt": "2026-12-03T21:40:03.208+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T02:30:38.000+08:00"
+          "resetAt": "2026-12-04T02:40:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T21:30:37.489+08:00",
+      "fetchedAt": "2026-12-03T21:40:37.561+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T21:30:37.494+08:00",
+      "fetchedAt": "2026-12-03T21:40:37.570+08:00",
       "error": null
     }
   }
