@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T11:50:37.913+08:00",
+  "updatedAt": "2026-12-03T12:00:07.163+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 21.2,
-    "feelsLikeC": 21.4,
-    "humidity": 71,
-    "windKph": 11.3,
+    "feelsLikeC": 21.5,
+    "humidity": 70,
+    "windKph": 10.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T11:50:37.913+08:00",
+    "observedAt": "2026-12-03T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T12:00:07.164+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "财政部有关负责人就“1+10”对话会答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741890.shtml",
+        "publishedAt": "2026-12-03T11:45:09.000+08:00"
+      },
       {
         "title": "一枚银针的“三重刻度”——文山郑保骨伤科医院守护边疆健康与民族团结的实践",
         "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741887.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“时间的玫瑰——艺术五重奏的交响”活动在三峡大学橘颂音乐厅圆满举办",
         "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741884.shtml",
         "publishedAt": "2026-12-03T11:35:10.000+08:00"
-      },
-      {
-        "title": "（经济观察）重庆探矿：保障“33618”现代制造业集群体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741880.shtml",
-        "publishedAt": "2026-12-03T11:31:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T11:50:02.650+08:00",
+    "fetchedAt": "2026-12-03T12:00:02.300+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T11:50:36.976+08:00",
+      "fetchedAt": "2026-12-03T12:00:06.079+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T11:50:36.980+08:00",
+      "fetchedAt": "2026-12-03T12:00:06.084+08:00",
       "error": null
     }
   }
