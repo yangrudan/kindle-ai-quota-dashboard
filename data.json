@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:00:10.861+08:00",
+  "updatedAt": "2026-12-03T10:10:07.584+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-03T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T10:00:10.861+08:00",
+    "fetchedAt": "2026-12-03T10:10:07.584+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "这些基层治理难题，多到法治里找答案",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741797.shtml",
-        "publishedAt": "2026-12-03T09:56:41.000+08:00"
+        "title": "重庆永川：加强数字化监管力度 持续优化营商环境 四川眉山：聚焦急难愁盼 提升为民服务水平",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741803.shtml",
+        "publishedAt": "2026-12-03T10:06:33.000+08:00"
       },
       {
-        "title": "50+影片集结贺岁档！“预约放映”解锁个性观影新体验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741802.shtml",
-        "publishedAt": "2026-12-03T09:54:19.000+08:00"
+        "title": "北京交通大学原党委副书记、校长余祖俊接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741806.shtml",
+        "publishedAt": "2026-12-03T10:04:13.000+08:00"
       },
       {
-        "title": "第四次全国农业普查清查摸底工作完成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741796.shtml",
-        "publishedAt": "2026-12-03T09:53:09.000+08:00"
+        "title": "一座城何以成为“人生主场”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10741808.shtml",
+        "publishedAt": "2026-12-03T10:03:55.000+08:00"
       },
       {
-        "title": "物流园区建设成效显著 新模式蓬勃发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741795.shtml",
-        "publishedAt": "2026-12-03T09:51:11.000+08:00"
+        "title": "最高人民法院、最高人民检察院、公安部、司法部、应急管理部联合发布安全生产行刑衔接典型案例（第一批）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741809.shtml",
+        "publishedAt": "2026-12-03T10:03:45.000+08:00"
       },
       {
-        "title": "中东部大范围雨雪来袭 南方多地暖热将破纪录",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741798.shtml",
-        "publishedAt": "2026-12-03T09:50:06.000+08:00"
+        "title": "公交不跑空！进村带货送快递 增收又便民",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741804.shtml",
+        "publishedAt": "2026-12-03T10:00:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T10:00:03.305+08:00",
+    "fetchedAt": "2026-12-03T10:10:02.699+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 47,
+          "usedPct": 50,
           "resetAt": "2026-12-03T14:00:59.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 23,
+          "usedPct": 24,
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T10:00:09.111+08:00",
+      "fetchedAt": "2026-12-03T10:10:06.676+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T10:00:09.121+08:00",
+      "fetchedAt": "2026-12-03T10:10:06.684+08:00",
       "error": null
     }
   }
