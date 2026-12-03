@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T22:50:38.410+08:00",
+  "updatedAt": "2026-12-03T23:00:08.988+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15,
-    "feelsLikeC": 15.1,
-    "humidity": 89,
-    "windKph": 6,
+    "tempC": 14.9,
+    "feelsLikeC": 15,
+    "humidity": 90,
+    "windKph": 6.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T22:50:38.410+08:00",
+    "observedAt": "2026-12-03T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T23:00:08.988+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国—东盟经贸中心与首批企业出海服务生态伙伴签约",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742378.shtml",
+        "publishedAt": "2026-12-03T22:54:01.000+08:00"
+      },
+      {
+        "title": "五位农业农村领域代表共话科技兴农强农",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml",
+        "publishedAt": "2026-12-03T22:53:21.000+08:00"
+      },
       {
         "title": "从后端维权到前端布局 知产联盟为原创设计筑起“护城河”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742376.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国队进行短道速滑世巡赛北京站赛前训练",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212551.shtml",
         "publishedAt": "2026-12-03T22:41:38.000+08:00"
-      },
-      {
-        "title": "浙江龙泉千年青瓷焕新机 历史经典产业加速“蝶变”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742373.shtml",
-        "publishedAt": "2026-12-03T22:41:26.000+08:00"
-      },
-      {
-        "title": "2026年中国智能康复辅具产业规模突破7300亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742372.shtml",
-        "publishedAt": "2026-12-03T22:35:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T22:50:02.809+08:00",
+    "fetchedAt": "2026-12-03T23:00:03.466+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T03:50:38.000+08:00"
+          "resetAt": "2026-12-04T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T22:50:36.827+08:00",
+      "fetchedAt": "2026-12-03T23:00:07.804+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T22:50:36.836+08:00",
+      "fetchedAt": "2026-12-03T23:00:07.809+08:00",
       "error": null
     }
   }
