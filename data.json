@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T15:20:09.523+08:00",
+  "updatedAt": "2026-12-03T15:30:07.838+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.8,
-    "feelsLikeC": 19.7,
-    "humidity": 75,
-    "windKph": 12.4,
+    "tempC": 19.5,
+    "feelsLikeC": 19.4,
+    "humidity": 76,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T15:20:09.524+08:00",
+    "observedAt": "2026-12-03T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T15:30:07.838+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "几人小团队数天就能复刻 平替软件真能轻松“平替”吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741994.shtml",
-        "publishedAt": "2026-12-03T15:11:52.000+08:00"
+        "title": "毛宁：日方应立即停止一切侵权挑衅举动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742003.shtml",
+        "publishedAt": "2026-12-03T15:26:39.000+08:00"
       },
       {
-        "title": "显微镜揭示催化剂纳米颗粒藏着一个动态世界",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741965.shtml",
-        "publishedAt": "2026-12-03T15:10:20.000+08:00"
+        "title": "“天路”二十年：不同民族乘务员的坚守与接力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741999.shtml",
+        "publishedAt": "2026-12-03T15:26:09.000+08:00"
       },
       {
-        "title": "A股收评：震荡日，超3500只个股飘红，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741990.shtml",
-        "publishedAt": "2026-12-03T15:10:02.000+08:00"
+        "title": "前10月规上电子信息制造业营收同比增长21.4%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741989.shtml",
+        "publishedAt": "2026-12-03T15:25:47.000+08:00"
       },
       {
-        "title": "世界首台252千伏数字绿色组合电器成套装备投运",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741956.shtml",
-        "publishedAt": "2026-12-03T15:08:34.000+08:00"
+        "title": "十多年迭代培育 “神九”咖啡种苗繁育至第五代",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742002.shtml",
+        "publishedAt": "2026-12-03T15:22:22.000+08:00"
       },
       {
-        "title": "我科研团队利用脑机接口精准治疗难治性抑郁症",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741951.shtml",
-        "publishedAt": "2026-12-03T15:07:28.000+08:00"
+        "title": "外交部：对于美国对华出口芯片管制的立场是一贯的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742001.shtml",
+        "publishedAt": "2026-12-03T15:21:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T15:20:02.902+08:00",
+    "fetchedAt": "2026-12-03T15:30:02.517+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T15:20:08.026+08:00",
+      "fetchedAt": "2026-12-03T15:30:06.445+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T15:20:08.035+08:00",
+      "fetchedAt": "2026-12-03T15:30:06.452+08:00",
       "error": null
     }
   }
