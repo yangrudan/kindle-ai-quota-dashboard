@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T07:10:39.284+08:00",
+  "updatedAt": "2026-12-04T07:20:08.291+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.2,
-    "feelsLikeC": 14.4,
+    "tempC": 14.3,
+    "feelsLikeC": 14.5,
     "humidity": 92,
-    "windKph": 5.4,
+    "windKph": 5.1,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-04T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T07:10:39.284+08:00",
+    "observedAt": "2026-12-04T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T07:20:08.291+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "埃塞俄比亚修宪 现任总理将出任总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742410.shtml",
-        "publishedAt": "2026-12-04T07:06:24.000+08:00"
+        "title": "高校给师生发“Token”，会改变什么",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+        "publishedAt": "2026-12-04T07:17:07.000+08:00"
       },
       {
-        "title": "黄仁勋出席美国参议院听证会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742418.shtml",
-        "publishedAt": "2026-12-04T07:04:06.000+08:00"
+        "title": "3.0版生效 中国东盟按下合作“加速键”",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742421.shtml",
+        "publishedAt": "2026-12-04T07:14:25.000+08:00"
       },
       {
-        "title": "12月4日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-04/10742419.shtml",
-        "publishedAt": "2026-12-04T07:00:08.000+08:00"
+        "title": "长期戴美鼻夹会损伤鼻腔 未成年人风险更高",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742420.shtml",
+        "publishedAt": "2026-12-04T07:11:29.000+08:00"
       },
       {
-        "title": "大额存单上新了 多家银行官宣开售",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
-        "publishedAt": "2026-12-04T06:49:19.000+08:00"
+        "title": "英国将禁止公共部门支付勒索软件赎金",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
+        "publishedAt": "2026-12-04T07:09:04.000+08:00"
       },
       {
-        "title": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742408.shtml",
-        "publishedAt": "2026-12-04T06:42:07.000+08:00"
+        "title": "北京短池世锦赛：中国选手唐钱婷、张展硕摘金",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742417.shtml",
+        "publishedAt": "2026-12-04T07:09:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T07:10:02.995+08:00",
+    "fetchedAt": "2026-12-04T07:20:02.462+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T12:10:38.000+08:00"
+          "resetAt": "2026-12-04T12:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T07:10:37.585+08:00",
+      "fetchedAt": "2026-12-04T07:20:06.936+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T07:10:37.593+08:00",
+      "fetchedAt": "2026-12-04T07:20:06.943+08:00",
       "error": null
     }
   }
