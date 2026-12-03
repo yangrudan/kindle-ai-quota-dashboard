@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T16:40:09.313+08:00",
+  "updatedAt": "2026-12-03T16:50:37.465+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.2,
-    "feelsLikeC": 18,
-    "humidity": 80,
-    "windKph": 11.6,
+    "tempC": 17.9,
+    "feelsLikeC": 17.7,
+    "humidity": 81,
+    "windKph": 11.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T16:40:09.313+08:00",
+    "observedAt": "2026-12-03T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T16:50:37.466+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长沙“高效办成一件事”改革办件超105万件",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742062.shtml",
-        "publishedAt": "2026-12-03T16:32:14.000+08:00"
+        "title": "直播治理法治保障研究报告发布 以长效机制保障行业健康发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742081.shtml",
+        "publishedAt": "2026-12-03T16:48:49.000+08:00"
       },
       {
-        "title": "商务部服贸司负责人介绍2026年1-10月服务贸易发展情况",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742064.shtml",
-        "publishedAt": "2026-12-03T16:31:40.000+08:00"
+        "title": "海南RCEP国际农副产品交易合作中心揭牌成立",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742078.shtml",
+        "publishedAt": "2026-12-03T16:46:55.000+08:00"
       },
       {
-        "title": "气象专家解答广东为何近期暖如初夏",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742061.shtml",
-        "publishedAt": "2026-12-03T16:30:34.000+08:00"
+        "title": "重庆璧山启动AIGC创新创作创业大赛 向全国创作者发出“邀请函”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742077.shtml",
+        "publishedAt": "2026-12-03T16:45:27.000+08:00"
       },
       {
-        "title": "“1+10”对话会突出三大关键词：创新、开放、发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742056.shtml",
-        "publishedAt": "2026-12-03T16:28:20.000+08:00"
+        "title": "从算力机房到蒙藏学校旧址 内蒙古30名高校师生启程研学",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742069.shtml",
+        "publishedAt": "2026-12-03T16:44:51.000+08:00"
       },
       {
-        "title": "12月3日“农产品批发价格200指数”比昨天下降0.03个点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742059.shtml",
-        "publishedAt": "2026-12-03T16:28:18.000+08:00"
+        "title": "别拿应急车道当捷径！北京整治电动自行车违法上路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742083.shtml",
+        "publishedAt": "2026-12-03T16:44:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T16:40:02.778+08:00",
+    "fetchedAt": "2026-12-03T16:50:02.779+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T16:40:07.531+08:00",
+      "fetchedAt": "2026-12-03T16:50:36.525+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T16:40:07.539+08:00",
+      "fetchedAt": "2026-12-03T16:50:36.534+08:00",
       "error": null
     }
   }
