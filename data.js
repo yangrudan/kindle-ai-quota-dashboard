@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T20:50:07.981+08:00",
+  "updatedAt": "2026-12-03T21:00:38.090+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 15.5,
     "feelsLikeC": 15.8,
     "humidity": 86,
-    "windKph": 5,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T20:50:07.982+08:00",
+    "observedAt": "2026-12-03T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T21:00:38.090+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "山西公布高堆遗址发掘成果 揭示晋南史前文化交流线索",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742230.shtml",
+        "publishedAt": "2026-12-03T20:49:18.000+08:00"
+      },
+      {
+        "title": "中缅边境云南打洛口岸今年出入境旅客破200万人次",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742228.shtml",
+        "publishedAt": "2026-12-03T20:48:22.000+08:00"
+      },
+      {
+        "title": "山西多措强化电诈“资金链”治理 守牢民众“钱袋子”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742236.shtml",
+        "publishedAt": "2026-12-03T20:48:06.000+08:00"
+      },
+      {
+        "title": "合肥至香港再添直飞航线 每周航班量增至8班",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742227.shtml",
+        "publishedAt": "2026-12-03T20:47:56.000+08:00"
+      },
+      {
         "title": "联合国冰冻圈科学行动十年会议在北京举行 协调实施共同愿景",
         "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742260.shtml",
         "publishedAt": "2026-12-03T20:43:04.000+08:00"
-      },
-      {
-        "title": "杭州最年轻行政区“押注”年轻人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742259.shtml",
-        "publishedAt": "2026-12-03T20:41:22.000+08:00"
-      },
-      {
-        "title": "十五日闯关尘埃落定 《两京十五日》收官",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742248.shtml",
-        "publishedAt": "2026-12-03T20:40:34.000+08:00"
-      },
-      {
-        "title": "香港民航处与马来西亚、阿曼签署低空经济合作文件",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742249.shtml",
-        "publishedAt": "2026-12-03T20:39:54.000+08:00"
-      },
-      {
-        "title": "湖南启动“人工智能进万家”活动 以旧换新拓展智能消费空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742258.shtml",
-        "publishedAt": "2026-12-03T20:39:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T20:50:02.703+08:00",
+    "fetchedAt": "2026-12-03T21:00:02.824+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T01:50:07.000+08:00"
+          "resetAt": "2026-12-04T02:00:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T20:50:06.851+08:00",
+      "fetchedAt": "2026-12-03T21:00:36.695+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T20:50:06.859+08:00",
+      "fetchedAt": "2026-12-03T21:00:36.701+08:00",
       "error": null
     }
   }
