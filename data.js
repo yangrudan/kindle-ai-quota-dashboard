@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T16:10:08.224+08:00",
+  "updatedAt": "2026-12-03T16:20:10.733+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.8,
-    "feelsLikeC": 18.7,
-    "humidity": 78,
+    "tempC": 18.5,
+    "feelsLikeC": 18.3,
+    "humidity": 79,
     "windKph": 11.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T16:10:08.224+08:00",
+    "observedAt": "2026-12-03T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T16:20:10.733+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一步即达，畅享同行 中国银行发布“中银湾区GO”个人金融服务体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742038.shtml",
-        "publishedAt": "2026-12-03T16:07:23.000+08:00"
+        "title": "质量标准认证侨智合作联盟在福州成立",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742035.shtml",
+        "publishedAt": "2026-12-03T16:18:31.000+08:00"
       },
       {
-        "title": "员工家属欠债 企业被纠缠威胁？这是“软暴力”催收",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-03/10742040.shtml",
-        "publishedAt": "2026-12-03T16:04:11.000+08:00"
+        "title": "日本民众集会 反对政府增加防卫费等动向",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742042.shtml",
+        "publishedAt": "2026-12-03T16:18:13.000+08:00"
       },
       {
-        "title": "上海轨交21号线首批列车抵沪 已开启车辆调试",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742026.shtml",
-        "publishedAt": "2026-12-03T16:01:57.000+08:00"
+        "title": "12月6日前中国南方大部气温料较常年同期偏高6℃或以上",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742034.shtml",
+        "publishedAt": "2026-12-03T16:16:59.000+08:00"
       },
       {
-        "title": "四川29个扩权赋能县实现工业增加值2744亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742025.shtml",
-        "publishedAt": "2026-12-03T16:01:19.000+08:00"
+        "title": "“暖”出圈！又一国产“神器”海外爆单",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742047.shtml",
+        "publishedAt": "2026-12-03T16:16:55.000+08:00"
       },
       {
-        "title": "西藏墨脱原创歌舞剧《墨脱情》常态化上演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742020.shtml",
-        "publishedAt": "2026-12-03T16:00:04.000+08:00"
+        "title": "成都至奥克兰往返直飞航线复航 系中国中西部唯一直飞新西兰客运航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742031.shtml",
+        "publishedAt": "2026-12-03T16:15:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T16:10:03.102+08:00",
+    "fetchedAt": "2026-12-03T16:20:03.370+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T16:10:07.101+08:00",
+      "fetchedAt": "2026-12-03T16:20:09.483+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T16:10:07.104+08:00",
+      "fetchedAt": "2026-12-03T16:20:09.492+08:00",
       "error": null
     }
   }
