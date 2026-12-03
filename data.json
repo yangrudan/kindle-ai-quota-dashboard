@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T14:10:07.730+08:00",
+  "updatedAt": "2026-12-03T14:20:08.742+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 21.7,
     "feelsLikeC": 21.8,
-    "humidity": 65,
+    "humidity": 66,
     "windKph": 10.5,
-    "windDir": "西北风",
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:10:07.730+08:00",
+    "observedAt": "2026-12-03T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T14:20:08.742+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "京津冀三地消协联合发布《除醛果冻及除醛仪产品宣称规范及平台审核指引》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741921.shtml",
-        "publishedAt": "2026-12-03T14:04:38.000+08:00"
+        "title": "新疆兵团城镇登记失业率持续保持在4%以内",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741927.shtml",
+        "publishedAt": "2026-12-03T14:14:37.000+08:00"
       },
       {
-        "title": "河北全力打造的全国产业转型升级试验区，何以受到外界关注？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741923.shtml",
-        "publishedAt": "2026-12-03T14:03:00.000+08:00"
+        "title": "这个小习惯，可能正让你变成“易胖体质”！",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741945.shtml",
+        "publishedAt": "2026-12-03T14:14:29.000+08:00"
       },
       {
-        "title": "新疆兵团社会保险覆盖范围持续扩大",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741925.shtml",
-        "publishedAt": "2026-12-03T14:00:28.000+08:00"
+        "title": "新疆油田稠油低效水平井治理首试告捷",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741928.shtml",
+        "publishedAt": "2026-12-03T14:13:45.000+08:00"
       },
       {
-        "title": "博湖县：一片湖 一条鱼 一家人",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741918.shtml",
-        "publishedAt": "2026-12-03T13:53:10.000+08:00"
+        "title": "“熊猫侠”书写生命答卷：以热血守护万家灯火",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741929.shtml",
+        "publishedAt": "2026-12-03T14:12:55.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）1.5元早餐里，藏着盐都水乡养老密码",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741909.shtml",
-        "publishedAt": "2026-12-03T13:38:09.000+08:00"
+        "title": "日本物价上涨未止 防卫预算却连年走高 民众：大错特错",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741944.shtml",
+        "publishedAt": "2026-12-03T14:12:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:10:02.682+08:00",
+    "fetchedAt": "2026-12-03T14:20:03.433+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-03T19:10:07.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-03T19:18:05.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:10:06.703+08:00",
+      "fetchedAt": "2026-12-03T14:20:07.753+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T14:10:06.712+08:00",
+      "fetchedAt": "2026-12-03T14:20:07.758+08:00",
       "error": null
     }
   }
