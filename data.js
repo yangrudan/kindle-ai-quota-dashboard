@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T21:00:38.090+08:00",
+  "updatedAt": "2026-12-03T21:10:38.969+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T21:00:38.090+08:00",
+    "fetchedAt": "2026-12-03T21:10:38.970+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山西公布高堆遗址发掘成果 揭示晋南史前文化交流线索",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742230.shtml",
-        "publishedAt": "2026-12-03T20:49:18.000+08:00"
+        "title": "700年酒香飘山间 浙江缙云石笕黄酒解锁共富“新密码”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742273.shtml",
+        "publishedAt": "2026-12-03T21:06:11.000+08:00"
       },
       {
-        "title": "中缅边境云南打洛口岸今年出入境旅客破200万人次",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742228.shtml",
-        "publishedAt": "2026-12-03T20:48:22.000+08:00"
+        "title": "广西宁明无人机“低空运蔗”破题山地采收 科技赋能产业提质增效",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742265.shtml",
+        "publishedAt": "2026-12-03T21:05:39.000+08:00"
       },
       {
-        "title": "山西多措强化电诈“资金链”治理 守牢民众“钱袋子”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742236.shtml",
-        "publishedAt": "2026-12-03T20:48:06.000+08:00"
+        "title": "12月3日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-03/10742279.shtml",
+        "publishedAt": "2026-12-03T21:05:09.000+08:00"
       },
       {
-        "title": "合肥至香港再添直飞航线 每周航班量增至8班",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742227.shtml",
-        "publishedAt": "2026-12-03T20:47:56.000+08:00"
+        "title": "广东省侨批里的法治故事分享会在汕头举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742266.shtml",
+        "publishedAt": "2026-12-03T21:03:51.000+08:00"
       },
       {
-        "title": "联合国冰冻圈科学行动十年会议在北京举行 协调实施共同愿景",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742260.shtml",
-        "publishedAt": "2026-12-03T20:43:04.000+08:00"
+        "title": "重庆“宪法宣传周”系列活动启动 七项活动覆盖城乡联动线上线下",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742264.shtml",
+        "publishedAt": "2026-12-03T21:03:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T21:00:02.824+08:00",
+    "fetchedAt": "2026-12-03T21:10:03.149+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T02:00:38.000+08:00"
+          "resetAt": "2026-12-04T02:10:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T21:00:36.695+08:00",
+      "fetchedAt": "2026-12-03T21:10:37.742+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T21:00:36.701+08:00",
+      "fetchedAt": "2026-12-03T21:10:37.752+08:00",
       "error": null
     }
   }
