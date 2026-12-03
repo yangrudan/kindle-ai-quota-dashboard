@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T09:10:08.560+08:00",
+  "updatedAt": "2026-12-03T09:20:37.271+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.3,
-    "feelsLikeC": 19.7,
-    "humidity": 84,
+    "tempC": 18.8,
+    "feelsLikeC": 20.3,
+    "humidity": 82,
     "windKph": 3.2,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-03T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T09:10:08.561+08:00",
+    "observedAt": "2026-12-03T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T09:20:37.271+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "文化“新三样”持续走红 国潮出海正青春",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741771.shtml",
+        "publishedAt": "2026-12-03T09:03:54.000+08:00"
+      },
       {
         "title": "第十届巴黎中国戏曲节揭幕",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212479.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "第十届巴黎中国戏曲节拉开帷幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741764.shtml",
         "publishedAt": "2026-12-03T08:33:20.000+08:00"
-      },
-      {
-        "title": "绳子崩断秒变“伤人利器” 千万别这样拖车",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741767.shtml",
-        "publishedAt": "2026-12-03T08:32:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T09:10:03.477+08:00",
+    "fetchedAt": "2026-12-03T09:20:02.456+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 5,
+          "usedPct": 20,
           "resetAt": "2026-12-03T14:00:59.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 16,
+          "usedPct": 19,
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T09:10:07.562+08:00",
+      "fetchedAt": "2026-12-03T09:20:36.349+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T09:10:07.570+08:00",
+      "fetchedAt": "2026-12-03T09:20:36.353+08:00",
       "error": null
     }
   }
