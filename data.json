@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:00:38.339+08:00",
+  "updatedAt": "2026-12-03T16:10:08.224+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T16:00:38.339+08:00",
+    "fetchedAt": "2026-12-03T16:10:08.224+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "西藏拉萨：老旧小区改造让居民日子更有滋味",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742019.shtml",
-        "publishedAt": "2026-12-03T15:55:54.000+08:00"
+        "title": "一步即达，畅享同行 中国银行发布“中银湾区GO”个人金融服务体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742038.shtml",
+        "publishedAt": "2026-12-03T16:07:23.000+08:00"
       },
       {
-        "title": "湖北推动科技助残 便利残障人士生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742018.shtml",
-        "publishedAt": "2026-12-03T15:51:38.000+08:00"
+        "title": "员工家属欠债 企业被纠缠威胁？这是“软暴力”催收",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-03/10742040.shtml",
+        "publishedAt": "2026-12-03T16:04:11.000+08:00"
       },
       {
-        "title": "海地最大公立医院重新开放 此前两次重启均遭暴力袭击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742023.shtml",
-        "publishedAt": "2026-12-03T15:51:26.000+08:00"
+        "title": "上海轨交21号线首批列车抵沪 已开启车辆调试",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742026.shtml",
+        "publishedAt": "2026-12-03T16:01:57.000+08:00"
       },
       {
-        "title": "商务部：持续完善海外综合服务体系，为企业出海“保驾护航”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742021.shtml",
-        "publishedAt": "2026-12-03T15:50:56.000+08:00"
+        "title": "四川29个扩权赋能县实现工业增加值2744亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742025.shtml",
+        "publishedAt": "2026-12-03T16:01:19.000+08:00"
       },
       {
-        "title": "四川将开展“好房子下乡”行动 持续提升农房品质",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742013.shtml",
-        "publishedAt": "2026-12-03T15:50:36.000+08:00"
+        "title": "西藏墨脱原创歌舞剧《墨脱情》常态化上演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742020.shtml",
+        "publishedAt": "2026-12-03T16:00:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T16:00:02.742+08:00",
+    "fetchedAt": "2026-12-03T16:10:03.102+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T16:00:36.860+08:00",
+      "fetchedAt": "2026-12-03T16:10:07.101+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T16:00:36.865+08:00",
+      "fetchedAt": "2026-12-03T16:10:07.104+08:00",
       "error": null
     }
   }
