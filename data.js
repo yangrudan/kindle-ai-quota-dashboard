@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T11:40:38.141+08:00",
+  "updatedAt": "2026-12-03T11:50:37.913+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.1,
-    "feelsLikeC": 21.3,
+    "tempC": 21.2,
+    "feelsLikeC": 21.4,
     "humidity": 71,
-    "windKph": 11.8,
+    "windKph": 11.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T11:40:38.141+08:00",
+    "observedAt": "2026-12-03T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-03T11:50:37.913+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "一枚银针的“三重刻度”——文山郑保骨伤科医院守护边疆健康与民族团结的实践",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741887.shtml",
+        "publishedAt": "2026-12-03T11:38:50.000+08:00"
+      },
+      {
+        "title": "从南极冰穹到高原星河",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741886.shtml",
+        "publishedAt": "2026-12-03T11:38:04.000+08:00"
+      },
+      {
+        "title": "A股午评：小惊喜日，超4100只个股飘红，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741889.shtml",
+        "publishedAt": "2026-12-03T11:37:00.000+08:00"
+      },
+      {
+        "title": "“时间的玫瑰——艺术五重奏的交响”活动在三峡大学橘颂音乐厅圆满举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10741884.shtml",
+        "publishedAt": "2026-12-03T11:35:10.000+08:00"
+      },
+      {
         "title": "（经济观察）重庆探矿：保障“33618”现代制造业集群体系",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741880.shtml",
         "publishedAt": "2026-12-03T11:31:54.000+08:00"
-      },
-      {
-        "title": "场景即生产力 成都锦江以实景赋能AI未来产业落地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741879.shtml",
-        "publishedAt": "2026-12-03T11:29:58.000+08:00"
-      },
-      {
-        "title": "南京大屠杀幸存者阮定东去世 登记在册的在世幸存者还剩19位",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741885.shtml",
-        "publishedAt": "2026-12-03T11:29:16.000+08:00"
-      },
-      {
-        "title": "江苏油田真6井跻身国家工业遗产 半世纪见证找油报国路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741881.shtml",
-        "publishedAt": "2026-12-03T11:28:42.000+08:00"
-      },
-      {
-        "title": "全国象棋民间棋王争霸赛陕西赛区收官 以棋为媒弘扬传统体育文化",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10741875.shtml",
-        "publishedAt": "2026-12-03T11:28:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T11:40:03.444+08:00",
+    "fetchedAt": "2026-12-03T11:50:02.650+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T11:40:37.215+08:00",
+      "fetchedAt": "2026-12-03T11:50:36.976+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T11:40:37.222+08:00",
+      "fetchedAt": "2026-12-03T11:50:36.980+08:00",
       "error": null
     }
   }
