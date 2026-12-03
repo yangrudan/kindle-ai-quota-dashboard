@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:10:09.238+08:00",
+  "updatedAt": "2026-12-03T23:20:39.539+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 14.9,
-    "feelsLikeC": 15,
+    "feelsLikeC": 14.9,
     "humidity": 90,
-    "windKph": 6.2,
+    "windKph": 6.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:10:09.238+08:00",
+    "observedAt": "2026-12-03T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T23:20:39.539+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "清唱剧《我家就在岸上住》唱响冰城",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
+        "publishedAt": "2026-12-03T23:08:44.000+08:00"
+      },
+      {
+        "title": "黎紫书再谈《流俗地》：我接近百分之百地完成了它",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742388.shtml",
+        "publishedAt": "2026-12-03T23:08:02.000+08:00"
+      },
       {
         "title": "河北唐山多点搭建平台助残障人士就业",
         "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml",
         "publishedAt": "2026-12-03T23:04:42.000+08:00"
-      },
-      {
-        "title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
-        "publishedAt": "2026-12-03T23:03:29.000+08:00"
-      },
-      {
-        "title": "国家宪法日到来前夕 鸡西多部门联动开展边境普法宣传",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742386.shtml",
-        "publishedAt": "2026-12-03T23:03:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:10:03.226+08:00",
+    "fetchedAt": "2026-12-03T23:20:02.982+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T04:10:09.000+08:00"
+          "resetAt": "2026-12-04T04:20:39.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:10:07.864+08:00",
+      "fetchedAt": "2026-12-03T23:20:37.417+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T23:10:07.872+08:00",
+      "fetchedAt": "2026-12-03T23:20:37.426+08:00",
       "error": null
     }
   }
