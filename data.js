@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T10:10:07.584+08:00",
+  "updatedAt": "2026-12-03T10:20:08.153+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.2,
-    "feelsLikeC": 21.6,
-    "humidity": 76,
-    "windKph": 4.3,
+    "tempC": 20.5,
+    "feelsLikeC": 21.7,
+    "humidity": 75,
+    "windKph": 5.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T10:10:07.584+08:00",
+    "observedAt": "2026-12-03T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T10:20:08.153+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "报告显示黄岩岛海域环境质量持续为优",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741811.shtml",
+        "publishedAt": "2026-12-03T10:11:54.000+08:00"
+      },
+      {
+        "title": "抚养费被套空、酒吧暗藏陷阱，谁为孩子撑腰",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-03/10741810.shtml",
+        "publishedAt": "2026-12-03T10:09:14.000+08:00"
+      },
       {
         "title": "重庆永川：加强数字化监管力度 持续优化营商环境 四川眉山：聚焦急难愁盼 提升为民服务水平",
         "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741803.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "一座城何以成为“人生主场”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-03/10741808.shtml",
         "publishedAt": "2026-12-03T10:03:55.000+08:00"
-      },
-      {
-        "title": "最高人民法院、最高人民检察院、公安部、司法部、应急管理部联合发布安全生产行刑衔接典型案例（第一批）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741809.shtml",
-        "publishedAt": "2026-12-03T10:03:45.000+08:00"
-      },
-      {
-        "title": "公交不跑空！进村带货送快递 增收又便民",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741804.shtml",
-        "publishedAt": "2026-12-03T10:00:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T10:10:02.699+08:00",
+    "fetchedAt": "2026-12-03T10:20:03.228+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 50,
+          "usedPct": 51,
           "resetAt": "2026-12-03T14:00:59.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T10:10:06.676+08:00",
+      "fetchedAt": "2026-12-03T10:20:07.044+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T10:10:06.684+08:00",
+      "fetchedAt": "2026-12-03T10:20:07.047+08:00",
       "error": null
     }
   }
