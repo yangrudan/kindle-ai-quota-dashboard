@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T15:50:08.786+08:00",
+  "updatedAt": "2026-12-03T16:00:38.339+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.1,
-    "feelsLikeC": 19,
-    "humidity": 77,
+    "tempC": 18.8,
+    "feelsLikeC": 18.7,
+    "humidity": 78,
     "windKph": 11.9,
-    "windDir": "北风",
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-03T15:50:08.787+08:00",
+    "observedAt": "2026-12-03T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-03T16:00:38.339+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "产业规模突破7300亿元！我国智能康复辅具产业加速发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742012.shtml",
-        "publishedAt": "2026-12-03T15:41:07.000+08:00"
+        "title": "西藏拉萨：老旧小区改造让居民日子更有滋味",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742019.shtml",
+        "publishedAt": "2026-12-03T15:55:54.000+08:00"
       },
       {
-        "title": "美众议院拟投票永久禁止中国车进入美国 中方：希停止将经贸问题政治化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742011.shtml",
-        "publishedAt": "2026-12-03T15:41:07.000+08:00"
+        "title": "湖北推动科技助残 便利残障人士生活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742018.shtml",
+        "publishedAt": "2026-12-03T15:51:38.000+08:00"
       },
       {
-        "title": "世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742008.shtml",
-        "publishedAt": "2026-12-03T15:37:13.000+08:00"
+        "title": "海地最大公立医院重新开放 此前两次重启均遭暴力袭击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742023.shtml",
+        "publishedAt": "2026-12-03T15:51:26.000+08:00"
       },
       {
-        "title": "把一捧边关土装进背包——一位西藏墨脱16年老兵的最后一次巡逻",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742006.shtml",
-        "publishedAt": "2026-12-03T15:35:05.000+08:00"
+        "title": "商务部：持续完善海外综合服务体系，为企业出海“保驾护航”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742021.shtml",
+        "publishedAt": "2026-12-03T15:50:56.000+08:00"
       },
       {
-        "title": "西藏第十一次党代会报告从民生等八个方面科学部署今后五年重点任务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742004.shtml",
-        "publishedAt": "2026-12-03T15:34:05.000+08:00"
+        "title": "四川将开展“好房子下乡”行动 持续提升农房品质",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742013.shtml",
+        "publishedAt": "2026-12-03T15:50:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T15:50:02.887+08:00",
+    "fetchedAt": "2026-12-03T16:00:02.742+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T15:50:07.450+08:00",
+      "fetchedAt": "2026-12-03T16:00:36.860+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T15:50:07.456+08:00",
+      "fetchedAt": "2026-12-03T16:00:36.865+08:00",
       "error": null
     }
   }
