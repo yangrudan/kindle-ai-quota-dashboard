@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T06:50:08.212+08:00",
+  "updatedAt": "2026-12-04T07:00:37.939+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 14.2,
-    "feelsLikeC": 14.3,
+    "feelsLikeC": 14.4,
     "humidity": 92,
-    "windKph": 5.5,
+    "windKph": 5.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-04T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T06:50:08.212+08:00",
+    "observedAt": "2026-12-04T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T07:00:37.939+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大额存单上新了 多家银行官宣开售",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
+        "publishedAt": "2026-12-04T06:49:19.000+08:00"
+      },
       {
         "title": "特朗普否认考虑撤换防长：“假报道，毫无根据”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742408.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "【2026打卡中国】一域见东方 ！外国博主探寻中国古典园林里的传承智慧（视频）",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742405.shtml",
         "publishedAt": "2026-12-04T00:50:58.000+08:00"
-      },
-      {
-        "title": "【中国游记】吃螃蟹、逛古镇、游“水上长城” 老外在江苏淮安找到了水乡的松弛感",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742404.shtml",
-        "publishedAt": "2026-12-04T00:49:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T06:50:02.981+08:00",
+    "fetchedAt": "2026-12-04T07:00:02.552+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T11:50:08.000+08:00"
+          "resetAt": "2026-12-04T12:00:37.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T06:50:06.905+08:00",
+      "fetchedAt": "2026-12-04T07:00:36.373+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T06:50:06.912+08:00",
+      "fetchedAt": "2026-12-04T07:00:36.380+08:00",
       "error": null
     }
   }
