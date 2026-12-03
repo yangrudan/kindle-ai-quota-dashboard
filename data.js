@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T13:30:08.135+08:00",
+  "updatedAt": "2026-12-03T13:40:08.196+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-03T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T13:30:08.135+08:00",
+    "fetchedAt": "2026-12-03T13:40:08.197+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "把好开辟管党治党、兴党强党新境界的着力点",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10741888.shtml",
+        "publishedAt": "2026-12-03T13:33:43.000+08:00"
+      },
       {
         "title": "12月防病提示发布：流感、鼻病毒、水痘高发",
         "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741908.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "叙利亚驻土耳其大使馆关闭14年后重新开放",
         "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741900.shtml",
         "publishedAt": "2026-12-03T13:07:37.000+08:00"
-      },
-      {
-        "title": "英国宣布制裁参与俄“黎明”卫星系统研发的企业",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741906.shtml",
-        "publishedAt": "2026-12-03T13:03:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T13:30:02.693+08:00",
+    "fetchedAt": "2026-12-03T13:40:03.275+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T13:30:07.017+08:00",
+      "fetchedAt": "2026-12-03T13:40:07.251+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T13:30:07.026+08:00",
+      "fetchedAt": "2026-12-03T13:40:07.260+08:00",
       "error": null
     }
   }
