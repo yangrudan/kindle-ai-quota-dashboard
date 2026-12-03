@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T14:20:08.742+08:00",
+  "updatedAt": "2026-12-03T14:30:09.082+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.7,
-    "feelsLikeC": 21.8,
+    "tempC": 21.5,
+    "feelsLikeC": 21.6,
     "humidity": 66,
     "windKph": 10.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T14:20:08.742+08:00",
+    "observedAt": "2026-12-03T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T14:30:09.082+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆兵团城镇登记失业率持续保持在4%以内",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741927.shtml",
-        "publishedAt": "2026-12-03T14:14:37.000+08:00"
+        "title": "央行：将进一步完善人工智能企业融资支持体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741959.shtml",
+        "publishedAt": "2026-12-03T14:25:09.000+08:00"
       },
       {
-        "title": "这个小习惯，可能正让你变成“易胖体质”！",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-03/10741945.shtml",
-        "publishedAt": "2026-12-03T14:14:29.000+08:00"
+        "title": "台北市影音公会理事长：交流应是双向的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741940.shtml",
+        "publishedAt": "2026-12-03T14:24:53.000+08:00"
       },
       {
-        "title": "新疆油田稠油低效水平井治理首试告捷",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741928.shtml",
-        "publishedAt": "2026-12-03T14:13:45.000+08:00"
+        "title": "中国“两高”等发布案例 从严惩处安全生产犯罪",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741939.shtml",
+        "publishedAt": "2026-12-03T14:23:43.000+08:00"
       },
       {
-        "title": "“熊猫侠”书写生命答卷：以热血守护万家灯火",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741929.shtml",
-        "publishedAt": "2026-12-03T14:12:55.000+08:00"
+        "title": "30万珍稀候鸟南下广东过冬，藏着何种生态密码？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741948.shtml",
+        "publishedAt": "2026-12-03T14:23:07.000+08:00"
       },
       {
-        "title": "日本物价上涨未止 防卫预算却连年走高 民众：大错特错",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741944.shtml",
-        "publishedAt": "2026-12-03T14:12:11.000+08:00"
+        "title": "未获授权却精准催缴 起底停车缴费“中间商”生意经",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741957.shtml",
+        "publishedAt": "2026-12-03T14:23:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T14:20:03.433+08:00",
+    "fetchedAt": "2026-12-03T14:30:03.229+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-09T13:43:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T14:20:07.753+08:00",
+      "fetchedAt": "2026-12-03T14:30:07.663+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T14:20:07.758+08:00",
+      "fetchedAt": "2026-12-03T14:30:07.672+08:00",
       "error": null
     }
   }
