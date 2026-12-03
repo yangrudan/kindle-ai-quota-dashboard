@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T17:20:08.387+08:00",
+  "updatedAt": "2026-12-03T17:30:08.349+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.4,
-    "feelsLikeC": 17.2,
+    "tempC": 17.3,
+    "feelsLikeC": 17.1,
     "humidity": 81,
-    "windKph": 10.7,
+    "windKph": 10.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T17:20:08.387+08:00",
+    "observedAt": "2026-12-03T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T17:30:08.349+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "央行：将开展8000亿元买断式逆回购操作 期限为3个月",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742122.shtml",
-        "publishedAt": "2026-12-03T17:13:36.000+08:00"
+        "title": "吉林校园掀起冰雪热 预热长春大冬会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742126.shtml",
+        "publishedAt": "2026-12-03T17:24:17.000+08:00"
       },
       {
-        "title": "第29届中国（海南）国际热带农产品冬季交易会在海口开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742118.shtml",
-        "publishedAt": "2026-12-03T17:12:10.000+08:00"
+        "title": "昌九高铁接触网开始送电 为全线联调联试提供必要条件",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742127.shtml",
+        "publishedAt": "2026-12-03T17:23:47.000+08:00"
       },
       {
-        "title": "高校向师生每周免费提供1亿Token “算力福利”为何成学习新标配",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-03/10742119.shtml",
-        "publishedAt": "2026-12-03T17:11:32.000+08:00"
+        "title": "今年新疆贸促会签发原产地证书超7万份",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742128.shtml",
+        "publishedAt": "2026-12-03T17:22:39.000+08:00"
       },
       {
-        "title": "第五届湖南（岳阳）口岸经贸博览会开幕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742121.shtml",
-        "publishedAt": "2026-12-03T17:10:20.000+08:00"
+        "title": "把加强党性修养作为终身课题 | 读懂二十届五中全会精神③",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-03/10742108.shtml",
+        "publishedAt": "2026-12-03T17:19:57.000+08:00"
       },
       {
-        "title": "打游戏结识“男友”从未见面 女子两年转账70余万元才发现被骗",
-        "url": "https://www.chinanews.com.cn/life/2026/12-03/10742115.shtml",
-        "publishedAt": "2026-12-03T17:06:54.000+08:00"
+        "title": "“关东情·冰雪暖世界”计次票升级 32站串起东北冰雪游",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742125.shtml",
+        "publishedAt": "2026-12-03T17:17:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T17:20:02.753+08:00",
+    "fetchedAt": "2026-12-03T17:30:02.425+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T17:20:07.360+08:00",
+      "fetchedAt": "2026-12-03T17:30:06.865+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T17:20:07.366+08:00",
+      "fetchedAt": "2026-12-03T17:30:06.871+08:00",
       "error": null
     }
   }
