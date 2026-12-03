@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T20:20:08.619+08:00",
+  "updatedAt": "2026-12-03T20:30:07.711+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.2,
-    "feelsLikeC": 16.5,
+    "tempC": 15.5,
+    "feelsLikeC": 15.7,
     "humidity": 85,
-    "windKph": 5.6,
+    "windKph": 5.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-03T20:20:08.619+08:00",
+    "observedAt": "2026-12-03T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-03T20:30:07.712+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国央行将开展8000亿元买断式逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742241.shtml",
+        "publishedAt": "2026-12-03T20:26:27.000+08:00"
+      },
+      {
+        "title": "上海浦东国际机场举办“沪航2026”应急救援综合演练",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742237.shtml",
+        "publishedAt": "2026-12-03T20:22:45.000+08:00"
+      },
+      {
+        "title": "唐钱婷夺得北京短池世锦赛中国队首金",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742247.shtml",
+        "publishedAt": "2026-12-03T20:19:22.000+08:00"
+      },
+      {
+        "title": "侨界新生代走进浙江安吉 探寻美丽乡村蝶变“密码”",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212540.shtml",
+        "publishedAt": "2026-12-03T20:10:12.000+08:00"
+      },
+      {
         "title": "【好评中国】中安时评 | 消费“热力图”花样翻新，市井烟火长出经济新生态、生活新质感",
         "url": "https://www.chinanews.com.cn/ll/2026/12-03/10742229.shtml",
         "publishedAt": "2026-12-03T20:00:07.000+08:00"
-      },
-      {
-        "title": "云南以支持腾冲科学家论坛成果落地为导向，推动科技强省",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742210.shtml",
-        "publishedAt": "2026-12-03T19:58:47.000+08:00"
-      },
-      {
-        "title": "今年以来山西警方破获电诈案件5639起 返还被骗资金1.9亿元",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742213.shtml",
-        "publishedAt": "2026-12-03T19:57:49.000+08:00"
-      },
-      {
-        "title": "成都都市圈四市将建立联合招商机制 推进产业错位发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742217.shtml",
-        "publishedAt": "2026-12-03T19:57:21.000+08:00"
-      },
-      {
-        "title": "地铁主题全龄友好公益体验馆亮相京港地铁",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742224.shtml",
-        "publishedAt": "2026-12-03T19:56:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T20:20:02.747+08:00",
+    "fetchedAt": "2026-12-03T20:30:02.827+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T20:20:07.070+08:00",
+      "fetchedAt": "2026-12-03T20:30:06.731+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T20:20:07.078+08:00",
+      "fetchedAt": "2026-12-03T20:30:06.738+08:00",
       "error": null
     }
   }
