@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T21:10:38.969+08:00",
+  "updatedAt": "2026-12-03T21:20:40.607+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.5,
-    "feelsLikeC": 15.8,
-    "humidity": 86,
+    "tempC": 15.4,
+    "feelsLikeC": 15.7,
+    "humidity": 87,
     "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T21:10:38.970+08:00",
+    "observedAt": "2026-12-03T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T21:20:40.607+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "700年酒香飘山间 浙江缙云石笕黄酒解锁共富“新密码”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742273.shtml",
-        "publishedAt": "2026-12-03T21:06:11.000+08:00"
+        "title": "湖北襄阳全方位织密乡村民生保障网",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742284.shtml",
+        "publishedAt": "2026-12-03T21:15:39.000+08:00"
       },
       {
-        "title": "广西宁明无人机“低空运蔗”破题山地采收 科技赋能产业提质增效",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742265.shtml",
-        "publishedAt": "2026-12-03T21:05:39.000+08:00"
+        "title": "评论：“中国确定性”是一种被世界需要的力量",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742275.shtml",
+        "publishedAt": "2026-12-03T21:14:29.000+08:00"
       },
       {
-        "title": "12月3日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-03/10742279.shtml",
-        "publishedAt": "2026-12-03T21:05:09.000+08:00"
+        "title": "破世界纪录！张展硕夺得短池世锦赛男子400米自由泳金牌",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742283.shtml",
+        "publishedAt": "2026-12-03T21:14:23.000+08:00"
       },
       {
-        "title": "广东省侨批里的法治故事分享会在汕头举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742266.shtml",
-        "publishedAt": "2026-12-03T21:03:51.000+08:00"
+        "title": "山西热血青年捐献造血干细胞：能救一个人是一件幸福的事",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742272.shtml",
+        "publishedAt": "2026-12-03T21:13:31.000+08:00"
       },
       {
-        "title": "重庆“宪法宣传周”系列活动启动 七项活动覆盖城乡联动线上线下",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742264.shtml",
-        "publishedAt": "2026-12-03T21:03:23.000+08:00"
+        "title": "海外华媒走进福建霞浦：民宿集群如何解锁渔村“共富密码”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742278.shtml",
+        "publishedAt": "2026-12-03T21:13:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T21:10:03.149+08:00",
+    "fetchedAt": "2026-12-03T21:20:03.117+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T02:10:38.000+08:00"
+          "resetAt": "2026-12-04T02:20:40.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T21:10:37.742+08:00",
+      "fetchedAt": "2026-12-03T21:20:38.894+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T21:10:37.752+08:00",
+      "fetchedAt": "2026-12-03T21:20:38.904+08:00",
       "error": null
     }
   }
