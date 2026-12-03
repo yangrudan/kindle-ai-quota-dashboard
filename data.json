@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T17:10:08.460+08:00",
+  "updatedAt": "2026-12-03T17:20:08.387+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.6,
-    "feelsLikeC": 17.4,
+    "tempC": 17.4,
+    "feelsLikeC": 17.2,
     "humidity": 81,
-    "windKph": 11,
+    "windKph": 10.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-03T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T17:10:08.460+08:00",
+    "observedAt": "2026-12-03T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-03T17:20:08.387+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“第三只眼看中国”短视频大赛分享会聚焦跨文化叙事",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742109.shtml",
-        "publishedAt": "2026-12-03T17:02:30.000+08:00"
+        "title": "央行：将开展8000亿元买断式逆回购操作 期限为3个月",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742122.shtml",
+        "publishedAt": "2026-12-03T17:13:36.000+08:00"
       },
       {
-        "title": "戏剧跨界“融”果香 助力赣南脐橙出海",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742098.shtml",
-        "publishedAt": "2026-12-03T17:01:46.000+08:00"
+        "title": "第29届中国（海南）国际热带农产品冬季交易会在海口开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-03/10742118.shtml",
+        "publishedAt": "2026-12-03T17:12:10.000+08:00"
       },
       {
-        "title": "一杯咖啡串起桂台两地情",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742096.shtml",
-        "publishedAt": "2026-12-03T17:01:44.000+08:00"
+        "title": "高校向师生每周免费提供1亿Token “算力福利”为何成学习新标配",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-03/10742119.shtml",
+        "publishedAt": "2026-12-03T17:11:32.000+08:00"
       },
       {
-        "title": "一路寻声，一路寻根",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10742114.shtml",
-        "publishedAt": "2026-12-03T17:01:06.000+08:00"
+        "title": "第五届湖南（岳阳）口岸经贸博览会开幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742121.shtml",
+        "publishedAt": "2026-12-03T17:10:20.000+08:00"
       },
       {
-        "title": "泰州统战：以“双晒双比”行动提升大统战工作效能",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-03/10742112.shtml",
-        "publishedAt": "2026-12-03T17:01:02.000+08:00"
+        "title": "打游戏结识“男友”从未见面 女子两年转账70余万元才发现被骗",
+        "url": "https://www.chinanews.com.cn/life/2026/12-03/10742115.shtml",
+        "publishedAt": "2026-12-03T17:06:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T17:10:03.158+08:00",
+    "fetchedAt": "2026-12-03T17:20:02.753+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T17:10:07.228+08:00",
+      "fetchedAt": "2026-12-03T17:20:07.360+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T17:10:07.233+08:00",
+      "fetchedAt": "2026-12-03T17:20:07.366+08:00",
       "error": null
     }
   }
