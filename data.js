@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:00:08.988+08:00",
+  "updatedAt": "2026-12-03T23:10:09.238+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-03T23:00:08.988+08:00",
+    "fetchedAt": "2026-12-03T23:10:09.238+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国—东盟经贸中心与首批企业出海服务生态伙伴签约",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742378.shtml",
-        "publishedAt": "2026-12-03T22:54:01.000+08:00"
+        "title": "河北唐山多点搭建平台助残障人士就业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742382.shtml",
+        "publishedAt": "2026-12-03T23:06:04.000+08:00"
       },
       {
-        "title": "五位农业农村领域代表共话科技兴农强农",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml",
-        "publishedAt": "2026-12-03T22:53:21.000+08:00"
+        "title": "侨商侨校双向赋能广州国际商业港建设",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-03/10742381.shtml",
+        "publishedAt": "2026-12-03T23:05:18.000+08:00"
       },
       {
-        "title": "从后端维权到前端布局 知产联盟为原创设计筑起“护城河”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742376.shtml",
-        "publishedAt": "2026-12-03T22:44:28.000+08:00"
+        "title": "如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml",
+        "publishedAt": "2026-12-03T23:04:42.000+08:00"
       },
       {
-        "title": "2027“在上海定制你的新年”跨年迎新消费季活动启动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742374.shtml",
-        "publishedAt": "2026-12-03T22:42:48.000+08:00"
+        "title": "广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml",
+        "publishedAt": "2026-12-03T23:03:29.000+08:00"
       },
       {
-        "title": "中国队进行短道速滑世巡赛北京站赛前训练",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-03/1212551.shtml",
-        "publishedAt": "2026-12-03T22:41:38.000+08:00"
+        "title": "国家宪法日到来前夕 鸡西多部门联动开展边境普法宣传",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742386.shtml",
+        "publishedAt": "2026-12-03T23:03:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T23:00:03.466+08:00",
+    "fetchedAt": "2026-12-03T23:10:03.226+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T04:00:08.000+08:00"
+          "resetAt": "2026-12-04T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:00:07.804+08:00",
+      "fetchedAt": "2026-12-03T23:10:07.864+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T23:00:07.809+08:00",
+      "fetchedAt": "2026-12-03T23:10:07.872+08:00",
       "error": null
     }
   }
