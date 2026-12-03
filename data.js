@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T19:30:08.082+08:00",
+  "updatedAt": "2026-12-03T19:40:09.214+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-03T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-03T19:30:08.082+08:00",
+    "fetchedAt": "2026-12-03T19:40:09.214+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年中国新能源汽车行业用户满意度指数同比持平",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742194.shtml",
-        "publishedAt": "2026-12-03T19:21:09.000+08:00"
+        "title": "普拉达集团宣布更名为1913集团",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10742204.shtml",
+        "publishedAt": "2026-12-03T19:35:24.000+08:00"
       },
       {
-        "title": "重庆发布2026重庆民营企业100强榜单 入围门槛增幅创近五年新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742193.shtml",
-        "publishedAt": "2026-12-03T19:20:55.000+08:00"
+        "title": "从国际都市回到高原牧区 两名藏族大学生返乡记",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742203.shtml",
+        "publishedAt": "2026-12-03T19:34:22.000+08:00"
       },
       {
-        "title": "重庆西部陆海新通道中老班列累计运输货值超50亿元",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742188.shtml",
-        "publishedAt": "2026-12-03T19:18:51.000+08:00"
+        "title": "粤港澳大湾区五大机场签备忘录 促加强入境旅游合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742200.shtml",
+        "publishedAt": "2026-12-03T19:33:28.000+08:00"
       },
       {
-        "title": "数字场景“扎根”街巷 山东夯实基层善治底座",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742181.shtml",
-        "publishedAt": "2026-12-03T19:13:21.000+08:00"
+        "title": "第二届“丹青颂华诞”刀郎农民画展亮相八达岭长城",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742196.shtml",
+        "publishedAt": "2026-12-03T19:32:50.000+08:00"
       },
       {
-        "title": "中老铁路开通5年 已运送133个国家和地区出入境人员超103万人次",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742186.shtml",
-        "publishedAt": "2026-12-03T19:13:15.000+08:00"
+        "title": "（经济观察）海南离岛免税销售额突破3000亿元 产业加速升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742201.shtml",
+        "publishedAt": "2026-12-03T19:32:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-03T19:30:02.684+08:00",
+    "fetchedAt": "2026-12-03T19:40:03.261+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T19:30:06.983+08:00",
+      "fetchedAt": "2026-12-03T19:40:07.500+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-03T19:30:06.991+08:00",
+      "fetchedAt": "2026-12-03T19:40:07.508+08:00",
       "error": null
     }
   }
