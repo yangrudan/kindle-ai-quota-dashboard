@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T10:20:38.140+08:00",
+  "updatedAt": "2026-12-04T10:30:08.308+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 18.7,
-    "feelsLikeC": 19.4,
-    "humidity": 78,
-    "windKph": 5.4,
+    "tempC": 19.3,
+    "feelsLikeC": 19.9,
+    "humidity": 76,
+    "windKph": 6.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T10:20:38.140+08:00",
+    "observedAt": "2026-12-04T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T10:30:08.308+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "港交所将讨论增设早间及晚间交易时段",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742526.shtml",
+        "publishedAt": "2026-12-04T10:19:35.000+08:00"
+      },
       {
         "title": "中国广电携网络视听平台上线“重温经典·强国向未来”公益展播专区",
         "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742525.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "教育部：我国基础教育总体达到世界高收入国家平均水平",
         "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742524.shtml",
         "publishedAt": "2026-12-04T10:08:48.000+08:00"
-      },
-      {
-        "title": "国家统计局：11月下旬流通领域重要生产资料7种产品价格上涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742513.shtml",
-        "publishedAt": "2026-12-04T10:08:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T10:20:02.898+08:00",
+    "fetchedAt": "2026-12-04T10:30:03.622+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T10:20:37.149+08:00",
+      "fetchedAt": "2026-12-04T10:30:07.358+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T10:20:37.158+08:00",
+      "fetchedAt": "2026-12-04T10:30:07.361+08:00",
       "error": null
     }
   }
