@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T19:50:08.328+08:00",
+  "updatedAt": "2026-12-04T20:00:08.274+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.5,
-    "feelsLikeC": 20.3,
+    "tempC": 19.3,
+    "feelsLikeC": 20.1,
     "humidity": 81,
-    "windKph": 8.8,
+    "windKph": 8.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T19:50:08.328+08:00",
+    "observedAt": "2026-12-04T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T20:00:08.274+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "潮汕英歌舞点燃上海商业街区 吸引众多游客驻足观赏",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742963.shtml",
-        "publishedAt": "2026-12-04T19:48:52.000+08:00"
+        "title": "2026年四川省“年度法治人物”揭晓",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742966.shtml",
+        "publishedAt": "2026-12-04T19:53:50.000+08:00"
       },
       {
-        "title": "第二届中国（拉萨）—尼泊尔经贸推介会在加德满都举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742959.shtml",
-        "publishedAt": "2026-12-04T19:41:23.000+08:00"
+        "title": "吉林发力“人工智能+” 2030年产业规模欲达千亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742965.shtml",
+        "publishedAt": "2026-12-04T19:53:30.000+08:00"
       },
       {
-        "title": "证监会就证券市场内幕交易案行政处罚实施规则公开征求意见",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742957.shtml",
-        "publishedAt": "2026-12-04T19:39:55.000+08:00"
+        "title": "昆明机场口岸今年至今出入境人员突破370万人次 已超去年全年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742970.shtml",
+        "publishedAt": "2026-12-04T19:53:26.000+08:00"
       },
       {
-        "title": "证监会就利用未公开信息交易案行政处罚实施规则公开征求意见",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742956.shtml",
-        "publishedAt": "2026-12-04T19:38:05.000+08:00"
+        "title": "云南巧家举办龙舟大赛 20余所高校健儿逐浪金沙江",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742964.shtml",
+        "publishedAt": "2026-12-04T19:52:36.000+08:00"
       },
       {
-        "title": "河北石家庄多元演艺形态带火冬日夜经济",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742951.shtml",
-        "publishedAt": "2026-12-04T19:35:35.000+08:00"
+        "title": "拍出此刻 第11届青葱计划正式启动",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742961.shtml",
+        "publishedAt": "2026-12-04T19:52:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T19:50:03.015+08:00",
+    "fetchedAt": "2026-12-04T20:00:02.962+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T00:50:08.000+08:00"
+          "resetAt": "2026-12-05T01:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T19:50:07.230+08:00",
+      "fetchedAt": "2026-12-04T20:00:07.176+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T19:50:07.240+08:00",
+      "fetchedAt": "2026-12-04T20:00:07.185+08:00",
       "error": null
     }
   }
