@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T23:30:08.516+08:00",
+  "updatedAt": "2026-12-04T23:40:08.221+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T23:30:08.516+08:00",
+    "fetchedAt": "2026-12-04T23:40:08.222+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "良法善治·回响｜普法有腔调",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-04/10743124.shtml",
+        "publishedAt": "2026-12-04T23:34:44.000+08:00"
+      },
+      {
+        "title": "【中国游记】中式“量体裁衣”火了！外国人为啥爱来这里做衣服？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743123.shtml",
+        "publishedAt": "2026-12-04T23:31:08.000+08:00"
+      },
       {
         "title": "从产地标签到“小时级”出海：义乌市场如何通联全球",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "别让“毛孩子”的便利，啃噬“真孩子”的权益",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743119.shtml",
         "publishedAt": "2026-12-04T23:12:09.000+08:00"
-      },
-      {
-        "title": "海丝法务区福州片区涉外法律服务交流暨成果推介会举行",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10743114.shtml",
-        "publishedAt": "2026-12-04T22:45:47.000+08:00"
-      },
-      {
-        "title": "中越边关残疾人体育交流活动举行 搭建跨境助残交流平台",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743116.shtml",
-        "publishedAt": "2026-12-04T22:44:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T23:30:02.376+08:00",
+    "fetchedAt": "2026-12-04T23:40:02.909+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T04:30:08.000+08:00"
+          "resetAt": "2026-12-05T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T23:30:07.177+08:00",
+      "fetchedAt": "2026-12-04T23:40:06.936+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T23:30:07.185+08:00",
+      "fetchedAt": "2026-12-04T23:40:06.946+08:00",
       "error": null
     }
   }
