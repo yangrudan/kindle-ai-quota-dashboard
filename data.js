@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T13:50:09.597+08:00",
+  "updatedAt": "2026-12-04T14:00:09.170+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 25.1,
-    "feelsLikeC": 25.8,
-    "humidity": 56,
-    "windKph": 8.3,
+    "tempC": 25.3,
+    "feelsLikeC": 26,
+    "humidity": 55,
+    "windKph": 8.7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T13:50:09.597+08:00",
+    "observedAt": "2026-12-04T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T14:00:09.170+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "年内已有11张支付牌照注销",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742657.shtml",
+        "publishedAt": "2026-12-04T13:50:16.000+08:00"
+      },
       {
         "title": "中国供应“链”接巴西 华商如何借势转型？",
         "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742652.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "法国时评人贝特朗：“这里是地球上被谣言抹黑最多的地方” | 真相",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742604.shtml",
         "publishedAt": "2026-12-04T13:40:48.000+08:00"
-      },
-      {
-        "title": "2026年第四批“中国好人榜”发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742649.shtml",
-        "publishedAt": "2026-12-04T13:39:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T13:50:02.912+08:00",
+    "fetchedAt": "2026-12-04T14:00:02.808+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 37,
+          "usedPct": 41,
           "resetAt": "2026-12-04T14:22:37.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 6,
+          "usedPct": 7,
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T13:50:07.970+08:00",
+      "fetchedAt": "2026-12-04T14:00:07.916+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T13:50:07.974+08:00",
+      "fetchedAt": "2026-12-04T14:00:07.925+08:00",
       "error": null
     }
   }
