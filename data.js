@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T15:00:09.442+08:00",
+  "updatedAt": "2026-12-04T15:10:38.671+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-04T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T15:00:09.442+08:00",
+    "fetchedAt": "2026-12-04T15:10:38.672+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "烟台民建基层组织积极学习党的二十届五中全会精神",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742691.shtml",
-        "publishedAt": "2026-12-04T14:50:57.000+08:00"
+        "title": "印尼央行驳斥印尼盾汇率跌至“18800”传闻",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742681.shtml",
+        "publishedAt": "2026-12-04T15:03:52.000+08:00"
       },
       {
-        "title": "上海马拉松迎30周年 赛事终点首次调整",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742689.shtml",
-        "publishedAt": "2026-12-04T14:50:19.000+08:00"
+        "title": "君诚泰屿新材料科技（新疆）有限公司投产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742694.shtml",
+        "publishedAt": "2026-12-04T15:03:48.000+08:00"
       },
       {
-        "title": "抚州民盟走进西邓村，把冬日暖意送到老人身边",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742688.shtml",
-        "publishedAt": "2026-12-04T14:46:51.000+08:00"
+        "title": "以色列组阁阵营多党达成共识 推动组建新政府",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742669.shtml",
+        "publishedAt": "2026-12-04T15:03:08.000+08:00"
       },
       {
-        "title": "第四届广东林业博览会现场签约金额超193亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742687.shtml",
-        "publishedAt": "2026-12-04T14:44:13.000+08:00"
+        "title": "“青聚鸠兹 科创芜湖”——九三学社芜湖市委青工委开展低空经济专题调研",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742704.shtml",
+        "publishedAt": "2026-12-04T15:02:34.000+08:00"
       },
       {
-        "title": "近百只东方白鹳飞抵江西九江八里湖水域",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742627.shtml",
-        "publishedAt": "2026-12-04T14:42:09.000+08:00"
+        "title": "统战助力乡村振兴 江西上高“钓”出增收新路子",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742693.shtml",
+        "publishedAt": "2026-12-04T15:01:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T15:00:03.241+08:00",
+    "fetchedAt": "2026-12-04T15:10:02.766+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T15:00:07.738+08:00",
+      "fetchedAt": "2026-12-04T15:10:37.595+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T15:00:07.742+08:00",
+      "fetchedAt": "2026-12-04T15:10:37.602+08:00",
       "error": null
     }
   }
