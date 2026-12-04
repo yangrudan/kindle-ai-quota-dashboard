@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T16:50:08.789+08:00",
+  "updatedAt": "2026-12-04T17:00:07.904+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.5,
-    "feelsLikeC": 24.1,
-    "humidity": 71,
-    "windKph": 5.6,
+    "tempC": 22,
+    "feelsLikeC": 23.5,
+    "humidity": 73,
+    "windKph": 6.2,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T16:50:08.789+08:00",
+    "observedAt": "2026-12-04T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T17:00:07.904+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海口海关龙昆北院区4号铺面公开招租公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742845.shtml",
-        "publishedAt": "2026-12-04T16:48:04.000+08:00"
+        "title": "绿色转型 交旅融合：长三角交通一体化驶入“快车道”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742849.shtml",
+        "publishedAt": "2026-12-04T16:58:24.000+08:00"
       },
       {
-        "title": "海南在南繁种业和深海科技领域探索“沙盒监管”改革",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742837.shtml",
-        "publishedAt": "2026-12-04T16:48:00.000+08:00"
+        "title": "6万字侨史写不尽200年乡愁",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742848.shtml",
+        "publishedAt": "2026-12-04T16:56:46.000+08:00"
       },
       {
-        "title": "“智枢”“智联” “天穹”“天戈” 等智能化网信体系将集中亮相中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742844.shtml",
-        "publishedAt": "2026-12-04T16:47:48.000+08:00"
+        "title": "珠江委启动今年首次“压咸补淡”水量调度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742847.shtml",
+        "publishedAt": "2026-12-04T16:56:22.000+08:00"
       },
       {
-        "title": "江西篁岭古村：景色缤纷引客来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742810.shtml",
-        "publishedAt": "2026-12-04T16:47:10.000+08:00"
+        "title": "中小银行掀大额存单发行潮 行业竞争格局生变",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742854.shtml",
+        "publishedAt": "2026-12-04T16:56:04.000+08:00"
       },
       {
-        "title": "2026中韩（盐城）产业园经贸合作交流会举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742835.shtml",
-        "publishedAt": "2026-12-04T16:47:06.000+08:00"
+        "title": "东西问·大使记丨从复旦博士到尼泊尔驻华大使：高亮带着“百日清单”赴京",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-04/10742840.shtml",
+        "publishedAt": "2026-12-04T16:55:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T16:50:02.869+08:00",
+    "fetchedAt": "2026-12-04T17:00:02.640+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
-          "resetAt": "2026-12-04T19:46:53.000+08:00"
+          "usedPct": 7,
+          "resetAt": "2026-12-04T19:46:52.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T16:50:07.557+08:00",
+      "fetchedAt": "2026-12-04T17:00:06.758+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T16:50:07.567+08:00",
+      "fetchedAt": "2026-12-04T17:00:06.767+08:00",
       "error": null
     }
   }
