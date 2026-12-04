@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T11:50:08.767+08:00",
+  "updatedAt": "2026-12-04T12:00:09.311+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22,
-    "feelsLikeC": 22.4,
-    "humidity": 67,
-    "windKph": 9.8,
+    "tempC": 22.5,
+    "feelsLikeC": 22.9,
+    "humidity": 65,
+    "windKph": 9.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T11:50:08.768+08:00",
+    "observedAt": "2026-12-04T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T12:00:09.312+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742611.shtml",
+        "publishedAt": "2026-12-04T11:54:58.000+08:00"
+      },
+      {
+        "title": "武契奇所属政党决定不参加本月举行的塞总统选举",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742593.shtml",
+        "publishedAt": "2026-12-04T11:49:28.000+08:00"
+      },
       {
         "title": "A股午评：近4900只个股飘绿，三大指数集体收跌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742609.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "勇毅前行开新局——2026年中国经济回望丨加快建设先进制造业集群 拓展中国制造新优势",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742527.shtml",
         "publishedAt": "2026-12-04T11:31:59.000+08:00"
-      },
-      {
-        "title": "统战聚力、科创赋能 临沂市罗庄区打造“沂科新创”实践创新基地",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742608.shtml",
-        "publishedAt": "2026-12-04T11:31:25.000+08:00"
-      },
-      {
-        "title": "重塑全党 改变中国——中央八项规定出台十四年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742580.shtml",
-        "publishedAt": "2026-12-04T11:30:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T11:50:02.996+08:00",
+    "fetchedAt": "2026-12-04T12:00:03.513+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T11:50:07.730+08:00",
+      "fetchedAt": "2026-12-04T12:00:07.994+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T11:50:07.739+08:00",
+      "fetchedAt": "2026-12-04T12:00:08.003+08:00",
       "error": null
     }
   }
