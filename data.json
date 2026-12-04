@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T13:20:08.702+08:00",
+  "updatedAt": "2026-12-04T13:30:38.325+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24.4,
-    "feelsLikeC": 25.3,
-    "humidity": 59,
-    "windKph": 7,
+    "tempC": 24.8,
+    "feelsLikeC": 25.6,
+    "humidity": 58,
+    "windKph": 7.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T13:20:08.702+08:00",
+    "observedAt": "2026-12-04T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T13:30:38.325+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "印尼杭州商会为雅加达当地残障院和孤儿院献爱心",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742630.shtml",
-        "publishedAt": "2026-12-04T13:16:40.000+08:00"
+        "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
+        "publishedAt": "2026-12-04T13:22:45.000+08:00"
       },
       {
-        "title": "中国最高法发布案例 明确权责维护正当物业秩序",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742628.shtml",
-        "publishedAt": "2026-12-04T13:15:52.000+08:00"
+        "title": "古都大同出入境旅客连续两年超5万人次 内陆枢纽能级跃升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742637.shtml",
+        "publishedAt": "2026-12-04T13:22:45.000+08:00"
       },
       {
-        "title": "人民币中间价站上四年多高点 与美元呈现“双强”格局",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742633.shtml",
-        "publishedAt": "2026-12-04T13:14:40.000+08:00"
+        "title": "东航筹划2027年开通上海至奥克兰至圣地亚哥航线 构建亚太与南美空中新通道",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742636.shtml",
+        "publishedAt": "2026-12-04T13:21:21.000+08:00"
       },
       {
-        "title": "学子在深比“AI+建筑” 同答“建好房”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742626.shtml",
-        "publishedAt": "2026-12-04T13:14:30.000+08:00"
+        "title": "（乡村行·看振兴）福建尤溪：油茶果挂满枝头 产业融合铺就增收路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742632.shtml",
+        "publishedAt": "2026-12-04T13:21:17.000+08:00"
       },
       {
-        "title": "从中国味道到荷兰非遗 “火肉”何以征服异国舌尖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742625.shtml",
-        "publishedAt": "2026-12-04T13:08:32.000+08:00"
+        "title": "第六届粤港澳大湾区文化艺术节在广州收官",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742634.shtml",
+        "publishedAt": "2026-12-04T13:20:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T13:20:02.898+08:00",
+    "fetchedAt": "2026-12-04T13:30:02.513+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T13:20:07.041+08:00",
+      "fetchedAt": "2026-12-04T13:30:37.219+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T13:20:07.050+08:00",
+      "fetchedAt": "2026-12-04T13:30:37.228+08:00",
       "error": null
     }
   }
