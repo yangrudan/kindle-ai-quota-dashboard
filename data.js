@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T16:40:13.384+08:00",
+  "updatedAt": "2026-12-04T16:50:08.789+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.1,
-    "feelsLikeC": 24.8,
-    "humidity": 68,
-    "windKph": 5.1,
+    "tempC": 22.5,
+    "feelsLikeC": 24.1,
+    "humidity": 71,
+    "windKph": 5.6,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T16:40:13.385+08:00",
+    "observedAt": "2026-12-04T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T16:50:08.789+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "贵州家庭医生“敲门”送健康 失能老人居家有“医”靠",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742832.shtml",
-        "publishedAt": "2026-12-04T16:37:15.000+08:00"
+        "title": "海口海关龙昆北院区4号铺面公开招租公告",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742845.shtml",
+        "publishedAt": "2026-12-04T16:48:04.000+08:00"
       },
       {
-        "title": "三组数据折射粤港澳大湾区文化艺术节之变",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742811.shtml",
-        "publishedAt": "2026-12-04T16:37:09.000+08:00"
+        "title": "海南在南繁种业和深海科技领域探索“沙盒监管”改革",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742837.shtml",
+        "publishedAt": "2026-12-04T16:48:00.000+08:00"
       },
       {
-        "title": "日本大阪府突发火灾 人员伤亡情况不明",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
-        "publishedAt": "2026-12-04T16:36:19.000+08:00"
+        "title": "“智枢”“智联” “天穹”“天戈” 等智能化网信体系将集中亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742844.shtml",
+        "publishedAt": "2026-12-04T16:47:48.000+08:00"
       },
       {
-        "title": "2026闽宁低空经济产业对接大会在宁夏举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742829.shtml",
-        "publishedAt": "2026-12-04T16:36:11.000+08:00"
+        "title": "江西篁岭古村：景色缤纷引客来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742810.shtml",
+        "publishedAt": "2026-12-04T16:47:10.000+08:00"
       },
       {
-        "title": "大连关区首次开展活马出口业务",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742828.shtml",
-        "publishedAt": "2026-12-04T16:35:25.000+08:00"
+        "title": "2026中韩（盐城）产业园经贸合作交流会举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742835.shtml",
+        "publishedAt": "2026-12-04T16:47:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T16:40:02.880+08:00",
+    "fetchedAt": "2026-12-04T16:50:02.869+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 4,
-          "resetAt": "2026-12-04T19:46:52.000+08:00"
+          "resetAt": "2026-12-04T19:46:53.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T16:40:08.644+08:00",
+      "fetchedAt": "2026-12-04T16:50:07.557+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T16:40:08.649+08:00",
+      "fetchedAt": "2026-12-04T16:50:07.567+08:00",
       "error": null
     }
   }
