@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T13:10:08.733+08:00",
+  "updatedAt": "2026-12-04T13:20:08.702+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24,
-    "feelsLikeC": 25,
-    "humidity": 60,
-    "windKph": 7.1,
+    "tempC": 24.4,
+    "feelsLikeC": 25.3,
+    "humidity": 59,
+    "windKph": 7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T13:10:08.733+08:00",
+    "observedAt": "2026-12-04T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T13:20:08.702+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《发展权的中国实践与全球愿景》智库报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742623.shtml",
-        "publishedAt": "2026-12-04T12:44:53.000+08:00"
+        "title": "印尼杭州商会为雅加达当地残障院和孤儿院献爱心",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742630.shtml",
+        "publishedAt": "2026-12-04T13:16:40.000+08:00"
       },
       {
-        "title": "中国人权发展基金会发布《发展权的中国实践与全球愿景》智库报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742617.shtml",
-        "publishedAt": "2026-12-04T12:37:06.000+08:00"
+        "title": "中国最高法发布案例 明确权责维护正当物业秩序",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742628.shtml",
+        "publishedAt": "2026-12-04T13:15:52.000+08:00"
       },
       {
-        "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742622.shtml",
-        "publishedAt": "2026-12-04T12:31:34.000+08:00"
+        "title": "人民币中间价站上四年多高点 与美元呈现“双强”格局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742633.shtml",
+        "publishedAt": "2026-12-04T13:14:40.000+08:00"
       },
       {
-        "title": "如何推进基础教育均衡发展？教育部：首先要在公平上下功夫",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742618.shtml",
-        "publishedAt": "2026-12-04T12:26:42.000+08:00"
+        "title": "学子在深比“AI+建筑” 同答“建好房”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742626.shtml",
+        "publishedAt": "2026-12-04T13:14:30.000+08:00"
       },
       {
-        "title": "教育部：适龄残疾儿童义务教育入学率超97%",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742620.shtml",
-        "publishedAt": "2026-12-04T12:24:20.000+08:00"
+        "title": "从中国味道到荷兰非遗 “火肉”何以征服异国舌尖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742625.shtml",
+        "publishedAt": "2026-12-04T13:08:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T13:10:03.887+08:00",
+    "fetchedAt": "2026-12-04T13:20:02.898+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T13:10:07.583+08:00",
+      "fetchedAt": "2026-12-04T13:20:07.041+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T13:10:07.592+08:00",
+      "fetchedAt": "2026-12-04T13:20:07.050+08:00",
       "error": null
     }
   }
