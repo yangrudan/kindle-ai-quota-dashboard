@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T19:40:09.035+08:00",
+  "updatedAt": "2026-12-04T19:50:08.328+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.6,
-    "feelsLikeC": 20.5,
-    "humidity": 80,
-    "windKph": 8.5,
+    "tempC": 19.5,
+    "feelsLikeC": 20.3,
+    "humidity": 81,
+    "windKph": 8.8,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T19:40:09.035+08:00",
+    "observedAt": "2026-12-04T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T19:50:08.328+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "潮汕英歌舞点燃上海商业街区 吸引众多游客驻足观赏",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742963.shtml",
+        "publishedAt": "2026-12-04T19:48:52.000+08:00"
+      },
+      {
+        "title": "第二届中国（拉萨）—尼泊尔经贸推介会在加德满都举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742959.shtml",
+        "publishedAt": "2026-12-04T19:41:23.000+08:00"
+      },
+      {
+        "title": "证监会就证券市场内幕交易案行政处罚实施规则公开征求意见",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742957.shtml",
+        "publishedAt": "2026-12-04T19:39:55.000+08:00"
+      },
       {
         "title": "证监会就利用未公开信息交易案行政处罚实施规则公开征求意见",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742956.shtml",
@@ -28,24 +43,9 @@
         "title": "河北石家庄多元演艺形态带火冬日夜经济",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742951.shtml",
         "publishedAt": "2026-12-04T19:35:35.000+08:00"
-      },
-      {
-        "title": "农业农村部和中国气象局联合发布农牧业雪灾风险预警",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742896.shtml",
-        "publishedAt": "2026-12-04T19:31:59.000+08:00"
-      },
-      {
-        "title": "内蒙古草原小城锡林浩特：雾凇映清辉 景致美如画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742945.shtml",
-        "publishedAt": "2026-12-04T19:30:07.000+08:00"
-      },
-      {
-        "title": "侨智聚力破卡点 福州市集中签约10个科技“揭榜挂帅”项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742950.shtml",
-        "publishedAt": "2026-12-04T19:27:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T19:40:03.251+08:00",
+    "fetchedAt": "2026-12-04T19:50:03.015+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 31,
-          "resetAt": "2026-12-04T19:46:52.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-05T00:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T19:40:07.983+08:00",
+      "fetchedAt": "2026-12-04T19:50:07.230+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T19:40:07.989+08:00",
+      "fetchedAt": "2026-12-04T19:50:07.240+08:00",
       "error": null
     }
   }
