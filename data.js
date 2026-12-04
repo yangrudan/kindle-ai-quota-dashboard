@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T07:30:38.188+08:00",
+  "updatedAt": "2026-12-05T07:40:07.624+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-05T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T07:30:38.188+08:00",
+    "fetchedAt": "2026-12-05T07:40:07.624+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播外链：三十而砺 逐梦蓝天 —— 到！到！到！军舰来了！",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743144.shtml",
+        "publishedAt": "2026-12-05T07:38:56.000+08:00"
+      },
+      {
+        "title": "血压防线前移，别忽视这张“黄牌”警示",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743143.shtml",
+        "publishedAt": "2026-12-05T07:30:48.000+08:00"
+      },
       {
         "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "12月5日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743140.shtml",
         "publishedAt": "2026-12-05T07:07:31.000+08:00"
-      },
-      {
-        "title": "中国队三战全胜夺永川国际女足锦标赛冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743134.shtml",
-        "publishedAt": "2026-12-05T07:00:30.000+08:00"
-      },
-      {
-        "title": "CBA常规赛第9轮：广东队胜深圳队",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743133.shtml",
-        "publishedAt": "2026-12-05T06:58:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T07:30:02.643+08:00",
+    "fetchedAt": "2026-12-05T07:40:02.215+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T12:30:37.000+08:00"
+          "resetAt": "2026-12-05T12:40:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T07:30:37.000+08:00"
+          "resetAt": "2026-12-12T07:40:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T07:30:36.791+08:00",
+      "fetchedAt": "2026-12-05T07:40:06.478+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T07:30:36.800+08:00",
+      "fetchedAt": "2026-12-05T07:40:06.484+08:00",
       "error": null
     }
   }
