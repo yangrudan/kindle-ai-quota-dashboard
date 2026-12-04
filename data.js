@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T06:40:39.191+08:00",
+  "updatedAt": "2026-12-05T06:50:09.851+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.4,
+    "tempC": 16.5,
     "feelsLikeC": 17.2,
     "humidity": 87,
-    "windKph": 4.1,
+    "windKph": 4.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T06:40:39.192+08:00",
+    "observedAt": "2026-12-05T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T06:50:09.851+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "英吉利海峡偷渡再酿悲剧 一名女童身亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743137.shtml",
+        "publishedAt": "2026-12-05T06:35:33.000+08:00"
+      },
+      {
+        "title": "拉加德将接任世界经济论坛主席",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743136.shtml",
+        "publishedAt": "2026-12-05T06:34:31.000+08:00"
+      },
+      {
+        "title": "英法领导人“通话记录”真伪难辨 俄方密集发声回应",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743135.shtml",
+        "publishedAt": "2026-12-05T06:33:37.000+08:00"
+      },
+      {
+        "title": "美国11月非农就业减少6000人 失业率4.0%",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml",
+        "publishedAt": "2026-12-05T06:32:47.000+08:00"
+      },
+      {
         "title": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743129.shtml",
         "publishedAt": "2026-12-05T00:12:30.000+08:00"
-      },
-      {
-        "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
-        "publishedAt": "2026-12-05T00:08:16.000+08:00"
-      },
-      {
-        "title": "蓝天之约｜震撼出场！八一飞行表演队全流程演练 看点十足",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743127.shtml",
-        "publishedAt": "2026-12-05T00:01:50.000+08:00"
-      },
-      {
-        "title": "川菜的全球远航记丨行走的发布会·川字号篇⑥",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743126.shtml",
-        "publishedAt": "2026-12-04T23:59:17.000+08:00"
-      },
-      {
-        "title": "美丽中国行丨物种盲盒开拆！10大雨林“明星”角色皮肤上线啦",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743125.shtml",
-        "publishedAt": "2026-12-04T23:55:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T06:40:02.733+08:00",
+    "fetchedAt": "2026-12-05T06:50:02.933+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T11:40:39.000+08:00"
+          "resetAt": "2026-12-05T11:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T06:40:37.397+08:00",
+      "fetchedAt": "2026-12-05T06:50:08.592+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T06:40:37.406+08:00",
+      "fetchedAt": "2026-12-05T06:50:08.600+08:00",
       "error": null
     }
   }
