@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T12:40:39.009+08:00",
+  "updatedAt": "2026-12-04T12:50:09.820+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 23.3,
-    "feelsLikeC": 23.9,
-    "humidity": 63,
-    "windKph": 8.6,
+    "tempC": 23.7,
+    "feelsLikeC": 24.5,
+    "humidity": 61,
+    "windKph": 7.7,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T12:40:39.009+08:00",
+    "observedAt": "2026-12-04T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T12:50:09.820+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国人权发展基金会发布《发展权的中国实践与全球愿景》智库报告",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742617.shtml",
+        "publishedAt": "2026-12-04T12:37:06.000+08:00"
+      },
       {
         "title": "填补国内特种船的空白 全球首艘6风帆助力滚装船交付",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742622.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "进一步明确禁止变相强制收费等 《涉企收费违法行为处理办法》公布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742613.shtml",
         "publishedAt": "2026-12-04T12:19:45.000+08:00"
-      },
-      {
-        "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742611.shtml",
-        "publishedAt": "2026-12-04T11:54:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T12:40:03.256+08:00",
+    "fetchedAt": "2026-12-04T12:50:03.536+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T12:40:37.341+08:00",
+      "fetchedAt": "2026-12-04T12:50:07.675+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T12:40:37.348+08:00",
+      "fetchedAt": "2026-12-04T12:50:07.680+08:00",
       "error": null
     }
   }
