@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T21:30:08.230+08:00",
+  "updatedAt": "2026-12-04T21:40:08.149+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T21:30:08.230+08:00",
+    "fetchedAt": "2026-12-04T21:40:08.149+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "泰国政府推出新措施保障中国游客安全",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743047.shtml",
-        "publishedAt": "2026-12-04T21:26:55.000+08:00"
+        "title": "第四届岳商大会开幕 发布12个“迎回建”标志性项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743055.shtml",
+        "publishedAt": "2026-12-04T21:37:07.000+08:00"
       },
       {
-        "title": "香港连续十年举办国家宪法日座谈会 聚焦宪法与国家发展规划",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10743050.shtml",
-        "publishedAt": "2026-12-04T21:25:23.000+08:00"
+        "title": "黑龙江机场集团：机场设60间更衣室 提供棉服租售服务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743054.shtml",
+        "publishedAt": "2026-12-04T21:37:01.000+08:00"
       },
       {
-        "title": "浙江上线“法问”法律服务智能体 数智赋能普惠法治服务",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743049.shtml",
-        "publishedAt": "2026-12-04T21:24:39.000+08:00"
+        "title": "今年前10月我国服务贸易保持较快增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743058.shtml",
+        "publishedAt": "2026-12-04T21:36:01.000+08:00"
       },
       {
-        "title": "短道速滑世巡赛北京站开赛：中国队晋级多项接力半决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10743048.shtml",
-        "publishedAt": "2026-12-04T21:24:35.000+08:00"
+        "title": "143条，刻进岁月山河！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743056.shtml",
+        "publishedAt": "2026-12-04T21:34:29.000+08:00"
       },
       {
-        "title": "国际生态环境科学联合会在厦门揭牌成立",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743021.shtml",
-        "publishedAt": "2026-12-04T21:18:46.000+08:00"
+        "title": "东西问·知味东方丨南美中餐：一席中国味 半部移民史",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-04/10743046.shtml",
+        "publishedAt": "2026-12-04T21:32:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T21:30:02.607+08:00",
+    "fetchedAt": "2026-12-04T21:40:02.545+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T02:30:08.000+08:00"
+          "resetAt": "2026-12-05T02:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T21:30:06.886+08:00",
+      "fetchedAt": "2026-12-04T21:40:06.946+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T21:30:06.895+08:00",
+      "fetchedAt": "2026-12-04T21:40:06.952+08:00",
       "error": null
     }
   }
