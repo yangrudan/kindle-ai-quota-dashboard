@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T20:20:08.168+08:00",
+  "updatedAt": "2026-12-04T20:30:07.674+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.2,
-    "feelsLikeC": 19.9,
+    "tempC": 19.1,
+    "feelsLikeC": 19.8,
     "humidity": 81,
-    "windKph": 8.9,
+    "windKph": 8.7,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T20:20:08.169+08:00",
+    "observedAt": "2026-12-04T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T20:30:07.674+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山东济南：古院聚匠心 督城隍庙东华集引客来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742979.shtml",
-        "publishedAt": "2026-12-04T20:07:51.000+08:00"
+        "title": "海外旅行商新疆逐雪盼深化合作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742993.shtml",
+        "publishedAt": "2026-12-04T20:19:45.000+08:00"
       },
       {
-        "title": "安徽省委原书记、省政协原主席卢荣景逝世 享年94岁",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742978.shtml",
-        "publishedAt": "2026-12-04T19:59:36.000+08:00"
+        "title": "降温可超20℃！全国气温跳水大赛开赛 这些地方将上演冷暖大逆转",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742995.shtml",
+        "publishedAt": "2026-12-04T20:19:29.000+08:00"
       },
       {
-        "title": "黄河源头干流区水质连续16年保持良好",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742977.shtml",
-        "publishedAt": "2026-12-04T19:59:14.000+08:00"
+        "title": "首届新疆面食美食消费季在乌鲁木齐启幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742983.shtml",
+        "publishedAt": "2026-12-04T20:18:39.000+08:00"
       },
       {
-        "title": "中国史前“石器工厂”研究资料公布：打制者已有统一“概念型板”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742975.shtml",
-        "publishedAt": "2026-12-04T19:58:42.000+08:00"
+        "title": "南宁以“向海+智能”双引擎打造面向东盟产业基地",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742988.shtml",
+        "publishedAt": "2026-12-04T20:18:35.000+08:00"
       },
       {
-        "title": "昆明诚邀四海侨界英才共谱合作新篇",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742974.shtml",
-        "publishedAt": "2026-12-04T19:57:30.000+08:00"
+        "title": "东莞—香港国际空港中心前11个月进出口货值同比增长48.7%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742987.shtml",
+        "publishedAt": "2026-12-04T20:17:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T20:20:02.835+08:00",
+    "fetchedAt": "2026-12-04T20:30:02.322+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T01:20:07.000+08:00"
+          "resetAt": "2026-12-05T01:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T20:20:07.159+08:00",
+      "fetchedAt": "2026-12-04T20:30:06.424+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T20:20:07.165+08:00",
+      "fetchedAt": "2026-12-04T20:30:06.428+08:00",
       "error": null
     }
   }
