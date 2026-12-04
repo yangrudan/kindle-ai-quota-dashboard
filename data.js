@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T19:30:38.703+08:00",
+  "updatedAt": "2026-12-04T19:40:09.035+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T19:30:38.703+08:00",
+    "fetchedAt": "2026-12-04T19:40:09.035+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "助力企业“回血再生” 今年前11个月河南修复信用3.98万家次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742948.shtml",
-        "publishedAt": "2026-12-04T19:23:06.000+08:00"
+        "title": "证监会就利用未公开信息交易案行政处罚实施规则公开征求意见",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742956.shtml",
+        "publishedAt": "2026-12-04T19:38:05.000+08:00"
       },
       {
-        "title": "菲律宾副总统莎拉·杜特尔特首次出席弹劾审判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742947.shtml",
-        "publishedAt": "2026-12-04T19:21:44.000+08:00"
+        "title": "河北石家庄多元演艺形态带火冬日夜经济",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742951.shtml",
+        "publishedAt": "2026-12-04T19:35:35.000+08:00"
       },
       {
-        "title": "探访内蒙古乌兰察布黄旗海自然保护区",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742939.shtml",
-        "publishedAt": "2026-12-04T19:19:38.000+08:00"
+        "title": "农业农村部和中国气象局联合发布农牧业雪灾风险预警",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742896.shtml",
+        "publishedAt": "2026-12-04T19:31:59.000+08:00"
       },
       {
-        "title": "第22批中国援圭医疗队专业救助骨折同胞",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742934.shtml",
-        "publishedAt": "2026-12-04T19:14:50.000+08:00"
+        "title": "内蒙古草原小城锡林浩特：雾凇映清辉 景致美如画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742945.shtml",
+        "publishedAt": "2026-12-04T19:30:07.000+08:00"
       },
       {
-        "title": "哈萨克斯坦央行暂停降息 基准利率维持在15.75%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742922.shtml",
-        "publishedAt": "2026-12-04T19:13:36.000+08:00"
+        "title": "侨智聚力破卡点 福州市集中签约10个科技“揭榜挂帅”项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742950.shtml",
+        "publishedAt": "2026-12-04T19:27:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T19:30:03.170+08:00",
+    "fetchedAt": "2026-12-04T19:40:03.251+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T19:30:37.276+08:00",
+      "fetchedAt": "2026-12-04T19:40:07.983+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T19:30:37.281+08:00",
+      "fetchedAt": "2026-12-04T19:40:07.989+08:00",
       "error": null
     }
   }
