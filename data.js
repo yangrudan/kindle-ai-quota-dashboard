@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T16:10:38.065+08:00",
+  "updatedAt": "2026-12-04T16:20:12.003+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24.3,
-    "feelsLikeC": 26,
-    "humidity": 63,
-    "windKph": 5.1,
-    "windDir": "南风",
+    "tempC": 23.8,
+    "feelsLikeC": 25.5,
+    "humidity": 66,
+    "windKph": 4.9,
+    "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T16:10:38.065+08:00",
+    "observedAt": "2026-12-04T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T16:20:12.003+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台账里“解题”：税惠帮科创企业轻装前行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742759.shtml",
-        "publishedAt": "2026-12-04T16:07:02.000+08:00"
+        "title": "从“送光明”到“育队伍”，老挝眼科临床培训班顺利结业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742802.shtml",
+        "publishedAt": "2026-12-04T16:16:10.000+08:00"
       },
       {
-        "title": "川渝职业院校在渝共话文旅人才培养机制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742791.shtml",
-        "publishedAt": "2026-12-04T16:06:56.000+08:00"
+        "title": "“山河同证——大韩民国临时政府在中国的岁月”主题图片展在韩国首尔举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742756.shtml",
+        "publishedAt": "2026-12-04T16:16:02.000+08:00"
       },
       {
-        "title": "第九届大学生绿色会展创新创意挑战赛举行 育才赋能产业发展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742784.shtml",
-        "publishedAt": "2026-12-04T16:05:35.000+08:00"
+        "title": "流动党员有“家”更有为",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742757.shtml",
+        "publishedAt": "2026-12-04T16:15:40.000+08:00"
       },
       {
-        "title": "宁夏“以旧换新”进商圈 多重惠民政策激活冬日消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742781.shtml",
-        "publishedAt": "2026-12-04T16:04:59.000+08:00"
+        "title": "“中国味道”中餐推广活动在曼谷举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742706.shtml",
+        "publishedAt": "2026-12-04T16:15:14.000+08:00"
       },
       {
-        "title": "哈尔滨冰雪大世界“雪人一家”加紧雕琢 迎客而来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742743.shtml",
-        "publishedAt": "2026-12-04T16:04:53.000+08:00"
+        "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742799.shtml",
+        "publishedAt": "2026-12-04T16:14:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T16:10:02.271+08:00",
+    "fetchedAt": "2026-12-04T16:20:03.021+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 4,
           "resetAt": "2026-12-04T19:46:52.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T16:10:36.945+08:00",
+      "fetchedAt": "2026-12-04T16:20:10.281+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T16:10:36.956+08:00",
+      "fetchedAt": "2026-12-04T16:20:10.284+08:00",
       "error": null
     }
   }
