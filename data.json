@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:00:38.904+08:00",
+  "updatedAt": "2026-12-04T08:10:37.929+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T08:00:38.904+08:00",
+    "fetchedAt": "2026-12-04T08:10:37.930+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "黄仁勋出席美参议院公开听证会否认泄露机密，特朗普发文力挺",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742432.shtml",
+        "publishedAt": "2026-12-04T08:02:37.000+08:00"
+      },
+      {
+        "title": "黄仁勋出席美国参议院听证会",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212567.shtml",
+        "publishedAt": "2026-12-04T08:00:20.000+08:00"
+      },
       {
         "title": "北京短池游泳世锦赛：张展硕摘男子400米自由泳金牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212558.shtml",
@@ -33,19 +43,9 @@
         "title": "蒸是粗粮，烤是甜品？红薯这样吃更健康",
         "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742427.shtml",
         "publishedAt": "2026-12-04T07:39:52.000+08:00"
-      },
-      {
-        "title": "“向海”之约 携手共赴",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742426.shtml",
-        "publishedAt": "2026-12-04T07:36:24.000+08:00"
-      },
-      {
-        "title": "中国排球超级联赛：北京越野男排0比3不敌保定沃隶男排",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212554.shtml",
-        "publishedAt": "2026-12-04T07:35:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T08:00:03.524+08:00",
+    "fetchedAt": "2026-12-04T08:10:03.006+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T13:00:38.000+08:00"
+          "resetAt": "2026-12-04T13:10:37.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T08:00:37.956+08:00",
+      "fetchedAt": "2026-12-04T08:10:36.904+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T08:00:37.961+08:00",
+      "fetchedAt": "2026-12-04T08:10:36.913+08:00",
       "error": null
     }
   }
