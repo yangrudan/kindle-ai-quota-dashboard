@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T18:10:07.920+08:00",
+  "updatedAt": "2026-12-04T18:20:37.917+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.1,
-    "feelsLikeC": 22,
-    "humidity": 75,
+    "tempC": 20.8,
+    "feelsLikeC": 21.7,
+    "humidity": 76,
     "windKph": 8.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:10:07.920+08:00",
+    "observedAt": "2026-12-04T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T18:20:37.918+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "联合申遗数量激增 非遗保护国际合作体认多元价值",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742891.shtml",
-        "publishedAt": "2026-12-04T18:05:12.000+08:00"
+        "title": "保险业探索“人机协同”服务模式",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742916.shtml",
+        "publishedAt": "2026-12-04T18:15:43.000+08:00"
       },
       {
-        "title": "多线叙事再现红军长征胜利史实 电视剧《征途》研讨会举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742898.shtml",
-        "publishedAt": "2026-12-04T18:04:32.000+08:00"
+        "title": "湖北加快完善现代化综合交通运输体系",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742915.shtml",
+        "publishedAt": "2026-12-04T18:14:22.000+08:00"
       },
       {
-        "title": "印度奥迪沙邦发生疑似假酒中毒事件 至少18人死亡、逾50人入院",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742884.shtml",
-        "publishedAt": "2026-12-04T18:03:36.000+08:00"
+        "title": "“中原铁道·大河之南号”旅游列车开启古都“打卡”新体验",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742914.shtml",
+        "publishedAt": "2026-12-04T18:12:54.000+08:00"
       },
       {
-        "title": "经合组织上调2026年全球经济增速预期至3.2%",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742905.shtml",
-        "publishedAt": "2026-12-04T18:02:16.000+08:00"
+        "title": "全国重点实验室大湾区技术转移转化中心揭牌",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742912.shtml",
+        "publishedAt": "2026-12-04T18:12:04.000+08:00"
       },
       {
-        "title": "影视IP融入城市生活 无锡“电影+”IP文创惠民周启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742900.shtml",
-        "publishedAt": "2026-12-04T18:01:48.000+08:00"
+        "title": "2026深圳全球招商大会洽谈金额超7000亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742892.shtml",
+        "publishedAt": "2026-12-04T18:10:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:10:02.829+08:00",
+    "fetchedAt": "2026-12-04T18:20:02.441+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:10:06.948+08:00",
+      "fetchedAt": "2026-12-04T18:20:36.319+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T18:10:06.956+08:00",
+      "fetchedAt": "2026-12-04T18:20:36.327+08:00",
       "error": null
     }
   }
