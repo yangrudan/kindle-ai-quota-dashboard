@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T14:40:10.572+08:00",
+  "updatedAt": "2026-12-04T14:50:09.801+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 25.4,
-    "feelsLikeC": 26,
-    "humidity": 55,
-    "windKph": 9.6,
-    "windDir": "南风",
+    "feelsLikeC": 25.9,
+    "humidity": 56,
+    "windKph": 10.1,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T14:40:10.572+08:00",
+    "observedAt": "2026-12-04T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T14:50:09.801+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "教育部：我国中小学幼儿园在校生2.2亿人，义务教育阶段教师近九成本科及以上学历",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742658.shtml",
-        "publishedAt": "2026-12-04T14:34:06.000+08:00"
+        "title": "第四届广东林业博览会现场签约金额超193亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742687.shtml",
+        "publishedAt": "2026-12-04T14:44:13.000+08:00"
       },
       {
-        "title": "专家称，中国—东盟自贸区3.0版为区域合作提供更稳定预期",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742678.shtml",
-        "publishedAt": "2026-12-04T14:33:50.000+08:00"
+        "title": "近百只东方白鹳飞抵江西九江八里湖水域",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742627.shtml",
+        "publishedAt": "2026-12-04T14:42:09.000+08:00"
       },
       {
-        "title": "九连胜！国乒混合团体世界杯小组赛战胜瑞典队",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742676.shtml",
-        "publishedAt": "2026-12-04T14:30:58.000+08:00"
+        "title": "河南将有持续雨雪大风降温天气 局部暴雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742684.shtml",
+        "publishedAt": "2026-12-04T14:41:41.000+08:00"
       },
       {
-        "title": "国务院食安办发布强化食品安全全链条监管创新案例（第五批）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742667.shtml",
-        "publishedAt": "2026-12-04T14:30:30.000+08:00"
+        "title": "官方称中国基础教育总体达到世界高收入国家平均水平",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742683.shtml",
+        "publishedAt": "2026-12-04T14:40:23.000+08:00"
       },
       {
-        "title": "马斯克评价黄仁勋听证会：“只不过是政客们在找金句而已”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742672.shtml",
-        "publishedAt": "2026-12-04T14:26:22.000+08:00"
+        "title": "我国牵头制定！核电安全仪控领域又一国际标准正式发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742685.shtml",
+        "publishedAt": "2026-12-04T14:40:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T14:40:03.265+08:00",
+    "fetchedAt": "2026-12-04T14:50:03.328+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-04T19:40:10.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-04T19:46:52.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 8,
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T14:40:07.546+08:00",
+      "fetchedAt": "2026-12-04T14:50:07.036+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T14:40:07.551+08:00",
+      "fetchedAt": "2026-12-04T14:50:07.046+08:00",
       "error": null
     }
   }
