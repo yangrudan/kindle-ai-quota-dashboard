@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T16:20:12.003+08:00",
+  "updatedAt": "2026-12-04T16:30:08.685+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.8,
-    "feelsLikeC": 25.5,
-    "humidity": 66,
-    "windKph": 4.9,
+    "tempC": 23.1,
+    "feelsLikeC": 24.8,
+    "humidity": 68,
+    "windKph": 5.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T16:20:12.003+08:00",
+    "observedAt": "2026-12-04T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T16:30:08.685+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“送光明”到“育队伍”，老挝眼科临床培训班顺利结业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742802.shtml",
-        "publishedAt": "2026-12-04T16:16:10.000+08:00"
+        "title": "青藏集团公司力保电煤高效运输 累计发运煤炭超400万吨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742815.shtml",
+        "publishedAt": "2026-12-04T16:27:29.000+08:00"
       },
       {
-        "title": "“山河同证——大韩民国临时政府在中国的岁月”主题图片展在韩国首尔举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742756.shtml",
-        "publishedAt": "2026-12-04T16:16:02.000+08:00"
+        "title": "从中国航展30年看人民军队跨越发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742808.shtml",
+        "publishedAt": "2026-12-04T16:24:44.000+08:00"
       },
       {
-        "title": "流动党员有“家”更有为",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742757.shtml",
-        "publishedAt": "2026-12-04T16:15:40.000+08:00"
+        "title": "银行冲刺“开门红”：基层为办卡“破零”努力，有人自掏腰包完成考核",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742812.shtml",
+        "publishedAt": "2026-12-04T16:22:34.000+08:00"
       },
       {
-        "title": "“中国味道”中餐推广活动在曼谷举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742706.shtml",
-        "publishedAt": "2026-12-04T16:15:14.000+08:00"
+        "title": "借力《新花路放》综艺热度 新疆兵团白沙湖景区进京推介",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742809.shtml",
+        "publishedAt": "2026-12-04T16:22:00.000+08:00"
       },
       {
-        "title": "中国工商银行牵头主承销法国外贸银行2026年第二期熊猫债",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742799.shtml",
-        "publishedAt": "2026-12-04T16:14:04.000+08:00"
+        "title": "中餐的一饭一席间，礼从何而来，又传向何处？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742807.shtml",
+        "publishedAt": "2026-12-04T16:21:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T16:20:03.021+08:00",
+    "fetchedAt": "2026-12-04T16:30:02.514+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T16:20:10.281+08:00",
+      "fetchedAt": "2026-12-04T16:30:07.443+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T16:20:10.284+08:00",
+      "fetchedAt": "2026-12-04T16:30:07.448+08:00",
       "error": null
     }
   }
