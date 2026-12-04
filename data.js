@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T18:40:08.717+08:00",
+  "updatedAt": "2026-12-04T18:50:38.551+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20.5,
-    "feelsLikeC": 21.4,
-    "humidity": 77,
-    "windKph": 8.7,
+    "tempC": 20.2,
+    "feelsLikeC": 21.2,
+    "humidity": 79,
+    "windKph": 8.3,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:40:08.717+08:00",
+    "observedAt": "2026-12-04T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T18:50:38.551+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "城市更新让古城襄阳留住文化 记住乡愁",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
+        "publishedAt": "2026-12-04T18:42:26.000+08:00"
+      },
+      {
+        "title": "船头开庭码头解纷 山东济宁以法治护航港航经济",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742930.shtml",
+        "publishedAt": "2026-12-04T18:41:44.000+08:00"
+      },
+      {
+        "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
+        "publishedAt": "2026-12-04T18:41:10.000+08:00"
+      },
+      {
+        "title": "河南多地推行“落叶缓扫” 城市管理留白彰显人本化",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742928.shtml",
+        "publishedAt": "2026-12-04T18:41:10.000+08:00"
+      },
+      {
         "title": "兰州新区综保区TIR卡班首发：系甘肃单次最大规模跨境公路卡班",
         "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742868.shtml",
         "publishedAt": "2026-12-04T18:35:40.000+08:00"
-      },
-      {
-        "title": "拱北海关原一级巡视员彭伟鹏被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742903.shtml",
-        "publishedAt": "2026-12-04T18:35:28.000+08:00"
-      },
-      {
-        "title": "中国空天信息产业加速迈向规模化应用 中外嘉宾论道产业发展新方向",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742927.shtml",
-        "publishedAt": "2026-12-04T18:34:14.000+08:00"
-      },
-      {
-        "title": "中国邮政内蒙古自治区分公司原副总经理兰利厚被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742901.shtml",
-        "publishedAt": "2026-12-04T18:33:58.000+08:00"
-      },
-      {
-        "title": "河北布局“一地三区”：建设新型城镇化与城乡统筹示范区缘何重要？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742924.shtml",
-        "publishedAt": "2026-12-04T18:33:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:40:02.292+08:00",
+    "fetchedAt": "2026-12-04T18:50:03.200+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:40:07.323+08:00",
+      "fetchedAt": "2026-12-04T18:50:37.490+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T18:40:07.330+08:00",
+      "fetchedAt": "2026-12-04T18:50:37.495+08:00",
       "error": null
     }
   }
