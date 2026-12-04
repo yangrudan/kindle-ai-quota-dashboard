@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T21:50:37.468+08:00",
+  "updatedAt": "2026-12-04T22:00:07.727+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 18.6,
-    "feelsLikeC": 19.5,
-    "humidity": 83,
-    "windKph": 7,
+    "tempC": 18.4,
+    "feelsLikeC": 19.3,
+    "humidity": 84,
+    "windKph": 6.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T21:50:37.468+08:00",
+    "observedAt": "2026-12-04T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T22:00:07.728+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "良法善治丨宪法至上 重温总书记的重要论述",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743011.shtml",
-        "publishedAt": "2026-12-04T21:45:24.000+08:00"
+        "title": "金观平：“波澜不惊”凸显能源安全底气",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743070.shtml",
+        "publishedAt": "2026-12-04T21:52:06.000+08:00"
       },
       {
-        "title": "泡桐树下｜总书记常念的县委书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743009.shtml",
-        "publishedAt": "2026-12-04T21:43:48.000+08:00"
+        "title": "国际乒联混团世界杯：日本队战胜澳大利亚队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10743019.shtml",
+        "publishedAt": "2026-12-04T21:51:08.000+08:00"
       },
       {
-        "title": "微视频｜“这就是好样的！” 致敬法治“燃灯者”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743008.shtml",
-        "publishedAt": "2026-12-04T21:43:40.000+08:00"
+        "title": "天津泰达航母主题公园获评国家5A级旅游景区",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10743015.shtml",
+        "publishedAt": "2026-12-04T21:50:14.000+08:00"
       },
       {
-        "title": "税务部门明确：个人折价出售闲置物品无需缴纳个税",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743065.shtml",
-        "publishedAt": "2026-12-04T21:43:30.000+08:00"
+        "title": "一名驻日美军因涉嫌酒驾被捕",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743068.shtml",
+        "publishedAt": "2026-12-04T21:49:44.000+08:00"
       },
       {
-        "title": "歼-35A、运-20B、直-20F……抵达珠海！A、B、F都是啥意思？解锁中国战机的命名密码",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10743062.shtml",
-        "publishedAt": "2026-12-04T21:41:36.000+08:00"
+        "title": "安徽合肥：红杉林丹红似霞 民众邂逅冬日浪漫",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10743006.shtml",
+        "publishedAt": "2026-12-04T21:48:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T21:50:02.539+08:00",
+    "fetchedAt": "2026-12-04T22:00:02.391+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T02:50:37.000+08:00"
+          "resetAt": "2026-12-05T03:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T21:50:36.185+08:00",
+      "fetchedAt": "2026-12-04T22:00:06.643+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T21:50:36.194+08:00",
+      "fetchedAt": "2026-12-04T22:00:06.649+08:00",
       "error": null
     }
   }
