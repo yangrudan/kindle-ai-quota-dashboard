@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T17:10:08.137+08:00",
+  "updatedAt": "2026-12-04T17:20:08.645+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22,
-    "feelsLikeC": 23.5,
-    "humidity": 73,
-    "windKph": 6.2,
+    "tempC": 21.7,
+    "feelsLikeC": 23,
+    "humidity": 74,
+    "windKph": 6.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T17:10:08.138+08:00",
+    "observedAt": "2026-12-04T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T17:20:08.645+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "守护“湖中湖”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742866.shtml",
-        "publishedAt": "2026-12-04T17:06:09.000+08:00"
+        "title": "写在中老铁路开通运营五周年之际",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742831.shtml",
+        "publishedAt": "2026-12-04T17:16:19.000+08:00"
       },
       {
-        "title": "人民币对美元中间价报6.7050 创四年多新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742864.shtml",
-        "publishedAt": "2026-12-04T17:05:19.000+08:00"
+        "title": "好评中国｜未来网评：让法治信仰在青少年心中拔节生长",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-04/10742794.shtml",
+        "publishedAt": "2026-12-04T17:15:59.000+08:00"
       },
       {
-        "title": "全球媒体聚焦｜外媒和机构积极评价中国经济韧性与机遇",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742843.shtml",
-        "publishedAt": "2026-12-04T17:04:39.000+08:00"
+        "title": "良法善治｜拾光纪·誓言铮铮！重温这神圣一刻",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742744.shtml",
+        "publishedAt": "2026-12-04T17:15:33.000+08:00"
       },
       {
-        "title": "好评中国｜经济新图景：服务贸易的增量，藏在结构变化里",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-04/10742801.shtml",
-        "publishedAt": "2026-12-04T17:02:39.000+08:00"
+        "title": "黑龙江省第39届“科普之冬”主场活动启幕 科技赋能乡村振兴",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742870.shtml",
+        "publishedAt": "2026-12-04T17:13:13.000+08:00"
       },
       {
-        "title": "西藏拉萨开展2026年“宪法宣传周”主题宣传活动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742860.shtml",
-        "publishedAt": "2026-12-04T17:02:15.000+08:00"
+        "title": "情暖大湾村",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742765.shtml",
+        "publishedAt": "2026-12-04T17:13:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T17:10:02.686+08:00",
+    "fetchedAt": "2026-12-04T17:20:02.782+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 26,
-          "resetAt": "2026-12-04T19:46:52.000+08:00"
+          "usedPct": 31,
+          "resetAt": "2026-12-04T19:46:53.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 11,
+          "usedPct": 12,
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T17:10:07.080+08:00",
+      "fetchedAt": "2026-12-04T17:20:07.216+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T17:10:07.087+08:00",
+      "fetchedAt": "2026-12-04T17:20:07.226+08:00",
       "error": null
     }
   }
