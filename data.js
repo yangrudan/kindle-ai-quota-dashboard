@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T14:50:09.801+08:00",
+  "updatedAt": "2026-12-04T15:00:09.442+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 25.4,
+    "tempC": 25.3,
     "feelsLikeC": 25.9,
     "humidity": 56,
-    "windKph": 10.1,
+    "windKph": 9.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T14:50:09.801+08:00",
+    "observedAt": "2026-12-04T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T15:00:09.442+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "烟台民建基层组织积极学习党的二十届五中全会精神",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742691.shtml",
+        "publishedAt": "2026-12-04T14:50:57.000+08:00"
+      },
+      {
+        "title": "上海马拉松迎30周年 赛事终点首次调整",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742689.shtml",
+        "publishedAt": "2026-12-04T14:50:19.000+08:00"
+      },
+      {
+        "title": "抚州民盟走进西邓村，把冬日暖意送到老人身边",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742688.shtml",
+        "publishedAt": "2026-12-04T14:46:51.000+08:00"
+      },
       {
         "title": "第四届广东林业博览会现场签约金额超193亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742687.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "近百只东方白鹳飞抵江西九江八里湖水域",
         "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742627.shtml",
         "publishedAt": "2026-12-04T14:42:09.000+08:00"
-      },
-      {
-        "title": "河南将有持续雨雪大风降温天气 局部暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742684.shtml",
-        "publishedAt": "2026-12-04T14:41:41.000+08:00"
-      },
-      {
-        "title": "官方称中国基础教育总体达到世界高收入国家平均水平",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742683.shtml",
-        "publishedAt": "2026-12-04T14:40:23.000+08:00"
-      },
-      {
-        "title": "我国牵头制定！核电安全仪控领域又一国际标准正式发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742685.shtml",
-        "publishedAt": "2026-12-04T14:40:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T14:50:03.328+08:00",
+    "fetchedAt": "2026-12-04T15:00:03.241+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T14:50:07.036+08:00",
+      "fetchedAt": "2026-12-04T15:00:07.738+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T14:50:07.046+08:00",
+      "fetchedAt": "2026-12-04T15:00:07.742+08:00",
       "error": null
     }
   }
