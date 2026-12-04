@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T14:10:08.549+08:00",
+  "updatedAt": "2026-12-04T14:20:08.337+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 25.3,
-    "feelsLikeC": 26,
+    "tempC": 25.4,
+    "feelsLikeC": 26.1,
     "humidity": 55,
-    "windKph": 8.7,
+    "windKph": 8.6,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T14:10:08.549+08:00",
+    "observedAt": "2026-12-04T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T14:20:08.337+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "阿里巴巴向全球科学家开放科研大模型服务",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742661.shtml",
-        "publishedAt": "2026-12-04T14:02:21.000+08:00"
+        "title": "国务院食安办发布强化食品安全全链条监管创新案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742666.shtml",
+        "publishedAt": "2026-12-04T14:11:33.000+08:00"
       },
       {
-        "title": "苏丹西南部遭无人机袭击致8人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742619.shtml",
-        "publishedAt": "2026-12-04T13:55:58.000+08:00"
+        "title": "傅帆：拥抱智能经济 重塑保险价值",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742662.shtml",
+        "publishedAt": "2026-12-04T14:11:27.000+08:00"
       },
       {
-        "title": "广西区运会蹼泳青少年化身“人鱼”水中竞速",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742643.shtml",
-        "publishedAt": "2026-12-04T13:55:38.000+08:00"
+        "title": "民建十二届五中全会在北京闭幕",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742651.shtml",
+        "publishedAt": "2026-12-04T14:11:17.000+08:00"
       },
       {
-        "title": "香港名媛蔡天凤碎尸案有新进展，法官：本案并非普通谋杀，而是屠杀",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742659.shtml",
-        "publishedAt": "2026-12-04T13:53:58.000+08:00"
+        "title": "单霁翔：中国的水下考古事业从阳江起步",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742663.shtml",
+        "publishedAt": "2026-12-04T14:10:03.000+08:00"
       },
       {
-        "title": "年内已有11张支付牌照注销",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742657.shtml",
-        "publishedAt": "2026-12-04T13:50:16.000+08:00"
+        "title": "十月稻田斩获“超级工厂”特级评价，树立家庭食品“质造”标杆",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742660.shtml",
+        "publishedAt": "2026-12-04T14:07:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T14:10:02.637+08:00",
+    "fetchedAt": "2026-12-04T14:20:02.852+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T14:10:07.324+08:00",
+      "fetchedAt": "2026-12-04T14:20:07.046+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T14:10:07.327+08:00",
+      "fetchedAt": "2026-12-04T14:20:07.054+08:00",
       "error": null
     }
   }
