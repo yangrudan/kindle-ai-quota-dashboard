@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T15:40:08.222+08:00",
+  "updatedAt": "2026-12-04T15:50:08.282+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 24.9,
-    "feelsLikeC": 26.1,
-    "humidity": 59,
-    "windKph": 7.1,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 24.7,
+    "feelsLikeC": 26.2,
+    "humidity": 61,
+    "windKph": 5.8,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T15:40:08.222+08:00",
+    "observedAt": "2026-12-04T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T15:50:08.283+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从远古粟谷到太行烟火 看河北武安如何激活文旅“双密码”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742742.shtml",
-        "publishedAt": "2026-12-04T15:35:38.000+08:00"
+        "title": "存在违规收集个人信息等行为 工信部通报34款App及SDK",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742748.shtml",
+        "publishedAt": "2026-12-04T15:46:02.000+08:00"
       },
       {
-        "title": "闽南文化国际研讨会在福建漳州举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742740.shtml",
-        "publishedAt": "2026-12-04T15:33:14.000+08:00"
+        "title": "《丑狐》出圈给AI短剧创作出了新考题",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742755.shtml",
+        "publishedAt": "2026-12-04T15:44:26.000+08:00"
       },
       {
-        "title": "铸造三星堆青铜器的原料从何而来？学者揭早期中国的“金属之路”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742686.shtml",
-        "publishedAt": "2026-12-04T15:32:32.000+08:00"
+        "title": "2026年“人人都是陕西文旅好形象”文旅宣传志愿服务示范活动举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742753.shtml",
+        "publishedAt": "2026-12-04T15:44:18.000+08:00"
       },
       {
-        "title": "外交部谈对联合国秘书长选举的期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742741.shtml",
-        "publishedAt": "2026-12-04T15:32:28.000+08:00"
+        "title": "2026中药供应链博览会在山西太原启幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742715.shtml",
+        "publishedAt": "2026-12-04T15:44:10.000+08:00"
       },
       {
-        "title": "一条大河丨百川：人民福祉与文化共生",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742646.shtml",
-        "publishedAt": "2026-12-04T15:29:17.000+08:00"
+        "title": "珠江活水润乌蒙 穗毕同心奔共富",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742697.shtml",
+        "publishedAt": "2026-12-04T15:43:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T15:40:02.746+08:00",
+    "fetchedAt": "2026-12-04T15:50:02.412+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T15:40:07.053+08:00",
+      "fetchedAt": "2026-12-04T15:50:07.267+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T15:40:07.059+08:00",
+      "fetchedAt": "2026-12-04T15:50:07.275+08:00",
       "error": null
     }
   }
