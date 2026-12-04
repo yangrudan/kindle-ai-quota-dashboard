@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T18:50:38.551+08:00",
+  "updatedAt": "2026-12-04T19:00:08.093+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20.2,
-    "feelsLikeC": 21.2,
-    "humidity": 79,
-    "windKph": 8.3,
+    "tempC": 20,
+    "feelsLikeC": 21,
+    "humidity": 80,
+    "windKph": 8.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:50:38.551+08:00",
+    "observedAt": "2026-12-04T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T19:00:08.094+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "特朗普对比中美基建速度：中国在过去4年里建成了11座核电站，而美国在过去40年里才建成了一座",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742942.shtml",
+        "publishedAt": "2026-12-04T18:54:53.000+08:00"
+      },
+      {
+        "title": "青海发布知识产权保护和运用“十五五”规划",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742937.shtml",
+        "publishedAt": "2026-12-04T18:53:29.000+08:00"
+      },
+      {
+        "title": "浙江舟山海域一渔船沉没致5人失联",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742938.shtml",
+        "publishedAt": "2026-12-04T18:50:22.000+08:00"
+      },
+      {
+        "title": "西藏边坝县赴福建多地开展“闽藏同心·文脉相连”文化交流活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742936.shtml",
+        "publishedAt": "2026-12-04T18:50:18.000+08:00"
+      },
+      {
         "title": "城市更新让古城襄阳留住文化 记住乡愁",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742933.shtml",
         "publishedAt": "2026-12-04T18:42:26.000+08:00"
-      },
-      {
-        "title": "船头开庭码头解纷 山东济宁以法治护航港航经济",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742930.shtml",
-        "publishedAt": "2026-12-04T18:41:44.000+08:00"
-      },
-      {
-        "title": "马斯克旗下SpaceX宣布：计划烧毁1000颗卫星",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742932.shtml",
-        "publishedAt": "2026-12-04T18:41:10.000+08:00"
-      },
-      {
-        "title": "河南多地推行“落叶缓扫” 城市管理留白彰显人本化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742928.shtml",
-        "publishedAt": "2026-12-04T18:41:10.000+08:00"
-      },
-      {
-        "title": "兰州新区综保区TIR卡班首发：系甘肃单次最大规模跨境公路卡班",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742868.shtml",
-        "publishedAt": "2026-12-04T18:35:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:50:03.200+08:00",
+    "fetchedAt": "2026-12-04T19:00:03.220+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:50:37.490+08:00",
+      "fetchedAt": "2026-12-04T19:00:07.094+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T18:50:37.495+08:00",
+      "fetchedAt": "2026-12-04T19:00:07.101+08:00",
       "error": null
     }
   }
