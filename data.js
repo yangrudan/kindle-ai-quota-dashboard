@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T09:50:07.894+08:00",
+  "updatedAt": "2026-12-04T10:00:07.844+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 17.6,
-    "feelsLikeC": 18.3,
-    "humidity": 81,
-    "windKph": 4.5,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 18.1,
+    "feelsLikeC": 18.8,
+    "humidity": 80,
+    "windKph": 4.8,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-04T09:50:07.894+08:00",
+    "observedAt": "2026-12-04T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-04T10:00:07.844+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月4日央行开展2230亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742452.shtml",
-        "publishedAt": "2026-12-04T09:39:39.000+08:00"
+        "title": "黑土地气候悄然“转身” 东北正在变暖变湿，如何影响你我生活？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742510.shtml",
+        "publishedAt": "2026-12-04T09:51:45.000+08:00"
       },
       {
-        "title": "中国驻洪都拉斯使馆提醒在洪中国公民注意加强安全防范",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742453.shtml",
-        "publishedAt": "2026-12-04T09:38:04.000+08:00"
+        "title": "脑机接口的“从零到一”走到哪儿了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742500.shtml",
+        "publishedAt": "2026-12-04T09:48:19.000+08:00"
       },
       {
-        "title": "探访海南黎族传统村落：茅檐之下，锦歌未歇",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742474.shtml",
-        "publishedAt": "2026-12-04T09:37:44.000+08:00"
+        "title": "“紫色梦想·印象宁夏”宁夏葡萄酒文旅推介活动在柏林举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742490.shtml",
+        "publishedAt": "2026-12-04T09:47:35.000+08:00"
       },
       {
-        "title": "广西龙州推进水肥一体化赋能“甜蜜产业” 带动蔗田增产增收",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742475.shtml",
-        "publishedAt": "2026-12-04T09:37:36.000+08:00"
+        "title": "取暖器别乱买 这份安全选购提示请收好",
+        "url": "https://www.chinanews.com.cn/life/2026/12-04/10742496.shtml",
+        "publishedAt": "2026-12-04T09:46:57.000+08:00"
       },
       {
-        "title": "小区物业费能否随意上涨？最高法发布涉物业纠纷典型案例",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742482.shtml",
-        "publishedAt": "2026-12-04T09:36:48.000+08:00"
+        "title": "建设银行在智利举办人民币业务推介活动 深化人民币国际应用",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742483.shtml",
+        "publishedAt": "2026-12-04T09:45:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T09:50:02.612+08:00",
+    "fetchedAt": "2026-12-04T10:00:02.762+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T09:50:06.776+08:00",
+      "fetchedAt": "2026-12-04T10:00:06.701+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T09:50:06.783+08:00",
+      "fetchedAt": "2026-12-04T10:00:06.711+08:00",
       "error": null
     }
   }
