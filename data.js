@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T09:20:08.689+08:00",
+  "updatedAt": "2026-12-04T09:30:08.522+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 16.7,
-    "feelsLikeC": 17.4,
-    "humidity": 84,
-    "windKph": 3.9,
+    "tempC": 17.1,
+    "feelsLikeC": 17.8,
+    "humidity": 83,
+    "windKph": 4.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T09:20:08.690+08:00",
+    "observedAt": "2026-12-04T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T09:30:08.522+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "浏览人次暴增100% 千亿大市场“机”会来了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742454.shtml",
+        "publishedAt": "2026-12-04T09:26:16.000+08:00"
+      },
+      {
+        "title": "近期，引起急性呼吸道感染的病毒容易趁虚而入，预防办法→",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742447.shtml",
+        "publishedAt": "2026-12-04T09:22:02.000+08:00"
+      },
+      {
+        "title": "12月4日人民币对美元中间价报6.7050 上调2个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742445.shtml",
+        "publishedAt": "2026-12-04T09:21:14.000+08:00"
+      },
+      {
+        "title": "诵读法条、趣味普法 各地开展形式多样宪法宣传活动",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742446.shtml",
+        "publishedAt": "2026-12-04T09:20:54.000+08:00"
+      },
+      {
         "title": "11月中国物流业景气指数为50.9% 连续7个月保持扩张",
-        "url": "https://www.chinanews.com.cn/kong/2026/12-04/10742443.shtml",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742443.shtml",
         "publishedAt": "2026-12-04T09:11:31.000+08:00"
-      },
-      {
-        "title": "二〇二六年度十大营养热词揭晓",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742442.shtml",
-        "publishedAt": "2026-12-04T09:08:37.000+08:00"
-      },
-      {
-        "title": "“2026人工智能合作与治理国际论坛”在香港举行",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742440.shtml",
-        "publishedAt": "2026-12-04T09:04:59.000+08:00"
-      },
-      {
-        "title": "2026“一带一路”国际商协会大会在京举行",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742439.shtml",
-        "publishedAt": "2026-12-04T09:01:59.000+08:00"
-      },
-      {
-        "title": "中方呼吁加大对武装冲突中海员保护问题的关注",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742416.shtml",
-        "publishedAt": "2026-12-04T08:59:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T09:20:02.955+08:00",
+    "fetchedAt": "2026-12-04T09:30:03.262+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-04T14:20:08.000+08:00"
+          "usedPct": 12,
+          "resetAt": "2026-12-04T14:22:37.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
+          "usedPct": 2,
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T09:20:07.312+08:00",
+      "fetchedAt": "2026-12-04T09:30:07.542+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T09:20:07.321+08:00",
+      "fetchedAt": "2026-12-04T09:30:07.551+08:00",
       "error": null
     }
   }
