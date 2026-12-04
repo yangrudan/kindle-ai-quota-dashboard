@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:00:07.844+08:00",
+  "updatedAt": "2026-12-04T10:10:08.932+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T10:00:07.844+08:00",
+    "fetchedAt": "2026-12-04T10:10:08.932+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "黑土地气候悄然“转身” 东北正在变暖变湿，如何影响你我生活？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742510.shtml",
-        "publishedAt": "2026-12-04T09:51:45.000+08:00"
+        "title": "抢滩具身智能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742518.shtml",
+        "publishedAt": "2026-12-04T10:03:20.000+08:00"
       },
       {
-        "title": "脑机接口的“从零到一”走到哪儿了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742500.shtml",
-        "publishedAt": "2026-12-04T09:48:19.000+08:00"
+        "title": "最高人民法院发布第二批涉物业纠纷典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742497.shtml",
+        "publishedAt": "2026-12-04T10:02:48.000+08:00"
       },
       {
-        "title": "“紫色梦想·印象宁夏”宁夏葡萄酒文旅推介活动在柏林举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742490.shtml",
-        "publishedAt": "2026-12-04T09:47:35.000+08:00"
+        "title": "购物小票、外卖单据……几乎人人都摸过的它 真的会致癌吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742520.shtml",
+        "publishedAt": "2026-12-04T10:02:42.000+08:00"
       },
       {
-        "title": "取暖器别乱买 这份安全选购提示请收好",
-        "url": "https://www.chinanews.com.cn/life/2026/12-04/10742496.shtml",
-        "publishedAt": "2026-12-04T09:46:57.000+08:00"
+        "title": "一曲黄河唱侨心",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742507.shtml",
+        "publishedAt": "2026-12-04T10:01:46.000+08:00"
       },
       {
-        "title": "建设银行在智利举办人民币业务推介活动 深化人民币国际应用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742483.shtml",
-        "publishedAt": "2026-12-04T09:45:13.000+08:00"
+        "title": "日本民众抗议政府部署远程导弹：“绝不允许”“反对战争”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742517.shtml",
+        "publishedAt": "2026-12-04T09:59:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T10:00:02.762+08:00",
+    "fetchedAt": "2026-12-04T10:10:02.919+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T10:00:06.701+08:00",
+      "fetchedAt": "2026-12-04T10:10:07.679+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T10:00:06.711+08:00",
+      "fetchedAt": "2026-12-04T10:10:07.690+08:00",
       "error": null
     }
   }
