@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T14:00:09.170+08:00",
+  "updatedAt": "2026-12-04T14:10:08.549+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-04T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T14:00:09.170+08:00",
+    "fetchedAt": "2026-12-04T14:10:08.549+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "阿里巴巴向全球科学家开放科研大模型服务",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742661.shtml",
+        "publishedAt": "2026-12-04T14:02:21.000+08:00"
+      },
+      {
+        "title": "苏丹西南部遭无人机袭击致8人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742619.shtml",
+        "publishedAt": "2026-12-04T13:55:58.000+08:00"
+      },
+      {
+        "title": "广西区运会蹼泳青少年化身“人鱼”水中竞速",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742643.shtml",
+        "publishedAt": "2026-12-04T13:55:38.000+08:00"
+      },
+      {
+        "title": "香港名媛蔡天凤碎尸案有新进展，法官：本案并非普通谋杀，而是屠杀",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742659.shtml",
+        "publishedAt": "2026-12-04T13:53:58.000+08:00"
+      },
+      {
         "title": "年内已有11张支付牌照注销",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742657.shtml",
         "publishedAt": "2026-12-04T13:50:16.000+08:00"
-      },
-      {
-        "title": "中国供应“链”接巴西 华商如何借势转型？",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742652.shtml",
-        "publishedAt": "2026-12-04T13:46:36.000+08:00"
-      },
-      {
-        "title": "多家银行消费贷福利密集上新",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742656.shtml",
-        "publishedAt": "2026-12-04T13:46:32.000+08:00"
-      },
-      {
-        "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742654.shtml",
-        "publishedAt": "2026-12-04T13:42:40.000+08:00"
-      },
-      {
-        "title": "法国时评人贝特朗：“这里是地球上被谣言抹黑最多的地方” | 真相",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742604.shtml",
-        "publishedAt": "2026-12-04T13:40:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T14:00:02.808+08:00",
+    "fetchedAt": "2026-12-04T14:10:02.637+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 41,
+          "usedPct": 43,
           "resetAt": "2026-12-04T14:22:37.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T14:00:07.916+08:00",
+      "fetchedAt": "2026-12-04T14:10:07.324+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T14:00:07.925+08:00",
+      "fetchedAt": "2026-12-04T14:10:07.327+08:00",
       "error": null
     }
   }
