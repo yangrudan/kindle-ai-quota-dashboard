@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T00:20:09.199+08:00",
+  "updatedAt": "2026-12-05T00:30:07.888+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 17.8,
     "feelsLikeC": 18.5,
     "humidity": 84,
-    "windKph": 7,
+    "windKph": 6.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T00:20:09.199+08:00",
+    "observedAt": "2026-12-05T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T00:30:07.888+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "流感和普通感冒有什么区别？流感病毒全人群易感吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743129.shtml",
+        "publishedAt": "2026-12-05T00:12:30.000+08:00"
+      },
       {
         "title": "“我的铁路风景”主题宣传“家国季”活动圆满结束",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743128.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美丽中国行丨物种盲盒开拆！10大雨林“明星”角色皮肤上线啦",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743125.shtml",
         "publishedAt": "2026-12-04T23:55:47.000+08:00"
-      },
-      {
-        "title": "经合组织上调英国经济增长预期",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743122.shtml",
-        "publishedAt": "2026-12-04T23:49:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T00:20:02.874+08:00",
+    "fetchedAt": "2026-12-05T00:30:03.024+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T05:20:09.000+08:00"
+          "resetAt": "2026-12-05T05:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T00:20:07.889+08:00",
+      "fetchedAt": "2026-12-05T00:30:06.826+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T00:20:07.897+08:00",
+      "fetchedAt": "2026-12-05T00:30:06.835+08:00",
       "error": null
     }
   }
