@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T20:30:07.674+08:00",
+  "updatedAt": "2026-12-04T20:40:08.960+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T20:30:07.674+08:00",
+    "fetchedAt": "2026-12-04T20:40:08.960+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "福建10余家医院组团“接住”侨胞就医需求",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742992.shtml",
+        "publishedAt": "2026-12-04T20:29:54.000+08:00"
+      },
+      {
+        "title": "广州海关签发关区首份《未再加工证明》",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742994.shtml",
+        "publishedAt": "2026-12-04T20:27:14.000+08:00"
+      },
+      {
+        "title": "“京津康养地 旅居在承德”2026/2027河北承德冰雪温泉旅游季启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742990.shtml",
+        "publishedAt": "2026-12-04T20:27:08.000+08:00"
+      },
+      {
+        "title": "甘肃320余种农产品实现出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742989.shtml",
+        "publishedAt": "2026-12-04T20:26:24.000+08:00"
+      },
+      {
         "title": "海外旅行商新疆逐雪盼深化合作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742993.shtml",
         "publishedAt": "2026-12-04T20:19:45.000+08:00"
-      },
-      {
-        "title": "降温可超20℃！全国气温跳水大赛开赛 这些地方将上演冷暖大逆转",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742995.shtml",
-        "publishedAt": "2026-12-04T20:19:29.000+08:00"
-      },
-      {
-        "title": "首届新疆面食美食消费季在乌鲁木齐启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742983.shtml",
-        "publishedAt": "2026-12-04T20:18:39.000+08:00"
-      },
-      {
-        "title": "南宁以“向海+智能”双引擎打造面向东盟产业基地",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742988.shtml",
-        "publishedAt": "2026-12-04T20:18:35.000+08:00"
-      },
-      {
-        "title": "东莞—香港国际空港中心前11个月进出口货值同比增长48.7%",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742987.shtml",
-        "publishedAt": "2026-12-04T20:17:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T20:30:02.322+08:00",
+    "fetchedAt": "2026-12-04T20:40:02.756+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T01:30:07.000+08:00"
+          "resetAt": "2026-12-05T01:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T20:30:06.424+08:00",
+      "fetchedAt": "2026-12-04T20:40:07.028+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T20:30:06.428+08:00",
+      "fetchedAt": "2026-12-04T20:40:07.033+08:00",
       "error": null
     }
   }
