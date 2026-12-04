@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T14:30:08.244+08:00",
+  "updatedAt": "2026-12-04T14:40:10.572+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 25.4,
-    "feelsLikeC": 26.2,
+    "feelsLikeC": 26,
     "humidity": 55,
-    "windKph": 8.3,
+    "windKph": 9.6,
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-04T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T14:30:08.244+08:00",
+    "fetchedAt": "2026-12-04T14:40:10.572+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "斯诺克英锦赛：吴宜泽、张安达晋级八强 丁俊晖、赵心童止步",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742668.shtml",
-        "publishedAt": "2026-12-04T14:20:48.000+08:00"
+        "title": "教育部：我国中小学幼儿园在校生2.2亿人，义务教育阶段教师近九成本科及以上学历",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742658.shtml",
+        "publishedAt": "2026-12-04T14:34:06.000+08:00"
       },
       {
-        "title": "中国官方印发国家消防工作“十五五”规划 部署五方面重点任务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742665.shtml",
-        "publishedAt": "2026-12-04T14:13:59.000+08:00"
+        "title": "专家称，中国—东盟自贸区3.0版为区域合作提供更稳定预期",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742678.shtml",
+        "publishedAt": "2026-12-04T14:33:50.000+08:00"
       },
       {
-        "title": "国务院食安办发布强化食品安全全链条监管创新案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742666.shtml",
-        "publishedAt": "2026-12-04T14:11:33.000+08:00"
+        "title": "九连胜！国乒混合团体世界杯小组赛战胜瑞典队",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742676.shtml",
+        "publishedAt": "2026-12-04T14:30:58.000+08:00"
       },
       {
-        "title": "傅帆：拥抱智能经济 重塑保险价值",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742662.shtml",
-        "publishedAt": "2026-12-04T14:11:27.000+08:00"
+        "title": "国务院食安办发布强化食品安全全链条监管创新案例（第五批）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742667.shtml",
+        "publishedAt": "2026-12-04T14:30:30.000+08:00"
       },
       {
-        "title": "民建十二届五中全会在北京闭幕",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-04/10742651.shtml",
-        "publishedAt": "2026-12-04T14:11:17.000+08:00"
+        "title": "马斯克评价黄仁勋听证会：“只不过是政客们在找金句而已”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742672.shtml",
+        "publishedAt": "2026-12-04T14:26:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T14:30:02.540+08:00",
+    "fetchedAt": "2026-12-04T14:40:03.265+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T19:30:08.000+08:00"
+          "resetAt": "2026-12-04T19:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T14:30:07.229+08:00",
+      "fetchedAt": "2026-12-04T14:40:07.546+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T14:30:07.238+08:00",
+      "fetchedAt": "2026-12-04T14:40:07.551+08:00",
       "error": null
     }
   }
