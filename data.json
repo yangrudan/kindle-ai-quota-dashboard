@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T23:20:08.381+08:00",
+  "updatedAt": "2026-12-04T23:30:08.516+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 18,
-    "feelsLikeC": 18.8,
+    "feelsLikeC": 18.7,
     "humidity": 84,
-    "windKph": 7,
+    "windKph": 7.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T23:20:08.382+08:00",
+    "observedAt": "2026-12-04T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T23:30:08.516+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从产地标签到“小时级”出海：义乌市场如何通联全球",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
+        "publishedAt": "2026-12-04T23:17:13.000+08:00"
+      },
+      {
+        "title": "“爷爷手写1000字退货申请书”疑为剧本，透支感动的流量生意做不得",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743120.shtml",
+        "publishedAt": "2026-12-04T23:15:33.000+08:00"
+      },
+      {
+        "title": "别让“毛孩子”的便利，啃噬“真孩子”的权益",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743119.shtml",
+        "publishedAt": "2026-12-04T23:12:09.000+08:00"
+      },
       {
         "title": "海丝法务区福州片区涉外法律服务交流暨成果推介会举行",
         "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10743114.shtml",
@@ -28,24 +43,9 @@
         "title": "中越边关残疾人体育交流活动举行 搭建跨境助残交流平台",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10743116.shtml",
         "publishedAt": "2026-12-04T22:44:27.000+08:00"
-      },
-      {
-        "title": "联合国粮农组织：11月全球食品价格指数环比下降1.3%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10743115.shtml",
-        "publishedAt": "2026-12-04T22:43:01.000+08:00"
-      },
-      {
-        "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
-        "publishedAt": "2026-12-04T22:41:53.000+08:00"
-      },
-      {
-        "title": "“海南鲜品”冬交会亮出品牌体系拓展海外市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743112.shtml",
-        "publishedAt": "2026-12-04T22:38:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T23:20:03.213+08:00",
+    "fetchedAt": "2026-12-04T23:30:02.376+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T04:20:08.000+08:00"
+          "resetAt": "2026-12-05T04:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T23:20:07.303+08:00",
+      "fetchedAt": "2026-12-04T23:30:07.177+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T23:20:07.312+08:00",
+      "fetchedAt": "2026-12-04T23:30:07.185+08:00",
       "error": null
     }
   }
