@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T18:20:37.917+08:00",
+  "updatedAt": "2026-12-04T18:30:38.202+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20.8,
-    "feelsLikeC": 21.7,
-    "humidity": 76,
-    "windKph": 8.9,
+    "tempC": 20.5,
+    "feelsLikeC": 21.4,
+    "humidity": 77,
+    "windKph": 8.7,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T18:20:37.918+08:00",
+    "observedAt": "2026-12-04T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T18:30:38.203+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“先鉴定后发货”规范珠宝玉石线上消费，抖音电商质检中心服务升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742919.shtml",
+        "publishedAt": "2026-12-04T18:24:41.000+08:00"
+      },
+      {
+        "title": "纪念杨汝岱同志诞辰100周年座谈会在京举行 王沪宁出席",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742923.shtml",
+        "publishedAt": "2026-12-04T18:21:35.000+08:00"
+      },
+      {
+        "title": "金锣火腿肠被指食用时发现已发霉，监管部门介入调查",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742918.shtml",
+        "publishedAt": "2026-12-04T18:19:47.000+08:00"
+      },
       {
         "title": "保险业探索“人机协同”服务模式",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742916.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "湖北加快完善现代化综合交通运输体系",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742915.shtml",
         "publishedAt": "2026-12-04T18:14:22.000+08:00"
-      },
-      {
-        "title": "“中原铁道·大河之南号”旅游列车开启古都“打卡”新体验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742914.shtml",
-        "publishedAt": "2026-12-04T18:12:54.000+08:00"
-      },
-      {
-        "title": "全国重点实验室大湾区技术转移转化中心揭牌",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742912.shtml",
-        "publishedAt": "2026-12-04T18:12:04.000+08:00"
-      },
-      {
-        "title": "2026深圳全球招商大会洽谈金额超7000亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742892.shtml",
-        "publishedAt": "2026-12-04T18:10:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T18:20:02.441+08:00",
+    "fetchedAt": "2026-12-04T18:30:02.519+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T18:20:36.319+08:00",
+      "fetchedAt": "2026-12-04T18:30:36.494+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T18:20:36.327+08:00",
+      "fetchedAt": "2026-12-04T18:30:36.499+08:00",
       "error": null
     }
   }
