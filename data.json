@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:30:38.325+08:00",
+  "updatedAt": "2026-12-04T13:40:08.950+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-04T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T13:30:38.325+08:00",
+    "fetchedAt": "2026-12-04T13:40:08.950+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "AI员工开始“三班倒”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742648.shtml",
+        "publishedAt": "2026-12-04T13:34:59.000+08:00"
+      },
       {
         "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
@@ -38,14 +43,9 @@
         "title": "（乡村行·看振兴）福建尤溪：油茶果挂满枝头 产业融合铺就增收路",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742632.shtml",
         "publishedAt": "2026-12-04T13:21:17.000+08:00"
-      },
-      {
-        "title": "第六届粤港澳大湾区文化艺术节在广州收官",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-04/10742634.shtml",
-        "publishedAt": "2026-12-04T13:20:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T13:30:02.513+08:00",
+    "fetchedAt": "2026-12-04T13:40:03.028+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T13:30:37.219+08:00",
+      "fetchedAt": "2026-12-04T13:40:07.705+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T13:30:37.228+08:00",
+      "fetchedAt": "2026-12-04T13:40:07.714+08:00",
       "error": null
     }
   }
