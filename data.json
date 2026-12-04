@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:30:08.522+08:00",
+  "updatedAt": "2026-12-04T09:40:09.143+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-04T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T09:30:08.522+08:00",
+    "fetchedAt": "2026-12-04T09:40:09.143+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中外学者共议捍卫一个中国原则与维护台海和平稳定",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742459.shtml",
+        "publishedAt": "2026-12-04T09:31:20.000+08:00"
+      },
+      {
+        "title": "牙膏强制性新国标今天发布 2028年6月实施",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742463.shtml",
+        "publishedAt": "2026-12-04T09:31:04.000+08:00"
+      },
+      {
+        "title": "快自查！家里这些物品，阳光下易变“点火器”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742450.shtml",
+        "publishedAt": "2026-12-04T09:30:16.000+08:00"
+      },
       {
         "title": "浏览人次暴增100% 千亿大市场“机”会来了",
         "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742454.shtml",
@@ -28,24 +43,9 @@
         "title": "近期，引起急性呼吸道感染的病毒容易趁虚而入，预防办法→",
         "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742447.shtml",
         "publishedAt": "2026-12-04T09:22:02.000+08:00"
-      },
-      {
-        "title": "12月4日人民币对美元中间价报6.7050 上调2个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742445.shtml",
-        "publishedAt": "2026-12-04T09:21:14.000+08:00"
-      },
-      {
-        "title": "诵读法条、趣味普法 各地开展形式多样宪法宣传活动",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-04/10742446.shtml",
-        "publishedAt": "2026-12-04T09:20:54.000+08:00"
-      },
-      {
-        "title": "11月中国物流业景气指数为50.9% 连续7个月保持扩张",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742443.shtml",
-        "publishedAt": "2026-12-04T09:11:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T09:30:03.262+08:00",
+    "fetchedAt": "2026-12-04T09:40:03.138+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T09:30:07.542+08:00",
+      "fetchedAt": "2026-12-04T09:40:07.951+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T09:30:07.551+08:00",
+      "fetchedAt": "2026-12-04T09:40:07.959+08:00",
       "error": null
     }
   }
