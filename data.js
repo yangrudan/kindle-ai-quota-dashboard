@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T16:00:09.107+08:00",
+  "updatedAt": "2026-12-04T16:10:38.065+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-04T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T16:00:09.108+08:00",
+    "fetchedAt": "2026-12-04T16:10:38.065+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI驱动 互动影游赛道升温",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742721.shtml",
-        "publishedAt": "2026-12-04T15:56:17.000+08:00"
+        "title": "台账里“解题”：税惠帮科创企业轻装前行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742759.shtml",
+        "publishedAt": "2026-12-04T16:07:02.000+08:00"
       },
       {
-        "title": "如何看待当前投资形势？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742751.shtml",
-        "publishedAt": "2026-12-04T15:54:25.000+08:00"
+        "title": "川渝职业院校在渝共话文旅人才培养机制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742791.shtml",
+        "publishedAt": "2026-12-04T16:06:56.000+08:00"
       },
       {
-        "title": "兰州中通道中期开通段12月5日零时通车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742774.shtml",
-        "publishedAt": "2026-12-04T15:53:45.000+08:00"
+        "title": "第九届大学生绿色会展创新创意挑战赛举行 育才赋能产业发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742784.shtml",
+        "publishedAt": "2026-12-04T16:05:35.000+08:00"
       },
       {
-        "title": "“画地为牢”等为何没能入选“十大流行语”？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742768.shtml",
-        "publishedAt": "2026-12-04T15:53:35.000+08:00"
+        "title": "宁夏“以旧换新”进商圈 多重惠民政策激活冬日消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742781.shtml",
+        "publishedAt": "2026-12-04T16:04:59.000+08:00"
       },
       {
-        "title": "海关总署全面推广跨境电子商务网购保税进口商品跨关区退货业务",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-04/10742771.shtml",
-        "publishedAt": "2026-12-04T15:52:25.000+08:00"
+        "title": "哈尔滨冰雪大世界“雪人一家”加紧雕琢 迎客而来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742743.shtml",
+        "publishedAt": "2026-12-04T16:04:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T16:00:03.354+08:00",
+    "fetchedAt": "2026-12-04T16:10:02.271+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
+          "usedPct": 3,
           "resetAt": "2026-12-04T19:46:52.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T16:00:07.769+08:00",
+      "fetchedAt": "2026-12-04T16:10:36.945+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T16:00:07.774+08:00",
+      "fetchedAt": "2026-12-04T16:10:36.956+08:00",
       "error": null
     }
   }
