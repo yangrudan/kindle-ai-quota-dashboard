@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T20:10:08.292+08:00",
+  "updatedAt": "2026-12-04T20:20:08.168+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.3,
-    "feelsLikeC": 20.1,
+    "tempC": 19.2,
+    "feelsLikeC": 19.9,
     "humidity": 81,
     "windKph": 8.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-04T20:10:08.292+08:00",
+    "observedAt": "2026-12-04T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-04T20:20:08.169+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山东济南：古院聚匠心 督城隍庙东华集引客来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-04/10742979.shtml",
+        "publishedAt": "2026-12-04T20:07:51.000+08:00"
+      },
       {
         "title": "安徽省委原书记、省政协原主席卢荣景逝世 享年94岁",
         "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742978.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "昆明诚邀四海侨界英才共谱合作新篇",
         "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742974.shtml",
         "publishedAt": "2026-12-04T19:57:30.000+08:00"
-      },
-      {
-        "title": "2026 CVCA年会暨PE/VC高峰论坛在北京举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742972.shtml",
-        "publishedAt": "2026-12-04T19:56:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T20:10:02.778+08:00",
+    "fetchedAt": "2026-12-04T20:20:02.835+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T01:10:08.000+08:00"
+          "resetAt": "2026-12-05T01:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T20:10:06.762+08:00",
+      "fetchedAt": "2026-12-04T20:20:07.159+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T20:10:06.769+08:00",
+      "fetchedAt": "2026-12-04T20:20:07.165+08:00",
       "error": null
     }
   }
