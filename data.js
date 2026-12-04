@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T13:40:08.950+08:00",
+  "updatedAt": "2026-12-04T13:50:09.597+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 24.8,
-    "feelsLikeC": 25.6,
-    "humidity": 58,
-    "windKph": 7.5,
+    "tempC": 25.1,
+    "feelsLikeC": 25.8,
+    "humidity": 56,
+    "windKph": 8.3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-04T13:40:08.950+08:00",
+    "observedAt": "2026-12-04T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-04T13:50:09.597+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI员工开始“三班倒”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742648.shtml",
-        "publishedAt": "2026-12-04T13:34:59.000+08:00"
+        "title": "中国供应“链”接巴西 华商如何借势转型？",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-04/10742652.shtml",
+        "publishedAt": "2026-12-04T13:46:36.000+08:00"
       },
       {
-        "title": "护航冰雪旅游季 伊春消防开展滑雪救援专项训练",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742642.shtml",
-        "publishedAt": "2026-12-04T13:22:45.000+08:00"
+        "title": "多家银行消费贷福利密集上新",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742656.shtml",
+        "publishedAt": "2026-12-04T13:46:32.000+08:00"
       },
       {
-        "title": "古都大同出入境旅客连续两年超5万人次 内陆枢纽能级跃升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742637.shtml",
-        "publishedAt": "2026-12-04T13:22:45.000+08:00"
+        "title": "“爷爷手写退货申请书”卖惨博流量 如何应对假剧本套路？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742654.shtml",
+        "publishedAt": "2026-12-04T13:42:40.000+08:00"
       },
       {
-        "title": "东航筹划2027年开通上海至奥克兰至圣地亚哥航线 构建亚太与南美空中新通道",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-04/10742636.shtml",
-        "publishedAt": "2026-12-04T13:21:21.000+08:00"
+        "title": "法国时评人贝特朗：“这里是地球上被谣言抹黑最多的地方” | 真相",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742604.shtml",
+        "publishedAt": "2026-12-04T13:40:48.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）福建尤溪：油茶果挂满枝头 产业融合铺就增收路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742632.shtml",
-        "publishedAt": "2026-12-04T13:21:17.000+08:00"
+        "title": "2026年第四批“中国好人榜”发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742649.shtml",
+        "publishedAt": "2026-12-04T13:39:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T13:40:03.028+08:00",
+    "fetchedAt": "2026-12-04T13:50:02.912+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 33,
+          "usedPct": 37,
           "resetAt": "2026-12-04T14:22:37.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T13:40:07.705+08:00",
+      "fetchedAt": "2026-12-04T13:50:07.970+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T13:40:07.714+08:00",
+      "fetchedAt": "2026-12-04T13:50:07.974+08:00",
       "error": null
     }
   }
