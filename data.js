@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-04T08:20:09.603+08:00",
+  "updatedAt": "2026-12-04T08:30:07.397+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.2,
-    "feelsLikeC": 15.6,
-    "humidity": 88,
+    "tempC": 15.5,
+    "feelsLikeC": 16,
+    "humidity": 87,
     "windKph": 3.6,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-04T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-04T08:20:09.604+08:00",
+    "observedAt": "2026-12-04T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-04T08:30:07.398+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大雾黄色预警继续：江西重庆广西部分地区有浓雾或强浓雾",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742430.shtml",
+        "publishedAt": "2026-12-04T08:18:52.000+08:00"
+      },
+      {
+        "title": "中东部将有大范围雨雪天气 赣渝桂等地有大雾天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742433.shtml",
+        "publishedAt": "2026-12-04T08:18:46.000+08:00"
+      },
+      {
+        "title": "北京短池游泳世锦赛：唐钱婷摘女子100米蛙泳金牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212572.shtml",
+        "publishedAt": "2026-12-04T08:18:21.000+08:00"
+      },
       {
         "title": "黄仁勋出席美参议院公开听证会否认泄露机密，特朗普发文力挺",
         "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742432.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "黄仁勋出席美国参议院听证会",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212567.shtml",
         "publishedAt": "2026-12-04T08:00:20.000+08:00"
-      },
-      {
-        "title": "北京短池游泳世锦赛：张展硕摘男子400米自由泳金牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-04/1212558.shtml",
-        "publishedAt": "2026-12-04T07:52:56.000+08:00"
-      },
-      {
-        "title": "今年前11个月全国新开国际航空货运航线156条",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742428.shtml",
-        "publishedAt": "2026-12-04T07:44:16.000+08:00"
-      },
-      {
-        "title": "蒸是粗粮，烤是甜品？红薯这样吃更健康",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742427.shtml",
-        "publishedAt": "2026-12-04T07:39:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-04T08:20:03.351+08:00",
+    "fetchedAt": "2026-12-04T08:30:02.580+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-04T13:20:09.000+08:00"
+          "resetAt": "2026-12-04T13:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T15:39:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T08:20:08.247+08:00",
+      "fetchedAt": "2026-12-04T08:30:06.377+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-04T08:20:08.256+08:00",
+      "fetchedAt": "2026-12-04T08:30:06.382+08:00",
       "error": null
     }
   }
