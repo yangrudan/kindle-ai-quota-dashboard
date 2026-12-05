@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T08:10:39.524+08:00",
+  "updatedAt": "2026-12-05T08:20:40.801+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.2,
-    "feelsLikeC": 19.9,
-    "humidity": 80,
-    "windKph": 8.1,
-    "windDir": "西南风",
+    "tempC": 18.2,
+    "feelsLikeC": 19.4,
+    "humidity": 84,
+    "windKph": 4.1,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-05T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T08:10:39.524+08:00",
+    "observedAt": "2026-12-05T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T08:20:40.802+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大风降温双重突袭 科学防寒杜绝反向伤身",
+        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743146.shtml",
+        "publishedAt": "2026-12-05T08:08:12.000+08:00"
+      },
       {
         "title": "直播外链：中国航展首设海上展区 记者带你提前探访",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743145.shtml",
@@ -38,14 +43,9 @@
         "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
         "publishedAt": "2026-12-05T07:28:04.000+08:00"
-      },
-      {
-        "title": "长期补维生素D会过量吗？专家：要避开这些误区",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743141.shtml",
-        "publishedAt": "2026-12-05T07:26:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T08:10:02.667+08:00",
+    "fetchedAt": "2026-12-05T08:20:03.045+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T13:10:39.000+08:00"
+          "resetAt": "2026-12-05T13:20:40.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T08:10:39.000+08:00"
+          "resetAt": "2026-12-12T08:20:40.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T08:10:38.027+08:00",
+      "fetchedAt": "2026-12-05T08:20:39.571+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T08:10:38.032+08:00",
+      "fetchedAt": "2026-12-05T08:20:39.577+08:00",
       "error": null
     }
   }
