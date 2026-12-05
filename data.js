@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T20:40:38.806+08:00",
+  "updatedAt": "2026-12-05T20:50:08.758+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.7,
-    "feelsLikeC": 23.2,
-    "humidity": 85,
-    "windKph": 3.3,
+    "tempC": 20.5,
+    "feelsLikeC": 23,
+    "humidity": 86,
+    "windKph": 3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T20:40:38.806+08:00",
+    "observedAt": "2026-12-05T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T20:50:08.758+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海外高端侨智人才聚首武汉 对接产业共谋合作",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743492.shtml",
+        "publishedAt": "2026-12-05T20:37:52.000+08:00"
+      },
       {
         "title": "全球陆上单体最大风电第二批首台风机并网",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743495.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国际赛事扎堆举办，“双奥之城”上演“冰雪与水之歌”",
         "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743479.shtml",
         "publishedAt": "2026-12-05T20:31:30.000+08:00"
-      },
-      {
-        "title": "黑龙江海林：东北虎雪地撒欢享冬日乐趣",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743463.shtml",
-        "publishedAt": "2026-12-05T20:31:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T20:40:02.927+08:00",
+    "fetchedAt": "2026-12-05T20:50:03.334+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T01:40:38.000+08:00"
+          "resetAt": "2026-12-06T01:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T20:40:38.000+08:00"
+          "resetAt": "2026-12-12T20:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T20:40:37.483+08:00",
+      "fetchedAt": "2026-12-05T20:50:07.539+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T20:40:37.492+08:00",
+      "fetchedAt": "2026-12-05T20:50:07.544+08:00",
       "error": null
     }
   }
