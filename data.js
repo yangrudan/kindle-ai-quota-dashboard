@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T22:40:09.221+08:00",
+  "updatedAt": "2026-12-05T22:50:08.234+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 19.8,
-    "feelsLikeC": 22,
-    "humidity": 89,
-    "windKph": 4.3,
-    "windDir": "西南风",
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 19.7,
+    "feelsLikeC": 21.9,
+    "humidity": 90,
+    "windKph": 4.6,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-05T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T22:40:09.221+08:00",
+    "observedAt": "2026-12-05T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T22:50:08.234+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "巩俐首演电视剧是“下凡”“降身价”？影视“鄙视链”早该翻篇了",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
+        "publishedAt": "2026-12-05T22:36:37.000+08:00"
+      },
       {
         "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "滑雪大跳台世界杯北京站：中国选手刘梦婷摘银 苏翊鸣无缘奖牌",
         "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
         "publishedAt": "2026-12-05T22:20:14.000+08:00"
-      },
-      {
-        "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743530.shtml",
-        "publishedAt": "2026-12-05T22:11:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T22:40:03.550+08:00",
+    "fetchedAt": "2026-12-05T22:50:02.392+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T03:40:09.000+08:00"
+          "resetAt": "2026-12-06T03:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T22:40:09.000+08:00"
+          "resetAt": "2026-12-12T22:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T22:40:07.836+08:00",
+      "fetchedAt": "2026-12-05T22:50:07.199+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T22:40:07.840+08:00",
+      "fetchedAt": "2026-12-05T22:50:07.205+08:00",
       "error": null
     }
   }
