@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:30:08.961+08:00",
+  "updatedAt": "2026-12-05T16:40:07.738+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-05T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:30:08.961+08:00",
+    "fetchedAt": "2026-12-05T16:40:07.738+08:00",
     "error": null
   },
   "news": {
@@ -21,8 +21,13 @@ window.DASH_DATA = {
     "items": [
       {
         "title": "天问二号探测器首次成功开展小行星采样",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743341.shtml",
-        "publishedAt": "2026-12-05T16:23:03.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743343.shtml",
+        "publishedAt": "2026-12-05T16:32:27.000+08:00"
+      },
+      {
+        "title": "物业费涨价 业主该不该交？最高人民法院给出指引",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743342.shtml",
+        "publishedAt": "2026-12-05T16:27:33.000+08:00"
       },
       {
         "title": "直播间用“下单贴片”营造爆单假象 是“烘托氛围”还是虚假宣传？",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "爱心员工的“热血约定”：以“一臂之力”暖一城",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml",
         "publishedAt": "2026-12-05T16:16:24.000+08:00"
-      },
-      {
-        "title": "安徽怀远回应“智力障碍女子居住桥洞”：已将其妥善安置",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743327.shtml",
-        "publishedAt": "2026-12-05T16:15:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:30:03.116+08:00",
+    "fetchedAt": "2026-12-05T16:40:02.965+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T21:30:08.000+08:00"
+          "resetAt": "2026-12-05T21:40:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:30:08.000+08:00"
+          "resetAt": "2026-12-12T16:40:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:30:07.600+08:00",
+      "fetchedAt": "2026-12-05T16:40:06.731+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T16:30:07.606+08:00",
+      "fetchedAt": "2026-12-05T16:40:06.737+08:00",
       "error": null
     }
   }
