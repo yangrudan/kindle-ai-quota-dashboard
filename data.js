@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T18:40:09.433+08:00",
+  "updatedAt": "2026-12-05T18:50:07.856+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.6,
-    "feelsLikeC": 24.6,
+    "tempC": 22.4,
+    "feelsLikeC": 24.4,
     "humidity": 77,
-    "windKph": 6.6,
+    "windKph": 6.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T18:40:09.433+08:00",
+    "observedAt": "2026-12-05T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T18:50:07.856+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国内航线燃油附加费今起上调",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
-        "publishedAt": "2026-12-05T18:33:14.000+08:00"
+        "title": "群众安全感达98.74%创历年新高 天津建设更高水平平安城市",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743385.shtml",
+        "publishedAt": "2026-12-05T18:46:54.000+08:00"
       },
       {
-        "title": "鼠鼠上天当航天员！国产脑机接口闯进太空，这波操作太敢想！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743396.shtml",
-        "publishedAt": "2026-12-05T18:31:06.000+08:00"
+        "title": "直击沈海高速一隧道起火事故现场：滞留车辆疏导完毕 隧道仍限制通行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743382.shtml",
+        "publishedAt": "2026-12-05T18:45:40.000+08:00"
       },
       {
-        "title": "高速隧道遇火灾 该如何安全逃生？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743389.shtml",
-        "publishedAt": "2026-12-05T18:23:27.000+08:00"
+        "title": "案件判了，三星堆文创设计者说要“甩开膀子干”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743398.shtml",
+        "publishedAt": "2026-12-05T18:44:26.000+08:00"
       },
       {
-        "title": "沈海高速福鼎隧道着火事故：客车及货车驾驶员等5人已被公安机关控制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743388.shtml",
-        "publishedAt": "2026-12-05T18:15:13.000+08:00"
+        "title": "中国印记与世界回响：第21届非遗大会见证非遗凝聚人心",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743380.shtml",
+        "publishedAt": "2026-12-05T18:44:04.000+08:00"
       },
       {
-        "title": "高市576.7万日元形象费，加剧日本政治信任危机",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743384.shtml",
-        "publishedAt": "2026-12-05T18:12:33.000+08:00"
+        "title": "国际乒联混团世界杯：日本队战胜韩国队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743381.shtml",
+        "publishedAt": "2026-12-05T18:43:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T18:40:02.713+08:00",
+    "fetchedAt": "2026-12-05T18:50:02.697+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T23:40:09.000+08:00"
+          "resetAt": "2026-12-05T23:50:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T18:40:09.000+08:00"
+          "resetAt": "2026-12-12T18:50:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T18:40:08.034+08:00",
+      "fetchedAt": "2026-12-05T18:50:06.850+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T18:40:08.041+08:00",
+      "fetchedAt": "2026-12-05T18:50:06.855+08:00",
       "error": null
     }
   }
