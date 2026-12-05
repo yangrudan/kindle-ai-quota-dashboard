@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:00:43.199+08:00",
+  "updatedAt": "2026-12-05T12:10:08.552+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T12:00:43.199+08:00",
+    "fetchedAt": "2026-12-05T12:10:08.552+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最新太阳能无人机展示！用太阳能把无人机飞到平流层是什么概念？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743235.shtml",
+        "publishedAt": "2026-12-05T12:04:11.000+08:00"
+      },
+      {
+        "title": "当厦门遇见非遗大会：整座城都是展台",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743202.shtml",
+        "publishedAt": "2026-12-05T12:02:00.000+08:00"
+      },
+      {
+        "title": "新能源汽车快充设施大量上线 如何厘清权责盲区 实现闭环监管？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743227.shtml",
+        "publishedAt": "2026-12-05T12:01:28.000+08:00"
+      },
       {
         "title": "11月中国大宗商品价格指数同比上涨15.5%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743212.shtml",
@@ -28,24 +43,9 @@
         "title": "云南县乡两级人大换届选举集中启动 3700余万选民参与",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743197.shtml",
         "publishedAt": "2026-12-05T11:42:43.000+08:00"
-      },
-      {
-        "title": "大批“无人尖兵”即将登场！除了人形机器兵，本届航展无人装备看点拉满",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743224.shtml",
-        "publishedAt": "2026-12-05T11:40:47.000+08:00"
-      },
-      {
-        "title": "寒潮蓝色预警：江汉江淮江南等地部分地区降温可达14℃至18℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743220.shtml",
-        "publishedAt": "2026-12-05T11:37:45.000+08:00"
-      },
-      {
-        "title": "中国新型CR450动车组完成设计定型",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
-        "publishedAt": "2026-12-05T11:36:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T12:00:03.393+08:00",
+    "fetchedAt": "2026-12-05T12:10:03.541+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T17:00:43.000+08:00"
+          "resetAt": "2026-12-05T17:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T12:00:43.000+08:00"
+          "resetAt": "2026-12-12T12:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T12:00:42.085+08:00",
+      "fetchedAt": "2026-12-05T12:10:07.324+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T12:00:42.093+08:00",
+      "fetchedAt": "2026-12-05T12:10:07.331+08:00",
       "error": null
     }
   }
