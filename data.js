@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T13:20:08.642+08:00",
+  "updatedAt": "2026-12-05T13:30:38.098+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.5,
-    "feelsLikeC": 28.2,
-    "humidity": 53,
-    "windKph": 11.4,
+    "tempC": 27.8,
+    "feelsLikeC": 28.4,
+    "humidity": 51,
+    "windKph": 12,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T13:20:08.642+08:00",
+    "observedAt": "2026-12-05T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T13:30:38.098+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
+        "publishedAt": "2026-12-05T13:25:49.000+08:00"
+      },
       {
         "title": "沈海高速福鼎隧道事故目前有10人正在救治",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743270.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海口⇌马来西亚新山航线加密至每周四班",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743240.shtml",
         "publishedAt": "2026-12-05T13:01:42.000+08:00"
-      },
-      {
-        "title": "澳门推两计划吸引国际会展项目落户",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743241.shtml",
-        "publishedAt": "2026-12-05T12:59:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T13:20:02.777+08:00",
+    "fetchedAt": "2026-12-05T13:30:02.868+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T18:20:08.000+08:00"
+          "resetAt": "2026-12-05T18:30:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T13:20:08.000+08:00"
+          "resetAt": "2026-12-12T13:30:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T13:20:06.858+08:00",
+      "fetchedAt": "2026-12-05T13:30:36.507+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T13:20:06.865+08:00",
+      "fetchedAt": "2026-12-05T13:30:36.511+08:00",
       "error": null
     }
   }
