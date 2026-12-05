@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:50:09.154+08:00",
+  "updatedAt": "2026-12-05T17:00:08.790+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.3,
-    "feelsLikeC": 27.4,
-    "humidity": 65,
-    "windKph": 6.1,
+    "tempC": 24.7,
+    "feelsLikeC": 27,
+    "humidity": 68,
+    "windKph": 5.4,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:50:09.155+08:00",
+    "observedAt": "2026-12-05T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T17:00:08.790+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第35个国际残疾人日广西主题活动在南宁举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743351.shtml",
-        "publishedAt": "2026-12-05T16:43:26.000+08:00"
+        "title": "沈海高速吉坑隧道口滞留车辆已疏散完毕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743356.shtml",
+        "publishedAt": "2026-12-05T16:53:44.000+08:00"
       },
       {
-        "title": "两岸各界在安徽绩溪纪念刘铭传诞辰190周年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743347.shtml",
-        "publishedAt": "2026-12-05T16:41:38.000+08:00"
+        "title": "四川遂宁加快电子信息产业建圈强链 拓展区域合作空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743354.shtml",
+        "publishedAt": "2026-12-05T16:49:10.000+08:00"
       },
       {
-        "title": "长三角多地暖意“爆棚” 民众短袖“返场”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743345.shtml",
-        "publishedAt": "2026-12-05T16:39:40.000+08:00"
+        "title": "搭职工体育交流桥梁 中国职工匹克球系列赛商洛站开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743352.shtml",
+        "publishedAt": "2026-12-05T16:47:54.000+08:00"
       },
       {
-        "title": "天问二号探测器首次成功开展小行星采样",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743343.shtml",
-        "publishedAt": "2026-12-05T16:32:27.000+08:00"
+        "title": "把痛点变支点 浙江玉环传统制造以“智改”谋“新路”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743350.shtml",
+        "publishedAt": "2026-12-05T16:47:02.000+08:00"
       },
       {
-        "title": "物业费涨价 业主该不该交？最高人民法院给出指引",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743342.shtml",
-        "publishedAt": "2026-12-05T16:27:33.000+08:00"
+        "title": "三大中医药基地在海南定安揭牌 借力自贸港打造传承康养新平台",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743349.shtml",
+        "publishedAt": "2026-12-05T16:45:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:50:03.042+08:00",
+    "fetchedAt": "2026-12-05T17:00:03.029+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T21:50:09.000+08:00"
+          "resetAt": "2026-12-05T22:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:50:09.000+08:00"
+          "resetAt": "2026-12-12T17:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:50:07.822+08:00",
+      "fetchedAt": "2026-12-05T17:00:07.763+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T16:50:07.830+08:00",
+      "fetchedAt": "2026-12-05T17:00:07.768+08:00",
       "error": null
     }
   }
