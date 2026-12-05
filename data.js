@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T19:10:08.974+08:00",
+  "updatedAt": "2026-12-05T19:20:08.986+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.2,
-    "feelsLikeC": 24.1,
-    "humidity": 78,
-    "windKph": 6.8,
+    "tempC": 22,
+    "feelsLikeC": 24,
+    "humidity": 79,
+    "windKph": 6.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T19:10:08.975+08:00",
+    "observedAt": "2026-12-05T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T19:20:08.987+08:00",
     "error": null
   },
   "news": {
@@ -21,7 +21,7 @@ window.DASH_DATA = {
     "items": [
       {
         "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
-        "url": "https://www.chinanews.com.cn/kong/2026/12-05/10743415.shtml",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743415.shtml",
         "publishedAt": "2026-12-05T19:08:00.000+08:00"
       },
       {
@@ -40,12 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-05T18:55:55.000+08:00"
       },
       {
-        "title": "跨越千里，“拓印山川”公益团队累计帮助山区学生3323名",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743395.shtml",
-        "publishedAt": "2026-12-05T18:48:53.000+08:00"
+        "title": "记者现场直击！沈海高速现场最新画面：发生事故一侧滞留车辆疏导完毕，吉坑隧道仍限制通行",
+        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-05/news1076889.shtml",
+        "publishedAt": "2026-12-05T18:51:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T19:10:02.588+08:00",
+    "fetchedAt": "2026-12-05T19:20:03.241+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T00:10:08.000+08:00"
+          "resetAt": "2026-12-06T00:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T19:10:08.000+08:00"
+          "resetAt": "2026-12-12T19:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T19:10:07.668+08:00",
+      "fetchedAt": "2026-12-05T19:20:07.684+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T19:10:07.674+08:00",
+      "fetchedAt": "2026-12-05T19:20:07.692+08:00",
       "error": null
     }
   }
