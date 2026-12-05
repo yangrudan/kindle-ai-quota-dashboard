@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T13:30:38.098+08:00",
+  "updatedAt": "2026-12-05T13:40:07.548+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T13:30:38.098+08:00",
+    "fetchedAt": "2026-12-05T13:40:07.548+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
-        "publishedAt": "2026-12-05T13:25:49.000+08:00"
+        "title": "把法条讲成日子：巴给娜·塔依尔的毡房普法路",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-05/10743265.shtml",
+        "publishedAt": "2026-12-05T13:35:35.000+08:00"
       },
       {
-        "title": "沈海高速福鼎隧道事故目前有10人正在救治",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743270.shtml",
-        "publishedAt": "2026-12-05T13:12:58.000+08:00"
+        "title": "驻南非使馆提醒中国公民、机构和项目加强假日季安全防范",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743263.shtml",
+        "publishedAt": "2026-12-05T13:34:57.000+08:00"
       },
       {
-        "title": "文化观察：云湖遗址对世界海洋文化研究意味着什么？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743243.shtml",
-        "publishedAt": "2026-12-05T13:12:00.000+08:00"
+        "title": "中俄学者合作编纂《丹尼索瓦人：起源、物质及精神》专刊",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743262.shtml",
+        "publishedAt": "2026-12-05T13:33:51.000+08:00"
       },
       {
-        "title": "中国消费科技市场多品类实现增长 AI、机器人亮眼",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743242.shtml",
-        "publishedAt": "2026-12-05T13:10:20.000+08:00"
+        "title": "海外华文媒体探访福建柘荣：千年信俗承孝善 指尖非遗传世界",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743246.shtml",
+        "publishedAt": "2026-12-05T13:33:43.000+08:00"
       },
       {
-        "title": "海口⇌马来西亚新山航线加密至每周四班",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743240.shtml",
-        "publishedAt": "2026-12-05T13:01:42.000+08:00"
+        "title": "新万吨大驱183舰亮相！专家解读",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743274.shtml",
+        "publishedAt": "2026-12-05T13:31:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T13:30:02.868+08:00",
+    "fetchedAt": "2026-12-05T13:40:02.335+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T18:30:38.000+08:00"
+          "resetAt": "2026-12-05T18:40:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T13:30:38.000+08:00"
+          "resetAt": "2026-12-12T13:40:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T13:30:36.507+08:00",
+      "fetchedAt": "2026-12-05T13:40:06.332+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T13:30:36.511+08:00",
+      "fetchedAt": "2026-12-05T13:40:06.341+08:00",
       "error": null
     }
   }
