@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T09:50:07.252+08:00",
+  "updatedAt": "2026-12-05T10:00:08.228+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.5,
-    "feelsLikeC": 24.2,
-    "humidity": 71,
+    "tempC": 23,
+    "feelsLikeC": 24.8,
+    "humidity": 69,
     "windKph": 4.9,
-    "windDir": "西南风",
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T09:50:07.252+08:00",
+    "observedAt": "2026-12-05T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T10:00:08.228+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "石头做衣服，看懂玄武岩“变身记”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743168.shtml",
+        "publishedAt": "2026-12-05T09:47:13.000+08:00"
+      },
       {
         "title": "国际领先！CR450动车组完成设计定型",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "刘梦婷、苏翊鸣领衔 多名中国选手今日首钢大跳台冲金",
         "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743162.shtml",
         "publishedAt": "2026-12-05T09:17:18.000+08:00"
-      },
-      {
-        "title": "前三季度科技活动获保险保障金额同比增63.9%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
-        "publishedAt": "2026-12-05T09:03:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T09:50:02.277+08:00",
+    "fetchedAt": "2026-12-05T10:00:02.504+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T14:50:07.000+08:00"
+          "resetAt": "2026-12-05T15:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T09:50:07.000+08:00"
+          "resetAt": "2026-12-12T10:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T09:50:06.241+08:00",
+      "fetchedAt": "2026-12-05T10:00:06.941+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T09:50:06.246+08:00",
+      "fetchedAt": "2026-12-05T10:00:06.951+08:00",
       "error": null
     }
   }
