@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T08:30:38.257+08:00",
+  "updatedAt": "2026-12-05T08:40:08.104+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-05T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T08:30:38.257+08:00",
+    "fetchedAt": "2026-12-05T08:40:08.104+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海军参加第十六届中国航展舰艇编队抵达珠海",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743152.shtml",
+        "publishedAt": "2026-12-05T08:33:43.000+08:00"
+      },
+      {
+        "title": "人这一辈子，一定要去一趟“中国最年轻的土地”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743150.shtml",
+        "publishedAt": "2026-12-05T08:29:27.000+08:00"
+      },
+      {
+        "title": "冷空气来袭！本周末北京雨雪过程上线 气温下降需保暖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743149.shtml",
+        "publishedAt": "2026-12-05T08:25:43.000+08:00"
+      },
       {
         "title": "大风降温双重突袭 科学防寒杜绝反向伤身",
         "url": "https://www.chinanews.com.cn/life/2026/12-05/10743146.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "直播外链：中国航展首设海上展区 记者带你提前探访",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743145.shtml",
         "publishedAt": "2026-12-05T07:59:15.000+08:00"
-      },
-      {
-        "title": "直播外链：三十而砺 逐梦蓝天 —— 到！到！到！军舰来了！",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743144.shtml",
-        "publishedAt": "2026-12-05T07:38:56.000+08:00"
-      },
-      {
-        "title": "血压防线前移，别忽视这张“黄牌”警示",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743143.shtml",
-        "publishedAt": "2026-12-05T07:30:48.000+08:00"
-      },
-      {
-        "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
-        "publishedAt": "2026-12-05T07:28:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T08:30:02.783+08:00",
+    "fetchedAt": "2026-12-05T08:40:03.033+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T13:30:38.000+08:00"
+          "resetAt": "2026-12-05T13:40:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T08:30:38.000+08:00"
+          "resetAt": "2026-12-12T08:40:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T08:30:36.761+08:00",
+      "fetchedAt": "2026-12-05T08:40:07.053+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T08:30:36.770+08:00",
+      "fetchedAt": "2026-12-05T08:40:07.059+08:00",
       "error": null
     }
   }
