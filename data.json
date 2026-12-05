@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:30:08.654+08:00",
+  "updatedAt": "2026-12-05T18:40:09.433+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T18:30:08.654+08:00",
+    "fetchedAt": "2026-12-05T18:40:09.433+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国内航线燃油附加费今起上调",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743397.shtml",
+        "publishedAt": "2026-12-05T18:33:14.000+08:00"
+      },
+      {
+        "title": "鼠鼠上天当航天员！国产脑机接口闯进太空，这波操作太敢想！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743396.shtml",
+        "publishedAt": "2026-12-05T18:31:06.000+08:00"
+      },
       {
         "title": "高速隧道遇火灾 该如何安全逃生？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743389.shtml",
@@ -33,19 +43,9 @@
         "title": "高市576.7万日元形象费，加剧日本政治信任危机",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743384.shtml",
         "publishedAt": "2026-12-05T18:12:33.000+08:00"
-      },
-      {
-        "title": "首个信息通信行业反诈自律公约发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743386.shtml",
-        "publishedAt": "2026-12-05T18:11:00.000+08:00"
-      },
-      {
-        "title": "东西问丨乌鲁木齐夜生活，让南非记者发现新疆密码",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-05/10743379.shtml",
-        "publishedAt": "2026-12-05T18:09:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T18:30:03.202+08:00",
+    "fetchedAt": "2026-12-05T18:40:02.713+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T23:30:08.000+08:00"
+          "resetAt": "2026-12-05T23:40:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T18:30:08.000+08:00"
+          "resetAt": "2026-12-12T18:40:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T18:30:07.460+08:00",
+      "fetchedAt": "2026-12-05T18:40:08.034+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T18:30:07.465+08:00",
+      "fetchedAt": "2026-12-05T18:40:08.041+08:00",
       "error": null
     }
   }
