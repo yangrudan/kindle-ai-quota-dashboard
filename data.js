@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T13:50:08.939+08:00",
+  "updatedAt": "2026-12-05T14:00:08.747+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 28.1,
-    "feelsLikeC": 28.5,
-    "humidity": 50,
-    "windKph": 12.8,
+    "tempC": 28.3,
+    "feelsLikeC": 28.6,
+    "humidity": 49,
+    "windKph": 13.3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T13:50:08.940+08:00",
+    "observedAt": "2026-12-05T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T14:00:08.748+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广州国际灯光节启幕 海丝古埠光影场景引游人",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743266.shtml",
-        "publishedAt": "2026-12-05T13:47:44.000+08:00"
+        "title": "短池世锦赛 张展硕男子800米自由泳冲金 女子400米混三人会师决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743277.shtml",
+        "publishedAt": "2026-12-05T13:54:32.000+08:00"
       },
       {
-        "title": "8000跑者共赴2026上海马拉松健身跑之约",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743245.shtml",
-        "publishedAt": "2026-12-05T13:46:58.000+08:00"
+        "title": "四川峨眉山：首届无人机竞演大会启幕 上万民众观演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743269.shtml",
+        "publishedAt": "2026-12-05T13:52:00.000+08:00"
       },
       {
-        "title": "月底前记得确认信息！这些证书能抵个税",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743275.shtml",
-        "publishedAt": "2026-12-05T13:39:16.000+08:00"
+        "title": "海外华文媒体代表福建柘荣体验竹钉鼓制作技艺",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743268.shtml",
+        "publishedAt": "2026-12-05T13:50:36.000+08:00"
       },
       {
-        "title": "把法条讲成日子：巴给娜·塔依尔的毡房普法路",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-05/10743265.shtml",
-        "publishedAt": "2026-12-05T13:35:35.000+08:00"
+        "title": "冬天手脚冰凉、颈肩僵硬，这样让身体“回暖”",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743276.shtml",
+        "publishedAt": "2026-12-05T13:49:44.000+08:00"
       },
       {
-        "title": "驻南非使馆提醒中国公民、机构和项目加强假日季安全防范",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743263.shtml",
-        "publishedAt": "2026-12-05T13:34:57.000+08:00"
+        "title": "福建柘荣：百年山茶油作坊 老技艺走出新路子",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743267.shtml",
+        "publishedAt": "2026-12-05T13:49:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T13:50:02.866+08:00",
+    "fetchedAt": "2026-12-05T14:00:03.103+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T18:50:08.000+08:00"
+          "resetAt": "2026-12-05T19:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T13:50:08.000+08:00"
+          "resetAt": "2026-12-12T14:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T13:50:07.608+08:00",
+      "fetchedAt": "2026-12-05T14:00:07.679+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T13:50:07.614+08:00",
+      "fetchedAt": "2026-12-05T14:00:07.686+08:00",
       "error": null
     }
   }
