@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T12:30:08.396+08:00",
+  "updatedAt": "2026-12-05T12:40:09.064+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T12:30:08.396+08:00",
+    "fetchedAt": "2026-12-05T12:40:09.064+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国教育科学论坛（2026）在广西桂林举办",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743226.shtml",
-        "publishedAt": "2026-12-05T12:17:47.000+08:00"
+        "title": "我国首部电网公平开放监管部门规章发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743258.shtml",
+        "publishedAt": "2026-12-05T12:33:56.000+08:00"
       },
       {
-        "title": "德国大提琴家携巴赫时代名琴亮相上海大歌剧院",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743228.shtml",
-        "publishedAt": "2026-12-05T12:17:33.000+08:00"
+        "title": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743257.shtml",
+        "publishedAt": "2026-12-05T12:33:02.000+08:00"
       },
       {
-        "title": "武汉中式“漂亮饭”掀起“食尚新风”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743225.shtml",
-        "publishedAt": "2026-12-05T12:16:11.000+08:00"
+        "title": "工业和信息化部发布汽车创新技术准入管理办法",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743256.shtml",
+        "publishedAt": "2026-12-05T12:30:54.000+08:00"
       },
       {
-        "title": "《2026年雄安新区人才需求目录》今天发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743247.shtml",
-        "publishedAt": "2026-12-05T12:15:35.000+08:00"
+        "title": "海军三型主战舰将面向公众开放 为什么是这三型？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743255.shtml",
+        "publishedAt": "2026-12-05T12:30:38.000+08:00"
       },
       {
-        "title": "“中国国际志愿者行动”统一标识和服饰发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743198.shtml",
-        "publishedAt": "2026-12-05T12:09:45.000+08:00"
+        "title": "宁德福鼎隧道车辆着火事故已致26人死亡 隧道起火该如何逃生？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743254.shtml",
+        "publishedAt": "2026-12-05T12:28:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T12:30:02.741+08:00",
+    "fetchedAt": "2026-12-05T12:40:03.231+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T17:30:08.000+08:00"
+          "resetAt": "2026-12-05T17:40:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T12:30:08.000+08:00"
+          "resetAt": "2026-12-12T12:40:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T12:30:07.136+08:00",
+      "fetchedAt": "2026-12-05T12:40:07.921+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T12:30:07.142+08:00",
+      "fetchedAt": "2026-12-05T12:40:07.926+08:00",
       "error": null
     }
   }
