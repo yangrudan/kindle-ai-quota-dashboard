@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T10:40:37.187+08:00",
+  "updatedAt": "2026-12-05T10:50:08.143+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 23.9,
-    "feelsLikeC": 25.7,
-    "humidity": 67,
-    "windKph": 5.1,
+    "tempC": 24.3,
+    "feelsLikeC": 26.1,
+    "humidity": 66,
+    "windKph": 5.2,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T10:40:37.187+08:00",
+    "observedAt": "2026-12-05T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T10:50:08.143+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
+        "publishedAt": "2026-12-05T10:42:28.000+08:00"
+      },
+      {
+        "title": "11月份中国大宗商品价格指数同比上涨15.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743200.shtml",
+        "publishedAt": "2026-12-05T10:41:40.000+08:00"
+      },
+      {
+        "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
+        "publishedAt": "2026-12-05T10:38:28.000+08:00"
+      },
       {
         "title": "大跳台世界杯北京站：三名中国选手晋级单板滑雪大跳台男子组决赛",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212704.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
         "publishedAt": "2026-12-05T10:31:32.000+08:00"
-      },
-      {
-        "title": "沈海高速一隧道发生事故致22人死亡 目前火情已扑灭",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743191.shtml",
-        "publishedAt": "2026-12-05T10:18:43.000+08:00"
-      },
-      {
-        "title": "人类发展指数跃上新台阶，中国何以做到？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-05/10743190.shtml",
-        "publishedAt": "2026-12-05T10:16:25.000+08:00"
-      },
-      {
-        "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
-        "publishedAt": "2026-12-05T10:09:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T10:40:02.465+08:00",
+    "fetchedAt": "2026-12-05T10:50:03.141+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T15:40:37.000+08:00"
+          "resetAt": "2026-12-05T15:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T10:40:37.000+08:00"
+          "resetAt": "2026-12-12T10:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T10:40:36.053+08:00",
+      "fetchedAt": "2026-12-05T10:50:07.154+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T10:40:36.059+08:00",
+      "fetchedAt": "2026-12-05T10:50:07.160+08:00",
       "error": null
     }
   }
