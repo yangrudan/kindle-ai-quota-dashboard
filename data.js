@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T23:20:08.980+08:00",
+  "updatedAt": "2026-12-05T23:30:08.480+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.5,
+    "tempC": 19.3,
     "feelsLikeC": 21.9,
-    "humidity": 91,
-    "windKph": 3.1,
-    "windDir": "西风",
+    "humidity": 92,
+    "windKph": 2.4,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-05T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T23:20:08.980+08:00",
+    "observedAt": "2026-12-05T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T23:30:08.481+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml",
+        "publishedAt": "2026-12-05T23:17:55.000+08:00"
+      },
       {
         "title": "沈海高速福鼎隧道着火事故最新消息汇总（现场视频+图片）",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743543.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml",
         "publishedAt": "2026-12-05T22:23:22.000+08:00"
-      },
-      {
-        "title": "中外科学家云南腾冲论道通用人工智能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
-        "publishedAt": "2026-12-05T22:21:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T23:20:03.154+08:00",
+    "fetchedAt": "2026-12-05T23:30:03.241+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T04:20:08.000+08:00"
+          "resetAt": "2026-12-06T04:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T23:20:08.000+08:00"
+          "resetAt": "2026-12-12T23:30:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T23:20:07.515+08:00",
+      "fetchedAt": "2026-12-05T23:30:07.384+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T23:20:07.519+08:00",
+      "fetchedAt": "2026-12-05T23:30:07.390+08:00",
       "error": null
     }
   }
