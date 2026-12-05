@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:40:07.738+08:00",
+  "updatedAt": "2026-12-05T16:50:09.154+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 26,
-    "feelsLikeC": 27.9,
-    "humidity": 62,
-    "windKph": 7.5,
-    "windDir": "西南风",
+    "tempC": 25.3,
+    "feelsLikeC": 27.4,
+    "humidity": 65,
+    "windKph": 6.1,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:40:07.738+08:00",
+    "observedAt": "2026-12-05T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T16:50:09.155+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "第35个国际残疾人日广西主题活动在南宁举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743351.shtml",
+        "publishedAt": "2026-12-05T16:43:26.000+08:00"
+      },
+      {
+        "title": "两岸各界在安徽绩溪纪念刘铭传诞辰190周年",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743347.shtml",
+        "publishedAt": "2026-12-05T16:41:38.000+08:00"
+      },
+      {
+        "title": "长三角多地暖意“爆棚” 民众短袖“返场”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743345.shtml",
+        "publishedAt": "2026-12-05T16:39:40.000+08:00"
+      },
       {
         "title": "天问二号探测器首次成功开展小行星采样",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743343.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "物业费涨价 业主该不该交？最高人民法院给出指引",
         "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743342.shtml",
         "publishedAt": "2026-12-05T16:27:33.000+08:00"
-      },
-      {
-        "title": "直播间用“下单贴片”营造爆单假象 是“烘托氛围”还是虚假宣传？",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743340.shtml",
-        "publishedAt": "2026-12-05T16:18:48.000+08:00"
-      },
-      {
-        "title": "安徽绩溪：两岸各界纪念刘铭传诞辰190周年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743315.shtml",
-        "publishedAt": "2026-12-05T16:16:38.000+08:00"
-      },
-      {
-        "title": "爱心员工的“热血约定”：以“一臂之力”暖一城",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743326.shtml",
-        "publishedAt": "2026-12-05T16:16:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:40:02.965+08:00",
+    "fetchedAt": "2026-12-05T16:50:03.042+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T21:40:07.000+08:00"
+          "resetAt": "2026-12-05T21:50:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:40:07.000+08:00"
+          "resetAt": "2026-12-12T16:50:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:40:06.731+08:00",
+      "fetchedAt": "2026-12-05T16:50:07.822+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T16:40:06.737+08:00",
+      "fetchedAt": "2026-12-05T16:50:07.830+08:00",
       "error": null
     }
   }
