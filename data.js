@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T15:30:38.915+08:00",
+  "updatedAt": "2026-12-05T15:40:08.079+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-05T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T15:30:38.915+08:00",
+    "fetchedAt": "2026-12-05T15:40:08.080+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "阿联酋“骑士”飞行表演队抵达珠海",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743316.shtml",
+        "publishedAt": "2026-12-05T15:33:06.000+08:00"
+      },
+      {
+        "title": "日本九州地区确认本季首起禽流感疫情",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743305.shtml",
+        "publishedAt": "2026-12-05T15:27:00.000+08:00"
+      },
       {
         "title": "中东部大范围雨雪来袭 收好这份暴雨暴雪强对流防御指南",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743307.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "一键直达、预留号源……多地破解老年人就医难点",
         "url": "https://www.chinanews.com.cn/life/2026/12-05/10743299.shtml",
         "publishedAt": "2026-12-05T15:18:19.000+08:00"
-      },
-      {
-        "title": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743293.shtml",
-        "publishedAt": "2026-12-05T15:12:25.000+08:00"
-      },
-      {
-        "title": "沈海高速福鼎隧道着火事故滞留车辆正在有序驶离",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743292.shtml",
-        "publishedAt": "2026-12-05T15:09:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T15:30:03.706+08:00",
+    "fetchedAt": "2026-12-05T15:40:02.498+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T20:30:38.000+08:00"
+          "resetAt": "2026-12-05T20:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:30:38.000+08:00"
+          "resetAt": "2026-12-12T15:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T15:30:37.890+08:00",
+      "fetchedAt": "2026-12-05T15:40:06.849+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T15:30:37.897+08:00",
+      "fetchedAt": "2026-12-05T15:40:06.854+08:00",
       "error": null
     }
   }
