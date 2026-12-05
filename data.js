@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:10:08.794+08:00",
+  "updatedAt": "2026-12-05T16:20:07.783+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.3,
-    "feelsLikeC": 28.5,
-    "humidity": 56,
-    "windKph": 10.6,
+    "tempC": 26.7,
+    "feelsLikeC": 28.2,
+    "humidity": 59,
+    "windKph": 9.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:10:08.794+08:00",
+    "observedAt": "2026-12-05T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T16:20:07.784+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026腾冲科学家论坛开幕 链接国际创新智慧",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743298.shtml",
-        "publishedAt": "2026-12-05T16:02:15.000+08:00"
+        "title": "湖南中老班列累计开行934列 每周2至3列常态化开行",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-05/10743323.shtml",
+        "publishedAt": "2026-12-05T16:13:02.000+08:00"
       },
       {
-        "title": "郑卢“空中丝路”论坛发布14项重大成果",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743297.shtml",
-        "publishedAt": "2026-12-05T16:01:23.000+08:00"
+        "title": "2026中国人工智能大会在成都开幕 聚焦前沿技术与人才培养",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743321.shtml",
+        "publishedAt": "2026-12-05T16:11:44.000+08:00"
       },
       {
-        "title": "黑龙江“北粮南运”外运进入关键窗口期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743296.shtml",
-        "publishedAt": "2026-12-05T15:59:41.000+08:00"
+        "title": "云南野生菌罕见“返场”暖冬延长山野馈赠",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743310.shtml",
+        "publishedAt": "2026-12-05T16:11:18.000+08:00"
       },
       {
-        "title": "斯诺克英锦赛：中国三将同进四强创历史",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml",
-        "publishedAt": "2026-12-05T15:58:27.000+08:00"
+        "title": "广西北海 “以赛兴城” 培育滨海消费新样本",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743320.shtml",
+        "publishedAt": "2026-12-05T16:10:46.000+08:00"
       },
       {
-        "title": "（走进中国乡村）“塞上绿洲”常青不老：换树续绿 香葱出海",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743302.shtml",
-        "publishedAt": "2026-12-05T15:57:55.000+08:00"
+        "title": "探访准格尔国家矿山公园",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743309.shtml",
+        "publishedAt": "2026-12-05T16:09:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:10:03.574+08:00",
+    "fetchedAt": "2026-12-05T16:20:02.904+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T21:10:08.000+08:00"
+          "resetAt": "2026-12-05T21:20:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:10:08.000+08:00"
+          "resetAt": "2026-12-12T16:20:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:10:07.601+08:00",
+      "fetchedAt": "2026-12-05T16:20:06.770+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T16:10:07.609+08:00",
+      "fetchedAt": "2026-12-05T16:20:06.778+08:00",
       "error": null
     }
   }
