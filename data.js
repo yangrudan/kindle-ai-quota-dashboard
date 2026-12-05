@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T14:00:08.747+08:00",
+  "updatedAt": "2026-12-05T14:10:07.988+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T14:00:08.748+08:00",
+    "fetchedAt": "2026-12-05T14:10:07.988+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743280.shtml",
+        "publishedAt": "2026-12-05T14:09:39.000+08:00"
+      },
+      {
+        "title": "盆土为什么硬得撬不动？世界土壤日 重新认识脚下的土",
+        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743279.shtml",
+        "publishedAt": "2026-12-05T14:02:09.000+08:00"
+      },
+      {
+        "title": "沈海高速大量车辆滞留隧道内 事故路段仍封闭",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743278.shtml",
+        "publishedAt": "2026-12-05T14:01:05.000+08:00"
+      },
       {
         "title": "短池世锦赛 张展硕男子800米自由泳冲金 女子400米混三人会师决赛",
         "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743277.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "四川峨眉山：首届无人机竞演大会启幕 上万民众观演",
         "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743269.shtml",
         "publishedAt": "2026-12-05T13:52:00.000+08:00"
-      },
-      {
-        "title": "海外华文媒体代表福建柘荣体验竹钉鼓制作技艺",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743268.shtml",
-        "publishedAt": "2026-12-05T13:50:36.000+08:00"
-      },
-      {
-        "title": "冬天手脚冰凉、颈肩僵硬，这样让身体“回暖”",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743276.shtml",
-        "publishedAt": "2026-12-05T13:49:44.000+08:00"
-      },
-      {
-        "title": "福建柘荣：百年山茶油作坊 老技艺走出新路子",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743267.shtml",
-        "publishedAt": "2026-12-05T13:49:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T14:00:03.103+08:00",
+    "fetchedAt": "2026-12-05T14:10:02.399+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T19:00:08.000+08:00"
+          "resetAt": "2026-12-05T19:10:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T14:00:08.000+08:00"
+          "resetAt": "2026-12-12T14:10:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T14:00:07.679+08:00",
+      "fetchedAt": "2026-12-05T14:10:06.635+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T14:00:07.686+08:00",
+      "fetchedAt": "2026-12-05T14:10:06.644+08:00",
       "error": null
     }
   }
