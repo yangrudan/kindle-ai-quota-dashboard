@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T22:00:09.816+08:00",
+  "updatedAt": "2026-12-05T22:10:08.147+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-05T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T22:00:09.816+08:00",
+    "fetchedAt": "2026-12-05T22:10:08.147+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "泰国总理提出拓展泰丝和泰服国际市场",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml",
+        "publishedAt": "2026-12-05T22:02:11.000+08:00"
+      },
+      {
+        "title": "桂商侨商聚广西贺州共拓东融向海新机遇",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-05/10743522.shtml",
+        "publishedAt": "2026-12-05T22:00:17.000+08:00"
+      },
       {
         "title": "在皮尔巴拉看中澳携手“绿”动矿山",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743512.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
         "publishedAt": "2026-12-05T21:12:18.000+08:00"
-      },
-      {
-        "title": "学习新语｜坚定维护宪法权威和尊严",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743489.shtml",
-        "publishedAt": "2026-12-05T21:11:06.000+08:00"
-      },
-      {
-        "title": "短道速滑世巡赛北京站：中国小将决赛再现“兔子战术”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743513.shtml",
-        "publishedAt": "2026-12-05T21:10:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T22:00:03.796+08:00",
+    "fetchedAt": "2026-12-05T22:10:03.077+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T03:00:09.000+08:00"
+          "resetAt": "2026-12-06T03:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T22:00:09.000+08:00"
+          "resetAt": "2026-12-12T22:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T22:00:08.432+08:00",
+      "fetchedAt": "2026-12-05T22:10:07.062+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T22:00:08.439+08:00",
+      "fetchedAt": "2026-12-05T22:10:07.069+08:00",
       "error": null
     }
   }
