@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T08:00:09.664+08:00",
+  "updatedAt": "2026-12-05T08:10:39.524+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-05T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T08:00:09.664+08:00",
+    "fetchedAt": "2026-12-05T08:10:39.524+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播外链：中国航展首设海上展区 记者带你提前探访",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743145.shtml",
+        "publishedAt": "2026-12-05T07:59:15.000+08:00"
+      },
       {
         "title": "直播外链：三十而砺 逐梦蓝天 —— 到！到！到！军舰来了！",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743144.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "长期补维生素D会过量吗？专家：要避开这些误区",
         "url": "https://www.chinanews.com.cn/jk/2026/12-05/10743141.shtml",
         "publishedAt": "2026-12-05T07:26:16.000+08:00"
-      },
-      {
-        "title": "12月5日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-05/10743140.shtml",
-        "publishedAt": "2026-12-05T07:07:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T08:00:03.250+08:00",
+    "fetchedAt": "2026-12-05T08:10:02.667+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T13:00:09.000+08:00"
+          "resetAt": "2026-12-05T13:10:39.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T08:00:09.000+08:00"
+          "resetAt": "2026-12-12T08:10:39.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T08:00:08.254+08:00",
+      "fetchedAt": "2026-12-05T08:10:38.027+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T08:00:08.258+08:00",
+      "fetchedAt": "2026-12-05T08:10:38.032+08:00",
       "error": null
     }
   }
