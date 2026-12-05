@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T19:40:08.631+08:00",
+  "updatedAt": "2026-12-05T19:50:08.222+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 21.8,
+    "tempC": 21.6,
     "feelsLikeC": 23.8,
     "humidity": 80,
-    "windKph": 6,
+    "windKph": 5.5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T19:40:08.631+08:00",
+    "observedAt": "2026-12-05T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T19:50:08.222+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "两岸800余名跑者齐聚福建沙县 美食路跑“跑热”冬日烟火气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743400.shtml",
-        "publishedAt": "2026-12-05T19:31:27.000+08:00"
+        "title": "平陆运河通航重塑广西水运格局 江海联动效应加速释放",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743418.shtml",
+        "publishedAt": "2026-12-05T19:45:16.000+08:00"
       },
       {
-        "title": "“二手买家”变身网恋对象诱导投资 上海警方拦下2.6公斤黄金",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743407.shtml",
-        "publishedAt": "2026-12-05T19:30:31.000+08:00"
+        "title": "畅通供需对接强化AI赋能 陕西渭南专用设备制造向新而行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743417.shtml",
+        "publishedAt": "2026-12-05T19:42:57.000+08:00"
       },
       {
-        "title": "运河连南北 志愿耀双城：WCCO中外志愿者共赴国际志愿者日之约",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743402.shtml",
-        "publishedAt": "2026-12-05T19:29:25.000+08:00"
+        "title": "白眉企鹅在横琴长隆实现“五代同堂”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743416.shtml",
+        "publishedAt": "2026-12-05T19:42:13.000+08:00"
       },
       {
-        "title": "2026—2027赛季国际雪联单板滑雪平行项目世界杯（美林站）开赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743412.shtml",
-        "publishedAt": "2026-12-05T19:27:23.000+08:00"
+        "title": "长沙发布“长沙智造 全球链接”出海成果",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743411.shtml",
+        "publishedAt": "2026-12-05T19:40:51.000+08:00"
       },
       {
-        "title": "“中国芦柑之乡”福建顺昌迎柑橘丰收季 鲜果远销海外",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743408.shtml",
-        "publishedAt": "2026-12-05T19:25:39.000+08:00"
+        "title": "广西区运会蹼泳比赛收官 尽显广西人才厚度",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743413.shtml",
+        "publishedAt": "2026-12-05T19:39:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T19:40:03.316+08:00",
+    "fetchedAt": "2026-12-05T19:50:02.895+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T00:40:08.000+08:00"
+          "resetAt": "2026-12-06T00:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T19:40:08.000+08:00"
+          "resetAt": "2026-12-12T19:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T19:40:07.327+08:00",
+      "fetchedAt": "2026-12-05T19:50:07.222+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T19:40:07.332+08:00",
+      "fetchedAt": "2026-12-05T19:50:07.225+08:00",
       "error": null
     }
   }
