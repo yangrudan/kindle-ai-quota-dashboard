@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T15:50:08.439+08:00",
+  "updatedAt": "2026-12-05T16:00:08.205+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.6,
-    "feelsLikeC": 28.6,
-    "humidity": 55,
-    "windKph": 11.7,
+    "tempC": 27.3,
+    "feelsLikeC": 28.5,
+    "humidity": 56,
+    "windKph": 10.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T15:50:08.439+08:00",
+    "observedAt": "2026-12-05T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T16:00:08.205+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "爷爷奶奶直播跳舞救孙女，上千个血液病家庭的背后还有一个“仙姐”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743317.shtml",
-        "publishedAt": "2026-12-05T15:45:01.000+08:00"
+        "title": "一方陶泥牵两岸 台湾陶艺家景德镇“捏陶”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743294.shtml",
+        "publishedAt": "2026-12-05T15:55:07.000+08:00"
       },
       {
-        "title": "专家解析新亮相万吨大驱：体现中国综合实力增强",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743306.shtml",
-        "publishedAt": "2026-12-05T15:41:52.000+08:00"
+        "title": "2026闽台陈靖姑民俗文化交流活动在福州仓山区启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743314.shtml",
+        "publishedAt": "2026-12-05T15:53:43.000+08:00"
       },
       {
-        "title": "阿联酋“骑士”飞行表演队抵达珠海",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743316.shtml",
-        "publishedAt": "2026-12-05T15:33:06.000+08:00"
+        "title": "联合国“2026国际志愿者年”中国主场活动在上海市举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743324.shtml",
+        "publishedAt": "2026-12-05T15:53:11.000+08:00"
       },
       {
-        "title": "日本九州地区确认本季首起禽流感疫情",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743305.shtml",
-        "publishedAt": "2026-12-05T15:27:00.000+08:00"
+        "title": "免疫生物学家陈志坚获2026腾冲科学大奖",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743291.shtml",
+        "publishedAt": "2026-12-05T15:52:41.000+08:00"
       },
       {
-        "title": "中东部大范围雨雪来袭 收好这份暴雨暴雪强对流防御指南",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743307.shtml",
-        "publishedAt": "2026-12-05T15:23:23.000+08:00"
+        "title": "保障“北粮南运”通道畅通 “哈铁”秋粮外运忙",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743290.shtml",
+        "publishedAt": "2026-12-05T15:50:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T15:50:03.342+08:00",
+    "fetchedAt": "2026-12-05T16:00:02.612+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T20:50:08.000+08:00"
+          "resetAt": "2026-12-05T21:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:50:08.000+08:00"
+          "resetAt": "2026-12-12T16:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T15:50:07.360+08:00",
+      "fetchedAt": "2026-12-05T16:00:07.211+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T15:50:07.367+08:00",
+      "fetchedAt": "2026-12-05T16:00:07.218+08:00",
       "error": null
     }
   }
