@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T15:40:08.079+08:00",
+  "updatedAt": "2026-12-05T15:50:08.439+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.9,
-    "feelsLikeC": 28.8,
-    "humidity": 53,
-    "windKph": 12.3,
+    "tempC": 27.6,
+    "feelsLikeC": 28.6,
+    "humidity": 55,
+    "windKph": 11.7,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T15:40:08.080+08:00",
+    "observedAt": "2026-12-05T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-05T15:50:08.439+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "爷爷奶奶直播跳舞救孙女，上千个血液病家庭的背后还有一个“仙姐”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743317.shtml",
+        "publishedAt": "2026-12-05T15:45:01.000+08:00"
+      },
+      {
+        "title": "专家解析新亮相万吨大驱：体现中国综合实力增强",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743306.shtml",
+        "publishedAt": "2026-12-05T15:41:52.000+08:00"
+      },
       {
         "title": "阿联酋“骑士”飞行表演队抵达珠海",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743316.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中东部大范围雨雪来袭 收好这份暴雨暴雪强对流防御指南",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743307.shtml",
         "publishedAt": "2026-12-05T15:23:23.000+08:00"
-      },
-      {
-        "title": "新编豫剧历史剧《汉武大帝》在河南郑州首演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743287.shtml",
-        "publishedAt": "2026-12-05T15:19:55.000+08:00"
-      },
-      {
-        "title": "一键直达、预留号源……多地破解老年人就医难点",
-        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743299.shtml",
-        "publishedAt": "2026-12-05T15:18:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T15:40:02.498+08:00",
+    "fetchedAt": "2026-12-05T15:50:03.342+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T20:40:08.000+08:00"
+          "resetAt": "2026-12-05T20:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:40:08.000+08:00"
+          "resetAt": "2026-12-12T15:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T15:40:06.849+08:00",
+      "fetchedAt": "2026-12-05T15:50:07.360+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T15:40:06.854+08:00",
+      "fetchedAt": "2026-12-05T15:50:07.367+08:00",
       "error": null
     }
   }
