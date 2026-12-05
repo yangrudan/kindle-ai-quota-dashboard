@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T21:10:09.809+08:00",
+  "updatedAt": "2026-12-05T21:20:08.893+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 20.4,
-    "feelsLikeC": 22.9,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 20.3,
+    "feelsLikeC": 22.8,
     "humidity": 87,
     "windKph": 2.9,
-    "windDir": "南风",
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T21:10:09.809+08:00",
+    "observedAt": "2026-12-05T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T21:20:08.893+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一习话·良法善治｜“树立宪法法律至上、法律面前人人平等的法治理念”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743490.shtml",
+        "publishedAt": "2026-12-05T21:12:18.000+08:00"
+      },
+      {
+        "title": "学习新语｜坚定维护宪法权威和尊严",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743489.shtml",
+        "publishedAt": "2026-12-05T21:11:06.000+08:00"
+      },
+      {
+        "title": "短道速滑世巡赛北京站：中国小将决赛再现“兔子战术”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743513.shtml",
+        "publishedAt": "2026-12-05T21:10:50.000+08:00"
+      },
       {
         "title": "沈海高速福鼎段事故隧道已恢复单道通行",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743511.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743510.shtml",
         "publishedAt": "2026-12-05T21:06:10.000+08:00"
-      },
-      {
-        "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
-        "publishedAt": "2026-12-05T21:04:22.000+08:00"
-      },
-      {
-        "title": "古都西安上演“无界”剧场 艺术融入市井日常",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743507.shtml",
-        "publishedAt": "2026-12-05T21:02:34.000+08:00"
-      },
-      {
-        "title": "2026年“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
-        "publishedAt": "2026-12-05T21:01:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T21:10:03.530+08:00",
+    "fetchedAt": "2026-12-05T21:20:02.901+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T02:10:09.000+08:00"
+          "resetAt": "2026-12-06T02:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T21:10:09.000+08:00"
+          "resetAt": "2026-12-12T21:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T21:10:08.856+08:00",
+      "fetchedAt": "2026-12-05T21:20:07.641+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T21:10:08.861+08:00",
+      "fetchedAt": "2026-12-05T21:20:07.651+08:00",
       "error": null
     }
   }
