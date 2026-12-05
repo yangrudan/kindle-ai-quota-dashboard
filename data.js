@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T07:00:08.967+08:00",
+  "updatedAt": "2026-12-06T07:10:38.309+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-06T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T07:00:08.967+08:00",
+    "fetchedAt": "2026-12-06T07:10:38.310+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月6日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-06/10743564.shtml",
+        "publishedAt": "2026-12-06T07:05:37.000+08:00"
+      },
+      {
+        "title": "磨损1克释放650万个微塑料？“魔力擦”还能用来洗碗吗",
+        "url": "https://www.chinanews.com.cn/life/2026/12-06/10743557.shtml",
+        "publishedAt": "2026-12-06T06:59:09.000+08:00"
+      },
       {
         "title": "伊朗称美军误击己方F-16战机 美方尚未证实",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743556.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "纯玩团变购物团，网络平台“低价游”套路重重",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743554.shtml",
         "publishedAt": "2026-12-06T06:42:54.000+08:00"
-      },
-      {
-        "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml",
-        "publishedAt": "2026-12-05T23:41:46.000+08:00"
-      },
-      {
-        "title": "特朗普宣布迈克尔·华尔兹出任白宫新闻秘书",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743544.shtml",
-        "publishedAt": "2026-12-05T23:17:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T07:00:02.649+08:00",
+    "fetchedAt": "2026-12-06T07:10:03.210+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T12:00:08.000+08:00"
+          "resetAt": "2026-12-06T12:10:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T07:00:08.000+08:00"
+          "resetAt": "2026-12-13T07:10:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T07:00:07.862+08:00",
+      "fetchedAt": "2026-12-06T07:10:36.983+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T07:00:07.871+08:00",
+      "fetchedAt": "2026-12-06T07:10:36.988+08:00",
       "error": null
     }
   }
