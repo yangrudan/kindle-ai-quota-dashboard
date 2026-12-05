@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T07:10:38.309+08:00",
+  "updatedAt": "2026-12-06T07:20:08.996+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17.2,
-    "feelsLikeC": 18.6,
-    "humidity": 97,
-    "windKph": 6,
+    "tempC": 17.5,
+    "feelsLikeC": 19,
+    "humidity": 96,
+    "windKph": 6.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T07:10:38.310+08:00",
+    "observedAt": "2026-12-06T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T07:20:08.996+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "尼泊尔公布“8·26”泥石流灾害第三批失踪人员名单",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743558.shtml",
+        "publishedAt": "2026-12-06T07:10:01.000+08:00"
+      },
       {
         "title": "12月6日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-06/10743564.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国产储能产品走俏海外 订单按小时调度发货",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743555.shtml",
         "publishedAt": "2026-12-06T06:46:50.000+08:00"
-      },
-      {
-        "title": "纯玩团变购物团，网络平台“低价游”套路重重",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743554.shtml",
-        "publishedAt": "2026-12-06T06:42:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T07:10:03.210+08:00",
+    "fetchedAt": "2026-12-06T07:20:03.202+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T12:10:38.000+08:00"
+          "resetAt": "2026-12-06T12:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T07:10:38.000+08:00"
+          "resetAt": "2026-12-13T07:20:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T07:10:36.983+08:00",
+      "fetchedAt": "2026-12-06T07:20:07.397+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T07:10:36.988+08:00",
+      "fetchedAt": "2026-12-06T07:20:07.402+08:00",
       "error": null
     }
   }
