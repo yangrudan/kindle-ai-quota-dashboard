@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T18:50:07.856+08:00",
+  "updatedAt": "2026-12-05T19:00:38.449+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 22.4,
-    "feelsLikeC": 24.4,
-    "humidity": 77,
-    "windKph": 6.9,
+    "tempC": 22.2,
+    "feelsLikeC": 24.1,
+    "humidity": 78,
+    "windKph": 6.8,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T18:50:07.856+08:00",
+    "observedAt": "2026-12-05T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T19:00:38.449+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "长春“冰雪假期” 开启 少年雪场逐冰嬉雪",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743393.shtml",
+        "publishedAt": "2026-12-05T18:55:55.000+08:00"
+      },
+      {
+        "title": "跨越千里，“拓印山川”公益团队累计帮助山区学生3323名",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743395.shtml",
+        "publishedAt": "2026-12-05T18:48:53.000+08:00"
+      },
       {
         "title": "群众安全感达98.74%创历年新高 天津建设更高水平平安城市",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743385.shtml",
@@ -33,19 +43,9 @@
         "title": "案件判了，三星堆文创设计者说要“甩开膀子干”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743398.shtml",
         "publishedAt": "2026-12-05T18:44:26.000+08:00"
-      },
-      {
-        "title": "中国印记与世界回响：第21届非遗大会见证非遗凝聚人心",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743380.shtml",
-        "publishedAt": "2026-12-05T18:44:04.000+08:00"
-      },
-      {
-        "title": "国际乒联混团世界杯：日本队战胜韩国队",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743381.shtml",
-        "publishedAt": "2026-12-05T18:43:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T18:50:02.697+08:00",
+    "fetchedAt": "2026-12-05T19:00:02.976+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T23:50:07.000+08:00"
+          "resetAt": "2026-12-06T00:00:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T18:50:07.000+08:00"
+          "resetAt": "2026-12-12T19:00:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T18:50:06.850+08:00",
+      "fetchedAt": "2026-12-05T19:00:37.127+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T18:50:06.855+08:00",
+      "fetchedAt": "2026-12-05T19:00:37.132+08:00",
       "error": null
     }
   }
