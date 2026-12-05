@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T19:30:09.179+08:00",
+  "updatedAt": "2026-12-05T19:40:08.631+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T19:30:09.179+08:00",
+    "fetchedAt": "2026-12-05T19:40:08.631+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "考了证书就能抵扣个税？继续教育专项附加扣除如何合规填报？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743423.shtml",
-        "publishedAt": "2026-12-05T19:17:42.000+08:00"
+        "title": "两岸800余名跑者齐聚福建沙县 美食路跑“跑热”冬日烟火气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743400.shtml",
+        "publishedAt": "2026-12-05T19:31:27.000+08:00"
       },
       {
-        "title": "何立峰同法国经济、财政和工业、能源与数字主权部部长莱斯屈尔举行视频通话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743420.shtml",
-        "publishedAt": "2026-12-05T19:15:00.000+08:00"
+        "title": "“二手买家”变身网恋对象诱导投资 上海警方拦下2.6公斤黄金",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-05/10743407.shtml",
+        "publishedAt": "2026-12-05T19:30:31.000+08:00"
       },
       {
-        "title": "中国海警局新闻发言人就菲蓄意干扰我海洋调查作业发表谈话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743415.shtml",
-        "publishedAt": "2026-12-05T19:08:00.000+08:00"
+        "title": "运河连南北 志愿耀双城：WCCO中外志愿者共赴国际志愿者日之约",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743402.shtml",
+        "publishedAt": "2026-12-05T19:29:25.000+08:00"
       },
       {
-        "title": "大雾、暴雪、寒潮、强对流天气预警齐发",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743414.shtml",
-        "publishedAt": "2026-12-05T19:05:49.000+08:00"
+        "title": "2026—2027赛季国际雪联单板滑雪平行项目世界杯（美林站）开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743412.shtml",
+        "publishedAt": "2026-12-05T19:27:23.000+08:00"
       },
       {
-        "title": "张雪机车工厂开工活动暨越野摩托车公开赛在渝举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743394.shtml",
-        "publishedAt": "2026-12-05T19:01:01.000+08:00"
+        "title": "“中国芦柑之乡”福建顺昌迎柑橘丰收季 鲜果远销海外",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743408.shtml",
+        "publishedAt": "2026-12-05T19:25:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T19:30:03.061+08:00",
+    "fetchedAt": "2026-12-05T19:40:03.316+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T00:30:09.000+08:00"
+          "resetAt": "2026-12-06T00:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T19:30:09.000+08:00"
+          "resetAt": "2026-12-12T19:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T19:30:08.168+08:00",
+      "fetchedAt": "2026-12-05T19:40:07.327+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T19:30:08.174+08:00",
+      "fetchedAt": "2026-12-05T19:40:07.332+08:00",
       "error": null
     }
   }
