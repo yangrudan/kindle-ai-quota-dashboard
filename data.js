@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T08:50:39.672+08:00",
+  "updatedAt": "2026-12-05T09:00:39.670+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 19.9,
-    "feelsLikeC": 21.3,
-    "humidity": 78,
-    "windKph": 4.8,
+    "tempC": 20.7,
+    "feelsLikeC": 22.1,
+    "humidity": 76,
+    "windKph": 5.1,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T08:50:39.672+08:00",
+    "observedAt": "2026-12-05T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T09:00:39.671+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "花开早了 会对果树生长有影响吗？专家解读→",
+        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743156.shtml",
+        "publishedAt": "2026-12-05T08:50:52.000+08:00"
+      },
       {
         "title": "中东部将有大范围雨雪天气 安徽江苏等地将有强对流天气",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743147.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "重庆银行股份有限公司原行长冉海陵被开除党籍",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743148.shtml",
         "publishedAt": "2026-12-05T08:40:06.000+08:00"
-      },
-      {
-        "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743153.shtml",
-        "publishedAt": "2026-12-05T08:38:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T08:50:03.294+08:00",
+    "fetchedAt": "2026-12-05T09:00:02.817+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T13:50:38.000+08:00"
+          "resetAt": "2026-12-05T14:00:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T08:50:38.000+08:00"
+          "resetAt": "2026-12-12T09:00:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T08:50:37.076+08:00",
+      "fetchedAt": "2026-12-05T09:00:37.678+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T08:50:37.086+08:00",
+      "fetchedAt": "2026-12-05T09:00:37.686+08:00",
       "error": null
     }
   }
