@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:30:07.943+08:00",
+  "updatedAt": "2026-12-05T20:40:38.806+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-05T20:30:07.943+08:00",
+    "fetchedAt": "2026-12-05T20:40:38.806+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中柬“金龙—2026”联演海空方向实兵综合演练顺利完成",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743482.shtml",
-        "publishedAt": "2026-12-05T20:25:46.000+08:00"
+        "title": "全球陆上单体最大风电第二批首台风机并网",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743495.shtml",
+        "publishedAt": "2026-12-05T20:35:52.000+08:00"
       },
       {
-        "title": "专家学者聚浙江省委党校 共探党的创新理论国际传播之道",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743478.shtml",
-        "publishedAt": "2026-12-05T20:25:20.000+08:00"
+        "title": "在浙江义乌“侨”见西班牙：老朋友、新故事不期而遇",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-05/10743491.shtml",
+        "publishedAt": "2026-12-05T20:33:46.000+08:00"
       },
       {
-        "title": "2026城市好运文化周在广州启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743457.shtml",
-        "publishedAt": "2026-12-05T20:25:04.000+08:00"
+        "title": "共享充电宝将可在粤港澳三地通借通还",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743480.shtml",
+        "publishedAt": "2026-12-05T20:31:58.000+08:00"
       },
       {
-        "title": "粤台博士服务团在广州成立 逾百名台胞博士加入",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743477.shtml",
-        "publishedAt": "2026-12-05T20:24:44.000+08:00"
+        "title": "国际赛事扎堆举办，“双奥之城”上演“冰雪与水之歌”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743479.shtml",
+        "publishedAt": "2026-12-05T20:31:30.000+08:00"
       },
       {
-        "title": "贵州从江：乡村斗牛引客来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743455.shtml",
-        "publishedAt": "2026-12-05T20:24:12.000+08:00"
+        "title": "黑龙江海林：东北虎雪地撒欢享冬日乐趣",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743463.shtml",
+        "publishedAt": "2026-12-05T20:31:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T20:30:02.760+08:00",
+    "fetchedAt": "2026-12-05T20:40:02.927+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T01:30:07.000+08:00"
+          "resetAt": "2026-12-06T01:40:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T20:30:07.000+08:00"
+          "resetAt": "2026-12-12T20:40:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T20:30:06.918+08:00",
+      "fetchedAt": "2026-12-05T20:40:37.483+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T20:30:06.925+08:00",
+      "fetchedAt": "2026-12-05T20:40:37.492+08:00",
       "error": null
     }
   }
