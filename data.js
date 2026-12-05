@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T20:50:08.758+08:00",
+  "updatedAt": "2026-12-05T21:00:09.146+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.5,
-    "feelsLikeC": 23,
-    "humidity": 86,
-    "windKph": 3,
+    "tempC": 20.4,
+    "feelsLikeC": 22.9,
+    "humidity": 87,
+    "windKph": 2.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T20:50:08.758+08:00",
+    "observedAt": "2026-12-05T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T21:00:09.146+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海外高端侨智人才聚首武汉 对接产业共谋合作",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743492.shtml",
-        "publishedAt": "2026-12-05T20:37:52.000+08:00"
+        "title": "第八届海南岛国际电影节将展映108部中外影片",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
+        "publishedAt": "2026-12-05T20:51:53.000+08:00"
       },
       {
-        "title": "全球陆上单体最大风电第二批首台风机并网",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743495.shtml",
-        "publishedAt": "2026-12-05T20:35:52.000+08:00"
+        "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
+        "publishedAt": "2026-12-05T20:51:31.000+08:00"
       },
       {
-        "title": "在浙江义乌“侨”见西班牙：老朋友、新故事不期而遇",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-05/10743491.shtml",
-        "publishedAt": "2026-12-05T20:33:46.000+08:00"
+        "title": "福州启动2026书香文化月 水系文化融入全民阅读",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743499.shtml",
+        "publishedAt": "2026-12-05T20:51:27.000+08:00"
       },
       {
-        "title": "共享充电宝将可在粤港澳三地通借通还",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743480.shtml",
-        "publishedAt": "2026-12-05T20:31:58.000+08:00"
+        "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml",
+        "publishedAt": "2026-12-05T20:50:45.000+08:00"
       },
       {
-        "title": "国际赛事扎堆举办，“双奥之城”上演“冰雪与水之歌”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743479.shtml",
-        "publishedAt": "2026-12-05T20:31:30.000+08:00"
+        "title": "钟南山：医疗AI 要回到临床，还要经得住多重考验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743497.shtml",
+        "publishedAt": "2026-12-05T20:50:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T20:50:03.334+08:00",
+    "fetchedAt": "2026-12-05T21:00:03.375+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T01:50:08.000+08:00"
+          "resetAt": "2026-12-06T02:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T20:50:08.000+08:00"
+          "resetAt": "2026-12-12T21:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T20:50:07.539+08:00",
+      "fetchedAt": "2026-12-05T21:00:07.705+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T20:50:07.544+08:00",
+      "fetchedAt": "2026-12-05T21:00:07.710+08:00",
       "error": null
     }
   }
