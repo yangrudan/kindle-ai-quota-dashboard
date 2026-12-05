@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T16:00:08.205+08:00",
+  "updatedAt": "2026-12-05T16:10:08.794+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-05T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T16:00:08.205+08:00",
+    "fetchedAt": "2026-12-05T16:10:08.794+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一方陶泥牵两岸 台湾陶艺家景德镇“捏陶”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743294.shtml",
-        "publishedAt": "2026-12-05T15:55:07.000+08:00"
+        "title": "2026腾冲科学家论坛开幕 链接国际创新智慧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743298.shtml",
+        "publishedAt": "2026-12-05T16:02:15.000+08:00"
       },
       {
-        "title": "2026闽台陈靖姑民俗文化交流活动在福州仓山区启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743314.shtml",
-        "publishedAt": "2026-12-05T15:53:43.000+08:00"
+        "title": "郑卢“空中丝路”论坛发布14项重大成果",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743297.shtml",
+        "publishedAt": "2026-12-05T16:01:23.000+08:00"
       },
       {
-        "title": "联合国“2026国际志愿者年”中国主场活动在上海市举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743324.shtml",
-        "publishedAt": "2026-12-05T15:53:11.000+08:00"
+        "title": "黑龙江“北粮南运”外运进入关键窗口期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743296.shtml",
+        "publishedAt": "2026-12-05T15:59:41.000+08:00"
       },
       {
-        "title": "免疫生物学家陈志坚获2026腾冲科学大奖",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743291.shtml",
-        "publishedAt": "2026-12-05T15:52:41.000+08:00"
+        "title": "斯诺克英锦赛：中国三将同进四强创历史",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743295.shtml",
+        "publishedAt": "2026-12-05T15:58:27.000+08:00"
       },
       {
-        "title": "保障“北粮南运”通道畅通 “哈铁”秋粮外运忙",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743290.shtml",
-        "publishedAt": "2026-12-05T15:50:53.000+08:00"
+        "title": "（走进中国乡村）“塞上绿洲”常青不老：换树续绿 香葱出海",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743302.shtml",
+        "publishedAt": "2026-12-05T15:57:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T16:00:02.612+08:00",
+    "fetchedAt": "2026-12-05T16:10:03.574+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T21:00:08.000+08:00"
+          "resetAt": "2026-12-05T21:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:00:08.000+08:00"
+          "resetAt": "2026-12-12T16:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T16:00:07.211+08:00",
+      "fetchedAt": "2026-12-05T16:10:07.601+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T16:00:07.218+08:00",
+      "fetchedAt": "2026-12-05T16:10:07.609+08:00",
       "error": null
     }
   }
