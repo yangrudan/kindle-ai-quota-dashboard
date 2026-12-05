@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:00:08.228+08:00",
+  "updatedAt": "2026-12-05T10:10:38.031+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T10:00:08.228+08:00",
+    "fetchedAt": "2026-12-05T10:10:38.031+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "石头做衣服，看懂玄武岩“变身记”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743168.shtml",
-        "publishedAt": "2026-12-05T09:47:13.000+08:00"
+        "title": "俄外交部：美国太空霸权图谋藏不住了",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
+        "publishedAt": "2026-12-05T10:01:38.000+08:00"
       },
       {
-        "title": "国际领先！CR450动车组完成设计定型",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
-        "publishedAt": "2026-12-05T09:34:11.000+08:00"
+        "title": "本该被“吞噬”的行星为何幸存",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743175.shtml",
+        "publishedAt": "2026-12-05T10:00:26.000+08:00"
       },
       {
-        "title": "沈海高速一隧道内发生交通事故 22人死亡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743163.shtml",
-        "publishedAt": "2026-12-05T09:22:02.000+08:00"
+        "title": "一架美F-16战机在霍尔木兹海峡附近坠毁 特朗普回应",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml",
+        "publishedAt": "2026-12-05T10:00:06.000+08:00"
       },
       {
-        "title": "第十届一丹奖峰会在港举行 探索AI时代教育方向",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743157.shtml",
-        "publishedAt": "2026-12-05T09:18:34.000+08:00"
+        "title": "冰川消融 我们怎样“跑赢”灾害链",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743173.shtml",
+        "publishedAt": "2026-12-05T09:58:02.000+08:00"
       },
       {
-        "title": "刘梦婷、苏翊鸣领衔 多名中国选手今日首钢大跳台冲金",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743162.shtml",
-        "publishedAt": "2026-12-05T09:17:18.000+08:00"
+        "title": "美国得州发生枪击事件致8人受伤 嫌疑人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743172.shtml",
+        "publishedAt": "2026-12-05T09:57:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T10:00:02.504+08:00",
+    "fetchedAt": "2026-12-05T10:10:02.500+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T15:00:08.000+08:00"
+          "resetAt": "2026-12-05T15:10:37.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T10:00:08.000+08:00"
+          "resetAt": "2026-12-12T10:10:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T10:00:06.941+08:00",
+      "fetchedAt": "2026-12-05T10:10:36.622+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T10:00:06.951+08:00",
+      "fetchedAt": "2026-12-05T10:10:36.629+08:00",
       "error": null
     }
   }
