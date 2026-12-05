@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T21:00:09.146+08:00",
+  "updatedAt": "2026-12-05T21:10:09.809+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T21:00:09.146+08:00",
+    "fetchedAt": "2026-12-05T21:10:09.809+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第八届海南岛国际电影节将展映108部中外影片",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
-        "publishedAt": "2026-12-05T20:51:53.000+08:00"
+        "title": "沈海高速福鼎段事故隧道已恢复单道通行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743511.shtml",
+        "publishedAt": "2026-12-05T21:07:34.000+08:00"
       },
       {
-        "title": "打造高教“超级入口” 教学智能体应用广场数字人在沪亮相",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
-        "publishedAt": "2026-12-05T20:51:31.000+08:00"
+        "title": "河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743510.shtml",
+        "publishedAt": "2026-12-05T21:06:10.000+08:00"
       },
       {
-        "title": "福州启动2026书香文化月 水系文化融入全民阅读",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743499.shtml",
-        "publishedAt": "2026-12-05T20:51:27.000+08:00"
+        "title": "（投资中国）正大集团从“在中国，为中国”迈向“在中国，为世界”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
+        "publishedAt": "2026-12-05T21:04:22.000+08:00"
       },
       {
-        "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743502.shtml",
-        "publishedAt": "2026-12-05T20:50:45.000+08:00"
+        "title": "古都西安上演“无界”剧场 艺术融入市井日常",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743507.shtml",
+        "publishedAt": "2026-12-05T21:02:34.000+08:00"
       },
       {
-        "title": "钟南山：医疗AI 要回到临床，还要经得住多重考验",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743497.shtml",
-        "publishedAt": "2026-12-05T20:50:05.000+08:00"
+        "title": "2026年“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
+        "publishedAt": "2026-12-05T21:01:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T21:00:03.375+08:00",
+    "fetchedAt": "2026-12-05T21:10:03.530+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T02:00:09.000+08:00"
+          "resetAt": "2026-12-06T02:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T21:00:09.000+08:00"
+          "resetAt": "2026-12-12T21:10:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T21:00:07.705+08:00",
+      "fetchedAt": "2026-12-05T21:10:08.856+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T21:00:07.710+08:00",
+      "fetchedAt": "2026-12-05T21:10:08.861+08:00",
       "error": null
     }
   }
