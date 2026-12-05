@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T11:00:09.267+08:00",
+  "updatedAt": "2026-12-05T11:10:08.693+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T11:00:09.267+08:00",
+    "fetchedAt": "2026-12-05T11:10:08.693+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "秦腔剧目《昭君行》亮相第十届巴黎中国戏曲节",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
+        "publishedAt": "2026-12-05T11:01:47.000+08:00"
+      },
+      {
+        "title": "中国海军三艘主战舰艇集中抵达广东珠海参加航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743170.shtml",
+        "publishedAt": "2026-12-05T11:01:01.000+08:00"
+      },
+      {
+        "title": "沈海高速一隧道发生事故 致22人遇难",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743206.shtml",
+        "publishedAt": "2026-12-05T11:00:17.000+08:00"
+      },
       {
         "title": "大学生理财：如何守好“青春钱包”",
         "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
         "publishedAt": "2026-12-05T10:51:27.000+08:00"
-      },
-      {
-        "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
-        "publishedAt": "2026-12-05T10:42:28.000+08:00"
-      },
-      {
-        "title": "11月份中国大宗商品价格指数同比上涨15.5%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743200.shtml",
-        "publishedAt": "2026-12-05T10:41:40.000+08:00"
-      },
-      {
-        "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
-        "publishedAt": "2026-12-05T10:38:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T11:00:03.442+08:00",
+    "fetchedAt": "2026-12-05T11:10:03.083+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T16:00:09.000+08:00"
+          "resetAt": "2026-12-05T16:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T11:00:09.000+08:00"
+          "resetAt": "2026-12-12T11:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T11:00:08.139+08:00",
+      "fetchedAt": "2026-12-05T11:10:07.603+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T11:00:08.150+08:00",
+      "fetchedAt": "2026-12-05T11:10:07.608+08:00",
       "error": null
     }
   }
