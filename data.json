@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T22:20:09.368+08:00",
+  "updatedAt": "2026-12-05T22:30:09.058+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.9,
-    "feelsLikeC": 22.2,
+    "tempC": 19.8,
+    "feelsLikeC": 22,
     "humidity": 89,
-    "windKph": 3.7,
+    "windKph": 4.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-05T22:20:09.368+08:00",
+    "observedAt": "2026-12-05T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-05T22:30:09.059+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
+        "publishedAt": "2026-12-05T22:24:28.000+08:00"
+      },
+      {
+        "title": "探营第十六届中国航展：一展三区重器集结 多项首秀看点足",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743528.shtml",
+        "publishedAt": "2026-12-05T22:23:22.000+08:00"
+      },
+      {
+        "title": "中外科学家云南腾冲论道通用人工智能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743526.shtml",
+        "publishedAt": "2026-12-05T22:21:54.000+08:00"
+      },
+      {
+        "title": "滑雪大跳台世界杯北京站：中国选手刘梦婷摘银 苏翊鸣无缘奖牌",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743525.shtml",
+        "publishedAt": "2026-12-05T22:20:14.000+08:00"
+      },
+      {
         "title": "沈海高速福鼎段吉坑隧道事故致26死10伤 5人被公安机关控制",
         "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743530.shtml",
         "publishedAt": "2026-12-05T22:11:05.000+08:00"
-      },
-      {
-        "title": "成都混团世界杯：中国乒乓球队十战十胜晋级决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743524.shtml",
-        "publishedAt": "2026-12-05T22:10:21.000+08:00"
-      },
-      {
-        "title": "泰国总理提出拓展泰丝和泰服国际市场",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743523.shtml",
-        "publishedAt": "2026-12-05T22:02:11.000+08:00"
-      },
-      {
-        "title": "桂商侨商聚广西贺州共拓东融向海新机遇",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-05/10743522.shtml",
-        "publishedAt": "2026-12-05T22:00:17.000+08:00"
-      },
-      {
-        "title": "在皮尔巴拉看中澳携手“绿”动矿山",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743512.shtml",
-        "publishedAt": "2026-12-05T21:56:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T22:20:03.411+08:00",
+    "fetchedAt": "2026-12-05T22:30:03.106+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T03:20:09.000+08:00"
+          "resetAt": "2026-12-06T03:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T22:20:09.000+08:00"
+          "resetAt": "2026-12-12T22:30:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T22:20:08.118+08:00",
+      "fetchedAt": "2026-12-05T22:30:08.080+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T22:20:08.124+08:00",
+      "fetchedAt": "2026-12-05T22:30:08.083+08:00",
       "error": null
     }
   }
