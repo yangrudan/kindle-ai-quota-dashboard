@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-05T15:10:08.550+08:00",
+  "updatedAt": "2026-12-05T15:20:37.195+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 28.2,
-    "feelsLikeC": 28.4,
-    "humidity": 50,
-    "windKph": 14.1,
+    "tempC": 28.1,
+    "feelsLikeC": 28.9,
+    "humidity": 52,
+    "windKph": 12.8,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T15:10:08.550+08:00",
+    "observedAt": "2026-12-05T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-05T15:20:37.195+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "福建省政府已成立沈海高速福鼎隧道着火事故调查组",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743293.shtml",
+        "publishedAt": "2026-12-05T15:12:25.000+08:00"
+      },
+      {
+        "title": "沈海高速福鼎隧道着火事故滞留车辆正在有序驶离",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743292.shtml",
+        "publishedAt": "2026-12-05T15:09:49.000+08:00"
+      },
       {
         "title": "联合国教科文组织第21届非遗大会闭幕 新添60项人类非遗",
         "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743284.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "伊朗称击落美军F-16战机",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml",
         "publishedAt": "2026-12-05T14:32:01.000+08:00"
-      },
-      {
-        "title": "平台预警：异常！同一盒药，被卖了两次",
-        "url": "https://www.chinanews.com.cn/life/2026/12-05/10743281.shtml",
-        "publishedAt": "2026-12-05T14:28:32.000+08:00"
-      },
-      {
-        "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743280.shtml",
-        "publishedAt": "2026-12-05T14:09:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T15:10:02.750+08:00",
+    "fetchedAt": "2026-12-05T15:20:02.491+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T20:10:08.000+08:00"
+          "resetAt": "2026-12-05T20:20:37.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:10:08.000+08:00"
+          "resetAt": "2026-12-12T15:20:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T15:10:06.869+08:00",
+      "fetchedAt": "2026-12-05T15:20:36.133+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T15:10:06.878+08:00",
+      "fetchedAt": "2026-12-05T15:20:36.139+08:00",
       "error": null
     }
   }
