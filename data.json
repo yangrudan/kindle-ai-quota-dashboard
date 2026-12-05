@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T10:50:08.143+08:00",
+  "updatedAt": "2026-12-05T11:00:09.267+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 24.3,
-    "feelsLikeC": 26.1,
-    "humidity": 66,
-    "windKph": 5.2,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 24.7,
+    "feelsLikeC": 26.5,
+    "humidity": 64,
+    "windKph": 5.6,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-05T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-05T10:50:08.143+08:00",
+    "observedAt": "2026-12-05T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-05T11:00:09.267+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大学生理财：如何守好“青春钱包”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743205.shtml",
+        "publishedAt": "2026-12-05T10:55:47.000+08:00"
+      },
+      {
+        "title": "强对流天气蓝色预警：河南安徽江苏湖北等局地有雷暴大风或冰雹",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743204.shtml",
+        "publishedAt": "2026-12-05T10:51:27.000+08:00"
+      },
       {
         "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
@@ -33,19 +43,9 @@
         "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
         "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
         "publishedAt": "2026-12-05T10:38:28.000+08:00"
-      },
-      {
-        "title": "大跳台世界杯北京站：三名中国选手晋级单板滑雪大跳台男子组决赛",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-05/1212704.shtml",
-        "publishedAt": "2026-12-05T10:33:48.000+08:00"
-      },
-      {
-        "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
-        "publishedAt": "2026-12-05T10:31:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T10:50:03.141+08:00",
+    "fetchedAt": "2026-12-05T11:00:03.442+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-05T15:50:08.000+08:00"
+          "resetAt": "2026-12-05T16:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T10:50:08.000+08:00"
+          "resetAt": "2026-12-12T11:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T10:50:07.154+08:00",
+      "fetchedAt": "2026-12-05T11:00:08.139+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T10:50:07.160+08:00",
+      "fetchedAt": "2026-12-05T11:00:08.150+08:00",
       "error": null
     }
   }
