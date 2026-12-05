@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:00:09.017+08:00",
+  "updatedAt": "2026-12-05T20:10:08.097+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-05T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-05T20:00:09.018+08:00",
+    "fetchedAt": "2026-12-05T20:10:08.097+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台湾教师扎根渭水之滨 以文教搭建两岸连心桥",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743426.shtml",
-        "publishedAt": "2026-12-05T19:54:04.000+08:00"
+        "title": "肢体残障者陆地冰壶友谊赛在福州开赛",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743450.shtml",
+        "publishedAt": "2026-12-05T20:02:00.000+08:00"
       },
       {
-        "title": "中国航空工业集团将携370余项航空装备及技术产品亮相中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743425.shtml",
-        "publishedAt": "2026-12-05T19:51:46.000+08:00"
+        "title": "学习型社会建设三年立项772个项目 终身学习制度加速“立标准”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743451.shtml",
+        "publishedAt": "2026-12-05T20:01:30.000+08:00"
       },
       {
-        "title": "国乒战胜德国队强势晋级混团世界杯决赛 明日与日本争冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743449.shtml",
-        "publishedAt": "2026-12-05T19:51:40.000+08:00"
+        "title": "《全球媒体数智共享联合倡议》在长沙发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743430.shtml",
+        "publishedAt": "2026-12-05T20:01:08.000+08:00"
       },
       {
-        "title": "中国中东部将现大范围雨雪过程 前期温暖天气迎转折",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743424.shtml",
-        "publishedAt": "2026-12-05T19:51:22.000+08:00"
+        "title": "全国近3000名户外爱好者竞速武汉江夏“矿坑秘境”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743452.shtml",
+        "publishedAt": "2026-12-05T20:00:40.000+08:00"
       },
       {
-        "title": "专家学者福建泉州共话中国美食文化传播",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743422.shtml",
-        "publishedAt": "2026-12-05T19:48:32.000+08:00"
+        "title": "首届“紫荆杯·数学思维挑战赛”在港启动 体验“思维冒险”之旅",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743453.shtml",
+        "publishedAt": "2026-12-05T20:00:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-05T20:00:02.437+08:00",
+    "fetchedAt": "2026-12-05T20:10:02.878+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T01:00:08.000+08:00"
+          "resetAt": "2026-12-06T01:10:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-12T20:00:08.000+08:00"
+          "resetAt": "2026-12-12T20:10:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-05T20:00:07.478+08:00",
+      "fetchedAt": "2026-12-05T20:10:07.045+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-05T20:00:07.484+08:00",
+      "fetchedAt": "2026-12-05T20:10:07.052+08:00",
       "error": null
     }
   }
