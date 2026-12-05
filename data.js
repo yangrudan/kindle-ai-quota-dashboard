@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T06:40:07.914+08:00",
+  "updatedAt": "2026-12-06T06:50:37.521+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 17.1,
-    "feelsLikeC": 18.5,
+    "tempC": 17,
+    "feelsLikeC": 18.4,
     "humidity": 97,
     "windKph": 6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T06:40:07.915+08:00",
+    "observedAt": "2026-12-06T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-06T06:50:37.521+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "纯玩团变购物团，网络平台“低价游”套路重重",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743554.shtml",
+        "publishedAt": "2026-12-06T06:42:54.000+08:00"
+      },
       {
         "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743553.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "巩俐首演电视剧是“下凡”“降身价”？影视“鄙视链”早该翻篇了",
         "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743542.shtml",
         "publishedAt": "2026-12-05T22:36:37.000+08:00"
-      },
-      {
-        "title": "中外嘉宾河南郑州共探航空业绿色转型路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743529.shtml",
-        "publishedAt": "2026-12-05T22:24:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T06:40:02.238+08:00",
+    "fetchedAt": "2026-12-06T06:50:02.643+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T11:40:07.000+08:00"
+          "resetAt": "2026-12-06T11:50:37.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T06:40:07.000+08:00"
+          "resetAt": "2026-12-13T06:50:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T06:40:06.714+08:00",
+      "fetchedAt": "2026-12-06T06:50:36.289+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T06:40:06.718+08:00",
+      "fetchedAt": "2026-12-06T06:50:36.295+08:00",
       "error": null
     }
   }
