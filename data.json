@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T11:50:08.348+08:00",
+  "updatedAt": "2026-12-06T12:00:08.187+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 28.1,
-    "feelsLikeC": 30.4,
-    "humidity": 61,
-    "windKph": 10,
+    "tempC": 28.4,
+    "feelsLikeC": 30.5,
+    "humidity": 59,
+    "windKph": 10.8,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T11:50:08.348+08:00",
+    "observedAt": "2026-12-06T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T12:00:08.187+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "埃博拉病毒发现50周年纪念展在比利时开展",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212818.shtml",
+        "publishedAt": "2026-12-06T11:52:07.000+08:00"
+      },
+      {
+        "title": "专访香港非遗印章雕刻师吴锦泉：方寸藏山海，半生琢古韵",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743632.shtml",
+        "publishedAt": "2026-12-06T11:50:28.000+08:00"
+      },
       {
         "title": "HYROX中国区收官战在三亚开赛",
         "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743626.shtml",
@@ -33,19 +43,9 @@
         "title": "再创历史！郭朴蝉联霹雳舞世锦赛女子冠军",
         "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743627.shtml",
         "publishedAt": "2026-12-06T11:23:55.000+08:00"
-      },
-      {
-        "title": "学习手记｜维护宪法权威弘扬宪法精神",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml",
-        "publishedAt": "2026-12-06T11:22:11.000+08:00"
-      },
-      {
-        "title": "开局之年看规划落实进度条｜新质生产力加速发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml",
-        "publishedAt": "2026-12-06T11:21:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T11:50:03.169+08:00",
+    "fetchedAt": "2026-12-06T12:00:02.724+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T16:50:08.000+08:00"
+          "resetAt": "2026-12-06T17:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T11:50:08.000+08:00"
+          "resetAt": "2026-12-13T12:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T11:50:07.023+08:00",
+      "fetchedAt": "2026-12-06T12:00:07.177+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T11:50:07.030+08:00",
+      "fetchedAt": "2026-12-06T12:00:07.183+08:00",
       "error": null
     }
   }
