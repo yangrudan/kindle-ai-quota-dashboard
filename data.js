@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T14:30:08.871+08:00",
+  "updatedAt": "2026-12-06T14:40:38.037+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-06T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T14:30:08.871+08:00",
+    "fetchedAt": "2026-12-06T14:40:38.037+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本民间团体举办演讲会 揭露日军二战罪行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743678.shtml",
+        "publishedAt": "2026-12-06T14:30:01.000+08:00"
+      },
       {
         "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "冬日限定浪漫！雪落天坛意境超绝",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212831.shtml",
         "publishedAt": "2026-12-06T14:17:36.000+08:00"
-      },
-      {
-        "title": "万吨大驱183舰正式命名为 “珠海舰”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743671.shtml",
-        "publishedAt": "2026-12-06T14:10:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T14:30:02.747+08:00",
+    "fetchedAt": "2026-12-06T14:40:02.947+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T19:30:08.000+08:00"
+          "resetAt": "2026-12-06T19:40:37.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T14:30:08.000+08:00"
+          "resetAt": "2026-12-13T14:40:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T14:30:07.655+08:00",
+      "fetchedAt": "2026-12-06T14:40:37.043+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T14:30:07.660+08:00",
+      "fetchedAt": "2026-12-06T14:40:37.049+08:00",
       "error": null
     }
   }
