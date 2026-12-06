@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T21:40:08.712+08:00",
+  "updatedAt": "2026-12-06T21:50:08.911+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 20.7,
-    "feelsLikeC": 23.6,
-    "humidity": 91,
-    "windKph": 3,
-    "windDir": "西北风",
+    "feelsLikeC": 23.7,
+    "humidity": 90,
+    "windKph": 1.9,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-06T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T21:40:08.713+08:00",
+    "observedAt": "2026-12-06T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-06T21:50:08.911+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国乒力克日本队，实现混团世界杯四连冠",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743918.shtml",
+        "publishedAt": "2026-12-06T21:45:38.000+08:00"
+      },
       {
         "title": "探访乌审旗博物馆",
         "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743893.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "多国艺术家福建南平采风",
         "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743842.shtml",
         "publishedAt": "2026-12-06T21:27:43.000+08:00"
-      },
-      {
-        "title": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml",
-        "publishedAt": "2026-12-06T21:24:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T21:40:02.966+08:00",
+    "fetchedAt": "2026-12-06T21:50:02.498+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T02:40:08.000+08:00"
+          "resetAt": "2026-12-07T02:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T21:40:08.000+08:00"
+          "resetAt": "2026-12-13T21:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T21:40:07.476+08:00",
+      "fetchedAt": "2026-12-06T21:50:07.654+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T21:40:07.485+08:00",
+      "fetchedAt": "2026-12-06T21:50:07.659+08:00",
       "error": null
     }
   }
