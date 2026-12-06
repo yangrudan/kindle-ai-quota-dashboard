@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T08:30:11.264+08:00",
+  "updatedAt": "2026-12-06T08:40:08.388+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 20,
-    "feelsLikeC": 22.4,
-    "humidity": 90,
-    "windKph": 4.4,
+    "tempC": 20.8,
+    "feelsLikeC": 23.4,
+    "humidity": 87,
+    "windKph": 3.9,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-06T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T08:30:11.264+08:00",
+    "observedAt": "2026-12-06T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T08:40:08.389+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中东部将有大范围雨雪和强降温天气 四川盆地等地有大雾天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743572.shtml",
+        "publishedAt": "2026-12-06T08:32:10.000+08:00"
+      },
+      {
+        "title": "哪些情形算跨境赌博？新防治条例明确了→",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743574.shtml",
+        "publishedAt": "2026-12-06T08:31:32.000+08:00"
+      },
       {
         "title": "柬埔寨推出夜游吴哥活动吸引游客",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743563.shtml",
@@ -33,19 +43,9 @@
         "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743562.shtml",
         "publishedAt": "2026-12-06T07:19:26.000+08:00"
-      },
-      {
-        "title": "北京短池游泳世锦赛：中国队添一银一铜 刷新多项亚洲纪录",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743560.shtml",
-        "publishedAt": "2026-12-06T07:18:26.000+08:00"
-      },
-      {
-        "title": "英国扶持量子科技企业 助推新一轮再工业化",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743559.shtml",
-        "publishedAt": "2026-12-06T07:17:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T08:30:02.788+08:00",
+    "fetchedAt": "2026-12-06T08:40:03.359+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T13:30:10.000+08:00"
+          "resetAt": "2026-12-06T13:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T08:30:10.000+08:00"
+          "resetAt": "2026-12-13T08:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T08:30:08.671+08:00",
+      "fetchedAt": "2026-12-06T08:40:07.435+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T08:30:08.680+08:00",
+      "fetchedAt": "2026-12-06T08:40:07.438+08:00",
       "error": null
     }
   }
