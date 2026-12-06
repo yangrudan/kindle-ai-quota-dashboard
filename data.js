@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T09:30:07.947+08:00",
+  "updatedAt": "2026-12-06T09:40:38.783+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-06T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T09:30:07.947+08:00",
+    "fetchedAt": "2026-12-06T09:40:38.783+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京短池游泳世锦赛：张雨霏获女子100米蝶泳铜牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212792.shtml",
+        "publishedAt": "2026-12-06T09:33:12.000+08:00"
+      },
+      {
+        "title": "中国首台自研4500米级深海遥控潜水器“海马”号完成1000潜次作业任务",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743585.shtml",
+        "publishedAt": "2026-12-06T09:27:13.000+08:00"
+      },
+      {
+        "title": "从技术突破到场景落地：AIE电子展见证中国智造“加速跑”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743581.shtml",
+        "publishedAt": "2026-12-06T09:26:34.000+08:00"
+      },
       {
         "title": "广西智慧农业（数字乡村）创新大赛收官 赛事成果集中签约",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743573.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "日本民众举行抗议活动 反对政府部署远程导弹",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
         "publishedAt": "2026-12-06T09:26:02.000+08:00"
-      },
-      {
-        "title": "“骑遇广西”桂林阳朔开赛 千骑竞速山水画廊",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743571.shtml",
-        "publishedAt": "2026-12-06T09:25:22.000+08:00"
-      },
-      {
-        "title": "2026年粤港澳大湾区青少年网球比赛在广州开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743570.shtml",
-        "publishedAt": "2026-12-06T09:24:46.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：北京首钢队战胜北京控股队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212784.shtml",
-        "publishedAt": "2026-12-06T09:21:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T09:30:02.352+08:00",
+    "fetchedAt": "2026-12-06T09:40:03.119+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T14:30:07.000+08:00"
+          "resetAt": "2026-12-06T14:40:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T09:30:07.000+08:00"
+          "resetAt": "2026-12-13T09:40:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T09:30:06.744+08:00",
+      "fetchedAt": "2026-12-06T09:40:37.659+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T09:30:06.751+08:00",
+      "fetchedAt": "2026-12-06T09:40:37.668+08:00",
       "error": null
     }
   }
