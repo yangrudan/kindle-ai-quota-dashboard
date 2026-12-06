@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T17:40:09.077+08:00",
+  "updatedAt": "2026-12-06T17:50:08.315+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 24.7,
-    "feelsLikeC": 27.7,
-    "humidity": 76,
-    "windKph": 6.5,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 24.1,
+    "feelsLikeC": 26.9,
+    "humidity": 79,
+    "windKph": 8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-06T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T17:40:09.077+08:00",
+    "observedAt": "2026-12-06T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-06T17:50:08.316+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "什么是“漂亮饭”？一顿“漂亮饭”背后有着怎样一条产业链？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743777.shtml",
+        "publishedAt": "2026-12-06T17:45:29.000+08:00"
+      },
+      {
+        "title": "北京降雪 民众天坛公园赏雪景",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212863.shtml",
+        "publishedAt": "2026-12-06T17:37:10.000+08:00"
+      },
       {
         "title": "本轮雨雪为何范围广 持续时间长？三方面因素叠加",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743768.shtml",
@@ -33,19 +43,9 @@
         "title": "百所高校学子南京竞逐电池创新 青年方案对接产业需求",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743755.shtml",
         "publishedAt": "2026-12-06T17:31:49.000+08:00"
-      },
-      {
-        "title": "华人厨师纽约地铁遇袭身亡：公众集会要求正义 马斯克、纽约市长发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743763.shtml",
-        "publishedAt": "2026-12-06T17:31:34.000+08:00"
-      },
-      {
-        "title": "从田埂到直播间 河北唐山巾帼力量搭起“乡土销售桥”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743760.shtml",
-        "publishedAt": "2026-12-06T17:31:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T17:40:03.416+08:00",
+    "fetchedAt": "2026-12-06T17:50:03.100+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T22:40:09.000+08:00"
+          "resetAt": "2026-12-06T22:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T17:40:09.000+08:00"
+          "resetAt": "2026-12-13T17:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T17:40:07.817+08:00",
+      "fetchedAt": "2026-12-06T17:50:07.257+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T17:40:07.822+08:00",
+      "fetchedAt": "2026-12-06T17:50:07.262+08:00",
       "error": null
     }
   }
