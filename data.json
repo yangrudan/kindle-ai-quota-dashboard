@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T13:10:09.008+08:00",
+  "updatedAt": "2026-12-06T13:20:08.474+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 29,
-    "feelsLikeC": 30.4,
-    "humidity": 56,
-    "windKph": 14.1,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 29.1,
+    "feelsLikeC": 30.5,
+    "humidity": 55,
+    "windKph": 14,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T13:10:09.008+08:00",
+    "observedAt": "2026-12-06T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T13:20:08.475+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习言道｜把人民满意不满意作为检验艺术的最高标准",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743644.shtml",
+        "publishedAt": "2026-12-06T13:09:42.000+08:00"
+      },
+      {
+        "title": "安东尼奥·普切出任中国U21男足主教练",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743631.shtml",
+        "publishedAt": "2026-12-06T13:04:26.000+08:00"
+      },
+      {
+        "title": "中方：坚决反对美国伙同个别国家发表涉华人权错误言论",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml",
+        "publishedAt": "2026-12-06T12:59:46.000+08:00"
+      },
       {
         "title": "斯诺克英锦赛：吴宜泽击败张安达晋级 决赛将战特鲁姆普",
         "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743655.shtml",
@@ -28,24 +43,9 @@
         "title": "2026年广州市志愿者上岗逾125万人次",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743652.shtml",
         "publishedAt": "2026-12-06T12:48:53.000+08:00"
-      },
-      {
-        "title": "萌宠牵两岸 沈台共拓“它经济”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743651.shtml",
-        "publishedAt": "2026-12-06T12:46:49.000+08:00"
-      },
-      {
-        "title": "云南文山怎么做到“亦工亦农”激活发展新活力？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743646.shtml",
-        "publishedAt": "2026-12-06T12:46:43.000+08:00"
-      },
-      {
-        "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743654.shtml",
-        "publishedAt": "2026-12-06T12:42:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T13:10:03.463+08:00",
+    "fetchedAt": "2026-12-06T13:20:02.932+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T18:10:08.000+08:00"
+          "resetAt": "2026-12-06T18:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T13:10:08.000+08:00"
+          "resetAt": "2026-12-13T13:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T13:10:08.054+08:00",
+      "fetchedAt": "2026-12-06T13:20:07.202+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T13:10:08.061+08:00",
+      "fetchedAt": "2026-12-06T13:20:07.209+08:00",
       "error": null
     }
   }
