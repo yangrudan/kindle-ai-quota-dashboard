@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T12:10:08.240+08:00",
+  "updatedAt": "2026-12-06T12:20:14.551+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 28.4,
+    "tempC": 28.6,
     "feelsLikeC": 30.5,
-    "humidity": 59,
-    "windKph": 10.8,
-    "windDir": "南风",
+    "humidity": 58,
+    "windKph": 11.4,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T12:10:08.240+08:00",
+    "observedAt": "2026-12-06T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T12:20:14.552+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "贵州百里杜鹃湖冬景如画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743637.shtml",
+        "publishedAt": "2026-12-06T12:05:51.000+08:00"
+      },
       {
         "title": "2026上海马拉松在外滩金牛广场鸣枪起跑",
         "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743636.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "专访香港非遗印章雕刻师吴锦泉：方寸藏山海，半生琢古韵",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743632.shtml",
         "publishedAt": "2026-12-06T11:50:28.000+08:00"
-      },
-      {
-        "title": "HYROX中国区收官战在三亚开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743626.shtml",
-        "publishedAt": "2026-12-06T11:26:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T12:10:02.818+08:00",
+    "fetchedAt": "2026-12-06T12:20:03.429+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T17:10:07.000+08:00"
+          "resetAt": "2026-12-06T17:20:13.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T12:10:07.000+08:00"
+          "resetAt": "2026-12-13T12:20:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T12:10:06.917+08:00",
+      "fetchedAt": "2026-12-06T12:20:12.892+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T12:10:06.925+08:00",
+      "fetchedAt": "2026-12-06T12:20:12.900+08:00",
       "error": null
     }
   }
