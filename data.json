@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:00:39.303+08:00",
+  "updatedAt": "2026-12-06T09:10:09.041+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-06T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T09:00:39.303+08:00",
+    "fetchedAt": "2026-12-06T09:10:09.041+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大跳台世界杯北京站：金容西排名单板滑雪大跳台女子组第四",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212780.shtml",
+        "publishedAt": "2026-12-06T09:01:21.000+08:00"
+      },
+      {
+        "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
+        "publishedAt": "2026-12-06T09:00:35.000+08:00"
+      },
+      {
+        "title": "燃脂更高效 护膝盖还稳血糖血脂！这个冬天试试超慢跑→",
+        "url": "https://www.chinanews.com.cn/life/2026/12-06/10743580.shtml",
+        "publishedAt": "2026-12-06T08:51:33.000+08:00"
+      },
       {
         "title": "大跳台世界杯北京站：苏翊鸣无缘单板滑雪大跳台男子组领奖台",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212772.shtml",
@@ -28,24 +43,9 @@
         "title": "“算力金属”爆发，价格大涨350%！",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
         "publishedAt": "2026-12-06T08:49:04.000+08:00"
-      },
-      {
-        "title": "青海首个国家区域医疗中心满“周岁”：在家门口看得好病",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743575.shtml",
-        "publishedAt": "2026-12-06T08:47:20.000+08:00"
-      },
-      {
-        "title": "部分机构擅自开展研学游活动导致问题频出 研学游如何有保障见实效？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743577.shtml",
-        "publishedAt": "2026-12-06T08:40:28.000+08:00"
-      },
-      {
-        "title": "AI时代，国潮如何“向新”而行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743576.shtml",
-        "publishedAt": "2026-12-06T08:36:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T09:00:02.819+08:00",
+    "fetchedAt": "2026-12-06T09:10:02.477+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T14:00:37.000+08:00"
+          "resetAt": "2026-12-06T14:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T09:00:37.000+08:00"
+          "resetAt": "2026-12-13T09:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T09:00:36.635+08:00",
+      "fetchedAt": "2026-12-06T09:10:07.302+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T09:00:36.643+08:00",
+      "fetchedAt": "2026-12-06T09:10:07.309+08:00",
       "error": null
     }
   }
