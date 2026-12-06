@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T09:50:38.591+08:00",
+  "updatedAt": "2026-12-06T10:00:09.458+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 24.6,
-    "feelsLikeC": 27.8,
-    "humidity": 74,
-    "windKph": 2.5,
-    "windDir": "西南风",
+    "tempC": 25.2,
+    "feelsLikeC": 28.4,
+    "humidity": 71,
+    "windKph": 3.2,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T09:50:38.591+08:00",
+    "observedAt": "2026-12-06T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T10:00:09.459+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "吴宜泽晋级斯诺克英锦赛决赛 成首位00后世界第一",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743600.shtml",
+        "publishedAt": "2026-12-06T09:47:52.000+08:00"
+      },
       {
         "title": "北京短池游泳世锦赛：于子迪获女子400米混合泳银牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212796.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "《镜海文心：程祥徽序跋讲话编存》在澳门发布 多角度折射澳门社会变迁",
         "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743597.shtml",
         "publishedAt": "2026-12-06T09:42:45.000+08:00"
-      },
-      {
-        "title": "北京发布暴雪蓝色预警：大部将有降雪 平原地区积雪深度3厘米左右",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743596.shtml",
-        "publishedAt": "2026-12-06T09:38:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T09:50:03.243+08:00",
+    "fetchedAt": "2026-12-06T10:00:02.846+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T14:50:38.000+08:00"
+          "resetAt": "2026-12-06T15:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T09:50:38.000+08:00"
+          "resetAt": "2026-12-13T10:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T09:50:37.642+08:00",
+      "fetchedAt": "2026-12-06T10:00:07.986+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T09:50:37.647+08:00",
+      "fetchedAt": "2026-12-06T10:00:08.003+08:00",
       "error": null
     }
   }
