@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T17:10:08.800+08:00",
+  "updatedAt": "2026-12-06T17:20:38.326+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.7,
-    "feelsLikeC": 29.1,
-    "humidity": 72,
-    "windKph": 3.6,
+    "tempC": 25.2,
+    "feelsLikeC": 28.4,
+    "humidity": 74,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-06T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T17:10:08.800+08:00",
+    "observedAt": "2026-12-06T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T17:20:38.326+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "评论：一张“算不过来的账”，浙江为什么算了？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743740.shtml",
+        "publishedAt": "2026-12-06T17:07:27.000+08:00"
+      },
       {
         "title": "首届CCF上海计算机大会在沪举行 学者：连接即智能",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743745.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "我国为重复使用火箭设立标准体系",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743747.shtml",
         "publishedAt": "2026-12-06T17:02:17.000+08:00"
-      },
-      {
-        "title": "广西三江：欢乐过侗年 劲炫民族风",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743721.shtml",
-        "publishedAt": "2026-12-06T16:59:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T17:10:02.607+08:00",
+    "fetchedAt": "2026-12-06T17:20:03.536+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T22:10:08.000+08:00"
+          "resetAt": "2026-12-06T22:20:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T17:10:08.000+08:00"
+          "resetAt": "2026-12-13T17:20:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T17:10:07.578+08:00",
+      "fetchedAt": "2026-12-06T17:20:37.337+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T17:10:07.584+08:00",
+      "fetchedAt": "2026-12-06T17:20:37.342+08:00",
       "error": null
     }
   }
