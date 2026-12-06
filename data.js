@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T20:30:10.227+08:00",
+  "updatedAt": "2026-12-06T20:40:08.198+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-06T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T20:30:10.227+08:00",
+    "fetchedAt": "2026-12-06T20:40:08.199+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "短道速滑世巡赛北京站：男子5000米接力中国队摘铜",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212920.shtml",
+        "publishedAt": "2026-12-06T20:32:45.000+08:00"
+      },
+      {
+        "title": "东西问·知味东方丨巴基斯坦航天员落地后想吃的烤鱼，藏着怎样的中国味与世界缘？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-06/10743864.shtml",
+        "publishedAt": "2026-12-06T20:23:48.000+08:00"
+      },
       {
         "title": "短道速滑世巡赛北京站：女子1500米中国选手张延摘银",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212915.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "从家藏到馆藏：诗人罗铁鹰手稿入藏大理大学供学术研究",
         "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743861.shtml",
         "publishedAt": "2026-12-06T20:13:21.000+08:00"
-      },
-      {
-        "title": "珠海舰官宣、四川舰即将入列……这场发布会好消息太多了！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743860.shtml",
-        "publishedAt": "2026-12-06T20:09:07.000+08:00"
-      },
-      {
-        "title": "粤港澳三地师生在穗“造”机器人“守护地球”",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743858.shtml",
-        "publishedAt": "2026-12-06T20:05:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T20:30:03.692+08:00",
+    "fetchedAt": "2026-12-06T20:40:02.911+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T01:30:10.000+08:00"
+          "resetAt": "2026-12-07T01:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T20:30:10.000+08:00"
+          "resetAt": "2026-12-13T20:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T20:30:08.988+08:00",
+      "fetchedAt": "2026-12-06T20:40:06.808+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T20:30:08.998+08:00",
+      "fetchedAt": "2026-12-06T20:40:06.814+08:00",
       "error": null
     }
   }
