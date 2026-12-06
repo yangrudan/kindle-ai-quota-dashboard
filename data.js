@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T13:00:39.017+08:00",
+  "updatedAt": "2026-12-06T13:10:09.008+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-06T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T13:00:39.017+08:00",
+    "fetchedAt": "2026-12-06T13:10:09.008+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "斯诺克英锦赛：吴宜泽击败张安达晋级 决赛将战特鲁姆普",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743655.shtml",
+        "publishedAt": "2026-12-06T12:57:14.000+08:00"
+      },
+      {
+        "title": "2026年广州市志愿者上岗逾125万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743652.shtml",
+        "publishedAt": "2026-12-06T12:48:53.000+08:00"
+      },
+      {
+        "title": "萌宠牵两岸 沈台共拓“它经济”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743651.shtml",
+        "publishedAt": "2026-12-06T12:46:49.000+08:00"
+      },
       {
         "title": "云南文山怎么做到“亦工亦农”激活发展新活力？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743646.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "国务院安委会办公室对福建省泉州市、山西省太原市开展安全生产约谈",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743654.shtml",
         "publishedAt": "2026-12-06T12:42:57.000+08:00"
-      },
-      {
-        "title": "话剧《海瑞》海口复排上演 演绎“海青天”清廉一生",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743647.shtml",
-        "publishedAt": "2026-12-06T12:38:31.000+08:00"
-      },
-      {
-        "title": "北京林业大学与中国新闻社签署战略合作协议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743650.shtml",
-        "publishedAt": "2026-12-06T12:31:24.000+08:00"
-      },
-      {
-        "title": "短道速滑世巡赛北京站：男子1500米加拿大选手威廉·丹吉努夺金",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212828.shtml",
-        "publishedAt": "2026-12-06T12:24:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T13:00:03.274+08:00",
+    "fetchedAt": "2026-12-06T13:10:03.463+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T18:00:38.000+08:00"
+          "resetAt": "2026-12-06T18:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T13:00:38.000+08:00"
+          "resetAt": "2026-12-13T13:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T13:00:37.574+08:00",
+      "fetchedAt": "2026-12-06T13:10:08.054+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T13:00:37.582+08:00",
+      "fetchedAt": "2026-12-06T13:10:08.061+08:00",
       "error": null
     }
   }
