@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T10:20:08.902+08:00",
+  "updatedAt": "2026-12-06T10:30:08.718+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 25.8,
-    "feelsLikeC": 28.8,
-    "humidity": 69,
-    "windKph": 4.1,
+    "tempC": 26.2,
+    "feelsLikeC": 29.2,
+    "humidity": 67,
+    "windKph": 5,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T10:20:08.903+08:00",
+    "observedAt": "2026-12-06T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T10:30:08.718+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京短池游泳世锦赛：法国选手马尔尚获男子400米混合泳金牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212801.shtml",
+        "publishedAt": "2026-12-06T10:21:27.000+08:00"
+      },
+      {
+        "title": "冬季寒冷 取暖谨防低温烫伤",
+        "url": "https://www.chinanews.com.cn/life/2026/12-06/10743609.shtml",
+        "publishedAt": "2026-12-06T10:19:41.000+08:00"
+      },
       {
         "title": "起底速成“疗愈师”的生意经",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743608.shtml",
@@ -33,19 +43,9 @@
         "title": "为何说近期升温是“坏回暖”？该如何应对？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743606.shtml",
         "publishedAt": "2026-12-06T10:13:11.000+08:00"
-      },
-      {
-        "title": "中东部大范围雨雪持续 寒潮携剧烈降温来袭",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743604.shtml",
-        "publishedAt": "2026-12-06T10:12:17.000+08:00"
-      },
-      {
-        "title": "西工大牵头研制全无线脑机接口“霄遥” 随“小鼠航天员”开展在轨脑科学实验",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml",
-        "publishedAt": "2026-12-06T10:01:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T10:20:03.165+08:00",
+    "fetchedAt": "2026-12-06T10:30:02.810+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T15:20:08.000+08:00"
+          "resetAt": "2026-12-06T15:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T10:20:08.000+08:00"
+          "resetAt": "2026-12-13T10:30:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T10:20:07.895+08:00",
+      "fetchedAt": "2026-12-06T10:30:07.456+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T10:20:07.899+08:00",
+      "fetchedAt": "2026-12-06T10:30:07.464+08:00",
       "error": null
     }
   }
