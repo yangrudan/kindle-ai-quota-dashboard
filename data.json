@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T07:20:08.769+08:00",
+  "updatedAt": "2026-12-07T07:30:39.592+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": 18.1,
-    "feelsLikeC": 20.5,
+    "tempC": 18.3,
+    "feelsLikeC": 20.8,
     "humidity": 99,
-    "windKph": 3.8,
+    "windKph": 3.6,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-07T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T07:20:08.769+08:00",
+    "observedAt": "2026-12-07T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T07:30:39.592+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "妻子驾车撞伤2人 日本防卫大臣小泉进次郎道歉",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743962.shtml",
+        "publishedAt": "2026-12-07T07:18:36.000+08:00"
+      },
       {
         "title": "“我做到了” 艾森科特宣布成功组建以色列政府",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743961.shtml",
@@ -38,14 +43,9 @@
         "title": "美军称在加勒比海打击“贩毒船” 致船上2人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743958.shtml",
         "publishedAt": "2026-12-07T06:29:05.000+08:00"
-      },
-      {
-        "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743957.shtml",
-        "publishedAt": "2026-12-07T06:05:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T07:20:02.533+08:00",
+    "fetchedAt": "2026-12-07T07:30:03.557+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T12:20:08.000+08:00"
+          "resetAt": "2026-12-07T12:30:39.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T07:20:08.000+08:00"
+          "resetAt": "2026-12-14T07:30:39.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T07:20:07.254+08:00",
+      "fetchedAt": "2026-12-07T07:30:38.477+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T07:20:07.261+08:00",
+      "fetchedAt": "2026-12-07T07:30:38.487+08:00",
       "error": null
     }
   }
