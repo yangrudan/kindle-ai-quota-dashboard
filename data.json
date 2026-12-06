@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T19:20:37.971+08:00",
+  "updatedAt": "2026-12-06T19:30:37.714+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 21.7,
-    "feelsLikeC": 25.3,
-    "humidity": 91,
-    "windKph": 2.3,
+    "tempC": 21.4,
+    "feelsLikeC": 24.7,
+    "humidity": 92,
+    "windKph": 3.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-06T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T19:20:37.971+08:00",
+    "observedAt": "2026-12-06T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T19:30:37.715+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国海军：新055型驱逐舰命名为珠海舰 四川舰即将入列",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743829.shtml",
-        "publishedAt": "2026-12-06T19:18:26.000+08:00"
+        "title": "越剧尹派艺术第一代传人尹小芳在沪逝世 享年95岁",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743818.shtml",
+        "publishedAt": "2026-12-06T19:28:15.000+08:00"
       },
       {
-        "title": "短保现制零食走俏 中国“新鲜经济”升温",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743820.shtml",
-        "publishedAt": "2026-12-06T19:17:34.000+08:00"
+        "title": "欧亚国家大事记系列丛书在兰州发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743821.shtml",
+        "publishedAt": "2026-12-06T19:27:15.000+08:00"
       },
       {
-        "title": "宁波开通至首尔正班航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743827.shtml",
-        "publishedAt": "2026-12-06T19:16:56.000+08:00"
+        "title": "印尼贵州商会成立暨理事就职礼在雅加达举行",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743832.shtml",
+        "publishedAt": "2026-12-06T19:26:31.000+08:00"
       },
       {
-        "title": "路上快、订单多、田间新！多角度感知中国活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743830.shtml",
-        "publishedAt": "2026-12-06T19:16:02.000+08:00"
+        "title": "“海马”号水下机器人完成1000潜次作业任务",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743835.shtml",
+        "publishedAt": "2026-12-06T19:25:51.000+08:00"
       },
       {
-        "title": "第十六届中国航展海军专场新闻发布会在珠海举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743826.shtml",
-        "publishedAt": "2026-12-06T19:13:18.000+08:00"
+        "title": "广南联络线西塱隧道首个盾构贯通段无砟轨道施工完成",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743833.shtml",
+        "publishedAt": "2026-12-06T19:25:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T19:20:02.769+08:00",
+    "fetchedAt": "2026-12-06T19:30:02.587+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T00:20:37.000+08:00"
+          "resetAt": "2026-12-07T00:30:37.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T19:20:37.000+08:00"
+          "resetAt": "2026-12-13T19:30:37.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T19:20:36.564+08:00",
+      "fetchedAt": "2026-12-06T19:30:36.624+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T19:20:36.574+08:00",
+      "fetchedAt": "2026-12-06T19:30:36.632+08:00",
       "error": null
     }
   }
