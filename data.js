@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T21:00:07.943+08:00",
+  "updatedAt": "2026-12-06T21:10:10.505+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-06T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T21:00:07.944+08:00",
+    "fetchedAt": "2026-12-06T21:10:10.505+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "赶大集、品民俗、逛夜市……多地燃旺消费“烟火气” 澎湃冬日经济滚烫暖流",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743894.shtml",
-        "publishedAt": "2026-12-06T20:57:58.000+08:00"
+        "title": "中国新一代大推力军用涡扇发动机“天山”将在中国航展首次亮相",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743904.shtml",
+        "publishedAt": "2026-12-06T21:05:30.000+08:00"
       },
       {
-        "title": "“云南模式”亮相腾冲科学家论坛 讲述“保护就是发展”故事",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743891.shtml",
-        "publishedAt": "2026-12-06T20:57:52.000+08:00"
+        "title": "北京地铁22号线开通冲刺 河北燕郊至北京城市副中心约11分钟",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743897.shtml",
+        "publishedAt": "2026-12-06T21:03:04.000+08:00"
       },
       {
-        "title": "广西柳州串联山水人文 激活户外游文旅市场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743888.shtml",
-        "publishedAt": "2026-12-06T20:57:42.000+08:00"
+        "title": "证监会督促造假公司重核高管绩效薪酬，追回超额发放部分",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743896.shtml",
+        "publishedAt": "2026-12-06T21:02:46.000+08:00"
       },
       {
-        "title": "海南旅游向“新”而行：国际朋友圈更广，消费留量更足",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743885.shtml",
-        "publishedAt": "2026-12-06T20:57:16.000+08:00"
+        "title": "百味归于和 读懂中餐里的分寸哲思",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743899.shtml",
+        "publishedAt": "2026-12-06T21:02:30.000+08:00"
       },
       {
-        "title": "中国为重复使用火箭设立标准体系",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743880.shtml",
-        "publishedAt": "2026-12-06T20:55:50.000+08:00"
+        "title": "2026年度“中华助学奖学金”发放仪式在沪举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743895.shtml",
+        "publishedAt": "2026-12-06T21:01:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T21:00:02.671+08:00",
+    "fetchedAt": "2026-12-06T21:10:04.168+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T02:00:07.000+08:00"
+          "resetAt": "2026-12-07T02:10:10.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T21:00:07.000+08:00"
+          "resetAt": "2026-12-13T21:10:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T21:00:06.563+08:00",
+      "fetchedAt": "2026-12-06T21:10:09.173+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T21:00:06.566+08:00",
+      "fetchedAt": "2026-12-06T21:10:09.182+08:00",
       "error": null
     }
   }
