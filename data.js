@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T22:50:08.761+08:00",
+  "updatedAt": "2026-12-06T23:00:08.583+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 20.4,
-    "feelsLikeC": 23.6,
-    "humidity": 92,
-    "windKph": 1.3,
+    "tempC": 20.2,
+    "feelsLikeC": 23.3,
+    "humidity": 93,
+    "windKph": 1.8,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-06T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T22:50:08.761+08:00",
+    "observedAt": "2026-12-06T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T23:00:08.583+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "尼泊尔移交首批经DNA确认身份的泥石流遇难者遗体",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743917.shtml",
-        "publishedAt": "2026-12-06T22:35:05.000+08:00"
+        "title": "武大靖谈中国队征战短道速滑世巡赛北京站：有惊喜也有意外",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743939.shtml",
+        "publishedAt": "2026-12-06T22:54:52.000+08:00"
       },
       {
-        "title": "当中国式直播带货走进巴西",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743915.shtml",
-        "publishedAt": "2026-12-06T22:34:27.000+08:00"
+        "title": "哈尔滨冰雪季推介会启幕 新玩法新场景邀约全球客",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743932.shtml",
+        "publishedAt": "2026-12-06T22:50:38.000+08:00"
       },
       {
-        "title": "四千跑者穿越漓江 阳朔100越野赛收官",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743914.shtml",
-        "publishedAt": "2026-12-06T22:33:55.000+08:00"
+        "title": "短道速滑世巡赛北京站：中国队1银1铜收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743931.shtml",
+        "publishedAt": "2026-12-06T22:50:04.000+08:00"
       },
       {
-        "title": "国铁北京局全力应对京津冀雨雪天气 管内线路运行总体平稳",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743913.shtml",
-        "publishedAt": "2026-12-06T22:33:31.000+08:00"
+        "title": "中国官方发布首批商业航天公共试验与中试验证平台目录",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743930.shtml",
+        "publishedAt": "2026-12-06T22:49:58.000+08:00"
       },
       {
-        "title": "北京遇降雪天气 游客故宫乐享雪景",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212931.shtml",
-        "publishedAt": "2026-12-06T21:57:24.000+08:00"
+        "title": "（走进中国乡村）千年侗寨过侗年 鼓楼笙歌引客来",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743929.shtml",
+        "publishedAt": "2026-12-06T22:49:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T22:50:02.445+08:00",
+    "fetchedAt": "2026-12-06T23:00:02.252+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T03:50:08.000+08:00"
+          "resetAt": "2026-12-07T04:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T22:50:08.000+08:00"
+          "resetAt": "2026-12-13T23:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T22:50:07.449+08:00",
+      "fetchedAt": "2026-12-06T23:00:07.411+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T22:50:07.456+08:00",
+      "fetchedAt": "2026-12-06T23:00:07.416+08:00",
       "error": null
     }
   }
