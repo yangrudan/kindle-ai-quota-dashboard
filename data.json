@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T11:20:09.221+08:00",
+  "updatedAt": "2026-12-06T11:30:09.274+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.5,
-    "feelsLikeC": 30,
-    "humidity": 63,
-    "windKph": 7.8,
+    "tempC": 27.8,
+    "feelsLikeC": 30.2,
+    "humidity": 62,
+    "windKph": 8.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T11:20:09.222+08:00",
+    "observedAt": "2026-12-06T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T11:30:09.275+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“之江同心·我们的幸福计划”走进浙江仙居 绿色发展促共富",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-06/10743590.shtml",
-        "publishedAt": "2026-12-06T11:11:42.000+08:00"
+        "title": "海南“点亮自贸港”文艺志愿服务首年覆盖865个村（社区）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743625.shtml",
+        "publishedAt": "2026-12-06T11:24:49.000+08:00"
       },
       {
-        "title": "以星航运美西电商快线ZX3首航厦门港",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml",
-        "publishedAt": "2026-12-06T11:09:44.000+08:00"
+        "title": "再创历史！郭朴蝉联霹雳舞世锦赛女子冠军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743627.shtml",
+        "publishedAt": "2026-12-06T11:23:55.000+08:00"
       },
       {
-        "title": "欢乐起鱼庆丰年 杭州西溪干塘活动尽显江南渔耕文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743582.shtml",
-        "publishedAt": "2026-12-06T11:09:10.000+08:00"
+        "title": "学习手记｜维护宪法权威弘扬宪法精神",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml",
+        "publishedAt": "2026-12-06T11:22:11.000+08:00"
       },
       {
-        "title": "广东已派遣逾2.7万名大学生志愿者参与西部计划",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743586.shtml",
-        "publishedAt": "2026-12-06T11:07:42.000+08:00"
+        "title": "开局之年看规划落实进度条｜新质生产力加速发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml",
+        "publishedAt": "2026-12-06T11:21:55.000+08:00"
       },
       {
-        "title": "秋假、雪假接续落地——错峰游让秋冬旅游“淡季不淡”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743623.shtml",
-        "publishedAt": "2026-12-06T11:05:04.000+08:00"
+        "title": "二手平台卖闲置要交税？官方给说法了！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
+        "publishedAt": "2026-12-06T11:19:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T11:20:03.292+08:00",
+    "fetchedAt": "2026-12-06T11:30:03.264+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T16:20:09.000+08:00"
+          "resetAt": "2026-12-06T16:30:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T11:20:09.000+08:00"
+          "resetAt": "2026-12-13T11:30:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T11:20:08.282+08:00",
+      "fetchedAt": "2026-12-06T11:30:08.071+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T11:20:08.287+08:00",
+      "fetchedAt": "2026-12-06T11:30:08.077+08:00",
       "error": null
     }
   }
