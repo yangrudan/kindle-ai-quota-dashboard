@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T09:20:07.822+08:00",
+  "updatedAt": "2026-12-06T09:30:07.947+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 23.2,
-    "feelsLikeC": 26.4,
-    "humidity": 79,
-    "windKph": 2.2,
-    "windDir": "西风",
+    "tempC": 23.9,
+    "feelsLikeC": 27.2,
+    "humidity": 76,
+    "windKph": 2.1,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T09:20:07.822+08:00",
+    "observedAt": "2026-12-06T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T09:30:07.947+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "大跳台世界杯北京站：金容西排名单板滑雪大跳台女子组第四",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212780.shtml",
-        "publishedAt": "2026-12-06T09:01:21.000+08:00"
+        "title": "广西智慧农业（数字乡村）创新大赛收官 赛事成果集中签约",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743573.shtml",
+        "publishedAt": "2026-12-06T09:26:18.000+08:00"
       },
       {
-        "title": "美国胡德堡军事基地枪击案凶手被执行死刑",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743583.shtml",
-        "publishedAt": "2026-12-06T09:00:35.000+08:00"
+        "title": "日本民众举行抗议活动 反对政府部署远程导弹",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743591.shtml",
+        "publishedAt": "2026-12-06T09:26:02.000+08:00"
       },
       {
-        "title": "燃脂更高效 护膝盖还稳血糖血脂！这个冬天试试超慢跑→",
-        "url": "https://www.chinanews.com.cn/life/2026/12-06/10743580.shtml",
-        "publishedAt": "2026-12-06T08:51:33.000+08:00"
+        "title": "“骑遇广西”桂林阳朔开赛 千骑竞速山水画廊",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743571.shtml",
+        "publishedAt": "2026-12-06T09:25:22.000+08:00"
       },
       {
-        "title": "大跳台世界杯北京站：苏翊鸣无缘单板滑雪大跳台男子组领奖台",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212772.shtml",
-        "publishedAt": "2026-12-06T08:50:32.000+08:00"
+        "title": "2026年粤港澳大湾区青少年网球比赛在广州开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743570.shtml",
+        "publishedAt": "2026-12-06T09:24:46.000+08:00"
       },
       {
-        "title": "“算力金属”爆发，价格大涨350%！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743578.shtml",
-        "publishedAt": "2026-12-06T08:49:04.000+08:00"
+        "title": "CBA常规赛：北京首钢队战胜北京控股队",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212784.shtml",
+        "publishedAt": "2026-12-06T09:21:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T09:20:02.701+08:00",
+    "fetchedAt": "2026-12-06T09:30:02.352+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T14:20:07.000+08:00"
+          "resetAt": "2026-12-06T14:30:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T09:20:07.000+08:00"
+          "resetAt": "2026-12-13T09:30:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T09:20:06.653+08:00",
+      "fetchedAt": "2026-12-06T09:30:06.744+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T09:20:06.658+08:00",
+      "fetchedAt": "2026-12-06T09:30:06.751+08:00",
       "error": null
     }
   }
