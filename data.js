@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T16:20:08.282+08:00",
+  "updatedAt": "2026-12-06T16:30:38.764+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 27.6,
-    "feelsLikeC": 31.6,
-    "humidity": 66,
-    "windKph": 1.7,
-    "windDir": "东南风",
+    "tempC": 27,
+    "feelsLikeC": 30.8,
+    "humidity": 68,
+    "windKph": 2,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-06T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T16:20:08.282+08:00",
+    "observedAt": "2026-12-06T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T16:30:38.765+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新赛季中国女子篮球联赛广西南宁赛区揭幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743725.shtml",
+        "publishedAt": "2026-12-06T16:16:56.000+08:00"
+      },
+      {
+        "title": "沉浸式越剧《牡丹亭》在上海豫园商城海上梨园首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743722.shtml",
+        "publishedAt": "2026-12-06T16:15:00.000+08:00"
+      },
       {
         "title": "中国田协10公里精英赛落地长沙望城 近五千名跑者邂逅湖湘山水",
         "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743718.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "以武会友促闽台交流 第六届客家武术大赛在福建宁化开幕",
         "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743713.shtml",
         "publishedAt": "2026-12-06T16:10:44.000+08:00"
-      },
-      {
-        "title": "三峡红叶正当时 Z世代创客共赏红叶新韵",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743723.shtml",
-        "publishedAt": "2026-12-06T16:06:34.000+08:00"
-      },
-      {
-        "title": "江苏扬州：“人才服务包”进省考考点 以城市诚意回应青年人才渴求",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743716.shtml",
-        "publishedAt": "2026-12-06T16:06:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T16:20:02.522+08:00",
+    "fetchedAt": "2026-12-06T16:30:02.847+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T21:20:08.000+08:00"
+          "resetAt": "2026-12-06T21:30:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T16:20:08.000+08:00"
+          "resetAt": "2026-12-13T16:30:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T16:20:07.140+08:00",
+      "fetchedAt": "2026-12-06T16:30:37.243+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T16:20:07.145+08:00",
+      "fetchedAt": "2026-12-06T16:30:37.246+08:00",
       "error": null
     }
   }
