@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T12:30:09.102+08:00",
+  "updatedAt": "2026-12-06T12:40:09.384+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-06T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T12:30:09.102+08:00",
+    "fetchedAt": "2026-12-06T12:40:09.384+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京林业大学与中国新闻社签署战略合作协议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743650.shtml",
+        "publishedAt": "2026-12-06T12:31:24.000+08:00"
+      },
       {
         "title": "短道速滑世巡赛北京站：男子1500米加拿大选手威廉·丹吉努夺金",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212828.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "湘潭队夺得2026湘超冠军",
         "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743634.shtml",
         "publishedAt": "2026-12-06T11:58:55.000+08:00"
-      },
-      {
-        "title": "埃博拉病毒发现50周年纪念展在比利时开展",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212818.shtml",
-        "publishedAt": "2026-12-06T11:52:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T12:30:03.267+08:00",
+    "fetchedAt": "2026-12-06T12:40:03.549+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T17:30:08.000+08:00"
+          "resetAt": "2026-12-06T17:40:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T12:30:08.000+08:00"
+          "resetAt": "2026-12-13T12:40:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T12:30:07.289+08:00",
+      "fetchedAt": "2026-12-06T12:40:08.463+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T12:30:07.296+08:00",
+      "fetchedAt": "2026-12-06T12:40:08.468+08:00",
       "error": null
     }
   }
