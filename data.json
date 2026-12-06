@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T18:40:09.154+08:00",
+  "updatedAt": "2026-12-06T18:50:08.742+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 22.8,
-    "feelsLikeC": 26.1,
-    "humidity": 86,
-    "windKph": 5.2,
+    "tempC": 22.4,
+    "feelsLikeC": 26,
+    "humidity": 88,
+    "windKph": 2.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-06T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T18:40:09.155+08:00",
+    "observedAt": "2026-12-06T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-06T18:50:08.742+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“伶歌无界”中外大学生戏曲跨文化二创交流活动启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743744.shtml",
-        "publishedAt": "2026-12-06T18:25:45.000+08:00"
+        "title": "美丽中国行丨“雨林美食家”海南长臂猿 原来也“挑食”？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743810.shtml",
+        "publishedAt": "2026-12-06T18:41:42.000+08:00"
       },
       {
-        "title": "广东湛江“半马”开赛 逾万名跑者感受滨海生态魅力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743742.shtml",
-        "publishedAt": "2026-12-06T18:25:39.000+08:00"
+        "title": "米其林榜单里的“台山味道”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743764.shtml",
+        "publishedAt": "2026-12-06T18:41:12.000+08:00"
       },
       {
-        "title": "造船厂集聚的海岛，藏着一个各族群众的同心家园",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-06/10743736.shtml",
-        "publishedAt": "2026-12-06T18:24:27.000+08:00"
+        "title": "国际乒联混团世界杯：韩国队战胜德国队获铜牌",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743803.shtml",
+        "publishedAt": "2026-12-06T18:40:48.000+08:00"
       },
       {
-        "title": "巴西首届华人电商生态展：侨二代“上新” 生意经“迭代”",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743727.shtml",
-        "publishedAt": "2026-12-06T18:24:05.000+08:00"
+        "title": "藏在深圳国际交流中心背后的“中国回答”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743762.shtml",
+        "publishedAt": "2026-12-06T18:40:24.000+08:00"
       },
       {
-        "title": "粤北翁源2230株精品国兰“飞”向美国",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
-        "publishedAt": "2026-12-06T18:22:37.000+08:00"
+        "title": "2026斯巴达勇士山径赛在深圳市梧桐山举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743761.shtml",
+        "publishedAt": "2026-12-06T18:39:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T18:40:02.682+08:00",
+    "fetchedAt": "2026-12-06T18:50:03.411+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T23:40:09.000+08:00"
+          "resetAt": "2026-12-06T23:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T18:40:09.000+08:00"
+          "resetAt": "2026-12-13T18:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T18:40:08.051+08:00",
+      "fetchedAt": "2026-12-06T18:50:07.544+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T18:40:08.058+08:00",
+      "fetchedAt": "2026-12-06T18:50:07.550+08:00",
       "error": null
     }
   }
