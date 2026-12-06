@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:00:09.846+08:00",
+  "updatedAt": "2026-12-07T06:10:09.543+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-07T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T06:00:09.846+08:00",
+    "fetchedAt": "2026-12-07T06:10:09.543+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "普京：统俄党应坚持务实发展道路",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743956.shtml",
+        "publishedAt": "2026-12-07T06:03:16.000+08:00"
+      },
+      {
+        "title": "以色列正直党领导人埃森科特宣布已成功组阁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743955.shtml",
+        "publishedAt": "2026-12-07T06:01:40.000+08:00"
+      },
+      {
+        "title": "美军证实F-16飞行员因遭友机错误瞄准紧急弹射",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743954.shtml",
+        "publishedAt": "2026-12-07T06:00:02.000+08:00"
+      },
+      {
+        "title": "国乒11战全胜收获混团世界杯四连冠",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10743953.shtml",
+        "publishedAt": "2026-12-07T05:56:01.000+08:00"
+      },
+      {
         "title": "第八届海南岛国际电影节在三亚开幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
         "publishedAt": "2026-12-07T05:54:51.000+08:00"
-      },
-      {
-        "title": "法国极右翼领导人勒庞访问意大利 与意总理会面",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743951.shtml",
-        "publishedAt": "2026-12-07T05:54:13.000+08:00"
-      },
-      {
-        "title": "在俄罗斯，“寻味”中国",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743950.shtml",
-        "publishedAt": "2026-12-07T05:53:37.000+08:00"
-      },
-      {
-        "title": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743949.shtml",
-        "publishedAt": "2026-12-07T05:51:01.000+08:00"
-      },
-      {
-        "title": "苏翊鸣赛季首秀顺利完赛，克服伤病提醒自己“别忘了我是谁”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10743948.shtml",
-        "publishedAt": "2026-12-07T05:50:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T06:00:02.945+08:00",
+    "fetchedAt": "2026-12-07T06:10:03.158+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T11:00:09.000+08:00"
+          "resetAt": "2026-12-07T11:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T06:00:09.000+08:00"
+          "resetAt": "2026-12-14T06:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T06:00:08.438+08:00",
+      "fetchedAt": "2026-12-07T06:10:07.157+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T06:00:08.442+08:00",
+      "fetchedAt": "2026-12-07T06:10:07.164+08:00",
       "error": null
     }
   }
