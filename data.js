@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T19:00:38.221+08:00",
+  "updatedAt": "2026-12-06T19:10:08.786+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-06T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T19:00:38.221+08:00",
+    "fetchedAt": "2026-12-06T19:10:08.786+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江苏探索肿瘤“防治康管”全链条新路径 发布多项远程诊疗专家共识",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743812.shtml",
-        "publishedAt": "2026-12-06T18:58:35.000+08:00"
+        "title": "短道速滑世巡赛北京站：2000米混合团体接力中国队获得B组决赛第一",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212898.shtml",
+        "publishedAt": "2026-12-06T19:08:24.000+08:00"
       },
       {
-        "title": "“丝路环游记”海外版开播 覆盖10国13校",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-06/10743806.shtml",
-        "publishedAt": "2026-12-06T18:58:31.000+08:00"
+        "title": "【好评中国】从“各有所长”到“聚而成强”，世界级产业集群厚植制造强国根基",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-06/10743819.shtml",
+        "publishedAt": "2026-12-06T19:06:38.000+08:00"
       },
       {
-        "title": "从“买得到”转向“买得好”——下沉市场火起来",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743816.shtml",
-        "publishedAt": "2026-12-06T18:58:25.000+08:00"
+        "title": "以文艺新形态讲谍战故事 真人互动影游探索新融合表达",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743775.shtml",
+        "publishedAt": "2026-12-06T19:04:28.000+08:00"
       },
       {
-        "title": "这些年他的手机从不关机，半夜来电也接……背后原因太暖了！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743815.shtml",
-        "publishedAt": "2026-12-06T18:52:37.000+08:00"
+        "title": "2026年广东“百县千镇万村”篮球赛总决赛中山开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743765.shtml",
+        "publishedAt": "2026-12-06T19:03:46.000+08:00"
       },
       {
-        "title": "北京残荷覆雪 东方美学照进现实",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212891.shtml",
-        "publishedAt": "2026-12-06T18:52:19.000+08:00"
+        "title": "乌萨·萨梅坎姆海口行：老爸茶里尝到 “谢南枝” 的乡愁",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743776.shtml",
+        "publishedAt": "2026-12-06T19:02:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T19:00:02.754+08:00",
+    "fetchedAt": "2026-12-06T19:10:02.516+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T00:00:38.000+08:00"
+          "resetAt": "2026-12-07T00:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T19:00:38.000+08:00"
+          "resetAt": "2026-12-13T19:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T19:00:37.288+08:00",
+      "fetchedAt": "2026-12-06T19:10:07.660+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T19:00:37.293+08:00",
+      "fetchedAt": "2026-12-06T19:10:07.665+08:00",
       "error": null
     }
   }
