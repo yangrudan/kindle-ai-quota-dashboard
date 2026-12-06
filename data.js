@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T14:00:08.503+08:00",
+  "updatedAt": "2026-12-06T14:10:43.318+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-06T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T14:00:08.503+08:00",
+    "fetchedAt": "2026-12-06T14:10:43.319+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国航展三十年的变与不变",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743664.shtml",
+        "publishedAt": "2026-12-06T14:00:23.000+08:00"
+      },
       {
         "title": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中国海上风电累计装机容量全球占比过半",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743658.shtml",
         "publishedAt": "2026-12-06T13:25:35.000+08:00"
-      },
-      {
-        "title": "习言道｜把人民满意不满意作为检验艺术的最高标准",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743644.shtml",
-        "publishedAt": "2026-12-06T13:09:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T14:00:02.774+08:00",
+    "fetchedAt": "2026-12-06T14:10:04.216+08:00",
     "error": null
   },
   "sources": {
@@ -80,7 +80,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-06T14:00:07.511+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-06T14:10:38.161+08:00"
     },
     "mimo": {
       "ok": true,
@@ -98,7 +100,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T14:00:07.518+08:00",
+      "fetchedAt": "2026-12-06T14:10:38.164+08:00",
       "error": null
     }
   }
