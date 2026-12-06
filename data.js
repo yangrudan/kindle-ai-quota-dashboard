@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T20:50:10.410+08:00",
+  "updatedAt": "2026-12-06T21:00:07.943+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 20.9,
+    "tempC": 20.8,
     "feelsLikeC": 23.5,
-    "humidity": 90,
-    "windKph": 5.3,
+    "humidity": 91,
+    "windKph": 4.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-06T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T20:50:10.411+08:00",
+    "observedAt": "2026-12-06T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T21:00:07.944+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中东部多种天气预警叠加 交通部门多措并举保障路网“平稳+有序”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743879.shtml",
-        "publishedAt": "2026-12-06T20:45:53.000+08:00"
+        "title": "赶大集、品民俗、逛夜市……多地燃旺消费“烟火气” 澎湃冬日经济滚烫暖流",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743894.shtml",
+        "publishedAt": "2026-12-06T20:57:58.000+08:00"
       },
       {
-        "title": "从“走出去”到“扎下根” 我国机械工业出口量质双升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743870.shtml",
-        "publishedAt": "2026-12-06T20:42:55.000+08:00"
+        "title": "“云南模式”亮相腾冲科学家论坛 讲述“保护就是发展”故事",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743891.shtml",
+        "publishedAt": "2026-12-06T20:57:52.000+08:00"
       },
       {
-        "title": "京冀首条跨省域城市轨道交通线路进入通车倒计时",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212926.shtml",
-        "publishedAt": "2026-12-06T20:41:13.000+08:00"
+        "title": "广西柳州串联山水人文 激活户外游文旅市场",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743888.shtml",
+        "publishedAt": "2026-12-06T20:57:42.000+08:00"
       },
       {
-        "title": "“比offer先来的是应聘诈骗”，这局这么破",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743868.shtml",
-        "publishedAt": "2026-12-06T20:40:25.000+08:00"
+        "title": "海南旅游向“新”而行：国际朋友圈更广，消费留量更足",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743885.shtml",
+        "publishedAt": "2026-12-06T20:57:16.000+08:00"
       },
       {
-        "title": "短道速滑世巡赛北京站：男子5000米接力中国队摘铜",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212920.shtml",
-        "publishedAt": "2026-12-06T20:32:45.000+08:00"
+        "title": "中国为重复使用火箭设立标准体系",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743880.shtml",
+        "publishedAt": "2026-12-06T20:55:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T20:50:04.268+08:00",
+    "fetchedAt": "2026-12-06T21:00:02.671+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T01:50:10.000+08:00"
+          "resetAt": "2026-12-07T02:00:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T20:50:10.000+08:00"
+          "resetAt": "2026-12-13T21:00:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T20:50:08.809+08:00",
+      "fetchedAt": "2026-12-06T21:00:06.563+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T20:50:08.818+08:00",
+      "fetchedAt": "2026-12-06T21:00:06.566+08:00",
       "error": null
     }
   }
