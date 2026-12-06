@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T14:10:43.318+08:00",
+  "updatedAt": "2026-12-06T14:20:41.638+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
+    "description": "晴",
+    "iconKey": "clear",
     "tempC": 29.2,
-    "feelsLikeC": 30.9,
+    "feelsLikeC": 31,
     "humidity": 55,
-    "windKph": 11.6,
+    "windKph": 10.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T14:10:43.319+08:00",
+    "observedAt": "2026-12-06T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T14:20:41.638+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "万吨大驱183舰正式命名为 “珠海舰”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743671.shtml",
+        "publishedAt": "2026-12-06T14:10:48.000+08:00"
+      },
+      {
+        "title": "2026粤港澳大湾区海洋运动会风筝赛在阳江举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743662.shtml",
+        "publishedAt": "2026-12-06T14:09:58.000+08:00"
+      },
+      {
+        "title": "两岸美食飘香福建沙县 第三十届沙县小吃旅游文化节美食嘉年华启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743661.shtml",
+        "publishedAt": "2026-12-06T14:08:52.000+08:00"
+      },
+      {
+        "title": "2026年越南青年来华研学营在广东举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743660.shtml",
+        "publishedAt": "2026-12-06T14:08:48.000+08:00"
+      },
+      {
         "title": "中国航展三十年的变与不变",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743664.shtml",
         "publishedAt": "2026-12-06T14:00:23.000+08:00"
-      },
-      {
-        "title": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml",
-        "publishedAt": "2026-12-06T13:49:23.000+08:00"
-      },
-      {
-        "title": "明天，世界目光聚焦珠海！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743667.shtml",
-        "publishedAt": "2026-12-06T13:47:30.000+08:00"
-      },
-      {
-        "title": "直播：一起看京城雪景",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-06/10743665.shtml",
-        "publishedAt": "2026-12-06T13:45:50.000+08:00"
-      },
-      {
-        "title": "中国海上风电累计装机容量全球占比过半",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743658.shtml",
-        "publishedAt": "2026-12-06T13:25:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T14:10:04.216+08:00",
+    "fetchedAt": "2026-12-06T14:20:02.512+08:00",
     "error": null
   },
   "sources": {
@@ -82,7 +82,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-06T14:00:07.511+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-06T14:10:38.161+08:00"
+      "lastAttemptAt": "2026-12-06T14:20:36.479+08:00"
     },
     "mimo": {
       "ok": true,
@@ -100,7 +100,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T14:10:38.164+08:00",
+      "fetchedAt": "2026-12-06T14:20:36.488+08:00",
       "error": null
     }
   }
