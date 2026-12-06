@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T23:30:09.499+08:00",
+  "updatedAt": "2026-12-06T23:40:08.730+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-06T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T23:30:09.500+08:00",
+    "fetchedAt": "2026-12-06T23:40:08.731+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "WCBA：山西18分胜广东 不败战绩领跑积分榜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743947.shtml",
+        "publishedAt": "2026-12-06T23:29:50.000+08:00"
+      },
+      {
+        "title": "CBA常规赛第10轮：辽宁队逆转广东赢下“辽粤大战”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743946.shtml",
+        "publishedAt": "2026-12-06T23:29:24.000+08:00"
+      },
       {
         "title": "新疆有“面”！它们是中餐申遗的一员",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743945.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "日本政府推防卫手册进校园 反响寥寥",
         "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743943.shtml",
         "publishedAt": "2026-12-06T23:18:33.000+08:00"
-      },
-      {
-        "title": "中国航展开幕在即 外媒关注中国航空航天技术进步",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743942.shtml",
-        "publishedAt": "2026-12-06T23:16:37.000+08:00"
-      },
-      {
-        "title": "日本在野党高层强调应坚持“无核三原则”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743941.shtml",
-        "publishedAt": "2026-12-06T23:12:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T23:30:02.720+08:00",
+    "fetchedAt": "2026-12-06T23:40:02.746+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T04:30:09.000+08:00"
+          "resetAt": "2026-12-07T04:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T23:30:09.000+08:00"
+          "resetAt": "2026-12-13T23:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T23:30:07.919+08:00",
+      "fetchedAt": "2026-12-06T23:40:07.576+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T23:30:07.924+08:00",
+      "fetchedAt": "2026-12-06T23:40:07.584+08:00",
       "error": null
     }
   }
