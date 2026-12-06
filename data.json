@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T13:50:38.824+08:00",
+  "updatedAt": "2026-12-06T14:00:08.503+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 29.2,
-    "feelsLikeC": 30.8,
+    "feelsLikeC": 30.9,
     "humidity": 55,
-    "windKph": 12.5,
+    "windKph": 11.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T13:50:38.824+08:00",
+    "observedAt": "2026-12-06T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T14:00:08.503+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml",
+        "publishedAt": "2026-12-06T13:49:23.000+08:00"
+      },
+      {
+        "title": "明天，世界目光聚焦珠海！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743667.shtml",
+        "publishedAt": "2026-12-06T13:47:30.000+08:00"
+      },
+      {
+        "title": "直播：一起看京城雪景",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-06/10743665.shtml",
+        "publishedAt": "2026-12-06T13:45:50.000+08:00"
+      },
+      {
+        "title": "中国海上风电累计装机容量全球占比过半",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743658.shtml",
+        "publishedAt": "2026-12-06T13:25:35.000+08:00"
+      },
+      {
         "title": "习言道｜把人民满意不满意作为检验艺术的最高标准",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743644.shtml",
         "publishedAt": "2026-12-06T13:09:42.000+08:00"
-      },
-      {
-        "title": "安东尼奥·普切出任中国U21男足主教练",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743631.shtml",
-        "publishedAt": "2026-12-06T13:04:26.000+08:00"
-      },
-      {
-        "title": "中方：坚决反对美国伙同个别国家发表涉华人权错误言论",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743630.shtml",
-        "publishedAt": "2026-12-06T12:59:46.000+08:00"
-      },
-      {
-        "title": "斯诺克英锦赛：吴宜泽击败张安达晋级 决赛将战特鲁姆普",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743655.shtml",
-        "publishedAt": "2026-12-06T12:57:14.000+08:00"
-      },
-      {
-        "title": "2026年广州市志愿者上岗逾125万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743652.shtml",
-        "publishedAt": "2026-12-06T12:48:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T13:50:02.796+08:00",
+    "fetchedAt": "2026-12-06T14:00:02.774+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T18:50:38.000+08:00"
+          "resetAt": "2026-12-06T19:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T13:50:38.000+08:00"
+          "resetAt": "2026-12-13T14:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T13:50:37.143+08:00",
+      "fetchedAt": "2026-12-06T14:00:07.511+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T13:50:37.150+08:00",
+      "fetchedAt": "2026-12-06T14:00:07.518+08:00",
       "error": null
     }
   }
