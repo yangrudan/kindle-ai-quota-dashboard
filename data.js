@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T15:20:12.887+08:00",
+  "updatedAt": "2026-12-06T15:30:08.959+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 28.6,
-    "feelsLikeC": 31.2,
-    "humidity": 58,
-    "windKph": 6.9,
+    "tempC": 28.5,
+    "feelsLikeC": 31.6,
+    "humidity": 60,
+    "windKph": 5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T15:20:12.887+08:00",
+    "observedAt": "2026-12-06T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T15:30:08.959+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新055大驱为何以珠海命名？海军发言人回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743696.shtml",
-        "publishedAt": "2026-12-06T15:10:57.000+08:00"
+        "title": "峨眉山与琅勃拉邦世界遗产地深化合作 聚焦活态遗产保护等领域",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-06/10743685.shtml",
+        "publishedAt": "2026-12-06T15:27:50.000+08:00"
       },
       {
-        "title": "麻疹危害有多大，不同人群该如何防护？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743693.shtml",
-        "publishedAt": "2026-12-06T14:59:44.000+08:00"
+        "title": "第九届潮创大会在汕头启幕 全球潮汕人侨资聚力AI",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743657.shtml",
+        "publishedAt": "2026-12-06T15:26:30.000+08:00"
       },
       {
-        "title": "12月全国自然灾害风险形势发布 部分地区雪灾风险高",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743691.shtml",
-        "publishedAt": "2026-12-06T14:59:40.000+08:00"
+        "title": "平陆运河经济带建设“十五五”实施方案出炉",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743684.shtml",
+        "publishedAt": "2026-12-06T15:25:38.000+08:00"
       },
       {
-        "title": "中国海警依法驱离日非法进入我钓鱼岛领海船只",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743692.shtml",
-        "publishedAt": "2026-12-06T14:57:34.000+08:00"
+        "title": "福建宁德：深查彻改风险隐患 切实维护人民群众生命财产安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743698.shtml",
+        "publishedAt": "2026-12-06T15:24:36.000+08:00"
       },
       {
-        "title": "北京迎来降雪天气",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212836.shtml",
-        "publishedAt": "2026-12-06T14:47:06.000+08:00"
+        "title": "大雪节气前京城飘雪 本月或有多次雨雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743683.shtml",
+        "publishedAt": "2026-12-06T15:22:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T15:20:03.244+08:00",
+    "fetchedAt": "2026-12-06T15:30:02.954+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T20:20:09.000+08:00"
+          "resetAt": "2026-12-06T20:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:20:09.000+08:00"
+          "resetAt": "2026-12-13T15:30:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T15:20:07.763+08:00",
+      "fetchedAt": "2026-12-06T15:30:07.739+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T15:20:07.770+08:00",
+      "fetchedAt": "2026-12-06T15:30:07.748+08:00",
       "error": null
     }
   }
