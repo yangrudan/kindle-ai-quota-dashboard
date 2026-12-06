@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:50:08.079+08:00",
+  "updatedAt": "2026-12-07T06:00:09.846+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -7,11 +7,11 @@
     "tempC": 18.1,
     "feelsLikeC": 20.2,
     "humidity": 100,
-    "windKph": 5,
+    "windKph": 5.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-07T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T05:50:08.079+08:00",
+    "observedAt": "2026-12-07T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T06:00:09.846+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "WCBA：山西18分胜广东 不败战绩领跑积分榜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743947.shtml",
-        "publishedAt": "2026-12-06T23:29:50.000+08:00"
+        "title": "第八届海南岛国际电影节在三亚开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
+        "publishedAt": "2026-12-07T05:54:51.000+08:00"
       },
       {
-        "title": "CBA常规赛第10轮：辽宁队逆转广东赢下“辽粤大战”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743946.shtml",
-        "publishedAt": "2026-12-06T23:29:24.000+08:00"
+        "title": "法国极右翼领导人勒庞访问意大利 与意总理会面",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743951.shtml",
+        "publishedAt": "2026-12-07T05:54:13.000+08:00"
       },
       {
-        "title": "新疆有“面”！它们是中餐申遗的一员",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743945.shtml",
-        "publishedAt": "2026-12-06T23:23:24.000+08:00"
+        "title": "在俄罗斯，“寻味”中国",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743950.shtml",
+        "publishedAt": "2026-12-07T05:53:37.000+08:00"
       },
       {
-        "title": "民调：美国人对美军信心跌至新低",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743944.shtml",
-        "publishedAt": "2026-12-06T23:20:27.000+08:00"
+        "title": "综艺带火鸭舌后，绝味拟2.64亿买下亏损“棒棒鸡”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743949.shtml",
+        "publishedAt": "2026-12-07T05:51:01.000+08:00"
       },
       {
-        "title": "日本政府推防卫手册进校园 反响寥寥",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743943.shtml",
-        "publishedAt": "2026-12-06T23:18:33.000+08:00"
+        "title": "苏翊鸣赛季首秀顺利完赛，克服伤病提醒自己“别忘了我是谁”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10743948.shtml",
+        "publishedAt": "2026-12-07T05:50:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T05:50:03.201+08:00",
+    "fetchedAt": "2026-12-07T06:00:02.945+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T10:50:07.000+08:00"
+          "resetAt": "2026-12-07T11:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T05:50:07.000+08:00"
+          "resetAt": "2026-12-14T06:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T05:50:07.073+08:00",
+      "fetchedAt": "2026-12-07T06:00:08.438+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T05:50:07.082+08:00",
+      "fetchedAt": "2026-12-07T06:00:08.442+08:00",
       "error": null
     }
   }
