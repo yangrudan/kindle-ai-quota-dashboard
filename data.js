@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T17:00:09.146+08:00",
+  "updatedAt": "2026-12-06T17:10:08.800+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-06T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T17:00:09.147+08:00",
+    "fetchedAt": "2026-12-06T17:10:08.800+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "侨胞“寻宝”浙江义乌乡村：保留“泥土味”亦有“新潮感”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743735.shtml",
-        "publishedAt": "2026-12-06T16:45:54.000+08:00"
+        "title": "首届CCF上海计算机大会在沪举行 学者：连接即智能",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743745.shtml",
+        "publishedAt": "2026-12-06T17:05:09.000+08:00"
       },
       {
-        "title": "巴西首届华人电商生态展：侨二代“上新” 生意经“迭代”",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212841.shtml",
-        "publishedAt": "2026-12-06T16:35:45.000+08:00"
+        "title": "50名留学生逛沈阳农民画大集 学剪纸扭秧歌体验中国传统文化魅力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743743.shtml",
+        "publishedAt": "2026-12-06T17:04:59.000+08:00"
       },
       {
-        "title": "中国海警依法驱离日非法进入中国钓鱼岛领海船只",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743728.shtml",
-        "publishedAt": "2026-12-06T16:33:25.000+08:00"
+        "title": "香港六号干线全线开通 织密交通网络",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743741.shtml",
+        "publishedAt": "2026-12-06T17:04:13.000+08:00"
       },
       {
-        "title": "内蒙古“伊德喜”冬储肉大集吸引数万游客打卡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743729.shtml",
-        "publishedAt": "2026-12-06T16:33:21.000+08:00"
+        "title": "我国为重复使用火箭设立标准体系",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743747.shtml",
+        "publishedAt": "2026-12-06T17:02:17.000+08:00"
       },
       {
-        "title": "陈茂波：香港甲级写字楼空置率连续六个月下降 营商环境改善",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-06/10743730.shtml",
-        "publishedAt": "2026-12-06T16:33:19.000+08:00"
+        "title": "广西三江：欢乐过侗年 劲炫民族风",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-06/10743721.shtml",
+        "publishedAt": "2026-12-06T16:59:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T17:00:03.232+08:00",
+    "fetchedAt": "2026-12-06T17:10:02.607+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T22:00:09.000+08:00"
+          "resetAt": "2026-12-06T22:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T17:00:09.000+08:00"
+          "resetAt": "2026-12-13T17:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T17:00:08.145+08:00",
+      "fetchedAt": "2026-12-06T17:10:07.578+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T17:00:08.149+08:00",
+      "fetchedAt": "2026-12-06T17:10:07.584+08:00",
       "error": null
     }
   }
