@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T19:30:37.714+08:00",
+  "updatedAt": "2026-12-06T19:40:16.484+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-06T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T19:30:37.715+08:00",
+    "fetchedAt": "2026-12-06T19:40:16.484+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "越剧尹派艺术第一代传人尹小芳在沪逝世 享年95岁",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743818.shtml",
-        "publishedAt": "2026-12-06T19:28:15.000+08:00"
+        "title": "驻冲绳美军士兵涉嫌酒驾被捕",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743825.shtml",
+        "publishedAt": "2026-12-06T19:36:53.000+08:00"
       },
       {
-        "title": "欧亚国家大事记系列丛书在兰州发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743821.shtml",
-        "publishedAt": "2026-12-06T19:27:15.000+08:00"
+        "title": "中餐求新不离根",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-06/10743841.shtml",
+        "publishedAt": "2026-12-06T19:36:29.000+08:00"
       },
       {
-        "title": "印尼贵州商会成立暨理事就职礼在雅加达举行",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-06/10743832.shtml",
-        "publishedAt": "2026-12-06T19:26:31.000+08:00"
+        "title": "证监会：今年累计督促37家公司大股东归还占用资金超196亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743811.shtml",
+        "publishedAt": "2026-12-06T19:36:01.000+08:00"
       },
       {
-        "title": "“海马”号水下机器人完成1000潜次作业任务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743835.shtml",
-        "publishedAt": "2026-12-06T19:25:51.000+08:00"
+        "title": "各地开展志愿服务活动 弘扬志愿精神",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743837.shtml",
+        "publishedAt": "2026-12-06T19:33:05.000+08:00"
       },
       {
-        "title": "广南联络线西塱隧道首个盾构贯通段无砟轨道施工完成",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743833.shtml",
-        "publishedAt": "2026-12-06T19:25:49.000+08:00"
+        "title": "单板滑雪平行项目世界杯（美林站）收官 共产生4枚金牌",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743828.shtml",
+        "publishedAt": "2026-12-06T19:29:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T19:30:02.587+08:00",
+    "fetchedAt": "2026-12-06T19:40:10.975+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T00:30:37.000+08:00"
+          "resetAt": "2026-12-07T00:40:16.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T19:30:37.000+08:00"
+          "resetAt": "2026-12-13T19:40:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T19:30:36.624+08:00",
+      "fetchedAt": "2026-12-06T19:40:15.462+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T19:30:36.632+08:00",
+      "fetchedAt": "2026-12-06T19:40:15.467+08:00",
       "error": null
     }
   }
