@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T11:30:09.274+08:00",
+  "updatedAt": "2026-12-06T11:40:07.825+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-06T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T11:30:09.275+08:00",
+    "fetchedAt": "2026-12-06T11:40:07.825+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "HYROX中国区收官战在三亚开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743626.shtml",
+        "publishedAt": "2026-12-06T11:26:29.000+08:00"
+      },
       {
         "title": "海南“点亮自贸港”文艺志愿服务首年覆盖865个村（社区）",
         "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743625.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "开局之年看规划落实进度条｜新质生产力加速发展",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml",
         "publishedAt": "2026-12-06T11:21:55.000+08:00"
-      },
-      {
-        "title": "二手平台卖闲置要交税？官方给说法了！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml",
-        "publishedAt": "2026-12-06T11:19:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T11:30:03.264+08:00",
+    "fetchedAt": "2026-12-06T11:40:02.891+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T16:30:09.000+08:00"
+          "resetAt": "2026-12-06T16:40:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T11:30:09.000+08:00"
+          "resetAt": "2026-12-13T11:40:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T11:30:08.071+08:00",
+      "fetchedAt": "2026-12-06T11:40:06.786+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T11:30:08.077+08:00",
+      "fetchedAt": "2026-12-06T11:40:06.789+08:00",
       "error": null
     }
   }
