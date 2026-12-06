@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T06:40:08.111+08:00",
+  "updatedAt": "2026-12-07T06:50:07.725+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": 18,
+    "tempC": 17.9,
     "feelsLikeC": 20.2,
     "humidity": 100,
-    "windKph": 4.7,
+    "windKph": 4.1,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-07T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T06:40:08.111+08:00",
+    "observedAt": "2026-12-07T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T06:50:07.725+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月7日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-07/10743960.shtml",
+        "publishedAt": "2026-12-07T06:45:56.000+08:00"
+      },
+      {
+        "title": "美军证实：因遭友机“错误瞄准”，F-16飞行员紧急弹射",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743959.shtml",
+        "publishedAt": "2026-12-07T06:42:02.000+08:00"
+      },
       {
         "title": "美军称在加勒比海打击“贩毒船” 致船上2人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743958.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "普京：统俄党应坚持务实发展道路",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743956.shtml",
         "publishedAt": "2026-12-07T06:03:16.000+08:00"
-      },
-      {
-        "title": "以色列正直党领导人埃森科特宣布已成功组阁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743955.shtml",
-        "publishedAt": "2026-12-07T06:01:40.000+08:00"
-      },
-      {
-        "title": "美军证实F-16飞行员因遭友机错误瞄准紧急弹射",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743954.shtml",
-        "publishedAt": "2026-12-07T06:00:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T06:40:02.480+08:00",
+    "fetchedAt": "2026-12-07T06:50:02.419+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T11:40:08.000+08:00"
+          "resetAt": "2026-12-07T11:50:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T06:40:08.000+08:00"
+          "resetAt": "2026-12-14T06:50:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T06:40:06.879+08:00",
+      "fetchedAt": "2026-12-07T06:50:06.633+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T06:40:06.884+08:00",
+      "fetchedAt": "2026-12-07T06:50:06.642+08:00",
       "error": null
     }
   }
