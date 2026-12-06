@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T20:00:38.287+08:00",
+  "updatedAt": "2026-12-06T20:10:08.573+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-06T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T20:00:38.288+08:00",
+    "fetchedAt": "2026-12-06T20:10:08.573+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "怒江峡谷再起高桥：瑞孟高速公路怒江特大桥双塔封顶",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743859.shtml",
+        "publishedAt": "2026-12-06T20:01:05.000+08:00"
+      },
       {
         "title": "脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "专家学者在沪聚焦世界经济发展的新趋势与中国经济面临的新课题",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743852.shtml",
         "publishedAt": "2026-12-06T19:57:04.000+08:00"
-      },
-      {
-        "title": "这群年轻人扎根新疆大地，在创新智造中施展才干，在产业一线追逐梦想",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743857.shtml",
-        "publishedAt": "2026-12-06T19:56:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T20:00:02.726+08:00",
+    "fetchedAt": "2026-12-06T20:10:02.974+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T01:00:38.000+08:00"
+          "resetAt": "2026-12-07T01:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T20:00:38.000+08:00"
+          "resetAt": "2026-12-13T20:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T20:00:37.194+08:00",
+      "fetchedAt": "2026-12-06T20:10:07.264+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T20:00:37.197+08:00",
+      "fetchedAt": "2026-12-06T20:10:07.283+08:00",
       "error": null
     }
   }
