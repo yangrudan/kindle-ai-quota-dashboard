@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T10:30:08.718+08:00",
+  "updatedAt": "2026-12-06T10:40:38.300+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-06T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-06T10:30:08.718+08:00",
+    "fetchedAt": "2026-12-06T10:40:38.301+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212808.shtml",
+        "publishedAt": "2026-12-06T10:38:22.000+08:00"
+      },
+      {
+        "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml",
+        "publishedAt": "2026-12-06T10:35:20.000+08:00"
+      },
+      {
+        "title": "云南旅居与医康养产业如何发展？专家学者在腾冲建言",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743611.shtml",
+        "publishedAt": "2026-12-06T10:30:24.000+08:00"
+      },
+      {
+        "title": "北京短池游泳世锦赛：法国选手格鲁塞获男子100米蝶泳金牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212804.shtml",
+        "publishedAt": "2026-12-06T10:29:28.000+08:00"
+      },
+      {
         "title": "北京短池游泳世锦赛：法国选手马尔尚获男子400米混合泳金牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212801.shtml",
         "publishedAt": "2026-12-06T10:21:27.000+08:00"
-      },
-      {
-        "title": "冬季寒冷 取暖谨防低温烫伤",
-        "url": "https://www.chinanews.com.cn/life/2026/12-06/10743609.shtml",
-        "publishedAt": "2026-12-06T10:19:41.000+08:00"
-      },
-      {
-        "title": "起底速成“疗愈师”的生意经",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743608.shtml",
-        "publishedAt": "2026-12-06T10:16:23.000+08:00"
-      },
-      {
-        "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml",
-        "publishedAt": "2026-12-06T10:13:19.000+08:00"
-      },
-      {
-        "title": "为何说近期升温是“坏回暖”？该如何应对？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743606.shtml",
-        "publishedAt": "2026-12-06T10:13:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T10:30:02.810+08:00",
+    "fetchedAt": "2026-12-06T10:40:02.881+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T15:30:08.000+08:00"
+          "resetAt": "2026-12-06T15:40:38.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T10:30:08.000+08:00"
+          "resetAt": "2026-12-13T10:40:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T10:30:07.456+08:00",
+      "fetchedAt": "2026-12-06T10:40:37.221+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T10:30:07.464+08:00",
+      "fetchedAt": "2026-12-06T10:40:37.227+08:00",
       "error": null
     }
   }
