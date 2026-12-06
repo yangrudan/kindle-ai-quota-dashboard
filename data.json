@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T14:20:41.638+08:00",
+  "updatedAt": "2026-12-06T14:30:08.871+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 29.2,
-    "feelsLikeC": 31,
+    "feelsLikeC": 31.1,
     "humidity": 55,
-    "windKph": 10.9,
+    "windKph": 10.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-06T14:20:41.638+08:00",
+    "observedAt": "2026-12-06T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-06T14:30:08.871+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "聚焦“人工智能+”脑机接口 国家知识产权局发布专利申请指引",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743676.shtml",
+        "publishedAt": "2026-12-06T14:23:46.000+08:00"
+      },
+      {
+        "title": "一口气吃好几个，胃里竟长出“石头”！这种食物别贪多",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743677.shtml",
+        "publishedAt": "2026-12-06T14:23:44.000+08:00"
+      },
+      {
+        "title": "矿产资源转化提高 药物筛选效率提升……人工智能助力多产业提质升级",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743674.shtml",
+        "publishedAt": "2026-12-06T14:18:24.000+08:00"
+      },
+      {
+        "title": "冬日限定浪漫！雪落天坛意境超绝",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212831.shtml",
+        "publishedAt": "2026-12-06T14:17:36.000+08:00"
+      },
+      {
         "title": "万吨大驱183舰正式命名为 “珠海舰”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743671.shtml",
         "publishedAt": "2026-12-06T14:10:48.000+08:00"
-      },
-      {
-        "title": "2026粤港澳大湾区海洋运动会风筝赛在阳江举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-06/10743662.shtml",
-        "publishedAt": "2026-12-06T14:09:58.000+08:00"
-      },
-      {
-        "title": "两岸美食飘香福建沙县 第三十届沙县小吃旅游文化节美食嘉年华启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743661.shtml",
-        "publishedAt": "2026-12-06T14:08:52.000+08:00"
-      },
-      {
-        "title": "2026年越南青年来华研学营在广东举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-06/10743660.shtml",
-        "publishedAt": "2026-12-06T14:08:48.000+08:00"
-      },
-      {
-        "title": "中国航展三十年的变与不变",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743664.shtml",
-        "publishedAt": "2026-12-06T14:00:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T14:20:02.512+08:00",
+    "fetchedAt": "2026-12-06T14:30:02.747+08:00",
     "error": null
   },
   "sources": {
@@ -71,18 +71,16 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T19:00:08.000+08:00"
+          "resetAt": "2026-12-06T19:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T14:00:08.000+08:00"
+          "resetAt": "2026-12-13T14:30:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T14:00:07.511+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-06T14:20:36.479+08:00"
+      "fetchedAt": "2026-12-06T14:30:07.655+08:00",
+      "error": null
     },
     "mimo": {
       "ok": true,
@@ -100,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T14:20:36.488+08:00",
+      "fetchedAt": "2026-12-06T14:30:07.660+08:00",
       "error": null
     }
   }
