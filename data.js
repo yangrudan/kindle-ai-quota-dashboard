@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T15:10:08.100+08:00",
+  "updatedAt": "2026-12-06T15:20:12.887+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 28.7,
-    "feelsLikeC": 30.9,
-    "humidity": 56,
-    "windKph": 8.6,
+    "tempC": 28.6,
+    "feelsLikeC": 31.2,
+    "humidity": 58,
+    "windKph": 6.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-06T15:10:08.100+08:00",
+    "observedAt": "2026-12-06T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-06T15:20:12.887+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新055大驱为何以珠海命名？海军发言人回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743696.shtml",
+        "publishedAt": "2026-12-06T15:10:57.000+08:00"
+      },
       {
         "title": "麻疹危害有多大，不同人群该如何防护？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-06/10743693.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "北京迎来降雪天气",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212836.shtml",
         "publishedAt": "2026-12-06T14:47:06.000+08:00"
-      },
-      {
-        "title": "076型两栖攻击舰四川舰即将入列",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743686.shtml",
-        "publishedAt": "2026-12-06T14:45:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T15:10:03.214+08:00",
+    "fetchedAt": "2026-12-06T15:20:03.244+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T20:10:08.000+08:00"
+          "resetAt": "2026-12-06T20:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:10:08.000+08:00"
+          "resetAt": "2026-12-13T15:20:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T15:10:07.218+08:00",
+      "fetchedAt": "2026-12-06T15:20:07.763+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T15:10:07.223+08:00",
+      "fetchedAt": "2026-12-06T15:20:07.770+08:00",
       "error": null
     }
   }
