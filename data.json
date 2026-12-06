@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:30:08.598+08:00",
+  "updatedAt": "2026-12-07T06:40:08.111+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-07T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T06:30:08.598+08:00",
+    "fetchedAt": "2026-12-07T06:40:08.111+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美军称在加勒比海打击“贩毒船” 致船上2人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743958.shtml",
+        "publishedAt": "2026-12-07T06:29:05.000+08:00"
+      },
       {
         "title": "伊朗外长：若美国满足伊方要求 霍尔木兹海峡将立即开放",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743957.shtml",
@@ -38,14 +43,9 @@
         "title": "美军证实F-16飞行员因遭友机错误瞄准紧急弹射",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743954.shtml",
         "publishedAt": "2026-12-07T06:00:02.000+08:00"
-      },
-      {
-        "title": "国乒11战全胜收获混团世界杯四连冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10743953.shtml",
-        "publishedAt": "2026-12-07T05:56:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T06:30:03.103+08:00",
+    "fetchedAt": "2026-12-07T06:40:02.480+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T11:30:08.000+08:00"
+          "resetAt": "2026-12-07T11:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T06:30:08.000+08:00"
+          "resetAt": "2026-12-14T06:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T06:30:07.445+08:00",
+      "fetchedAt": "2026-12-07T06:40:06.879+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T06:30:07.451+08:00",
+      "fetchedAt": "2026-12-07T06:40:06.884+08:00",
       "error": null
     }
   }
