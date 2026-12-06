@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T10:50:08.496+08:00",
+  "updatedAt": "2026-12-06T11:00:09.577+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 26.7,
-    "feelsLikeC": 29.5,
-    "humidity": 66,
-    "windKph": 5.9,
+    "tempC": 27.1,
+    "feelsLikeC": 29.8,
+    "humidity": 64,
+    "windKph": 6.8,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-06T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-06T10:50:08.496+08:00",
+    "observedAt": "2026-12-06T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-06T11:00:09.577+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+        "publishedAt": "2026-12-06T10:51:43.000+08:00"
+      },
       {
         "title": "贵阳车检集体涨价，是巧合还是串通垄断、操纵市场？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743618.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-06/1212808.shtml",
         "publishedAt": "2026-12-06T10:38:22.000+08:00"
-      },
-      {
-        "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml",
-        "publishedAt": "2026-12-06T10:35:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-06T10:50:03.109+08:00",
+    "fetchedAt": "2026-12-06T11:00:03.384+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-06T15:50:08.000+08:00"
+          "resetAt": "2026-12-06T16:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-13T10:50:08.000+08:00"
+          "resetAt": "2026-12-13T11:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T10:50:07.525+08:00",
+      "fetchedAt": "2026-12-06T11:00:08.013+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-06T10:50:07.532+08:00",
+      "fetchedAt": "2026-12-06T11:00:08.042+08:00",
       "error": null
     }
   }
