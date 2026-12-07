@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:30:39.838+08:00",
+  "updatedAt": "2026-12-07T11:40:09.493+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-07T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T11:30:39.838+08:00",
+    "fetchedAt": "2026-12-07T11:40:09.493+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "CBA常规赛：浙江浙商证券胜南京同曦宙光",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744061.shtml",
-        "publishedAt": "2026-12-07T11:24:13.000+08:00"
+        "title": "国际足联主席因凡蒂诺现身苏州 为2026中国足协杯冠军颁奖",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744075.shtml",
+        "publishedAt": "2026-12-07T11:33:48.000+08:00"
       },
       {
-        "title": "“绝不能动摇！”日本多个地方议会要求坚持“无核三原则”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml",
-        "publishedAt": "2026-12-07T11:23:27.000+08:00"
+        "title": "“南菜北运”启动，今冬买菜贵不贵？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744098.shtml",
+        "publishedAt": "2026-12-07T11:29:05.000+08:00"
       },
       {
-        "title": "豫北洞穴石笋-洪水沉积记录揭示特大暴雨洪水罕见程度",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744088.shtml",
-        "publishedAt": "2026-12-07T11:16:55.000+08:00"
+        "title": "海鸥南下落脚大同文瀛湖 生态治理引来“鸟界游客”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744095.shtml",
+        "publishedAt": "2026-12-07T11:27:43.000+08:00"
       },
       {
-        "title": "多项重磅成果发布 2026高等教育国际论坛年会在沪闭幕",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744085.shtml",
-        "publishedAt": "2026-12-07T11:16:47.000+08:00"
+        "title": "百余名专家学者江西武宁研讨生态产品价值实现路径",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744094.shtml",
+        "publishedAt": "2026-12-07T11:27:05.000+08:00"
       },
       {
-        "title": "江西萍乡一烟花爆竹厂发生爆炸",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744089.shtml",
-        "publishedAt": "2026-12-07T11:16:35.000+08:00"
+        "title": "北京降雪达暴雪量级 预计9日最高气温跌破0℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744092.shtml",
+        "publishedAt": "2026-12-07T11:26:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T11:30:02.905+08:00",
+    "fetchedAt": "2026-12-07T11:40:03.463+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:30:38.788+08:00",
+      "fetchedAt": "2026-12-07T11:40:08.274+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T11:30:38.798+08:00",
+      "fetchedAt": "2026-12-07T11:40:08.278+08:00",
       "error": null
     }
   }
