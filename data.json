@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T10:50:39.149+08:00",
+  "updatedAt": "2026-12-07T11:00:07.648+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 23.5,
-    "feelsLikeC": 25.2,
-    "humidity": 84,
-    "windKph": 16,
+    "tempC": 23,
+    "feelsLikeC": 24.6,
+    "humidity": 85,
+    "windKph": 16.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T10:50:39.149+08:00",
+    "observedAt": "2026-12-07T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T11:00:07.648+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "旅行社，如何成为一门“新生意”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744021.shtml",
-        "publishedAt": "2026-12-07T10:44:11.000+08:00"
+        "title": "山东枣庄翼云机场正式通航 首航开通枣庄至深圳航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744052.shtml",
+        "publishedAt": "2026-12-07T10:54:31.000+08:00"
       },
       {
-        "title": "第十六届中国航展今日开幕 盘点十大硬核看点",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744060.shtml",
-        "publishedAt": "2026-12-07T10:42:59.000+08:00"
+        "title": "迈入千亿市场规模的微短剧如何回应青年需求",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744032.shtml",
+        "publishedAt": "2026-12-07T10:54:13.000+08:00"
       },
       {
-        "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744026.shtml",
-        "publishedAt": "2026-12-07T10:39:49.000+08:00"
+        "title": "北京交通部门全力保障雪天安全顺畅通行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744050.shtml",
+        "publishedAt": "2026-12-07T10:53:57.000+08:00"
       },
       {
-        "title": "五中全会精神在基层丨干部多跑腿 群众少烦心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744049.shtml",
-        "publishedAt": "2026-12-07T10:37:37.000+08:00"
+        "title": "宁夏银川：方寸工作台缝出家门口的幸福光景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744051.shtml",
+        "publishedAt": "2026-12-07T10:53:35.000+08:00"
       },
       {
-        "title": "航运脱碳：一艘“绿”船的远航",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744013.shtml",
-        "publishedAt": "2026-12-07T10:37:11.000+08:00"
+        "title": "雪后石家庄",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744058.shtml",
+        "publishedAt": "2026-12-07T10:52:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T10:50:03.270+08:00",
+    "fetchedAt": "2026-12-07T11:00:02.702+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T10:50:38.063+08:00",
+      "fetchedAt": "2026-12-07T11:00:06.540+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T10:50:38.069+08:00",
+      "fetchedAt": "2026-12-07T11:00:06.543+08:00",
       "error": null
     }
   }
