@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T09:00:09.615+08:00",
+  "updatedAt": "2026-12-07T09:10:08.849+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-07T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T09:00:09.615+08:00",
+    "fetchedAt": "2026-12-07T09:10:08.849+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212957.shtml",
+        "publishedAt": "2026-12-07T08:57:44.000+08:00"
+      },
       {
         "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212954.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743965.shtml",
         "publishedAt": "2026-12-07T08:35:20.000+08:00"
-      },
-      {
-        "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743964.shtml",
-        "publishedAt": "2026-12-07T08:35:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T09:00:03.836+08:00",
+    "fetchedAt": "2026-12-07T09:10:03.326+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T14:00:09.000+08:00"
+          "resetAt": "2026-12-07T14:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T09:00:09.000+08:00"
+          "resetAt": "2026-12-14T09:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T09:00:08.036+08:00",
+      "fetchedAt": "2026-12-07T09:10:07.505+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T09:00:08.041+08:00",
+      "fetchedAt": "2026-12-07T09:10:07.514+08:00",
       "error": null
     }
   }
