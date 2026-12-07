@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T11:20:10.609+08:00",
+  "updatedAt": "2026-12-07T11:30:39.838+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 22.6,
-    "feelsLikeC": 24,
-    "humidity": 85,
-    "windKph": 16.9,
+    "tempC": 22.2,
+    "feelsLikeC": 23.2,
+    "humidity": 84,
+    "windKph": 16.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T11:20:10.609+08:00",
+    "observedAt": "2026-12-07T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T11:30:39.838+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "暖气“循环泵”影响邻居供暖 明令禁止私装的循环泵为何屡禁不止？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744087.shtml",
-        "publishedAt": "2026-12-07T11:12:06.000+08:00"
+        "title": "CBA常规赛：浙江浙商证券胜南京同曦宙光",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744061.shtml",
+        "publishedAt": "2026-12-07T11:24:13.000+08:00"
       },
       {
-        "title": "武汉东西湖打造生态廊道 人鸟共赴“冬日之约”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744080.shtml",
-        "publishedAt": "2026-12-07T11:07:12.000+08:00"
+        "title": "“绝不能动摇！”日本多个地方议会要求坚持“无核三原则”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml",
+        "publishedAt": "2026-12-07T11:23:27.000+08:00"
       },
       {
-        "title": "河北遇降雪天气",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744046.shtml",
-        "publishedAt": "2026-12-07T11:06:52.000+08:00"
+        "title": "豫北洞穴石笋-洪水沉积记录揭示特大暴雨洪水罕见程度",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744088.shtml",
+        "publishedAt": "2026-12-07T11:16:55.000+08:00"
       },
       {
-        "title": "2026上合昆明马拉松鸣枪开跑 两万名跑者共赴春城之约",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744074.shtml",
-        "publishedAt": "2026-12-07T11:04:50.000+08:00"
+        "title": "多项重磅成果发布 2026高等教育国际论坛年会在沪闭幕",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744085.shtml",
+        "publishedAt": "2026-12-07T11:16:47.000+08:00"
       },
       {
-        "title": "教育专家学者齐聚桂林 共话基础教育高质量发展",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744078.shtml",
-        "publishedAt": "2026-12-07T11:04:32.000+08:00"
+        "title": "江西萍乡一烟花爆竹厂发生爆炸",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744089.shtml",
+        "publishedAt": "2026-12-07T11:16:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T11:20:02.636+08:00",
+    "fetchedAt": "2026-12-07T11:30:02.905+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:20:06.517+08:00",
+      "fetchedAt": "2026-12-07T11:30:38.788+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T11:20:06.527+08:00",
+      "fetchedAt": "2026-12-07T11:30:38.798+08:00",
       "error": null
     }
   }
