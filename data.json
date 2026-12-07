@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T08:40:08.887+08:00",
+  "updatedAt": "2026-12-07T08:50:09.134+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 21.8,
-    "feelsLikeC": 24.2,
-    "humidity": 87,
-    "windKph": 8,
+    "tempC": 22.6,
+    "feelsLikeC": 25.3,
+    "humidity": 84,
+    "windKph": 7.4,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-07T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T08:40:08.887+08:00",
+    "observedAt": "2026-12-07T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T08:50:09.135+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "北京短池游泳世锦赛：唐钱婷获女子50米蛙泳金牌",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212949.shtml",
+        "publishedAt": "2026-12-07T08:43:23.000+08:00"
+      },
+      {
+        "title": "看图学习丨讴歌时代精神 抒发人民心声 总书记对文艺工作者提出这些希望",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743965.shtml",
+        "publishedAt": "2026-12-07T08:35:20.000+08:00"
+      },
+      {
+        "title": "时习之丨弘扬奉献、友爱、互助、进步的志愿精神",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743964.shtml",
+        "publishedAt": "2026-12-07T08:35:14.000+08:00"
+      },
+      {
+        "title": "理政纪丨人民文艺为人民",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743963.shtml",
+        "publishedAt": "2026-12-07T08:35:10.000+08:00"
+      },
+      {
         "title": "职业教育如何锚定AI时代新坐标",
         "url": "https://www.chinanews.com.cn/edu/2026/12-07/10743979.shtml",
         "publishedAt": "2026-12-07T08:19:49.000+08:00"
-      },
-      {
-        "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743978.shtml",
-        "publishedAt": "2026-12-07T08:12:35.000+08:00"
-      },
-      {
-        "title": "气温起伏，小麦油菜如何安全越冬",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743975.shtml",
-        "publishedAt": "2026-12-07T08:00:40.000+08:00"
-      },
-      {
-        "title": "李在明夫妇正式入住青瓦台总统官邸 系韩总统时隔1672天重返",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743974.shtml",
-        "publishedAt": "2026-12-07T08:00:30.000+08:00"
-      },
-      {
-        "title": "购物小票会致癌？这些常识你需要了解",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743973.shtml",
-        "publishedAt": "2026-12-07T08:00:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T08:40:02.966+08:00",
+    "fetchedAt": "2026-12-07T08:50:03.589+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T13:40:08.000+08:00"
+          "resetAt": "2026-12-07T13:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T08:40:08.000+08:00"
+          "resetAt": "2026-12-14T08:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T08:40:07.344+08:00",
+      "fetchedAt": "2026-12-07T08:50:07.798+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T08:40:07.361+08:00",
+      "fetchedAt": "2026-12-07T08:50:07.801+08:00",
       "error": null
     }
   }
