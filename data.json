@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T10:40:09.152+08:00",
+  "updatedAt": "2026-12-07T10:50:39.149+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 24,
-    "feelsLikeC": 25.8,
-    "humidity": 80,
-    "windKph": 15.1,
+    "tempC": 23.5,
+    "feelsLikeC": 25.2,
+    "humidity": 84,
+    "windKph": 16,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T10:40:09.152+08:00",
+    "observedAt": "2026-12-07T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T10:50:39.149+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "世界最大冲击式水电机组“心脏”成功安装",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744038.shtml",
-        "publishedAt": "2026-12-07T10:34:14.000+08:00"
+        "title": "旅行社，如何成为一门“新生意”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744021.shtml",
+        "publishedAt": "2026-12-07T10:44:11.000+08:00"
       },
       {
-        "title": "最高法发布司法服务黄河流域生态保护和高质量发展典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744025.shtml",
-        "publishedAt": "2026-12-07T10:33:52.000+08:00"
+        "title": "第十六届中国航展今日开幕 盘点十大硬核看点",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744060.shtml",
+        "publishedAt": "2026-12-07T10:42:59.000+08:00"
       },
       {
-        "title": "以色列正直党领导人宣布成功组建政府并将提交议会批准",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744017.shtml",
-        "publishedAt": "2026-12-07T10:32:02.000+08:00"
+        "title": "教育部部署做好2027届全国普通高校毕业生就业工作",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744026.shtml",
+        "publishedAt": "2026-12-07T10:39:49.000+08:00"
       },
       {
-        "title": "抖音电商“先鉴后发”，质检前移是珠宝玉石线上消费的信任支撑",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744027.shtml",
-        "publishedAt": "2026-12-07T10:31:32.000+08:00"
+        "title": "五中全会精神在基层丨干部多跑腿 群众少烦心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744049.shtml",
+        "publishedAt": "2026-12-07T10:37:37.000+08:00"
       },
       {
-        "title": "美军称霍尔木兹海峡坠毁F-16战机系遭误击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml",
-        "publishedAt": "2026-12-07T10:31:30.000+08:00"
+        "title": "航运脱碳：一艘“绿”船的远航",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744013.shtml",
+        "publishedAt": "2026-12-07T10:37:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T10:40:03.199+08:00",
+    "fetchedAt": "2026-12-07T10:50:03.270+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 24,
+          "usedPct": 27,
           "resetAt": "2026-12-07T14:22:29.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T10:40:07.824+08:00",
+      "fetchedAt": "2026-12-07T10:50:38.063+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T10:40:07.834+08:00",
+      "fetchedAt": "2026-12-07T10:50:38.069+08:00",
       "error": null
     }
   }
