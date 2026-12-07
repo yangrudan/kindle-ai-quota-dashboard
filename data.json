@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T20:10:08.568+08:00",
+  "updatedAt": "2026-12-07T20:20:38.203+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.5,
-    "feelsLikeC": 12.7,
+    "tempC": 13.6,
+    "feelsLikeC": 11.7,
     "humidity": 78,
-    "windKph": 13.8,
+    "windKph": 12.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T20:10:08.568+08:00",
+    "observedAt": "2026-12-07T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T20:20:38.203+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国科学院发布关于网传“中国天眼”付费参观的情况通报",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744450.shtml",
-        "publishedAt": "2026-12-07T20:03:25.000+08:00"
+        "title": "银川西夏陵跻身国家5A级旅游景区 宁夏5A级景区增至7家",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744452.shtml",
+        "publishedAt": "2026-12-07T20:09:42.000+08:00"
       },
       {
-        "title": "16所贵州学校与16所马来西亚学校结对共建",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744438.shtml",
-        "publishedAt": "2026-12-07T19:58:13.000+08:00"
+        "title": "青海湖进入“封湖季” 青甘携手共赴冬日之约",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744454.shtml",
+        "publishedAt": "2026-12-07T20:09:36.000+08:00"
       },
       {
-        "title": "《闽台中医史》编纂讨论会举行 两岸专家期待梳理中医药交流脉络",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744437.shtml",
-        "publishedAt": "2026-12-07T19:56:19.000+08:00"
+        "title": "渭水源头黄芪“出山”记",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744451.shtml",
+        "publishedAt": "2026-12-07T20:09:32.000+08:00"
       },
       {
-        "title": "哈尔滨大雪日采头冰：民俗“新旧交替” 体验“冷热交织”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744435.shtml",
-        "publishedAt": "2026-12-07T19:56:17.000+08:00"
+        "title": "青海16年累计向对口援青省市输送清洁电能超600亿千瓦时",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744455.shtml",
+        "publishedAt": "2026-12-07T20:09:30.000+08:00"
       },
       {
-        "title": "李家超晤卢森堡副首相 冀加强两地金融合作",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744434.shtml",
-        "publishedAt": "2026-12-07T19:56:11.000+08:00"
+        "title": "人工智能打开新空间 山东推动人力资源服务迭代升级",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744449.shtml",
+        "publishedAt": "2026-12-07T20:07:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T20:10:02.656+08:00",
+    "fetchedAt": "2026-12-07T20:20:03.090+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T01:10:08.000+08:00"
+          "resetAt": "2026-12-08T01:20:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T20:10:07.235+08:00",
+      "fetchedAt": "2026-12-07T20:20:37.082+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T20:10:07.243+08:00",
+      "fetchedAt": "2026-12-07T20:20:37.085+08:00",
       "error": null
     }
   }
