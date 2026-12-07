@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T15:00:08.850+08:00",
+  "updatedAt": "2026-12-07T15:10:38.033+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T15:00:08.851+08:00",
+    "fetchedAt": "2026-12-07T15:10:38.033+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "行凶后潜逃21年 凶器关键证据揭开凶手面纱",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-07/10744239.shtml",
+        "publishedAt": "2026-12-07T14:59:25.000+08:00"
+      },
       {
         "title": "袁州区中华职业教育社成立大会暨第一次社员代表大会召开",
         "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744201.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“大雪”节气迎强降雪 辽宁多地停课、封路、景区闭园",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744219.shtml",
         "publishedAt": "2026-12-07T14:42:44.000+08:00"
-      },
-      {
-        "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744223.shtml",
-        "publishedAt": "2026-12-07T14:42:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T15:00:02.839+08:00",
+    "fetchedAt": "2026-12-07T15:10:03.181+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 32,
+          "usedPct": 34,
           "resetAt": "2026-12-07T19:22:42.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 12,
+          "usedPct": 13,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T15:00:07.419+08:00",
+      "fetchedAt": "2026-12-07T15:10:36.947+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T15:00:07.428+08:00",
+      "fetchedAt": "2026-12-07T15:10:36.956+08:00",
       "error": null
     }
   }
