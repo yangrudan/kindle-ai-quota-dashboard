@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T18:30:40.875+08:00",
+  "updatedAt": "2026-12-07T18:40:09.083+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T18:30:40.875+08:00",
+    "fetchedAt": "2026-12-07T18:40:09.083+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "两部门公布《全国社会保障基金境内投资管理办法》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744399.shtml",
-        "publishedAt": "2026-12-07T18:24:24.000+08:00"
+        "title": "辽宁省人民检察院沈阳铁路运输分院原检察长郑辉被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744397.shtml",
+        "publishedAt": "2026-12-07T18:34:04.000+08:00"
       },
       {
-        "title": "法国外交部长巴罗将访华",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744398.shtml",
-        "publishedAt": "2026-12-07T18:20:20.000+08:00"
+        "title": "线上售卖果味电子烟 警方斩断非法链条",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-07/10744402.shtml",
+        "publishedAt": "2026-12-07T18:33:44.000+08:00"
       },
       {
-        "title": "上海市委主要负责同志职务调整",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744394.shtml",
-        "publishedAt": "2026-12-07T18:07:01.000+08:00"
+        "title": "辽宁省委社会工作部原副部长蔡鸿源被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744396.shtml",
+        "publishedAt": "2026-12-07T18:33:12.000+08:00"
       },
       {
-        "title": "中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744393.shtml",
-        "publishedAt": "2026-12-07T18:05:25.000+08:00"
+        "title": "全国中小学校服信息服务平台上线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744401.shtml",
+        "publishedAt": "2026-12-07T18:30:28.000+08:00"
       },
       {
-        "title": "第十六届中国航展开幕 “首展”“首飞”密集亮相",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744391.shtml",
-        "publishedAt": "2026-12-07T18:05:03.000+08:00"
+        "title": "第十六届中国航展开幕 中国陆军多款直升机进行飞行展示",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213105.shtml",
+        "publishedAt": "2026-12-07T18:28:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T18:30:02.865+08:00",
+    "fetchedAt": "2026-12-07T18:40:03.145+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T18:30:39.560+08:00",
+      "fetchedAt": "2026-12-07T18:40:07.872+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T18:30:39.571+08:00",
+      "fetchedAt": "2026-12-07T18:40:07.878+08:00",
       "error": null
     }
   }
