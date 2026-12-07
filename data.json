@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T12:20:09.149+08:00",
+  "updatedAt": "2026-12-07T12:30:08.998+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 21.8,
+    "tempC": 22.1,
     "feelsLikeC": 22,
-    "humidity": 76,
-    "windKph": 16.1,
+    "humidity": 72,
+    "windKph": 16.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T12:20:09.149+08:00",
+    "observedAt": "2026-12-07T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T12:30:08.998+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江西萍乡芦溪县发生爆燃事故 造成1人重伤1人轻伤",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744125.shtml",
+        "publishedAt": "2026-12-07T12:20:08.000+08:00"
+      },
+      {
+        "title": "晋商老字号非遗制茶技艺的当代传承：尊古不泥古 创新不失宗",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744113.shtml",
+        "publishedAt": "2026-12-07T12:19:02.000+08:00"
+      },
       {
         "title": "中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744124.shtml",
@@ -33,19 +43,9 @@
         "title": "国际机构人士高度赞赏中国积极开展国际航天合作",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744116.shtml",
         "publishedAt": "2026-12-07T12:07:53.000+08:00"
-      },
-      {
-        "title": "特朗普就纽约治安问题表态",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744107.shtml",
-        "publishedAt": "2026-12-07T12:04:45.000+08:00"
-      },
-      {
-        "title": "医保钱包2.0上线新功能 全面支持跨省使用",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744112.shtml",
-        "publishedAt": "2026-12-07T12:04:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T12:20:03.270+08:00",
+    "fetchedAt": "2026-12-07T12:30:03.093+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T12:20:08.048+08:00",
+      "fetchedAt": "2026-12-07T12:30:07.994+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T12:20:08.053+08:00",
+      "fetchedAt": "2026-12-07T12:30:08.003+08:00",
       "error": null
     }
   }
