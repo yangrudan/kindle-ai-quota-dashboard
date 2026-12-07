@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T12:10:07.975+08:00",
+  "updatedAt": "2026-12-07T12:20:09.149+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 21.6,
-    "feelsLikeC": 22.1,
-    "humidity": 79,
-    "windKph": 15.7,
+    "tempC": 21.8,
+    "feelsLikeC": 22,
+    "humidity": 76,
+    "windKph": 16.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T12:10:07.975+08:00",
+    "observedAt": "2026-12-07T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T12:20:09.149+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744124.shtml",
+        "publishedAt": "2026-12-07T12:14:18.000+08:00"
+      },
+      {
+        "title": "甘肃党外知识分子“聚智解难题”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744111.shtml",
+        "publishedAt": "2026-12-07T12:12:40.000+08:00"
+      },
+      {
+        "title": "国际机构人士高度赞赏中国积极开展国际航天合作",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744116.shtml",
+        "publishedAt": "2026-12-07T12:07:53.000+08:00"
+      },
       {
         "title": "特朗普就纽约治安问题表态",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744107.shtml",
@@ -28,24 +43,9 @@
         "title": "医保钱包2.0上线新功能 全面支持跨省使用",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744112.shtml",
         "publishedAt": "2026-12-07T12:04:01.000+08:00"
-      },
-      {
-        "title": "大庆油田含水化验装上“精准标尺” 单日检测能力提升三倍",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744109.shtml",
-        "publishedAt": "2026-12-07T11:57:51.000+08:00"
-      },
-      {
-        "title": "“生活型癌症”增多趋势要当心 吸烟饮酒久坐等不良习惯或升高患癌风险",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10744110.shtml",
-        "publishedAt": "2026-12-07T11:52:13.000+08:00"
-      },
-      {
-        "title": "免签便利为中欧人文交流添活力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744063.shtml",
-        "publishedAt": "2026-12-07T11:48:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T12:10:02.684+08:00",
+    "fetchedAt": "2026-12-07T12:20:03.270+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T12:10:06.656+08:00",
+      "fetchedAt": "2026-12-07T12:20:08.048+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T12:10:06.665+08:00",
+      "fetchedAt": "2026-12-07T12:20:08.053+08:00",
       "error": null
     }
   }
