@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T23:00:08.363+08:00",
+  "updatedAt": "2026-12-07T23:10:09.495+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T23:00:08.363+08:00",
+    "fetchedAt": "2026-12-07T23:10:09.495+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第四届海峡两岸美食嘉年华活动在福建沙县启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml",
-        "publishedAt": "2026-12-07T22:37:38.000+08:00"
+        "title": "中俄蒙将举行三国安全事务高级代表会晤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744577.shtml",
+        "publishedAt": "2026-12-07T23:02:55.000+08:00"
       },
       {
-        "title": "香港与白俄罗斯签署刑事事宜相互法律协助协定",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml",
-        "publishedAt": "2026-12-07T22:36:19.000+08:00"
+        "title": "中俄将举行执法安全合作机制第十一次会议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744576.shtml",
+        "publishedAt": "2026-12-07T23:01:37.000+08:00"
       },
       {
-        "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
-        "publishedAt": "2026-12-07T22:32:17.000+08:00"
+        "title": "中俄将举行第二十一轮战略安全磋商",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744575.shtml",
+        "publishedAt": "2026-12-07T23:00:19.000+08:00"
       },
       {
-        "title": "澳门高校开发双重识别荧光探针 助力准确辨识癌细胞",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744568.shtml",
-        "publishedAt": "2026-12-07T22:31:09.000+08:00"
+        "title": "中德举行第九轮外交与安全战略对话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744574.shtml",
+        "publishedAt": "2026-12-07T22:58:03.000+08:00"
       },
       {
-        "title": "“一带一路·七彩云南”汽车拉力赛收官 跨四国行程逾7000公里",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744567.shtml",
-        "publishedAt": "2026-12-07T22:29:25.000+08:00"
+        "title": "泰国曼谷及周边7府发布涨潮洪水预警",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744573.shtml",
+        "publishedAt": "2026-12-07T22:56:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T23:00:02.588+08:00",
+    "fetchedAt": "2026-12-07T23:10:02.618+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T04:00:08.000+08:00"
+          "resetAt": "2026-12-08T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T23:00:06.650+08:00",
+      "fetchedAt": "2026-12-07T23:10:08.146+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T23:00:06.655+08:00",
+      "fetchedAt": "2026-12-07T23:10:08.154+08:00",
       "error": null
     }
   }
