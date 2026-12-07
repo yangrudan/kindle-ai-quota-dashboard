@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T19:40:08.450+08:00",
+  "updatedAt": "2026-12-07T19:50:09.656+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.9,
-    "feelsLikeC": 13.1,
+    "tempC": 14.7,
+    "feelsLikeC": 12.9,
     "humidity": 78,
     "windKph": 13.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T19:40:08.450+08:00",
+    "observedAt": "2026-12-07T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T19:50:09.657+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "哈萨克斯坦科研团队历时16年育成肉用型马新品系",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744380.shtml",
+        "publishedAt": "2026-12-07T19:40:54.000+08:00"
+      },
+      {
+        "title": "第十六届中国航展开幕 歼-16进行飞行展示",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213143.shtml",
+        "publishedAt": "2026-12-07T19:40:08.000+08:00"
+      },
+      {
+        "title": "调查显示英国就业市场持续降温",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744436.shtml",
+        "publishedAt": "2026-12-07T19:39:50.000+08:00"
+      },
       {
         "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "巷陌有“医”靠：浙江基层健康网守护“一老一小”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744427.shtml",
         "publishedAt": "2026-12-07T19:25:09.000+08:00"
-      },
-      {
-        "title": "以军称哈马斯三名高级指挥官在空袭中丧生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744430.shtml",
-        "publishedAt": "2026-12-07T19:19:37.000+08:00"
-      },
-      {
-        "title": "民建会员深耕东盟职教合作 以技能为桥促民心相通",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744426.shtml",
-        "publishedAt": "2026-12-07T19:19:33.000+08:00"
-      },
-      {
-        "title": "定调2027年经济，中央政治局会议释放有力信号",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
-        "publishedAt": "2026-12-07T19:14:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T19:40:02.813+08:00",
+    "fetchedAt": "2026-12-07T19:50:03.189+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T00:40:08.000+08:00"
+          "resetAt": "2026-12-08T00:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T19:40:07.149+08:00",
+      "fetchedAt": "2026-12-07T19:50:07.988+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T19:40:07.156+08:00",
+      "fetchedAt": "2026-12-07T19:50:07.999+08:00",
       "error": null
     }
   }
