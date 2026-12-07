@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:40:39.304+08:00",
+  "updatedAt": "2026-12-07T22:50:08.627+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 13.1,
     "feelsLikeC": 11.2,
     "humidity": 77,
-    "windKph": 11.2,
+    "windKph": 10.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T22:40:39.304+08:00",
+    "observedAt": "2026-12-07T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T22:50:08.627+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "第四届海峡两岸美食嘉年华活动在福建沙县启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml",
+        "publishedAt": "2026-12-07T22:37:38.000+08:00"
+      },
+      {
+        "title": "香港与白俄罗斯签署刑事事宜相互法律协助协定",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744571.shtml",
+        "publishedAt": "2026-12-07T22:36:19.000+08:00"
+      },
       {
         "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
@@ -33,19 +43,9 @@
         "title": "“一带一路·七彩云南”汽车拉力赛收官 跨四国行程逾7000公里",
         "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744567.shtml",
         "publishedAt": "2026-12-07T22:29:25.000+08:00"
-      },
-      {
-        "title": "全球首条莫比乌斯环立体冰雪竞技赛道亮相呼伦贝尔冬季英雄会",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744566.shtml",
-        "publishedAt": "2026-12-07T22:28:15.000+08:00"
-      },
-      {
-        "title": "美股延长交易时间，亚洲市场如何应对？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml",
-        "publishedAt": "2026-12-07T22:19:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T22:40:03.693+08:00",
+    "fetchedAt": "2026-12-07T22:50:03.258+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T03:40:39.000+08:00"
+          "resetAt": "2026-12-08T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T22:40:37.950+08:00",
+      "fetchedAt": "2026-12-07T22:50:07.463+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T22:40:37.956+08:00",
+      "fetchedAt": "2026-12-07T22:50:07.473+08:00",
       "error": null
     }
   }
