@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T08:00:08.216+08:00",
+  "updatedAt": "2026-12-07T08:10:09.353+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-07T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T08:00:08.217+08:00",
+    "fetchedAt": "2026-12-07T08:10:09.353+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "靠维生素“续命”？长期猛补小心中毒",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743970.shtml",
-        "publishedAt": "2026-12-07T07:54:42.000+08:00"
+        "title": "公安部网安局公布帮助信息网络犯罪活动罪5起典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10743977.shtml",
+        "publishedAt": "2026-12-07T08:03:12.000+08:00"
       },
       {
-        "title": "多地最低工资标准再上调，哪类劳动者最受益？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743969.shtml",
-        "publishedAt": "2026-12-07T07:52:52.000+08:00"
+        "title": "气温起伏，小麦油菜如何安全越冬",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743975.shtml",
+        "publishedAt": "2026-12-07T08:00:40.000+08:00"
       },
       {
-        "title": "当买算力和充话费一样简单，普通人该不该“囤Token”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743968.shtml",
-        "publishedAt": "2026-12-07T07:51:32.000+08:00"
+        "title": "李在明夫妇正式入住青瓦台总统官邸 系韩总统时隔1672天重返",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743974.shtml",
+        "publishedAt": "2026-12-07T08:00:30.000+08:00"
       },
       {
-        "title": "错峰休假，公益托管……“雪假”这样放 家长更踏实",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743966.shtml",
-        "publishedAt": "2026-12-07T07:48:03.000+08:00"
+        "title": "购物小票会致癌？这些常识你需要了解",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743973.shtml",
+        "publishedAt": "2026-12-07T08:00:30.000+08:00"
       },
       {
-        "title": "妻子驾车撞伤2人 日本防卫大臣小泉进次郎道歉",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743962.shtml",
-        "publishedAt": "2026-12-07T07:18:36.000+08:00"
+        "title": "先睹为快！多款直升机装备霸气亮相湖北舰",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212939.shtml",
+        "publishedAt": "2026-12-07T08:00:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T08:00:02.784+08:00",
+    "fetchedAt": "2026-12-07T08:10:03.149+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T13:00:07.000+08:00"
+          "resetAt": "2026-12-07T13:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T08:00:07.000+08:00"
+          "resetAt": "2026-12-14T08:10:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T08:00:06.701+08:00",
+      "fetchedAt": "2026-12-07T08:10:07.572+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T08:00:06.707+08:00",
+      "fetchedAt": "2026-12-07T08:10:07.578+08:00",
       "error": null
     }
   }
