@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T09:50:15.808+08:00",
+  "updatedAt": "2026-12-07T10:00:19.578+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 24.5,
-    "feelsLikeC": 26.8,
+    "tempC": 24.6,
+    "feelsLikeC": 26.6,
     "humidity": 76,
-    "windKph": 10.8,
-    "windDir": "西风",
+    "windKph": 12.8,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T09:50:15.808+08:00",
+    "observedAt": "2026-12-07T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T10:00:19.578+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "香港具身智能产业加速“进化升级”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744014.shtml",
+        "publishedAt": "2026-12-07T09:56:04.000+08:00"
+      },
+      {
+        "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
+        "publishedAt": "2026-12-07T09:50:28.000+08:00"
+      },
+      {
+        "title": "习言道｜让文艺的百花园永远为人民绽放",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-07/news1076990.shtml",
+        "publishedAt": "2026-12-07T09:49:28.000+08:00"
+      },
+      {
+        "title": "12月7日央行开展3405亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744003.shtml",
+        "publishedAt": "2026-12-07T09:49:12.000+08:00"
+      },
+      {
         "title": "押金显示“退款成功”，为何钱没回自己的账户",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744006.shtml",
         "publishedAt": "2026-12-07T09:45:56.000+08:00"
-      },
-      {
-        "title": "（寻味中华｜节令）蜀地大雪：阿坝冰雪游蓄势待发 攀西暖阳生花",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744001.shtml",
-        "publishedAt": "2026-12-07T09:41:00.000+08:00"
-      },
-      {
-        "title": "马来西亚重启寻找MH370航班的搜索行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744002.shtml",
-        "publishedAt": "2026-12-07T09:38:01.000+08:00"
-      },
-      {
-        "title": "12月7日人民币对美元中间价报6.7073 下调23个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743998.shtml",
-        "publishedAt": "2026-12-07T09:37:51.000+08:00"
-      },
-      {
-        "title": "“雪假”这样放 家长更踏实",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744000.shtml",
-        "publishedAt": "2026-12-07T09:36:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T09:50:03.718+08:00",
+    "fetchedAt": "2026-12-07T10:00:03.976+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 12,
+          "usedPct": 15,
           "resetAt": "2026-12-07T14:22:29.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T09:50:14.619+08:00",
+      "fetchedAt": "2026-12-07T10:00:18.095+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T09:50:14.628+08:00",
+      "fetchedAt": "2026-12-07T10:00:18.111+08:00",
       "error": null
     }
   }
