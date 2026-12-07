@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T14:50:09.976+08:00",
+  "updatedAt": "2026-12-07T15:00:08.850+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.9,
-    "feelsLikeC": 18.6,
-    "humidity": 70,
-    "windKph": 18.4,
+    "tempC": 19.6,
+    "feelsLikeC": 18.3,
+    "humidity": 71,
+    "windKph": 18.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T14:50:09.976+08:00",
+    "observedAt": "2026-12-07T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T15:00:08.851+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "袁州区中华职业教育社成立大会暨第一次社员代表大会召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744201.shtml",
+        "publishedAt": "2026-12-07T14:45:58.000+08:00"
+      },
       {
         "title": "吉林省欧美同学会医疗健康委员会代谢性疾病学组成立大会在莲花山院士科研产业园举办",
         "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744196.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "征求对经济工作的意见和建议 中共中央召开党外人士座谈会 习近平主持并发表重要讲话",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744223.shtml",
         "publishedAt": "2026-12-07T14:42:34.000+08:00"
-      },
-      {
-        "title": "民建山西省直二总支开展“法税护航助民企”活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744226.shtml",
-        "publishedAt": "2026-12-07T14:41:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T14:50:03.127+08:00",
+    "fetchedAt": "2026-12-07T15:00:02.839+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T14:50:07.861+08:00",
+      "fetchedAt": "2026-12-07T15:00:07.419+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T14:50:07.870+08:00",
+      "fetchedAt": "2026-12-07T15:00:07.428+08:00",
       "error": null
     }
   }
