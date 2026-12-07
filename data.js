@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T11:10:39.546+08:00",
+  "updatedAt": "2026-12-07T11:20:10.609+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 23,
-    "feelsLikeC": 24.6,
+    "tempC": 22.6,
+    "feelsLikeC": 24,
     "humidity": 85,
-    "windKph": 16.8,
+    "windKph": 16.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T11:10:39.546+08:00",
+    "observedAt": "2026-12-07T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T11:20:10.609+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "暖气“循环泵”影响邻居供暖 明令禁止私装的循环泵为何屡禁不止？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744087.shtml",
+        "publishedAt": "2026-12-07T11:12:06.000+08:00"
+      },
+      {
+        "title": "武汉东西湖打造生态廊道 人鸟共赴“冬日之约”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744080.shtml",
+        "publishedAt": "2026-12-07T11:07:12.000+08:00"
+      },
+      {
+        "title": "河北遇降雪天气",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744046.shtml",
+        "publishedAt": "2026-12-07T11:06:52.000+08:00"
+      },
       {
         "title": "2026上合昆明马拉松鸣枪开跑 两万名跑者共赴春城之约",
         "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744074.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "教育专家学者齐聚桂林 共话基础教育高质量发展",
         "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744078.shtml",
         "publishedAt": "2026-12-07T11:04:32.000+08:00"
-      },
-      {
-        "title": "新就业形态劳动者歌手大赛总决赛冠亚季军揭晓",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744072.shtml",
-        "publishedAt": "2026-12-07T11:04:12.000+08:00"
-      },
-      {
-        "title": "截至今年9月广州职工大学堂已服务职工超280万人次",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744077.shtml",
-        "publishedAt": "2026-12-07T11:03:26.000+08:00"
-      },
-      {
-        "title": "长三角中欧（亚）班列2026年已发送逾3000列",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744068.shtml",
-        "publishedAt": "2026-12-07T11:03:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T11:10:02.974+08:00",
+    "fetchedAt": "2026-12-07T11:20:02.636+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:10:36.916+08:00",
+      "fetchedAt": "2026-12-07T11:20:06.517+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T11:10:36.925+08:00",
+      "fetchedAt": "2026-12-07T11:20:06.527+08:00",
       "error": null
     }
   }
