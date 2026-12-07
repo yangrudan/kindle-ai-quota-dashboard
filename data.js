@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T17:30:10.709+08:00",
+  "updatedAt": "2026-12-07T17:40:17.542+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T17:30:10.709+08:00",
+    "fetchedAt": "2026-12-07T17:40:17.542+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国科研团队研发新型光伏材料，可穿戴还能上太空",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744370.shtml",
+        "publishedAt": "2026-12-07T17:38:33.000+08:00"
+      },
+      {
+        "title": "全国环境社会治理标准化技术委员会获批组建",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744359.shtml",
+        "publishedAt": "2026-12-07T17:32:07.000+08:00"
+      },
+      {
+        "title": "《机动车出厂合格证》强制性国家标准发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744355.shtml",
+        "publishedAt": "2026-12-07T17:29:51.000+08:00"
+      },
       {
         "title": "四项石油天然气开采领域强制性国家标准发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744353.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "“高收益”网课盯上老年人，维权谨防二次受骗",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744339.shtml",
         "publishedAt": "2026-12-07T17:18:00.000+08:00"
-      },
-      {
-        "title": "双休从软性期望变为求职刚需 倒逼企业调整用工规则",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744337.shtml",
-        "publishedAt": "2026-12-07T17:17:12.000+08:00"
-      },
-      {
-        "title": "C909灭火机首次亮相中国航展 首架机交付工作正式启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744352.shtml",
-        "publishedAt": "2026-12-07T17:16:32.000+08:00"
-      },
-      {
-        "title": "新能源汽车动力电池拟配“身份证” 形成全链条监管",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744333.shtml",
-        "publishedAt": "2026-12-07T17:16:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T17:30:03.457+08:00",
+    "fetchedAt": "2026-12-07T17:40:02.632+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T17:30:07.412+08:00",
+      "fetchedAt": "2026-12-07T17:40:12.366+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T17:30:07.416+08:00",
+      "fetchedAt": "2026-12-07T17:40:12.372+08:00",
       "error": null
     }
   }
