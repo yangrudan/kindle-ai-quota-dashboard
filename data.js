@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T22:20:09.410+08:00",
+  "updatedAt": "2026-12-07T22:30:09.243+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.2,
-    "feelsLikeC": 11.3,
+    "tempC": 13.1,
+    "feelsLikeC": 11.2,
     "humidity": 77,
-    "windKph": 11.5,
+    "windKph": 11.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T22:20:09.410+08:00",
+    "observedAt": "2026-12-07T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T22:30:09.243+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美股延长交易时间，亚洲市场如何应对？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml",
+        "publishedAt": "2026-12-07T22:19:23.000+08:00"
+      },
+      {
+        "title": "古代中国“达人秀”在中国国家博物馆“上演”",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213177.shtml",
+        "publishedAt": "2026-12-07T22:18:32.000+08:00"
+      },
       {
         "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "侨界专家齐聚南宁 凝聚侨智助力广西向东盟高水平开放",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744564.shtml",
         "publishedAt": "2026-12-07T22:10:44.000+08:00"
-      },
-      {
-        "title": "浙江12月最高气温纪录连续三天改写",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml",
-        "publishedAt": "2026-12-07T22:07:22.000+08:00"
-      },
-      {
-        "title": "北京文博创意设计大赛年度总决赛举办 科技催生文博产品新形态",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744559.shtml",
-        "publishedAt": "2026-12-07T22:05:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T22:20:02.945+08:00",
+    "fetchedAt": "2026-12-07T22:30:03.160+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T03:20:09.000+08:00"
+          "resetAt": "2026-12-08T03:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T22:20:07.892+08:00",
+      "fetchedAt": "2026-12-07T22:30:07.730+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T22:20:07.897+08:00",
+      "fetchedAt": "2026-12-07T22:30:07.737+08:00",
       "error": null
     }
   }
