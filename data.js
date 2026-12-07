@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T09:30:38.685+08:00",
+  "updatedAt": "2026-12-07T09:40:08.213+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-07T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T09:30:38.685+08:00",
+    "fetchedAt": "2026-12-07T09:40:08.214+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以色列政坛深夜“变天”！前总参谋长宣布组阁成功，内塔尼亚胡急了",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743997.shtml",
+        "publishedAt": "2026-12-07T09:32:03.000+08:00"
+      },
+      {
+        "title": "“幽灵药房”秒开处方药，线上售药乱象惹人忧",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743995.shtml",
+        "publishedAt": "2026-12-07T09:30:13.000+08:00"
+      },
       {
         "title": "大雪节气到 饮食起居该如何调整？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743994.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212957.shtml",
         "publishedAt": "2026-12-07T08:57:44.000+08:00"
-      },
-      {
-        "title": "北京短池游泳世锦赛：张展硕获男子200米自由泳银牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212954.shtml",
-        "publishedAt": "2026-12-07T08:49:41.000+08:00"
-      },
-      {
-        "title": "中央气象台：中东部有大范围雨雪和强降温天气 江南东部等地有大雾天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743989.shtml",
-        "publishedAt": "2026-12-07T08:47:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T09:30:02.666+08:00",
+    "fetchedAt": "2026-12-07T09:40:03.055+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 6,
+          "usedPct": 8,
           "resetAt": "2026-12-07T14:22:29.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T09:30:36.959+08:00",
+      "fetchedAt": "2026-12-07T09:40:07.131+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T09:30:36.969+08:00",
+      "fetchedAt": "2026-12-07T09:40:07.140+08:00",
       "error": null
     }
   }
