@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T18:50:08.877+08:00",
+  "updatedAt": "2026-12-07T19:00:08.456+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 15.5,
-    "feelsLikeC": 13.9,
+    "tempC": 15.3,
+    "feelsLikeC": 13.6,
     "humidity": 77,
-    "windKph": 13.8,
+    "windKph": 13.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T18:50:08.877+08:00",
+    "observedAt": "2026-12-07T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T19:00:08.456+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "财政部有关负责人就修订出台《全国社会保障基金境内投资管理办法》答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744411.shtml",
+        "publishedAt": "2026-12-07T18:51:35.000+08:00"
+      },
+      {
+        "title": "上海市委主要负责同志职务调整 张国清兼任上海市委书记",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744410.shtml",
+        "publishedAt": "2026-12-07T18:49:53.000+08:00"
+      },
+      {
+        "title": "寒潮、暴雪、强对流天气预警齐发",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744408.shtml",
+        "publishedAt": "2026-12-07T18:47:23.000+08:00"
+      },
       {
         "title": "辽宁省人民检察院沈阳铁路运输分院原检察长郑辉被开除党籍",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744397.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "线上售卖果味电子烟 警方斩断非法链条",
         "url": "https://www.chinanews.com.cn/fz/2026/12-07/10744402.shtml",
         "publishedAt": "2026-12-07T18:33:44.000+08:00"
-      },
-      {
-        "title": "辽宁省委社会工作部原副部长蔡鸿源被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744396.shtml",
-        "publishedAt": "2026-12-07T18:33:12.000+08:00"
-      },
-      {
-        "title": "全国中小学校服信息服务平台上线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744401.shtml",
-        "publishedAt": "2026-12-07T18:30:28.000+08:00"
-      },
-      {
-        "title": "第十六届中国航展开幕 中国陆军多款直升机进行飞行展示",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213105.shtml",
-        "publishedAt": "2026-12-07T18:28:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T18:50:02.944+08:00",
+    "fetchedAt": "2026-12-07T19:00:03.425+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T18:50:06.909+08:00",
+      "fetchedAt": "2026-12-07T19:00:07.403+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T18:50:06.912+08:00",
+      "fetchedAt": "2026-12-07T19:00:07.406+08:00",
       "error": null
     }
   }
