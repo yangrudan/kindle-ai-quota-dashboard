@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T13:10:08.627+08:00",
+  "updatedAt": "2026-12-07T13:20:09.520+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 22.6,
-    "feelsLikeC": 21.9,
-    "humidity": 66,
-    "windKph": 18.5,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 22.4,
+    "feelsLikeC": 21.5,
+    "humidity": 65,
+    "windKph": 18.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T13:10:08.627+08:00",
+    "observedAt": "2026-12-07T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T13:20:09.520+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "良好开局看成效｜宏观政策“组合拳”精准发力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744144.shtml",
+        "publishedAt": "2026-12-07T13:14:09.000+08:00"
+      },
+      {
+        "title": "尊重创造美味的人",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744138.shtml",
+        "publishedAt": "2026-12-07T13:08:43.000+08:00"
+      },
+      {
+        "title": "让旅游更舒心更自在（解码“十五五”专项规划）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744137.shtml",
+        "publishedAt": "2026-12-07T13:07:11.000+08:00"
+      },
       {
         "title": "中国机器人“下南洋”布局印尼市场",
         "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744129.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "美股开启23小时交易制",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744128.shtml",
         "publishedAt": "2026-12-07T12:38:27.000+08:00"
-      },
-      {
-        "title": "医保个人账户跨省共济全面支持跨省就医购药使用",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744120.shtml",
-        "publishedAt": "2026-12-07T12:37:33.000+08:00"
-      },
-      {
-        "title": "江西芦溪一花炮企业发生爆燃事故 两人受伤",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744130.shtml",
-        "publishedAt": "2026-12-07T12:36:33.000+08:00"
-      },
-      {
-        "title": "江西萍乡芦溪县发生爆燃事故 造成1人重伤1人轻伤",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744125.shtml",
-        "publishedAt": "2026-12-07T12:20:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T13:10:03.038+08:00",
+    "fetchedAt": "2026-12-07T13:20:03.605+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T13:10:07.280+08:00",
+      "fetchedAt": "2026-12-07T13:20:08.479+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T13:10:07.289+08:00",
+      "fetchedAt": "2026-12-07T13:20:08.488+08:00",
       "error": null
     }
   }
