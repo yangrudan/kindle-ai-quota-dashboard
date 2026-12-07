@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:00:19.578+08:00",
+  "updatedAt": "2026-12-07T10:10:08.919+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-07T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T10:00:19.578+08:00",
+    "fetchedAt": "2026-12-07T10:10:08.919+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "第十六届中国国际航空航天博览会在广东珠海开幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744020.shtml",
+        "publishedAt": "2026-12-07T10:06:15.000+08:00"
+      },
+      {
+        "title": "总台曝光后，湖南、山西、河北成立联合调查组",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744019.shtml",
+        "publishedAt": "2026-12-07T10:02:21.000+08:00"
+      },
+      {
+        "title": "上海检察机关依法对张世平涉嫌受贿、利用影响力受贿案提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744018.shtml",
+        "publishedAt": "2026-12-07T10:01:39.000+08:00"
+      },
+      {
+        "title": "从“管钱”到“管效能”“管风险” 交通银行“蕴通司库”助企提升治理效能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744015.shtml",
+        "publishedAt": "2026-12-07T10:00:21.000+08:00"
+      },
+      {
         "title": "香港具身智能产业加速“进化升级”",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744014.shtml",
         "publishedAt": "2026-12-07T09:56:04.000+08:00"
-      },
-      {
-        "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
-        "publishedAt": "2026-12-07T09:50:28.000+08:00"
-      },
-      {
-        "title": "习言道｜让文艺的百花园永远为人民绽放",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-07/news1076990.shtml",
-        "publishedAt": "2026-12-07T09:49:28.000+08:00"
-      },
-      {
-        "title": "12月7日央行开展3405亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744003.shtml",
-        "publishedAt": "2026-12-07T09:49:12.000+08:00"
-      },
-      {
-        "title": "押金显示“退款成功”，为何钱没回自己的账户",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744006.shtml",
-        "publishedAt": "2026-12-07T09:45:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T10:00:03.976+08:00",
+    "fetchedAt": "2026-12-07T10:10:03.139+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 15,
+          "usedPct": 18,
           "resetAt": "2026-12-07T14:22:29.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 2,
+          "usedPct": 3,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T10:00:18.095+08:00",
+      "fetchedAt": "2026-12-07T10:10:07.402+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T10:00:18.111+08:00",
+      "fetchedAt": "2026-12-07T10:10:07.411+08:00",
       "error": null
     }
   }
