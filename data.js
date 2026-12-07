@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T06:50:18.419+08:00",
+  "updatedAt": "2026-12-08T07:00:09.848+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.5,
-    "feelsLikeC": 6.5,
+    "tempC": 9.3,
+    "feelsLikeC": 6.6,
     "humidity": 89,
-    "windKph": 16.3,
+    "windKph": 14,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T06:50:18.419+08:00",
+    "observedAt": "2026-12-08T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T07:00:09.848+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外媒：伊朗方面称最高领袖穆杰塔巴未授权开展核谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744601.shtml",
+        "publishedAt": "2026-12-08T06:51:55.000+08:00"
+      },
+      {
+        "title": "特斯拉与SpaceX宣布终止合并谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
+        "publishedAt": "2026-12-08T06:50:13.000+08:00"
+      },
+      {
+        "title": "12月8日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-08/10744599.shtml",
+        "publishedAt": "2026-12-08T06:46:47.000+08:00"
+      },
+      {
+        "title": "人这一辈子，一定要去永州赴一场与柳宗元的山水相逢！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744598.shtml",
+        "publishedAt": "2026-12-08T06:45:47.000+08:00"
+      },
+      {
         "title": "胡塞武装称沙特空袭也门多地 致6人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744597.shtml",
         "publishedAt": "2026-12-08T06:12:07.000+08:00"
-      },
-      {
-        "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷起火",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744596.shtml",
-        "publishedAt": "2026-12-08T05:57:38.000+08:00"
-      },
-      {
-        "title": "巴黎圣母院六扇现代彩色玻璃花窗正式亮相",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744595.shtml",
-        "publishedAt": "2026-12-08T05:56:20.000+08:00"
-      },
-      {
-        "title": "中国银行双币种债券在卢森堡证交所挂牌上市",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744594.shtml",
-        "publishedAt": "2026-12-08T05:55:40.000+08:00"
-      },
-      {
-        "title": "柬埔寨继续实施开放天空政策支持经济发展",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744593.shtml",
-        "publishedAt": "2026-12-08T05:54:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T06:50:12.063+08:00",
+    "fetchedAt": "2026-12-08T07:00:03.642+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T11:50:18.000+08:00"
+          "resetAt": "2026-12-08T12:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T06:50:16.795+08:00",
+      "fetchedAt": "2026-12-08T07:00:08.452+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T06:50:16.800+08:00",
+      "fetchedAt": "2026-12-08T07:00:08.460+08:00",
       "error": null
     }
   }
