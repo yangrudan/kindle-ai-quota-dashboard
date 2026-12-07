@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T07:50:37.480+08:00",
+  "updatedAt": "2026-12-07T08:00:08.216+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": 18.6,
-    "feelsLikeC": 21.2,
-    "humidity": 98,
-    "windKph": 3.3,
+    "tempC": 19,
+    "feelsLikeC": 21.7,
+    "humidity": 97,
+    "windKph": 3.1,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-07T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T07:50:37.480+08:00",
+    "observedAt": "2026-12-07T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T08:00:08.217+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "靠维生素“续命”？长期猛补小心中毒",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743970.shtml",
+        "publishedAt": "2026-12-07T07:54:42.000+08:00"
+      },
+      {
+        "title": "多地最低工资标准再上调，哪类劳动者最受益？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743969.shtml",
+        "publishedAt": "2026-12-07T07:52:52.000+08:00"
+      },
+      {
+        "title": "当买算力和充话费一样简单，普通人该不该“囤Token”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743968.shtml",
+        "publishedAt": "2026-12-07T07:51:32.000+08:00"
+      },
+      {
+        "title": "错峰休假，公益托管……“雪假”这样放 家长更踏实",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743966.shtml",
+        "publishedAt": "2026-12-07T07:48:03.000+08:00"
+      },
+      {
         "title": "妻子驾车撞伤2人 日本防卫大臣小泉进次郎道歉",
         "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743962.shtml",
         "publishedAt": "2026-12-07T07:18:36.000+08:00"
-      },
-      {
-        "title": "“我做到了” 艾森科特宣布成功组建以色列政府",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743961.shtml",
-        "publishedAt": "2026-12-07T07:00:25.000+08:00"
-      },
-      {
-        "title": "12月7日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-07/10743960.shtml",
-        "publishedAt": "2026-12-07T06:45:56.000+08:00"
-      },
-      {
-        "title": "美军证实：因遭友机“错误瞄准”，F-16飞行员紧急弹射",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743959.shtml",
-        "publishedAt": "2026-12-07T06:42:02.000+08:00"
-      },
-      {
-        "title": "美军称在加勒比海打击“贩毒船” 致船上2人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743958.shtml",
-        "publishedAt": "2026-12-07T06:29:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T07:50:02.591+08:00",
+    "fetchedAt": "2026-12-07T08:00:02.784+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-07T12:50:37.000+08:00"
+          "resetAt": "2026-12-07T13:00:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-14T07:50:37.000+08:00"
+          "resetAt": "2026-12-14T08:00:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T07:50:36.242+08:00",
+      "fetchedAt": "2026-12-07T08:00:06.701+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T07:50:36.251+08:00",
+      "fetchedAt": "2026-12-07T08:00:06.707+08:00",
       "error": null
     }
   }
