@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T16:20:37.961+08:00",
+  "updatedAt": "2026-12-07T16:30:09.255+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.3,
-    "feelsLikeC": 15.6,
+    "tempC": 17,
+    "feelsLikeC": 15.3,
     "humidity": 75,
-    "windKph": 17.4,
+    "windKph": 17,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T16:20:37.962+08:00",
+    "observedAt": "2026-12-07T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T16:30:09.255+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "京城老厂房转型时尚园区 冬日市集“升温”消费体验",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744292.shtml",
-        "publishedAt": "2026-12-07T16:15:53.000+08:00"
+        "title": "在难事中淬炼党性",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-07/10744310.shtml",
+        "publishedAt": "2026-12-07T16:26:13.000+08:00"
       },
       {
-        "title": "多地探索城市公交新模式 更好满足人们的出行需求",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744313.shtml",
-        "publishedAt": "2026-12-07T16:14:25.000+08:00"
+        "title": "湖北推动多式联运体系建设 枢纽能级跨越提升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744317.shtml",
+        "publishedAt": "2026-12-07T16:23:53.000+08:00"
       },
       {
-        "title": "勇毅前行开新局——2026年中国经济回望丨服务业扩能提质 拓展经济增长新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744280.shtml",
-        "publishedAt": "2026-12-07T16:12:29.000+08:00"
+        "title": "破除统战污名化，防明枪更要防暗箭",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744323.shtml",
+        "publishedAt": "2026-12-07T16:23:19.000+08:00"
       },
       {
-        "title": "新型小型化SAR卫星亮相第十六届中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744308.shtml",
-        "publishedAt": "2026-12-07T16:12:11.000+08:00"
+        "title": "第十六届中国航展开幕 中国空军歼-11BS进行飞行表演",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213079.shtml",
+        "publishedAt": "2026-12-07T16:19:37.000+08:00"
       },
       {
-        "title": "这匹“马”不下地 专往4500米深海跑",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744315.shtml",
-        "publishedAt": "2026-12-07T16:11:47.000+08:00"
+        "title": "大连市庄河市开展公益活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744206.shtml",
+        "publishedAt": "2026-12-07T16:18:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T16:20:02.542+08:00",
+    "fetchedAt": "2026-12-07T16:30:03.080+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 37,
+          "usedPct": 38,
           "resetAt": "2026-12-07T19:22:42.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T16:20:36.490+08:00",
+      "fetchedAt": "2026-12-07T16:30:07.894+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T16:20:36.497+08:00",
+      "fetchedAt": "2026-12-07T16:30:07.897+08:00",
       "error": null
     }
   }
