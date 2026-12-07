@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T17:40:17.542+08:00",
+  "updatedAt": "2026-12-07T17:50:14.081+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.2,
+    "tempC": 16.1,
     "feelsLikeC": 14.7,
     "humidity": 77,
-    "windKph": 14.9,
+    "windKph": 14.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T17:40:17.542+08:00",
+    "observedAt": "2026-12-07T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T17:50:14.081+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问｜张海文：全球协议如何保护地球三分之二海洋？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-07/10744356.shtml",
+        "publishedAt": "2026-12-07T17:40:18.000+08:00"
+      },
       {
         "title": "中国科研团队研发新型光伏材料，可穿戴还能上太空",
         "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744370.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "四项石油天然气开采领域强制性国家标准发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744353.shtml",
         "publishedAt": "2026-12-07T17:28:13.000+08:00"
-      },
-      {
-        "title": "“高收益”网课盯上老年人，维权谨防二次受骗",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744339.shtml",
-        "publishedAt": "2026-12-07T17:18:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T17:40:02.632+08:00",
+    "fetchedAt": "2026-12-07T17:50:02.736+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T17:40:12.366+08:00",
+      "fetchedAt": "2026-12-07T17:50:12.224+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T17:40:12.372+08:00",
+      "fetchedAt": "2026-12-07T17:50:12.229+08:00",
       "error": null
     }
   }
