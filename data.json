@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T19:50:09.656+08:00",
+  "updatedAt": "2026-12-07T20:00:08.075+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.7,
-    "feelsLikeC": 12.9,
+    "tempC": 14.5,
+    "feelsLikeC": 12.7,
     "humidity": 78,
-    "windKph": 13.9,
+    "windKph": 13.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T19:50:09.657+08:00",
+    "observedAt": "2026-12-07T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T20:00:08.075+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "哈萨克斯坦科研团队历时16年育成肉用型马新品系",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744380.shtml",
-        "publishedAt": "2026-12-07T19:40:54.000+08:00"
+        "title": "16所贵州学校与16所马来西亚学校结对共建",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744438.shtml",
+        "publishedAt": "2026-12-07T19:58:13.000+08:00"
       },
       {
-        "title": "第十六届中国航展开幕 歼-16进行飞行展示",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213143.shtml",
-        "publishedAt": "2026-12-07T19:40:08.000+08:00"
+        "title": "《闽台中医史》编纂讨论会举行 两岸专家期待梳理中医药交流脉络",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744437.shtml",
+        "publishedAt": "2026-12-07T19:56:19.000+08:00"
       },
       {
-        "title": "调查显示英国就业市场持续降温",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744436.shtml",
-        "publishedAt": "2026-12-07T19:39:50.000+08:00"
+        "title": "哈尔滨大雪日采头冰：民俗“新旧交替” 体验“冷热交织”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744435.shtml",
+        "publishedAt": "2026-12-07T19:56:17.000+08:00"
       },
       {
-        "title": "美媒：美国拒绝日本增产“爱国者”导弹请求",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744431.shtml",
-        "publishedAt": "2026-12-07T19:25:17.000+08:00"
+        "title": "李家超晤卢森堡副首相 冀加强两地金融合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744434.shtml",
+        "publishedAt": "2026-12-07T19:56:11.000+08:00"
       },
       {
-        "title": "巷陌有“医”靠：浙江基层健康网守护“一老一小”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744427.shtml",
-        "publishedAt": "2026-12-07T19:25:09.000+08:00"
+        "title": "波兰总理图斯克抵达北京开始访华",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213147.shtml",
+        "publishedAt": "2026-12-07T19:55:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T19:50:03.189+08:00",
+    "fetchedAt": "2026-12-07T20:00:02.443+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T00:50:09.000+08:00"
+          "resetAt": "2026-12-08T01:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T19:50:07.988+08:00",
+      "fetchedAt": "2026-12-07T20:00:06.669+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T19:50:07.999+08:00",
+      "fetchedAt": "2026-12-07T20:00:06.677+08:00",
       "error": null
     }
   }
