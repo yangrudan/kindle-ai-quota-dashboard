@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T11:00:07.648+08:00",
+  "updatedAt": "2026-12-07T11:10:39.546+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-07T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T11:00:07.648+08:00",
+    "fetchedAt": "2026-12-07T11:10:39.546+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山东枣庄翼云机场正式通航 首航开通枣庄至深圳航线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744052.shtml",
-        "publishedAt": "2026-12-07T10:54:31.000+08:00"
+        "title": "2026上合昆明马拉松鸣枪开跑 两万名跑者共赴春城之约",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744074.shtml",
+        "publishedAt": "2026-12-07T11:04:50.000+08:00"
       },
       {
-        "title": "迈入千亿市场规模的微短剧如何回应青年需求",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744032.shtml",
-        "publishedAt": "2026-12-07T10:54:13.000+08:00"
+        "title": "教育专家学者齐聚桂林 共话基础教育高质量发展",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744078.shtml",
+        "publishedAt": "2026-12-07T11:04:32.000+08:00"
       },
       {
-        "title": "北京交通部门全力保障雪天安全顺畅通行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744050.shtml",
-        "publishedAt": "2026-12-07T10:53:57.000+08:00"
+        "title": "新就业形态劳动者歌手大赛总决赛冠亚季军揭晓",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744072.shtml",
+        "publishedAt": "2026-12-07T11:04:12.000+08:00"
       },
       {
-        "title": "宁夏银川：方寸工作台缝出家门口的幸福光景",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744051.shtml",
-        "publishedAt": "2026-12-07T10:53:35.000+08:00"
+        "title": "截至今年9月广州职工大学堂已服务职工超280万人次",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744077.shtml",
+        "publishedAt": "2026-12-07T11:03:26.000+08:00"
       },
       {
-        "title": "雪后石家庄",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744058.shtml",
-        "publishedAt": "2026-12-07T10:52:31.000+08:00"
+        "title": "长三角中欧（亚）班列2026年已发送逾3000列",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744068.shtml",
+        "publishedAt": "2026-12-07T11:03:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T11:00:02.702+08:00",
+    "fetchedAt": "2026-12-07T11:10:02.974+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:00:06.540+08:00",
+      "fetchedAt": "2026-12-07T11:10:36.916+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T11:00:06.543+08:00",
+      "fetchedAt": "2026-12-07T11:10:36.925+08:00",
       "error": null
     }
   }
