@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T13:20:09.520+08:00",
+  "updatedAt": "2026-12-07T13:30:08.396+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22.4,
-    "feelsLikeC": 21.5,
-    "humidity": 65,
-    "windKph": 18.9,
+    "tempC": 22,
+    "feelsLikeC": 20.9,
+    "humidity": 66,
+    "windKph": 19.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T13:20:09.520+08:00",
+    "observedAt": "2026-12-07T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T13:30:08.397+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "希腊马拉松市市长点赞东莞（松山湖）马拉松赛事",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744146.shtml",
+        "publishedAt": "2026-12-07T13:20:55.000+08:00"
+      },
+      {
+        "title": "中国最高法发布案例 坚持最严法治筑牢黄河生态屏障",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744143.shtml",
+        "publishedAt": "2026-12-07T13:19:39.000+08:00"
+      },
+      {
+        "title": "短道世巡赛北京站收官：中国队既要“慢慢来” 也要“跑步追”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744140.shtml",
+        "publishedAt": "2026-12-07T13:17:19.000+08:00"
+      },
       {
         "title": "良好开局看成效｜宏观政策“组合拳”精准发力",
         "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744144.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "尊重创造美味的人",
         "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744138.shtml",
         "publishedAt": "2026-12-07T13:08:43.000+08:00"
-      },
-      {
-        "title": "让旅游更舒心更自在（解码“十五五”专项规划）",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744137.shtml",
-        "publishedAt": "2026-12-07T13:07:11.000+08:00"
-      },
-      {
-        "title": "中国机器人“下南洋”布局印尼市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744129.shtml",
-        "publishedAt": "2026-12-07T12:58:24.000+08:00"
-      },
-      {
-        "title": "美股开启23小时交易制",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744128.shtml",
-        "publishedAt": "2026-12-07T12:38:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T13:20:03.605+08:00",
+    "fetchedAt": "2026-12-07T13:30:03.422+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T13:20:08.479+08:00",
+      "fetchedAt": "2026-12-07T13:30:07.356+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T13:20:08.488+08:00",
+      "fetchedAt": "2026-12-07T13:30:07.365+08:00",
       "error": null
     }
   }
