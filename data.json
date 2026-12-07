@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T21:10:08.928+08:00",
+  "updatedAt": "2026-12-07T21:20:08.309+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 13.3,
-    "feelsLikeC": 11.4,
+    "feelsLikeC": 11.3,
     "humidity": 78,
-    "windKph": 12.3,
+    "windKph": 12.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:10:08.928+08:00",
+    "observedAt": "2026-12-07T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T21:20:08.309+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "京藏联合创作杂技剧《阿初的青稞》在北京公演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744495.shtml",
-        "publishedAt": "2026-12-07T21:05:55.000+08:00"
+        "title": "港交所拟明年推出人民币黄金期货 依托上金所系统交割",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744516.shtml",
+        "publishedAt": "2026-12-07T21:16:57.000+08:00"
       },
       {
-        "title": "“中华体育精神大讲堂”走进中关村三小 于子迪分享泳者逐梦故事",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744500.shtml",
-        "publishedAt": "2026-12-07T21:03:32.000+08:00"
+        "title": "（走进中国乡村）浙江八百年古村“逆生长” 青春业态入驻古民居",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744513.shtml",
+        "publishedAt": "2026-12-07T21:16:51.000+08:00"
       },
       {
-        "title": "预测年报：未来20年中国航空运输市场将接收9891架客货机",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744490.shtml",
-        "publishedAt": "2026-12-07T21:03:32.000+08:00"
+        "title": "中国央行黄金储备“25连增” 报7894万盎司",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744517.shtml",
+        "publishedAt": "2026-12-07T21:16:01.000+08:00"
       },
       {
-        "title": "从赛场到清迈小院 许昕跳出输赢重新理解“好好生活”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744484.shtml",
-        "publishedAt": "2026-12-07T21:03:20.000+08:00"
+        "title": "法国宫廷御窑瓷艺珍品在上海展出",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744519.shtml",
+        "publishedAt": "2026-12-07T21:15:59.000+08:00"
       },
       {
-        "title": "一所地方社院的“高地”之变——重庆社会主义学院建院70周年高质量发展观察",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744480.shtml",
-        "publishedAt": "2026-12-07T21:02:58.000+08:00"
+        "title": "西藏拉萨上演传统藏戏经典剧目",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744458.shtml",
+        "publishedAt": "2026-12-07T21:15:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:10:03.423+08:00",
+    "fetchedAt": "2026-12-07T21:20:02.454+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T02:10:08.000+08:00"
+          "resetAt": "2026-12-08T02:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:10:07.819+08:00",
+      "fetchedAt": "2026-12-07T21:20:06.969+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T21:10:07.828+08:00",
+      "fetchedAt": "2026-12-07T21:20:06.977+08:00",
       "error": null
     }
   }
