@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T20:40:09.050+08:00",
+  "updatedAt": "2026-12-07T20:50:10.415+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.5,
-    "feelsLikeC": 11.6,
+    "tempC": 13.4,
+    "feelsLikeC": 11.5,
     "humidity": 78,
-    "windKph": 12.5,
+    "windKph": 12.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T20:40:09.050+08:00",
+    "observedAt": "2026-12-07T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T20:50:10.415+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特斯拉与SpaceX终止合并谈判 特斯拉盘前一度跌约9%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744460.shtml",
-        "publishedAt": "2026-12-07T20:28:59.000+08:00"
+        "title": "福建漳州首条阿尔及利亚石化进口航线开通",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744465.shtml",
+        "publishedAt": "2026-12-07T20:44:01.000+08:00"
       },
       {
-        "title": "第五届侯官论坛在福州举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744459.shtml",
-        "publishedAt": "2026-12-07T20:19:22.000+08:00"
+        "title": "7422件传承与创新作品让六百年北京中轴线“活”进生活日常",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744466.shtml",
+        "publishedAt": "2026-12-07T20:41:51.000+08:00"
       },
       {
-        "title": "2026“澜湄万里行”启动 参访团赴柬缅采访交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744456.shtml",
-        "publishedAt": "2026-12-07T20:14:22.000+08:00"
+        "title": "云南龙陵：紫皮石斛“变身”鲜切花 借直播“出山”销往全国",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744467.shtml",
+        "publishedAt": "2026-12-07T20:41:09.000+08:00"
       },
       {
-        "title": "银川西夏陵跻身国家5A级旅游景区 宁夏5A级景区增至7家",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744452.shtml",
-        "publishedAt": "2026-12-07T20:09:42.000+08:00"
+        "title": "突出沿边侨乡特色：云南“四维”发力做好新时代侨务工作",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744462.shtml",
+        "publishedAt": "2026-12-07T20:38:59.000+08:00"
       },
       {
-        "title": "青海湖进入“封湖季” 青甘携手共赴冬日之约",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744454.shtml",
-        "publishedAt": "2026-12-07T20:09:36.000+08:00"
+        "title": "巴特尔任自然资源部党组书记",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744463.shtml",
+        "publishedAt": "2026-12-07T20:37:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T20:40:03.338+08:00",
+    "fetchedAt": "2026-12-07T20:50:03.070+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T01:40:08.000+08:00"
+          "resetAt": "2026-12-08T01:50:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T20:40:07.820+08:00",
+      "fetchedAt": "2026-12-07T20:50:09.279+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T20:40:07.823+08:00",
+      "fetchedAt": "2026-12-07T20:50:09.286+08:00",
       "error": null
     }
   }
