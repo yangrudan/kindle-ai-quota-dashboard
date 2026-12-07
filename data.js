@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T09:40:08.213+08:00",
+  "updatedAt": "2026-12-07T09:50:15.808+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 24.2,
+    "tempC": 24.5,
     "feelsLikeC": 26.8,
-    "humidity": 78,
-    "windKph": 8.7,
+    "humidity": 76,
+    "windKph": 10.8,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-07T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T09:40:08.214+08:00",
+    "observedAt": "2026-12-07T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T09:50:15.808+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "以色列政坛深夜“变天”！前总参谋长宣布组阁成功，内塔尼亚胡急了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10743997.shtml",
-        "publishedAt": "2026-12-07T09:32:03.000+08:00"
+        "title": "押金显示“退款成功”，为何钱没回自己的账户",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744006.shtml",
+        "publishedAt": "2026-12-07T09:45:56.000+08:00"
       },
       {
-        "title": "“幽灵药房”秒开处方药，线上售药乱象惹人忧",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10743995.shtml",
-        "publishedAt": "2026-12-07T09:30:13.000+08:00"
+        "title": "（寻味中华｜节令）蜀地大雪：阿坝冰雪游蓄势待发 攀西暖阳生花",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744001.shtml",
+        "publishedAt": "2026-12-07T09:41:00.000+08:00"
       },
       {
-        "title": "大雪节气到 饮食起居该如何调整？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10743994.shtml",
-        "publishedAt": "2026-12-07T09:17:20.000+08:00"
+        "title": "马来西亚重启寻找MH370航班的搜索行动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744002.shtml",
+        "publishedAt": "2026-12-07T09:38:01.000+08:00"
       },
       {
-        "title": "直播：“蓝天砺翼” 第十六届中国国际航空航天博览会特别融媒直播",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-07/10743993.shtml",
-        "publishedAt": "2026-12-07T09:13:04.000+08:00"
+        "title": "12月7日人民币对美元中间价报6.7073 下调23个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743998.shtml",
+        "publishedAt": "2026-12-07T09:37:51.000+08:00"
       },
       {
-        "title": "北京短池游泳世锦赛：中国队获女子4×100米混合泳接力银牌",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1212957.shtml",
-        "publishedAt": "2026-12-07T08:57:44.000+08:00"
+        "title": "“雪假”这样放 家长更踏实",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744000.shtml",
+        "publishedAt": "2026-12-07T09:36:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T09:40:03.055+08:00",
+    "fetchedAt": "2026-12-07T09:50:03.718+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 8,
+          "usedPct": 12,
           "resetAt": "2026-12-07T14:22:29.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T09:40:07.131+08:00",
+      "fetchedAt": "2026-12-07T09:50:14.619+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T09:40:07.140+08:00",
+      "fetchedAt": "2026-12-07T09:50:14.628+08:00",
       "error": null
     }
   }
