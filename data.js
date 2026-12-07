@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T20:50:10.415+08:00",
+  "updatedAt": "2026-12-07T21:00:09.673+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.4,
-    "feelsLikeC": 11.5,
+    "tempC": 13.3,
+    "feelsLikeC": 11.4,
     "humidity": 78,
-    "windKph": 12.4,
+    "windKph": 12.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T20:50:10.415+08:00",
+    "observedAt": "2026-12-07T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T21:00:09.673+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冷热饮水机新国标发布 性能、安全等体验升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744461.shtml",
+        "publishedAt": "2026-12-07T20:49:16.000+08:00"
+      },
+      {
+        "title": "“千年打卡地”赓续潇湘文脉 “五个永州”激活发展动能",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744469.shtml",
+        "publishedAt": "2026-12-07T20:46:16.000+08:00"
+      },
+      {
+        "title": "《足部防护 鞋防滑性测试方法》国家标准发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744443.shtml",
+        "publishedAt": "2026-12-07T20:46:06.000+08:00"
+      },
       {
         "title": "福建漳州首条阿尔及利亚石化进口航线开通",
         "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744465.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "7422件传承与创新作品让六百年北京中轴线“活”进生活日常",
         "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744466.shtml",
         "publishedAt": "2026-12-07T20:41:51.000+08:00"
-      },
-      {
-        "title": "云南龙陵：紫皮石斛“变身”鲜切花 借直播“出山”销往全国",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744467.shtml",
-        "publishedAt": "2026-12-07T20:41:09.000+08:00"
-      },
-      {
-        "title": "突出沿边侨乡特色：云南“四维”发力做好新时代侨务工作",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744462.shtml",
-        "publishedAt": "2026-12-07T20:38:59.000+08:00"
-      },
-      {
-        "title": "巴特尔任自然资源部党组书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744463.shtml",
-        "publishedAt": "2026-12-07T20:37:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T20:50:03.070+08:00",
+    "fetchedAt": "2026-12-07T21:00:03.242+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T01:50:10.000+08:00"
+          "resetAt": "2026-12-08T02:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T20:50:09.279+08:00",
+      "fetchedAt": "2026-12-07T21:00:08.166+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T20:50:09.286+08:00",
+      "fetchedAt": "2026-12-07T21:00:08.177+08:00",
       "error": null
     }
   }
