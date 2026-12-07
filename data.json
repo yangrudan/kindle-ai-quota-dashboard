@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T15:40:09.638+08:00",
+  "updatedAt": "2026-12-07T15:50:09.235+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 19.1,
-    "feelsLikeC": 17.5,
-    "humidity": 69,
-    "windKph": 18,
+    "tempC": 17.9,
+    "feelsLikeC": 16.2,
+    "humidity": 74,
+    "windKph": 17.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T15:40:09.638+08:00",
+    "observedAt": "2026-12-07T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T15:50:09.235+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "A股收评：超3800只个股飘绿，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml",
-        "publishedAt": "2026-12-07T15:34:55.000+08:00"
+        "title": "中方：坚定支持古巴维护国家主权和民族尊严",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744281.shtml",
+        "publishedAt": "2026-12-07T15:44:49.000+08:00"
       },
       {
-        "title": "中国驻纽约总领馆：望美方公正处理梁杰财遇袭身亡案",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744236.shtml",
-        "publishedAt": "2026-12-07T15:32:47.000+08:00"
+        "title": "2026东莞“厂BA”圆满收官 立讯精密夺得总冠军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744275.shtml",
+        "publishedAt": "2026-12-07T15:43:33.000+08:00"
       },
       {
-        "title": "千万收益骗局！AI包装的虚假理财平台如何给老年人步步设局？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744263.shtml",
-        "publishedAt": "2026-12-07T15:32:18.000+08:00"
+        "title": "宁夏社会救助核对系统实现自动化新升级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744258.shtml",
+        "publishedAt": "2026-12-07T15:41:17.000+08:00"
       },
       {
-        "title": "我国电力装备出口结构持续优化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744262.shtml",
-        "publishedAt": "2026-12-07T15:31:52.000+08:00"
+        "title": "巴基斯坦一矿产项目遭恐怖袭击 中方对遇难者表示深切哀悼",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744277.shtml",
+        "publishedAt": "2026-12-07T15:41:07.000+08:00"
       },
       {
-        "title": "美国华侨华人青少年在纽约举行才艺大赛",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213055.shtml",
-        "publishedAt": "2026-12-07T15:30:08.000+08:00"
+        "title": "外媒称英伟达正重新评估在中国台湾地区的部分产品出货 外交部回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744276.shtml",
+        "publishedAt": "2026-12-07T15:40:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T15:40:02.871+08:00",
+    "fetchedAt": "2026-12-07T15:50:03.079+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T15:40:08.294+08:00",
+      "fetchedAt": "2026-12-07T15:50:08.047+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T15:40:08.299+08:00",
+      "fetchedAt": "2026-12-07T15:50:08.056+08:00",
       "error": null
     }
   }
