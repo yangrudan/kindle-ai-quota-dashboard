@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T17:00:09.197+08:00",
+  "updatedAt": "2026-12-07T17:10:08.340+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T17:00:09.197+08:00",
+    "fetchedAt": "2026-12-07T17:10:08.340+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国海警舰艇编队12月7日在我钓鱼岛及其附属岛屿领海内维权巡航",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744346.shtml",
-        "publishedAt": "2026-12-07T16:57:23.000+08:00"
+        "title": "理响津门 城暖万家｜老厂房的“新细胞”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744340.shtml",
+        "publishedAt": "2026-12-07T17:09:08.000+08:00"
       },
       {
-        "title": "上海700余架警用无人机响应“110” 今年参与处警2.6万余起",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744343.shtml",
-        "publishedAt": "2026-12-07T16:57:15.000+08:00"
+        "title": "东盟加快数字经济一体化建设",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744348.shtml",
+        "publishedAt": "2026-12-07T17:05:32.000+08:00"
       },
       {
-        "title": "航天“防火衣”护机器狗勇闯火海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744320.shtml",
-        "publishedAt": "2026-12-07T16:56:29.000+08:00"
+        "title": "海内外游客共赴内蒙古冰雪盛会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744347.shtml",
+        "publishedAt": "2026-12-07T17:02:11.000+08:00"
       },
       {
-        "title": "历史学者“入局”微短剧：共情历史，专业在场",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744309.shtml",
-        "publishedAt": "2026-12-07T16:53:57.000+08:00"
+        "title": "第五届侯官论坛侯官中医药文化分论坛在福州举行",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-07/10744344.shtml",
+        "publishedAt": "2026-12-07T17:01:11.000+08:00"
       },
       {
-        "title": "银川海关携手宁夏农业农村厅助力特色农产品扬帆出海",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744342.shtml",
-        "publishedAt": "2026-12-07T16:53:55.000+08:00"
+        "title": "以实体经济智能化转型培育智能经济新形态",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-07/10744324.shtml",
+        "publishedAt": "2026-12-07T17:00:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T17:00:03.423+08:00",
+    "fetchedAt": "2026-12-07T17:10:03.120+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 39,
+          "usedPct": 56,
           "resetAt": "2026-12-07T19:22:42.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 14,
+          "usedPct": 16,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T17:00:07.941+08:00",
+      "fetchedAt": "2026-12-07T17:10:07.308+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T17:00:07.949+08:00",
+      "fetchedAt": "2026-12-07T17:10:07.316+08:00",
       "error": null
     }
   }
