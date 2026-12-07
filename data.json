@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T15:30:08.264+08:00",
+  "updatedAt": "2026-12-07T15:40:09.638+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 19.1,
-    "feelsLikeC": 17.7,
-    "humidity": 72,
-    "windKph": 17.8,
+    "feelsLikeC": 17.5,
+    "humidity": 69,
+    "windKph": 18,
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T15:30:08.265+08:00",
+    "fetchedAt": "2026-12-07T15:40:09.638+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "京津冀多地强降雪 铁路部门除雪打冰保畅通",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744242.shtml",
-        "publishedAt": "2026-12-07T15:18:52.000+08:00"
+        "title": "A股收评：超3800只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml",
+        "publishedAt": "2026-12-07T15:34:55.000+08:00"
       },
       {
-        "title": "北纬41°的雪道上，一座北方小城的3年“世界杯”之约",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744238.shtml",
-        "publishedAt": "2026-12-07T15:18:28.000+08:00"
+        "title": "中国驻纽约总领馆：望美方公正处理梁杰财遇袭身亡案",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744236.shtml",
+        "publishedAt": "2026-12-07T15:32:47.000+08:00"
       },
       {
-        "title": "探访内蒙古鄂尔多斯阳早寒春三边牧场陈列馆",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744241.shtml",
-        "publishedAt": "2026-12-07T15:16:00.000+08:00"
+        "title": "千万收益骗局！AI包装的虚假理财平台如何给老年人步步设局？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744263.shtml",
+        "publishedAt": "2026-12-07T15:32:18.000+08:00"
       },
       {
-        "title": "民盟益阳市委会开展2026年国家宪法日普法宣传活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744248.shtml",
-        "publishedAt": "2026-12-07T15:13:59.000+08:00"
+        "title": "我国电力装备出口结构持续优化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744262.shtml",
+        "publishedAt": "2026-12-07T15:31:52.000+08:00"
       },
       {
-        "title": "粤语语料库平台2.0等多项语言服务成果在穗发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744234.shtml",
-        "publishedAt": "2026-12-07T15:13:17.000+08:00"
+        "title": "美国华侨华人青少年在纽约举行才艺大赛",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213055.shtml",
+        "publishedAt": "2026-12-07T15:30:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T15:30:02.557+08:00",
+    "fetchedAt": "2026-12-07T15:40:02.871+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T15:30:07.223+08:00",
+      "fetchedAt": "2026-12-07T15:40:08.294+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T15:30:07.233+08:00",
+      "fetchedAt": "2026-12-07T15:40:08.299+08:00",
       "error": null
     }
   }
