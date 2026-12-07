@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T07:40:08.595+08:00",
+  "updatedAt": "2026-12-08T07:50:09.017+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.3,
+    "tempC": 9.4,
     "feelsLikeC": 6.6,
-    "humidity": 88,
-    "windKph": 13.7,
+    "humidity": 87,
+    "windKph": 14,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T07:40:08.595+08:00",
+    "observedAt": "2026-12-08T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T07:50:09.017+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
+        "publishedAt": "2026-12-08T07:34:13.000+08:00"
+      },
+      {
+        "title": "习言道｜中国共产党从成立之日起就把建设民族的科学的大众的中华民族新文化作为自己的使命",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-08/news1077142.shtml",
+        "publishedAt": "2026-12-08T07:31:31.000+08:00"
+      },
       {
         "title": "“中式DNA觉醒”，是审美认同更是情绪共鸣",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744604.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "泽连斯基：无法判断特朗普是不是“朋友”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744602.shtml",
         "publishedAt": "2026-12-08T07:18:12.000+08:00"
-      },
-      {
-        "title": "外媒：伊朗方面称最高领袖穆杰塔巴未授权开展核谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744601.shtml",
-        "publishedAt": "2026-12-08T06:51:55.000+08:00"
-      },
-      {
-        "title": "特斯拉与SpaceX宣布终止合并谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
-        "publishedAt": "2026-12-08T06:50:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T07:40:03.100+08:00",
+    "fetchedAt": "2026-12-08T07:50:03.320+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T12:40:08.000+08:00"
+          "resetAt": "2026-12-08T12:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T07:40:07.357+08:00",
+      "fetchedAt": "2026-12-08T07:50:07.855+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T07:40:07.384+08:00",
+      "fetchedAt": "2026-12-08T07:50:07.858+08:00",
       "error": null
     }
   }
