@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T16:10:10.261+08:00",
+  "updatedAt": "2026-12-07T16:20:37.961+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 17.6,
-    "feelsLikeC": 15.9,
-    "humidity": 74,
-    "windKph": 17.6,
+    "tempC": 17.3,
+    "feelsLikeC": 15.6,
+    "humidity": 75,
+    "windKph": 17.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T16:10:10.261+08:00",
+    "observedAt": "2026-12-07T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T16:20:37.962+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "抢抓工期 多个重大水利工程迎来新节点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744301.shtml",
-        "publishedAt": "2026-12-07T16:06:30.000+08:00"
+        "title": "京城老厂房转型时尚园区 冬日市集“升温”消费体验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744292.shtml",
+        "publishedAt": "2026-12-07T16:15:53.000+08:00"
       },
       {
-        "title": "中国海军舰载机女飞行员王梦迪：希望与航母一起去远海",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744298.shtml",
-        "publishedAt": "2026-12-07T16:05:42.000+08:00"
+        "title": "多地探索城市公交新模式 更好满足人们的出行需求",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744313.shtml",
+        "publishedAt": "2026-12-07T16:14:25.000+08:00"
       },
       {
-        "title": "歼-35A“真身”亮相：静观中国新一代隐身战机的细节之美",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml",
-        "publishedAt": "2026-12-07T16:05:36.000+08:00"
+        "title": "勇毅前行开新局——2026年中国经济回望丨服务业扩能提质 拓展经济增长新空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744280.shtml",
+        "publishedAt": "2026-12-07T16:12:29.000+08:00"
       },
       {
-        "title": "日本爱知县一列车与汽车相撞致1人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744285.shtml",
-        "publishedAt": "2026-12-07T16:04:46.000+08:00"
+        "title": "新型小型化SAR卫星亮相第十六届中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744308.shtml",
+        "publishedAt": "2026-12-07T16:12:11.000+08:00"
       },
       {
-        "title": "中国航展规模再创新高 一批航空航天创新成果首展首秀",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml",
-        "publishedAt": "2026-12-07T16:04:40.000+08:00"
+        "title": "这匹“马”不下地 专往4500米深海跑",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744315.shtml",
+        "publishedAt": "2026-12-07T16:11:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T16:10:03.151+08:00",
+    "fetchedAt": "2026-12-07T16:20:02.542+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T16:10:07.555+08:00",
+      "fetchedAt": "2026-12-07T16:20:36.490+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T16:10:07.562+08:00",
+      "fetchedAt": "2026-12-07T16:20:36.497+08:00",
       "error": null
     }
   }
