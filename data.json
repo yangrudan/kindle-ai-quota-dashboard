@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:30:08.502+08:00",
+  "updatedAt": "2026-12-08T07:40:08.595+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T07:30:08.502+08:00",
+    "fetchedAt": "2026-12-08T07:40:08.595+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“中式DNA觉醒”，是审美认同更是情绪共鸣",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744604.shtml",
+        "publishedAt": "2026-12-08T07:29:19.000+08:00"
+      },
       {
         "title": "3.8万余份孕妇血样被非法走私出境 国家安全部最新提示",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
@@ -38,14 +43,9 @@
         "title": "特斯拉与SpaceX宣布终止合并谈判",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744600.shtml",
         "publishedAt": "2026-12-08T06:50:13.000+08:00"
-      },
-      {
-        "title": "12月8日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-08/10744599.shtml",
-        "publishedAt": "2026-12-08T06:46:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T07:30:02.959+08:00",
+    "fetchedAt": "2026-12-08T07:40:03.100+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T12:30:08.000+08:00"
+          "resetAt": "2026-12-08T12:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T07:30:07.295+08:00",
+      "fetchedAt": "2026-12-08T07:40:07.357+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T07:30:07.302+08:00",
+      "fetchedAt": "2026-12-08T07:40:07.384+08:00",
       "error": null
     }
   }
