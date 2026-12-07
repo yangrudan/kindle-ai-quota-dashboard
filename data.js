@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T13:40:08.590+08:00",
+  "updatedAt": "2026-12-07T13:50:08.713+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 22,
-    "feelsLikeC": 20.9,
+    "tempC": 21.6,
+    "feelsLikeC": 20.3,
     "humidity": 66,
-    "windKph": 19.5,
+    "windKph": 19.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T13:40:08.590+08:00",
+    "observedAt": "2026-12-07T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T13:50:08.713+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "纽约市长称与特朗普通话：已批准为梁杰财家人发放签证",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744152.shtml",
-        "publishedAt": "2026-12-07T13:27:58.000+08:00"
+        "title": "一份“竞业清单”致使年薪87万新职位“泡了汤”，谁之过？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744167.shtml",
+        "publishedAt": "2026-12-07T13:42:53.000+08:00"
       },
       {
-        "title": "希腊马拉松市市长点赞东莞（松山湖）马拉松赛事",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744146.shtml",
-        "publishedAt": "2026-12-07T13:20:55.000+08:00"
+        "title": "苏丹政府称14家因冲突被破坏的制药厂已恢复运营",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744147.shtml",
+        "publishedAt": "2026-12-07T13:42:27.000+08:00"
       },
       {
-        "title": "中国最高法发布案例 坚持最严法治筑牢黄河生态屏障",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744143.shtml",
-        "publishedAt": "2026-12-07T13:19:39.000+08:00"
+        "title": "厄尔尼诺冲击菲律宾水稻生产 大米进口量创历史新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744141.shtml",
+        "publishedAt": "2026-12-07T13:41:57.000+08:00"
       },
       {
-        "title": "短道世巡赛北京站收官：中国队既要“慢慢来” 也要“跑步追”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744140.shtml",
-        "publishedAt": "2026-12-07T13:17:19.000+08:00"
+        "title": "摩洛哥南部发生客车倾覆致10人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744127.shtml",
+        "publishedAt": "2026-12-07T13:38:22.000+08:00"
       },
       {
-        "title": "良好开局看成效｜宏观政策“组合拳”精准发力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744144.shtml",
-        "publishedAt": "2026-12-07T13:14:09.000+08:00"
+        "title": "泽连斯基访英争取支持 俄乌双方继续互袭境内目标",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744126.shtml",
+        "publishedAt": "2026-12-07T13:37:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T13:40:02.882+08:00",
+    "fetchedAt": "2026-12-07T13:50:02.950+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T13:40:07.500+08:00",
+      "fetchedAt": "2026-12-07T13:50:07.673+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T13:40:07.505+08:00",
+      "fetchedAt": "2026-12-07T13:50:07.682+08:00",
       "error": null
     }
   }
