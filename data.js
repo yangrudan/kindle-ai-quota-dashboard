@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T20:00:08.075+08:00",
+  "updatedAt": "2026-12-07T20:10:08.568+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T20:00:08.075+08:00",
+    "fetchedAt": "2026-12-07T20:10:08.568+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国科学院发布关于网传“中国天眼”付费参观的情况通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744450.shtml",
+        "publishedAt": "2026-12-07T20:03:25.000+08:00"
+      },
       {
         "title": "16所贵州学校与16所马来西亚学校结对共建",
         "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744438.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "李家超晤卢森堡副首相 冀加强两地金融合作",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744434.shtml",
         "publishedAt": "2026-12-07T19:56:11.000+08:00"
-      },
-      {
-        "title": "波兰总理图斯克抵达北京开始访华",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213147.shtml",
-        "publishedAt": "2026-12-07T19:55:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T20:00:02.443+08:00",
+    "fetchedAt": "2026-12-07T20:10:02.656+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T01:00:07.000+08:00"
+          "resetAt": "2026-12-08T01:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T20:00:06.669+08:00",
+      "fetchedAt": "2026-12-07T20:10:07.235+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T20:00:06.677+08:00",
+      "fetchedAt": "2026-12-07T20:10:07.243+08:00",
       "error": null
     }
   }
