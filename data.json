@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T21:20:08.309+08:00",
+  "updatedAt": "2026-12-07T21:30:09.266+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 13.3,
     "feelsLikeC": 11.3,
-    "humidity": 78,
-    "windKph": 12.2,
+    "humidity": 77,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:20:08.309+08:00",
+    "observedAt": "2026-12-07T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T21:30:09.266+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "港交所拟明年推出人民币黄金期货 依托上金所系统交割",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744516.shtml",
-        "publishedAt": "2026-12-07T21:16:57.000+08:00"
+        "title": "2026中国网球巡回赛职业级总决赛在澳门落幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744529.shtml",
+        "publishedAt": "2026-12-07T21:27:20.000+08:00"
       },
       {
-        "title": "（走进中国乡村）浙江八百年古村“逆生长” 青春业态入驻古民居",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744513.shtml",
-        "publishedAt": "2026-12-07T21:16:51.000+08:00"
+        "title": "“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744527.shtml",
+        "publishedAt": "2026-12-07T21:27:16.000+08:00"
       },
       {
-        "title": "中国央行黄金储备“25连增” 报7894万盎司",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744517.shtml",
-        "publishedAt": "2026-12-07T21:16:01.000+08:00"
+        "title": "抗寒潮、迎降雪、保供暖 黑龙江用电负荷创历史同期新高",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744526.shtml",
+        "publishedAt": "2026-12-07T21:27:14.000+08:00"
       },
       {
-        "title": "法国宫廷御窑瓷艺珍品在上海展出",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744519.shtml",
-        "publishedAt": "2026-12-07T21:15:59.000+08:00"
+        "title": "全国电商质标委年会在杭州召开 加码布局AI电商标准化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744525.shtml",
+        "publishedAt": "2026-12-07T21:27:12.000+08:00"
       },
       {
-        "title": "西藏拉萨上演传统藏戏经典剧目",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744458.shtml",
-        "publishedAt": "2026-12-07T21:15:21.000+08:00"
+        "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744515.shtml",
+        "publishedAt": "2026-12-07T21:26:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:20:02.454+08:00",
+    "fetchedAt": "2026-12-07T21:30:03.350+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T02:20:08.000+08:00"
+          "resetAt": "2026-12-08T02:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:20:06.969+08:00",
+      "fetchedAt": "2026-12-07T21:30:08.028+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T21:20:06.977+08:00",
+      "fetchedAt": "2026-12-07T21:30:08.034+08:00",
       "error": null
     }
   }
