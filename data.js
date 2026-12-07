@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T06:10:08.578+08:00",
+  "updatedAt": "2026-12-08T06:20:09.407+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.8,
+    "tempC": 9.6,
     "feelsLikeC": 6.5,
     "humidity": 88,
-    "windKph": 18.3,
+    "windKph": 17.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T06:10:08.578+08:00",
+    "observedAt": "2026-12-08T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T06:20:09.407+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "胡塞武装称沙特空袭也门多地 致6人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744597.shtml",
+        "publishedAt": "2026-12-08T06:12:07.000+08:00"
+      },
       {
         "title": "伊朗称三艘油轮在霍尔木兹海峡附近触雷起火",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744596.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "柬埔寨继续实施开放天空政策支持经济发展",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744593.shtml",
         "publishedAt": "2026-12-08T05:54:28.000+08:00"
-      },
-      {
-        "title": "柬埔寨大米年出口量首次突破百万吨",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744592.shtml",
-        "publishedAt": "2026-12-08T05:54:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T06:10:02.926+08:00",
+    "fetchedAt": "2026-12-08T06:20:03.187+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T11:10:08.000+08:00"
+          "resetAt": "2026-12-08T11:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T06:10:07.514+08:00",
+      "fetchedAt": "2026-12-08T06:20:07.604+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T06:10:07.520+08:00",
+      "fetchedAt": "2026-12-08T06:20:07.615+08:00",
       "error": null
     }
   }
