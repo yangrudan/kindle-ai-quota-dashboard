@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T16:00:08.941+08:00",
+  "updatedAt": "2026-12-07T16:10:10.261+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T16:00:08.941+08:00",
+    "fetchedAt": "2026-12-07T16:10:10.261+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI进课堂：省时间，不能省思考",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744289.shtml",
-        "publishedAt": "2026-12-07T15:53:38.000+08:00"
+        "title": "抢抓工期 多个重大水利工程迎来新节点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744301.shtml",
+        "publishedAt": "2026-12-07T16:06:30.000+08:00"
       },
       {
-        "title": "一线调研丨一场航展如何带动一条产业链",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744172.shtml",
-        "publishedAt": "2026-12-07T15:51:18.000+08:00"
+        "title": "中国海军舰载机女飞行员王梦迪：希望与航母一起去远海",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744298.shtml",
+        "publishedAt": "2026-12-07T16:05:42.000+08:00"
       },
       {
-        "title": "陕西前10月工业投资增长4.6% 投资结构持续优化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744286.shtml",
-        "publishedAt": "2026-12-07T15:50:19.000+08:00"
+        "title": "歼-35A“真身”亮相：静观中国新一代隐身战机的细节之美",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744297.shtml",
+        "publishedAt": "2026-12-07T16:05:36.000+08:00"
       },
       {
-        "title": "各地加大关爱探访力度做实做细救助工作 保障困难群众温暖过冬",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744246.shtml",
-        "publishedAt": "2026-12-07T15:49:33.000+08:00"
+        "title": "日本爱知县一列车与汽车相撞致1人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744285.shtml",
+        "publishedAt": "2026-12-07T16:04:46.000+08:00"
       },
       {
-        "title": "沈阳开展民族团结进步促进法“五进”普法宣讲",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744273.shtml",
-        "publishedAt": "2026-12-07T15:47:41.000+08:00"
+        "title": "中国航展规模再创新高 一批航空航天创新成果首展首秀",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744299.shtml",
+        "publishedAt": "2026-12-07T16:04:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T16:00:02.768+08:00",
+    "fetchedAt": "2026-12-07T16:10:03.151+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T16:00:07.295+08:00",
+      "fetchedAt": "2026-12-07T16:10:07.555+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T16:00:07.300+08:00",
+      "fetchedAt": "2026-12-07T16:10:07.562+08:00",
       "error": null
     }
   }
