@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T16:50:07.556+08:00",
+  "updatedAt": "2026-12-07T17:00:09.197+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 16.7,
-    "feelsLikeC": 15.1,
+    "tempC": 16.5,
+    "feelsLikeC": 14.9,
     "humidity": 76,
-    "windKph": 16.4,
+    "windKph": 16.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-07T16:50:07.556+08:00",
+    "observedAt": "2026-12-07T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-07T17:00:09.197+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第十六届中国航展开幕 中国空军歼-16进行飞行表演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744330.shtml",
-        "publishedAt": "2026-12-07T16:42:06.000+08:00"
+        "title": "中国海警舰艇编队12月7日在我钓鱼岛及其附属岛屿领海内维权巡航",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744346.shtml",
+        "publishedAt": "2026-12-07T16:57:23.000+08:00"
       },
       {
-        "title": "国家铁路局发布《铁路建设工程风险管理标准》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744303.shtml",
-        "publishedAt": "2026-12-07T16:40:08.000+08:00"
+        "title": "上海700余架警用无人机响应“110” 今年参与处警2.6万余起",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744343.shtml",
+        "publishedAt": "2026-12-07T16:57:15.000+08:00"
       },
       {
-        "title": "“羊墩墩”，亮相！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744332.shtml",
-        "publishedAt": "2026-12-07T16:38:40.000+08:00"
+        "title": "航天“防火衣”护机器狗勇闯火海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744320.shtml",
+        "publishedAt": "2026-12-07T16:56:29.000+08:00"
       },
       {
-        "title": "韩国总统李在明执政以来首次从青瓦台官邸上班",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744295.shtml",
-        "publishedAt": "2026-12-07T16:35:06.000+08:00"
+        "title": "历史学者“入局”微短剧：共情历史，专业在场",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744309.shtml",
+        "publishedAt": "2026-12-07T16:53:57.000+08:00"
       },
       {
-        "title": "迎战大范围降雪 国铁沈阳局保障铁路运输安全有序",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744322.shtml",
-        "publishedAt": "2026-12-07T16:34:06.000+08:00"
+        "title": "银川海关携手宁夏农业农村厅助力特色农产品扬帆出海",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744342.shtml",
+        "publishedAt": "2026-12-07T16:53:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T16:50:02.505+08:00",
+    "fetchedAt": "2026-12-07T17:00:03.423+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 38,
+          "usedPct": 39,
           "resetAt": "2026-12-07T19:22:42.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 13,
+          "usedPct": 14,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T16:50:06.460+08:00",
+      "fetchedAt": "2026-12-07T17:00:07.941+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T16:50:06.463+08:00",
+      "fetchedAt": "2026-12-07T17:00:07.949+08:00",
       "error": null
     }
   }
