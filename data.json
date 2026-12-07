@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:30:09.266+08:00",
+  "updatedAt": "2026-12-07T21:40:38.702+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:30:09.266+08:00",
+    "fetchedAt": "2026-12-07T21:40:38.702+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以文化牵系乡情 浙江青田上演两岸温情相聚",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744531.shtml",
+        "publishedAt": "2026-12-07T21:30:34.000+08:00"
+      },
+      {
+        "title": "安徽省人大常委会原党组成员、秘书长杜延安被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744530.shtml",
+        "publishedAt": "2026-12-07T21:30:30.000+08:00"
+      },
       {
         "title": "2026中国网球巡回赛职业级总决赛在澳门落幕",
         "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744529.shtml",
@@ -33,19 +43,9 @@
         "title": "抗寒潮、迎降雪、保供暖 黑龙江用电负荷创历史同期新高",
         "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744526.shtml",
         "publishedAt": "2026-12-07T21:27:14.000+08:00"
-      },
-      {
-        "title": "全国电商质标委年会在杭州召开 加码布局AI电商标准化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744525.shtml",
-        "publishedAt": "2026-12-07T21:27:12.000+08:00"
-      },
-      {
-        "title": "索马里南部城市拜多阿发生战斗 至少40人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744515.shtml",
-        "publishedAt": "2026-12-07T21:26:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:30:03.350+08:00",
+    "fetchedAt": "2026-12-07T21:40:02.604+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T02:30:09.000+08:00"
+          "resetAt": "2026-12-08T02:40:38.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:30:08.028+08:00",
+      "fetchedAt": "2026-12-07T21:40:37.413+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T21:30:08.034+08:00",
+      "fetchedAt": "2026-12-07T21:40:37.420+08:00",
       "error": null
     }
   }
