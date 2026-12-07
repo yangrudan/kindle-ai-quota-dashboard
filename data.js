@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T22:30:09.243+08:00",
+  "updatedAt": "2026-12-07T22:40:39.304+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-07T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T22:30:09.243+08:00",
+    "fetchedAt": "2026-12-07T22:40:39.304+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026年开放数据状况报告：个人选择及工作环境均影响数据共享",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744560.shtml",
+        "publishedAt": "2026-12-07T22:32:17.000+08:00"
+      },
+      {
+        "title": "澳门高校开发双重识别荧光探针 助力准确辨识癌细胞",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744568.shtml",
+        "publishedAt": "2026-12-07T22:31:09.000+08:00"
+      },
+      {
+        "title": "“一带一路·七彩云南”汽车拉力赛收官 跨四国行程逾7000公里",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-07/10744567.shtml",
+        "publishedAt": "2026-12-07T22:29:25.000+08:00"
+      },
+      {
+        "title": "全球首条莫比乌斯环立体冰雪竞技赛道亮相呼伦贝尔冬季英雄会",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744566.shtml",
+        "publishedAt": "2026-12-07T22:28:15.000+08:00"
+      },
+      {
         "title": "美股延长交易时间，亚洲市场如何应对？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml",
         "publishedAt": "2026-12-07T22:19:23.000+08:00"
-      },
-      {
-        "title": "古代中国“达人秀”在中国国家博物馆“上演”",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-07/1213177.shtml",
-        "publishedAt": "2026-12-07T22:18:32.000+08:00"
-      },
-      {
-        "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml",
-        "publishedAt": "2026-12-07T22:13:58.000+08:00"
-      },
-      {
-        "title": "全球在研商载最大货运无人机“亮相”中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744565.shtml",
-        "publishedAt": "2026-12-07T22:11:36.000+08:00"
-      },
-      {
-        "title": "侨界专家齐聚南宁 凝聚侨智助力广西向东盟高水平开放",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744564.shtml",
-        "publishedAt": "2026-12-07T22:10:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T22:30:03.160+08:00",
+    "fetchedAt": "2026-12-07T22:40:03.693+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T03:30:08.000+08:00"
+          "resetAt": "2026-12-08T03:40:39.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T22:30:07.730+08:00",
+      "fetchedAt": "2026-12-07T22:40:37.950+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T22:30:07.737+08:00",
+      "fetchedAt": "2026-12-07T22:40:37.956+08:00",
       "error": null
     }
   }
