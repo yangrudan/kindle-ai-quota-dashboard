@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T21:40:38.702+08:00",
+  "updatedAt": "2026-12-07T21:50:09.484+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.3,
+    "tempC": 13.2,
     "feelsLikeC": 11.3,
     "humidity": 77,
     "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T21:40:38.702+08:00",
+    "observedAt": "2026-12-07T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T21:50:09.484+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744538.shtml",
+        "publishedAt": "2026-12-07T21:39:28.000+08:00"
+      },
+      {
+        "title": "人民领袖｜特殊的“同桌”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744536.shtml",
+        "publishedAt": "2026-12-07T21:31:56.000+08:00"
+      },
       {
         "title": "以文化牵系乡情 浙江青田上演两岸温情相聚",
         "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744531.shtml",
@@ -30,22 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-07T21:30:30.000+08:00"
       },
       {
-        "title": "2026中国网球巡回赛职业级总决赛在澳门落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744529.shtml",
-        "publishedAt": "2026-12-07T21:27:20.000+08:00"
-      },
-      {
-        "title": "“万千气象看四川·产业向新 民生向暖”主题采访活动在四川眉山启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744527.shtml",
-        "publishedAt": "2026-12-07T21:27:16.000+08:00"
-      },
-      {
-        "title": "抗寒潮、迎降雪、保供暖 黑龙江用电负荷创历史同期新高",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744526.shtml",
-        "publishedAt": "2026-12-07T21:27:14.000+08:00"
+        "title": "时政微周刊丨总书记的一周（11月30日—12月6日）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744528.shtml",
+        "publishedAt": "2026-12-07T21:29:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T21:40:02.604+08:00",
+    "fetchedAt": "2026-12-07T21:50:03.082+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T02:40:38.000+08:00"
+          "resetAt": "2026-12-08T02:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T21:40:37.413+08:00",
+      "fetchedAt": "2026-12-07T21:50:08.401+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T21:40:37.420+08:00",
+      "fetchedAt": "2026-12-07T21:50:08.410+08:00",
       "error": null
     }
   }
