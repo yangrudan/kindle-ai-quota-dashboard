@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-07T14:20:38.493+08:00",
+  "updatedAt": "2026-12-07T14:30:09.866+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 20.7,
-    "feelsLikeC": 19.4,
-    "humidity": 68,
-    "windKph": 19.5,
-    "windDir": "西北风",
+    "tempC": 20.3,
+    "feelsLikeC": 19,
+    "humidity": 69,
+    "windKph": 19,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-07T14:20:38.494+08:00",
+    "observedAt": "2026-12-07T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-07T14:30:09.866+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "非法采矿损毁山体植被，反向镇政府要千万元补偿？法院判了",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744162.shtml",
-        "publishedAt": "2026-12-07T14:15:30.000+08:00"
+        "title": "云岭动态第五十六期",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744195.shtml",
+        "publishedAt": "2026-12-07T14:24:31.000+08:00"
       },
       {
-        "title": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744184.shtml",
-        "publishedAt": "2026-12-07T14:14:48.000+08:00"
+        "title": "曾小娇：汇聚“新”力量 奔跑在乡村振兴一线",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-07/10744193.shtml",
+        "publishedAt": "2026-12-07T14:24:13.000+08:00"
       },
       {
-        "title": "广西阳朔漓江渔火节启幕 文体旅融合促消费",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744159.shtml",
-        "publishedAt": "2026-12-07T14:11:46.000+08:00"
+        "title": "粤港澳公益行动清理各类海漂垃圾1929公斤",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744188.shtml",
+        "publishedAt": "2026-12-07T14:23:39.000+08:00"
       },
       {
-        "title": "全球桂商代表齐聚南宁 推动做实做深“桂商兴桂”工程",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744158.shtml",
-        "publishedAt": "2026-12-07T14:10:54.000+08:00"
+        "title": "建设一个智慧校园，到底要几个App？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744199.shtml",
+        "publishedAt": "2026-12-07T14:22:51.000+08:00"
       },
       {
-        "title": "中国教育科学论坛（2026）闭幕 发布多项成果",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744157.shtml",
-        "publishedAt": "2026-12-07T14:10:12.000+08:00"
+        "title": "8000余名师生参与广东省第八届大学生艺术展演",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744190.shtml",
+        "publishedAt": "2026-12-07T14:21:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T14:20:02.849+08:00",
+    "fetchedAt": "2026-12-07T14:30:03.073+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 47,
-          "resetAt": "2026-12-07T14:22:29.000+08:00"
+          "usedPct": 13,
+          "resetAt": "2026-12-07T19:22:42.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 9,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T14:20:37.113+08:00",
+      "fetchedAt": "2026-12-07T14:30:08.826+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T14:20:37.118+08:00",
+      "fetchedAt": "2026-12-07T14:30:08.831+08:00",
       "error": null
     }
   }
