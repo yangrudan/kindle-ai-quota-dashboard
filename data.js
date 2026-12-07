@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T22:10:08.547+08:00",
+  "updatedAt": "2026-12-07T22:20:09.410+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 13.2,
     "feelsLikeC": 11.3,
     "humidity": 77,
-    "windKph": 11.9,
+    "windKph": 11.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-07T22:10:08.547+08:00",
+    "observedAt": "2026-12-07T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-07T22:20:09.410+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河北宽城：雪后的“水下长城”有多美？",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744533.shtml",
-        "publishedAt": "2026-12-07T22:02:04.000+08:00"
+        "title": "宋涛会见2026两岸企业家峰会年会与会台湾企业家代表",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744563.shtml",
+        "publishedAt": "2026-12-07T22:13:58.000+08:00"
       },
       {
-        "title": "中国西江航运干线长洲船闸年过闸货运量连续三年突破2亿吨",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744552.shtml",
-        "publishedAt": "2026-12-07T22:00:16.000+08:00"
+        "title": "全球在研商载最大货运无人机“亮相”中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744565.shtml",
+        "publishedAt": "2026-12-07T22:11:36.000+08:00"
       },
       {
-        "title": "军事专家杜文龙：中国航展展现中国空军武器装备的体系化进步",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744551.shtml",
-        "publishedAt": "2026-12-07T21:59:38.000+08:00"
+        "title": "侨界专家齐聚南宁 凝聚侨智助力广西向东盟高水平开放",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-07/10744564.shtml",
+        "publishedAt": "2026-12-07T22:10:44.000+08:00"
       },
       {
-        "title": "中企打造的印尼首座垃圾焚烧发电项目投入运营",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744554.shtml",
-        "publishedAt": "2026-12-07T21:59:32.000+08:00"
+        "title": "浙江12月最高气温纪录连续三天改写",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml",
+        "publishedAt": "2026-12-07T22:07:22.000+08:00"
       },
       {
-        "title": "中国科学院发布网传“游客有偿进入‘中国天眼’基地参观”调查结果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744550.shtml",
-        "publishedAt": "2026-12-07T21:59:30.000+08:00"
+        "title": "北京文博创意设计大赛年度总决赛举办 科技催生文博产品新形态",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744559.shtml",
+        "publishedAt": "2026-12-07T22:05:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T22:10:03.186+08:00",
+    "fetchedAt": "2026-12-07T22:20:02.945+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T03:10:08.000+08:00"
+          "resetAt": "2026-12-08T03:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T22:10:07.421+08:00",
+      "fetchedAt": "2026-12-07T22:20:07.892+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T22:10:07.425+08:00",
+      "fetchedAt": "2026-12-07T22:20:07.897+08:00",
       "error": null
     }
   }
