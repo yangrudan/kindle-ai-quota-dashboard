@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-07T11:40:09.493+08:00",
+  "updatedAt": "2026-12-07T11:50:39.971+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 22.2,
-    "feelsLikeC": 23.2,
-    "humidity": 84,
-    "windKph": 16.5,
+    "tempC": 21.8,
+    "feelsLikeC": 22.6,
+    "humidity": 81,
+    "windKph": 15.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-07T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-07T11:40:09.493+08:00",
+    "observedAt": "2026-12-07T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-07T11:50:39.971+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国际足联主席因凡蒂诺现身苏州 为2026中国足协杯冠军颁奖",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-07/10744075.shtml",
-        "publishedAt": "2026-12-07T11:33:48.000+08:00"
+        "title": "癌症患者被冒名签字11处 救命的临床试验为何要了他的命？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744108.shtml",
+        "publishedAt": "2026-12-07T11:44:04.000+08:00"
       },
       {
-        "title": "“南菜北运”启动，今冬买菜贵不贵？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744098.shtml",
-        "publishedAt": "2026-12-07T11:29:05.000+08:00"
+        "title": "京津冀多地强降雪 铁路部门除雪打冰保畅通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744102.shtml",
+        "publishedAt": "2026-12-07T11:43:08.000+08:00"
       },
       {
-        "title": "海鸥南下落脚大同文瀛湖 生态治理引来“鸟界游客”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744095.shtml",
-        "publishedAt": "2026-12-07T11:27:43.000+08:00"
+        "title": "跨越山海谋合作 海南陵水携手陕西西安共拓发展空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744101.shtml",
+        "publishedAt": "2026-12-07T11:41:18.000+08:00"
       },
       {
-        "title": "百余名专家学者江西武宁研讨生态产品价值实现路径",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-07/10744094.shtml",
-        "publishedAt": "2026-12-07T11:27:05.000+08:00"
+        "title": "从长征精神中汲取现代化建设力量（国际论坛）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-07/10744048.shtml",
+        "publishedAt": "2026-12-07T11:41:12.000+08:00"
       },
       {
-        "title": "北京降雪达暴雪量级 预计9日最高气温跌破0℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744092.shtml",
-        "publishedAt": "2026-12-07T11:26:55.000+08:00"
+        "title": "两岸观察丨“倚外谋独”终成空 “台独”大梦必破灭",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744073.shtml",
+        "publishedAt": "2026-12-07T11:40:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-07T11:40:03.463+08:00",
+    "fetchedAt": "2026-12-07T11:50:03.119+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:40:08.274+08:00",
+      "fetchedAt": "2026-12-07T11:50:36.904+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-07T11:40:08.278+08:00",
+      "fetchedAt": "2026-12-07T11:50:36.908+08:00",
       "error": null
     }
   }
