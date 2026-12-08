@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:00:11.252+08:00",
+  "updatedAt": "2026-12-08T08:10:09.448+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T08:00:11.252+08:00",
+    "fetchedAt": "2026-12-08T08:10:09.448+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央气象台发布暴雪、寒潮蓝色预警",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744610.shtml",
+        "publishedAt": "2026-12-08T08:03:31.000+08:00"
+      },
+      {
+        "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744611.shtml",
+        "publishedAt": "2026-12-08T08:01:39.000+08:00"
+      },
       {
         "title": "CBA常规赛：北京控股队战胜四川锦城队",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213184.shtml",
@@ -33,19 +43,9 @@
         "title": "免疫力长期低下增加癌症风险！记住“3做2不做”帮你提升免疫力",
         "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744607.shtml",
         "publishedAt": "2026-12-08T07:44:50.000+08:00"
-      },
-      {
-        "title": "最低一条一百元 AI仿冒名人带货视频可批量定制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
-        "publishedAt": "2026-12-08T07:34:13.000+08:00"
-      },
-      {
-        "title": "习言道｜中国共产党从成立之日起就把建设民族的科学的大众的中华民族新文化作为自己的使命",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-08/news1077142.shtml",
-        "publishedAt": "2026-12-08T07:31:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T08:00:03.195+08:00",
+    "fetchedAt": "2026-12-08T08:10:03.423+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T13:00:11.000+08:00"
+          "resetAt": "2026-12-08T13:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 23,
-          "resetAt": "2026-12-14T09:22:29.000+08:00"
+          "resetAt": "2026-12-14T09:22:30.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T08:00:09.965+08:00",
+      "fetchedAt": "2026-12-08T08:10:06.758+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T08:00:09.974+08:00",
+      "fetchedAt": "2026-12-08T08:10:06.768+08:00",
       "error": null
     }
   }
