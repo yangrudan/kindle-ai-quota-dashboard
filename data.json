@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:00:08.570+08:00",
+  "updatedAt": "2026-12-08T18:10:08.119+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T18:00:08.570+08:00",
+    "fetchedAt": "2026-12-08T18:10:08.119+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "青海省成品油市场智慧监管平台全面建成投运",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
+        "publishedAt": "2026-12-08T18:05:23.000+08:00"
+      },
+      {
+        "title": "韩政府拟将刑责年龄下调为“不满13周岁”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745009.shtml",
+        "publishedAt": "2026-12-08T18:00:11.000+08:00"
+      },
       {
         "title": "“国粹岐黄 健康沈阳—冬补藏安康”中医药文化市集活动在沈阳举行",
         "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744979.shtml",
@@ -33,19 +43,9 @@
         "title": "南方人最怕的湿冷上线，北方多地寒冷堪比大寒！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745006.shtml",
         "publishedAt": "2026-12-08T17:48:18.000+08:00"
-      },
-      {
-        "title": "福州乌龙江湿地公园水杉林“变装”迎游人",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744977.shtml",
-        "publishedAt": "2026-12-08T17:46:18.000+08:00"
-      },
-      {
-        "title": "警惕虚假天气信息、事故谣言（2026·12·08）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745004.shtml",
-        "publishedAt": "2026-12-08T17:42:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T18:00:03.255+08:00",
+    "fetchedAt": "2026-12-08T18:10:02.893+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T18:00:07.241+08:00",
+      "fetchedAt": "2026-12-08T18:10:07.153+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T18:00:07.247+08:00",
+      "fetchedAt": "2026-12-08T18:10:07.158+08:00",
       "error": null
     }
   }
