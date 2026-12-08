@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:40:10.410+08:00",
+  "updatedAt": "2026-12-08T10:50:11.025+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 9.9,
     "feelsLikeC": 7.1,
     "humidity": 78,
-    "windKph": 12.6,
+    "windKph": 13,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T10:40:10.410+08:00",
+    "observedAt": "2026-12-08T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T10:50:11.025+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一居民小区查实41家“幽灵药房” 网络药品销售怎样守住安全关？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744694.shtml",
+        "publishedAt": "2026-12-08T10:45:51.000+08:00"
+      },
+      {
+        "title": "旧塘焕新“蟹”逅机遇 银川兴庆盐碱地里闯出振兴新路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744693.shtml",
+        "publishedAt": "2026-12-08T10:43:11.000+08:00"
+      },
       {
         "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744689.shtml",
@@ -33,19 +43,9 @@
         "title": "中老警方取得联合打击电诈新战果",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744687.shtml",
         "publishedAt": "2026-12-08T10:31:57.000+08:00"
-      },
-      {
-        "title": "【光明论坛】从消费基础设施建设看扩内需的战略纵深",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744685.shtml",
-        "publishedAt": "2026-12-08T10:28:55.000+08:00"
-      },
-      {
-        "title": "全球媒体关注丨新型装备亮相珠海航展 成为境外媒体关注焦点",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744683.shtml",
-        "publishedAt": "2026-12-08T10:21:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T10:40:03.852+08:00",
+    "fetchedAt": "2026-12-08T10:50:03.948+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 18,
           "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 24,
+          "usedPct": 26,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T10:40:08.585+08:00",
+      "fetchedAt": "2026-12-08T10:50:09.570+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T10:40:08.594+08:00",
+      "fetchedAt": "2026-12-08T10:50:09.577+08:00",
       "error": null
     }
   }
