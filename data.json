@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T14:20:08.996+08:00",
+  "updatedAt": "2026-12-08T14:30:09.686+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.3,
     "feelsLikeC": 7,
-    "humidity": 73,
-    "windKph": 15.5,
+    "humidity": 72,
+    "windKph": 15.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T14:20:08.996+08:00",
+    "observedAt": "2026-12-08T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T14:30:09.686+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“同唱一首歌”到“同为一家人”的玉溪实践——玉溪市以创建工作推动民族团结进步促进法落地落实",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744783.shtml",
-        "publishedAt": "2026-12-08T14:16:45.000+08:00"
+        "title": "包装上信息不详 货架上小字难辨 新鲜零食标签信息隐身为哪般？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744797.shtml",
+        "publishedAt": "2026-12-08T14:27:05.000+08:00"
       },
       {
-        "title": "量子科技“走近”青春——社省委科普工作委员会开展首场活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744785.shtml",
-        "publishedAt": "2026-12-08T14:13:21.000+08:00"
+        "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744796.shtml",
+        "publishedAt": "2026-12-08T14:25:43.000+08:00"
       },
       {
-        "title": "济南市委统一战线工作领导小组成员单位联络员培训班举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744787.shtml",
-        "publishedAt": "2026-12-08T14:13:11.000+08:00"
+        "title": "一场“建设力”实践，如何让新阶层从“聚起来”走向“有作为”？",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744792.shtml",
+        "publishedAt": "2026-12-08T14:22:17.000+08:00"
       },
       {
-        "title": "“走进教育看发展”党外人士调研活动举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744786.shtml",
-        "publishedAt": "2026-12-08T14:13:07.000+08:00"
+        "title": "尼日利亚宣布本轮埃博拉疫情结束",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744780.shtml",
+        "publishedAt": "2026-12-08T14:21:35.000+08:00"
       },
       {
-        "title": "长春市知联会召开“知无不言”主题资政建言交流会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744784.shtml",
-        "publishedAt": "2026-12-08T14:09:24.000+08:00"
+        "title": "AI聊天搭子,靠谱吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744793.shtml",
+        "publishedAt": "2026-12-08T14:18:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T14:20:03.460+08:00",
+    "fetchedAt": "2026-12-08T14:30:03.142+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 78,
-          "resetAt": "2026-12-08T14:29:19.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-08T19:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T14:20:07.797+08:00",
+      "fetchedAt": "2026-12-08T14:30:08.578+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T14:20:07.806+08:00",
+      "fetchedAt": "2026-12-08T14:30:08.588+08:00",
       "error": null
     }
   }
