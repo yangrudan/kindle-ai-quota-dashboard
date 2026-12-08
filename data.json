@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:30:10.786+08:00",
+  "updatedAt": "2026-12-08T17:40:08.102+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T17:30:10.787+08:00",
+    "fetchedAt": "2026-12-08T17:40:08.102+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国邮政集团广西壮族自治区分公司副总经理成利接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744991.shtml",
-        "publishedAt": "2026-12-08T17:24:09.000+08:00"
+        "title": "《首善答卷·展翼十年∣宏图筑城》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744907.shtml",
+        "publishedAt": "2026-12-08T17:32:27.000+08:00"
       },
       {
-        "title": "广东省人大常委会原委员何宁卡被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744990.shtml",
-        "publishedAt": "2026-12-08T17:23:23.000+08:00"
+        "title": "新疆电网智能变电站建设取得新进展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744989.shtml",
+        "publishedAt": "2026-12-08T17:30:35.000+08:00"
       },
       {
-        "title": "印度总理莫迪将访问捷克、加拿大、美国和比利时",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744992.shtml",
-        "publishedAt": "2026-12-08T17:17:51.000+08:00"
+        "title": "中欧业界代表热议中欧职业教育与高技能人才发展",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-08/10744988.shtml",
+        "publishedAt": "2026-12-08T17:30:33.000+08:00"
       },
       {
-        "title": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744981.shtml",
-        "publishedAt": "2026-12-08T17:13:14.000+08:00"
+        "title": "2026年“中非人文交流年”闭幕式在京举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744987.shtml",
+        "publishedAt": "2026-12-08T17:30:31.000+08:00"
       },
       {
-        "title": "中国驻日使馆提醒中国公民注意安全",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744960.shtml",
-        "publishedAt": "2026-12-08T17:09:18.000+08:00"
+        "title": "（乡村行·看振兴）湖北夷陵：一坛冬味出深山",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744985.shtml",
+        "publishedAt": "2026-12-08T17:30:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T17:30:02.785+08:00",
+    "fetchedAt": "2026-12-08T17:40:02.814+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 92,
+          "usedPct": 93,
           "resetAt": "2026-12-08T19:57:24.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T17:30:07.872+08:00",
+      "fetchedAt": "2026-12-08T17:40:06.905+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T17:30:07.882+08:00",
+      "fetchedAt": "2026-12-08T17:40:06.911+08:00",
       "error": null
     }
   }
