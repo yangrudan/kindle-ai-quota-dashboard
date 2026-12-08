@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:10:08.534+08:00",
+  "updatedAt": "2026-12-08T14:20:08.996+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@
     "windKph": 15.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T14:10:08.534+08:00",
+    "observedAt": "2026-12-08T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T14:20:08.996+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "11月中国货物贸易进出口总值同比增27.8%",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10744779.shtml",
-        "publishedAt": "2026-12-08T14:03:16.000+08:00"
+        "title": "从“同唱一首歌”到“同为一家人”的玉溪实践——玉溪市以创建工作推动民族团结进步促进法落地落实",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744783.shtml",
+        "publishedAt": "2026-12-08T14:16:45.000+08:00"
       },
       {
-        "title": "商务部专家：中国服务贸易发展大致经历四次形态跃迁",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744776.shtml",
-        "publishedAt": "2026-12-08T14:00:52.000+08:00"
+        "title": "量子科技“走近”青春——社省委科普工作委员会开展首场活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744785.shtml",
+        "publishedAt": "2026-12-08T14:13:21.000+08:00"
       },
       {
-        "title": "突破3亿！手机地震预警构筑全民“随身防线”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744772.shtml",
-        "publishedAt": "2026-12-08T14:00:14.000+08:00"
+        "title": "济南市委统一战线工作领导小组成员单位联络员培训班举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744787.shtml",
+        "publishedAt": "2026-12-08T14:13:11.000+08:00"
       },
       {
-        "title": "中外创作者以画笔镜头呈现山西古建之美",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744774.shtml",
-        "publishedAt": "2026-12-08T14:00:04.000+08:00"
+        "title": "“走进教育看发展”党外人士调研活动举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744786.shtml",
+        "publishedAt": "2026-12-08T14:13:07.000+08:00"
       },
       {
-        "title": "梁杰财遇袭身亡案12岁嫌疑人前科较多 特朗普：绝不能放任其恶行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744781.shtml",
-        "publishedAt": "2026-12-08T13:59:42.000+08:00"
+        "title": "长春市知联会召开“知无不言”主题资政建言交流会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744784.shtml",
+        "publishedAt": "2026-12-08T14:09:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T14:10:03.199+08:00",
+    "fetchedAt": "2026-12-08T14:20:03.460+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 74,
+          "usedPct": 78,
           "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 35,
+          "usedPct": 36,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T14:10:07.298+08:00",
+      "fetchedAt": "2026-12-08T14:20:07.797+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T14:10:07.309+08:00",
+      "fetchedAt": "2026-12-08T14:20:07.806+08:00",
       "error": null
     }
   }
