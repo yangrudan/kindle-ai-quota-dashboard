@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T13:50:09.449+08:00",
+  "updatedAt": "2026-12-08T14:00:11.436+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.4,
-    "feelsLikeC": 7.1,
+    "tempC": 10.3,
+    "feelsLikeC": 7,
     "humidity": 73,
-    "windKph": 15.3,
+    "windKph": 15.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T13:50:09.450+08:00",
+    "observedAt": "2026-12-08T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T14:00:11.437+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "F1阿布扎比大奖赛正赛：维斯塔潘夺冠",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213253.shtml",
+        "publishedAt": "2026-12-08T13:52:05.000+08:00"
+      },
+      {
+        "title": "梁杰财案两名嫌疑人被控谋杀 特朗普称嫌疑人必须付出“更大代价”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744764.shtml",
+        "publishedAt": "2026-12-08T13:49:57.000+08:00"
+      },
       {
         "title": "巴黎圣母院六扇现代彩色玻璃花窗正式亮相",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213247.shtml",
@@ -33,19 +43,9 @@
         "title": "同框2026｜刷屏的是一个流行词，留下的是这一年",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213236.shtml",
         "publishedAt": "2026-12-08T13:35:16.000+08:00"
-      },
-      {
-        "title": "最新报告估2045年末中国航空公司客机机队规模达9320架",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744766.shtml",
-        "publishedAt": "2026-12-08T13:33:26.000+08:00"
-      },
-      {
-        "title": "新股上市，中一签最高赚20万",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744767.shtml",
-        "publishedAt": "2026-12-08T13:33:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T13:50:03.714+08:00",
+    "fetchedAt": "2026-12-08T14:00:03.836+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 71,
+          "usedPct": 73,
           "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 34,
+          "usedPct": 35,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T13:50:08.206+08:00",
+      "fetchedAt": "2026-12-08T14:00:08.846+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T13:50:08.215+08:00",
+      "fetchedAt": "2026-12-08T14:00:08.856+08:00",
       "error": null
     }
   }
