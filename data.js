@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T19:00:07.532+08:00",
+  "updatedAt": "2026-12-08T19:10:09.059+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T19:00:07.532+08:00",
+    "fetchedAt": "2026-12-08T19:10:09.059+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东西问·人物丨吕思清：一曲《梁祝》，何以连中西？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-08/10745016.shtml",
-        "publishedAt": "2026-12-08T18:51:10.000+08:00"
+        "title": "全球最大级别甲醇双燃料集装箱船在辽宁大连命名",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745020.shtml",
+        "publishedAt": "2026-12-08T19:03:38.000+08:00"
       },
       {
-        "title": "因海况不佳 福州马尾至马祖“小三通”航线将双向停航",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745027.shtml",
-        "publishedAt": "2026-12-08T18:49:56.000+08:00"
+        "title": "中国侨商投资（广西）大会在南宁开幕",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-08/10745017.shtml",
+        "publishedAt": "2026-12-08T19:01:22.000+08:00"
       },
       {
-        "title": "2026年“海上论道”主题论坛在沪举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745028.shtml",
-        "publishedAt": "2026-12-08T18:49:52.000+08:00"
+        "title": "“2026年中华文化大乐园——马来西亚怡保园”开园",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-08/10745050.shtml",
+        "publishedAt": "2026-12-08T19:00:22.000+08:00"
       },
       {
-        "title": "企业点单、专家配课 上海把科创企业现代治理服务送进园区",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745041.shtml",
-        "publishedAt": "2026-12-08T18:49:44.000+08:00"
+        "title": "中缅边境云南芒海通道今年出入境客流破80万人次",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10745049.shtml",
+        "publishedAt": "2026-12-08T19:00:04.000+08:00"
       },
       {
-        "title": "上海市光彩会举行光彩事业活动日 张峰当选会长",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745042.shtml",
-        "publishedAt": "2026-12-08T18:49:42.000+08:00"
+        "title": "世界玉文化展12月在长沙开展 集结1215件（组）玉器珍品",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745048.shtml",
+        "publishedAt": "2026-12-08T19:00:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T19:00:02.814+08:00",
+    "fetchedAt": "2026-12-08T19:10:03.168+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T19:00:06.300+08:00",
+      "fetchedAt": "2026-12-08T19:10:07.881+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T19:00:06.307+08:00",
+      "fetchedAt": "2026-12-08T19:10:07.890+08:00",
       "error": null
     }
   }
