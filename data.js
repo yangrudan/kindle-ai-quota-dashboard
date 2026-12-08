@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T08:20:10.173+08:00",
+  "updatedAt": "2026-12-08T08:30:08.662+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.5,
+    "tempC": 9.6,
     "feelsLikeC": 6.7,
-    "humidity": 85,
-    "windKph": 14.3,
+    "humidity": 83,
+    "windKph": 14.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T08:20:10.173+08:00",
+    "observedAt": "2026-12-08T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T08:30:08.662+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国代表：医务人员和设施不能成为军事行动的目标",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744618.shtml",
+        "publishedAt": "2026-12-08T08:22:20.000+08:00"
+      },
       {
         "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中国外骨骼机器人加速“走进”康养未来",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744612.shtml",
         "publishedAt": "2026-12-08T08:06:53.000+08:00"
-      },
-      {
-        "title": "中央气象台发布暴雪、寒潮蓝色预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744610.shtml",
-        "publishedAt": "2026-12-08T08:03:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T08:20:03.673+08:00",
+    "fetchedAt": "2026-12-08T08:30:03.271+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T13:20:10.000+08:00"
+          "resetAt": "2026-12-08T13:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T08:20:08.880+08:00",
+      "fetchedAt": "2026-12-08T08:30:07.493+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T08:20:08.885+08:00",
+      "fetchedAt": "2026-12-08T08:30:07.502+08:00",
       "error": null
     }
   }
