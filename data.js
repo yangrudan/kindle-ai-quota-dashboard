@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T23:40:08.356+08:00",
+  "updatedAt": "2026-12-08T23:50:08.244+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.9,
     "feelsLikeC": 5.5,
-    "humidity": 93,
-    "windKph": 10.8,
+    "humidity": 94,
+    "windKph": 11,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:40:08.356+08:00",
+    "observedAt": "2026-12-08T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T23:50:08.245+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "赵乐际同智利参议长努涅斯会谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745177.shtml",
+        "publishedAt": "2026-12-08T23:48:00.000+08:00"
+      },
+      {
+        "title": "尼泊尔将“8·26”泥石流灾区认定期限延长3个月",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745205.shtml",
+        "publishedAt": "2026-12-08T23:47:32.000+08:00"
+      },
+      {
+        "title": "谢国民：AI时代 正大再尝 “头啖汤”",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10745204.shtml",
+        "publishedAt": "2026-12-08T23:46:50.000+08:00"
+      },
       {
         "title": "“陇原助残创”助残障人士指尖技艺变“指尖经济”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745198.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "第三届全国青少年三大球运动会迎来首场比赛 重庆U16男足首战告捷",
         "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745203.shtml",
         "publishedAt": "2026-12-08T23:32:25.000+08:00"
-      },
-      {
-        "title": "2026年西藏墨脱县文旅宣传暨招商引资推介会在拉萨举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745202.shtml",
-        "publishedAt": "2026-12-08T23:31:03.000+08:00"
-      },
-      {
-        "title": "应对极端天气 西藏统筹推进“地空天”一体化综合气象观测体系建设",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745201.shtml",
-        "publishedAt": "2026-12-08T23:30:01.000+08:00"
-      },
-      {
-        "title": "中国航展三十年，一场展如何重写一座城",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745200.shtml",
-        "publishedAt": "2026-12-08T23:28:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:40:02.859+08:00",
+    "fetchedAt": "2026-12-08T23:50:02.867+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:40:08.000+08:00"
+          "resetAt": "2026-12-09T04:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:40:07.136+08:00",
+      "fetchedAt": "2026-12-08T23:50:07.254+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T23:40:07.143+08:00",
+      "fetchedAt": "2026-12-08T23:50:07.262+08:00",
       "error": null
     }
   }
