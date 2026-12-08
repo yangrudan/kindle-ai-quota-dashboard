@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T10:10:08.293+08:00",
+  "updatedAt": "2026-12-08T10:20:09.890+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 12.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T10:10:08.293+08:00",
+    "observedAt": "2026-12-08T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T10:20:09.890+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京检察机关依法对田学斌涉嫌受贿案提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744672.shtml",
-        "publishedAt": "2026-12-08T10:01:21.000+08:00"
+        "title": "是文艺的故事，也是时代的故事",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744680.shtml",
+        "publishedAt": "2026-12-08T10:15:36.000+08:00"
       },
       {
-        "title": "黑龙江省工商联亮出民营经济服务成绩单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744667.shtml",
-        "publishedAt": "2026-12-08T09:58:49.000+08:00"
+        "title": "AI时代 手搓为何能成为年度流行语？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744679.shtml",
+        "publishedAt": "2026-12-08T10:13:16.000+08:00"
       },
       {
-        "title": "大雪节气 广西南宁上演“冬日反差”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744665.shtml",
-        "publishedAt": "2026-12-08T09:58:25.000+08:00"
+        "title": "新疆生产建设兵团发展和改革委员会原副主任梁琦接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744677.shtml",
+        "publishedAt": "2026-12-08T10:12:36.000+08:00"
       },
       {
-        "title": "《首善答卷·展翼十年∣落笔千年》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744641.shtml",
-        "publishedAt": "2026-12-08T09:58:11.000+08:00"
+        "title": "滁河发生2026年第2号洪水",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
+        "publishedAt": "2026-12-08T10:09:41.000+08:00"
       },
       {
-        "title": "金价回涨 换金卖金小心“踩坑”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744669.shtml",
-        "publishedAt": "2026-12-08T09:58:09.000+08:00"
+        "title": "中新网评马拉松选手向志愿者吐水：赛道失德不能一禁了之",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744673.shtml",
+        "publishedAt": "2026-12-08T10:07:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T10:10:02.761+08:00",
+    "fetchedAt": "2026-12-08T10:20:03.348+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T10:10:07.254+08:00",
+      "fetchedAt": "2026-12-08T10:20:07.837+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T10:10:07.257+08:00",
+      "fetchedAt": "2026-12-08T10:20:07.845+08:00",
       "error": null
     }
   }
