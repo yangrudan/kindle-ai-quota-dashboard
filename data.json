@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T15:10:08.950+08:00",
+  "updatedAt": "2026-12-08T15:20:09.141+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.2,
+    "tempC": 10.1,
     "feelsLikeC": 7,
     "humidity": 73,
-    "windKph": 14.4,
+    "windKph": 14,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:10:08.950+08:00",
+    "observedAt": "2026-12-08T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T15:20:09.141+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "聚焦人工智能赋能高质量发展 第三届“京沪论坛”在京举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744832.shtml",
-        "publishedAt": "2026-12-08T15:04:15.000+08:00"
+        "title": "奥黛丽·塔图亮相海南岛国际电影节大师班",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744851.shtml",
+        "publishedAt": "2026-12-08T15:13:28.000+08:00"
       },
       {
-        "title": "山东长岛南北长山旅游景区获评国家5A级旅游景区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744828.shtml",
-        "publishedAt": "2026-12-08T15:02:27.000+08:00"
+        "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744843.shtml",
+        "publishedAt": "2026-12-08T15:13:00.000+08:00"
       },
       {
-        "title": "最强厄尔尼诺来了，今年是个暖冬，冬天就不会冷了？真相来了！丨中新真探",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744829.shtml",
-        "publishedAt": "2026-12-08T15:00:13.000+08:00"
+        "title": "她在北京做风筝 布吕娜·杜马尔个展“夜幕华服”在京开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744844.shtml",
+        "publishedAt": "2026-12-08T15:12:30.000+08:00"
       },
       {
-        "title": "陕西省安康市汉滨区委统战部开展民族团结普法宣传暨健康义诊活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744836.shtml",
-        "publishedAt": "2026-12-08T15:00:13.000+08:00"
+        "title": "绥芬河片区：多项“首”字成果领跑沿边开放",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744842.shtml",
+        "publishedAt": "2026-12-08T15:11:04.000+08:00"
       },
       {
-        "title": "@求职者 服务业就业机会等着你",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744824.shtml",
-        "publishedAt": "2026-12-08T14:59:31.000+08:00"
+        "title": "第五届黄河流域人力资源服务高质量发展推进会在太原举办",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744849.shtml",
+        "publishedAt": "2026-12-08T15:10:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:10:02.912+08:00",
+    "fetchedAt": "2026-12-08T15:20:03.071+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@
         {
           "name": "周",
           "usedPct": 36,
-          "resetAt": "2026-12-14T09:22:30.000+08:00"
+          "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T15:10:07.152+08:00",
+      "fetchedAt": "2026-12-08T15:20:07.781+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T15:10:07.156+08:00",
+      "fetchedAt": "2026-12-08T15:20:07.788+08:00",
       "error": null
     }
   }
