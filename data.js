@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T18:40:08.435+08:00",
+  "updatedAt": "2026-12-08T18:50:08.730+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 9.3,
-    "feelsLikeC": 7.2,
+    "feelsLikeC": 7.3,
     "humidity": 84,
-    "windKph": 8,
+    "windKph": 7.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T18:40:08.436+08:00",
+    "observedAt": "2026-12-08T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T18:50:08.730+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "习近平会见波兰总理图斯克",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745026.shtml",
-        "publishedAt": "2026-12-08T18:30:05.000+08:00"
+        "title": "山东东营“鸟浪IP”架起鲁台交流连心桥",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745036.shtml",
+        "publishedAt": "2026-12-08T18:43:07.000+08:00"
       },
       {
-        "title": "东西问丨沈卫荣：“壤塘模式”为宗教与中国现代化发展相适应带来哪些启示？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-08/10745014.shtml",
-        "publishedAt": "2026-12-08T18:29:16.000+08:00"
+        "title": "2026年新产季临沧夏威夷果出口70余吨 销往韩国俄罗斯等",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745037.shtml",
+        "publishedAt": "2026-12-08T18:43:05.000+08:00"
       },
       {
-        "title": "无印良品回应“过度服务”争议：反馈集中的服务已取消",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745013.shtml",
-        "publishedAt": "2026-12-08T18:22:40.000+08:00"
+        "title": "作家王跃文最新长篇《种阳春》书写人与土地间的深层连接",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745038.shtml",
+        "publishedAt": "2026-12-08T18:43:03.000+08:00"
       },
       {
-        "title": "中国最高检挂牌督办福建宁德吉坑隧道火灾事故案",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745018.shtml",
-        "publishedAt": "2026-12-08T18:18:44.000+08:00"
+        "title": "赫哲族伊玛堪数字赋能“活”起来",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745039.shtml",
+        "publishedAt": "2026-12-08T18:43:01.000+08:00"
       },
       {
-        "title": "本轮大范围降雪降温进入尾声 后续两股冷空气接连来袭",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745019.shtml",
-        "publishedAt": "2026-12-08T18:17:14.000+08:00"
+        "title": "山西建设乡镇（街道）区域养老服务中心614个 村社站点8810个",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745040.shtml",
+        "publishedAt": "2026-12-08T18:42:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T18:40:02.965+08:00",
+    "fetchedAt": "2026-12-08T18:50:03.332+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T18:40:06.975+08:00",
+      "fetchedAt": "2026-12-08T18:50:07.810+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T18:40:06.980+08:00",
+      "fetchedAt": "2026-12-08T18:50:07.817+08:00",
       "error": null
     }
   }
