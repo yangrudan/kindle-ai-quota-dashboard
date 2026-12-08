@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T10:20:09.890+08:00",
+  "updatedAt": "2026-12-08T10:30:09.195+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10,
-    "feelsLikeC": 7.2,
+    "tempC": 9.9,
+    "feelsLikeC": 7.1,
     "humidity": 78,
-    "windKph": 12.3,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T10:20:09.890+08:00",
+    "observedAt": "2026-12-08T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T10:30:09.195+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球媒体关注丨新型装备亮相珠海航展 成为境外媒体关注焦点",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744683.shtml",
+        "publishedAt": "2026-12-08T10:21:36.000+08:00"
+      },
+      {
+        "title": "“期待中国继续在全球金融治理中发挥重要作用”——访金融稳定理事会主席、英格兰银行行长安德鲁·贝利",
+        "url": "https://www.chinanews.com.cn/kong/2026/12-08/10744682.shtml",
+        "publishedAt": "2026-12-08T10:18:12.000+08:00"
+      },
       {
         "title": "是文艺的故事，也是时代的故事",
         "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744680.shtml",
@@ -33,19 +43,9 @@
         "title": "新疆生产建设兵团发展和改革委员会原副主任梁琦接受审查调查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744677.shtml",
         "publishedAt": "2026-12-08T10:12:36.000+08:00"
-      },
-      {
-        "title": "滁河发生2026年第2号洪水",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744675.shtml",
-        "publishedAt": "2026-12-08T10:09:41.000+08:00"
-      },
-      {
-        "title": "中新网评马拉松选手向志愿者吐水：赛道失德不能一禁了之",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744673.shtml",
-        "publishedAt": "2026-12-08T10:07:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T10:20:03.348+08:00",
+    "fetchedAt": "2026-12-08T10:30:03.332+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T10:20:07.837+08:00",
+      "fetchedAt": "2026-12-08T10:30:08.140+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T10:20:07.845+08:00",
+      "fetchedAt": "2026-12-08T10:30:08.150+08:00",
       "error": null
     }
   }
