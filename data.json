@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T10:50:11.025+08:00",
+  "updatedAt": "2026-12-08T11:00:12.942+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.9,
-    "feelsLikeC": 7.1,
+    "feelsLikeC": 7,
     "humidity": 78,
-    "windKph": 13,
+    "windKph": 13.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T10:50:11.025+08:00",
+    "observedAt": "2026-12-08T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T11:00:12.943+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,19 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744696.shtml",
+        "publishedAt": "2026-12-08T10:49:42.000+08:00"
+      },
+      {
         "title": "一居民小区查实41家“幽灵药房” 网络药品销售怎样守住安全关？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744694.shtml",
         "publishedAt": "2026-12-08T10:45:51.000+08:00"
+      },
+      {
+        "title": "湖南韶山：红色IP成为青年婚俗新选择",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744690.shtml",
+        "publishedAt": "2026-12-08T10:44:59.000+08:00"
       },
       {
         "title": "旧塘焕新“蟹”逅机遇 银川兴庆盐碱地里闯出振兴新路",
@@ -33,19 +43,9 @@
         "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744689.shtml",
         "publishedAt": "2026-12-08T10:33:45.000+08:00"
-      },
-      {
-        "title": "A股三大指数集体翻红，超4400只个股上涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744688.shtml",
-        "publishedAt": "2026-12-08T10:32:27.000+08:00"
-      },
-      {
-        "title": "中老警方取得联合打击电诈新战果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744687.shtml",
-        "publishedAt": "2026-12-08T10:31:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T10:50:03.948+08:00",
+    "fetchedAt": "2026-12-08T11:00:03.312+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 18,
+          "usedPct": 26,
           "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 26,
+          "usedPct": 27,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T10:50:09.570+08:00",
+      "fetchedAt": "2026-12-08T11:00:08.104+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T10:50:09.577+08:00",
+      "fetchedAt": "2026-12-08T11:00:08.109+08:00",
       "error": null
     }
   }
