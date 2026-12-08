@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T06:00:09.525+08:00",
+  "updatedAt": "2026-12-09T06:10:10.099+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T06:00:09.525+08:00",
+    "fetchedAt": "2026-12-09T06:10:10.099+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745232.shtml",
+        "publishedAt": "2026-12-09T05:59:18.000+08:00"
+      },
+      {
+        "title": "阿富汗称对巴基斯坦境内目标实施报复性空袭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745231.shtml",
+        "publishedAt": "2026-12-09T05:57:52.000+08:00"
+      },
       {
         "title": "中俄蒙举行安全事务高级代表会晤",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745230.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美国纽约加强地铁安保部署 增派警员和国民警卫队",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745228.shtml",
         "publishedAt": "2026-12-09T05:52:38.000+08:00"
-      },
-      {
-        "title": "美众议员奥卡西奥－科尔特斯宣布2028年将竞选参议员接替舒默",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745227.shtml",
-        "publishedAt": "2026-12-09T05:49:50.000+08:00"
-      },
-      {
-        "title": "中国驻慕尼黑总领事：中国与德国巴伐利亚州各层级各领域交往密切",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745226.shtml",
-        "publishedAt": "2026-12-09T05:49:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T06:00:03.857+08:00",
+    "fetchedAt": "2026-12-09T06:10:03.334+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T11:00:09.000+08:00"
+          "resetAt": "2026-12-09T11:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T06:00:07.887+08:00",
+      "fetchedAt": "2026-12-09T06:10:08.194+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T06:00:07.893+08:00",
+      "fetchedAt": "2026-12-09T06:10:08.204+08:00",
       "error": null
     }
   }
