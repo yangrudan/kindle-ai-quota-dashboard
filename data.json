@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T09:00:08.395+08:00",
+  "updatedAt": "2026-12-08T09:10:09.589+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 9.8,
-    "feelsLikeC": 6.9,
-    "humidity": 81,
-    "windKph": 14.4,
+    "feelsLikeC": 6.8,
+    "humidity": 80,
+    "windKph": 14,
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:00:08.395+08:00",
+    "fetchedAt": "2026-12-08T09:10:09.590+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "存量时代的城市中，办公室如何“接住”年轻人的梦想？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744627.shtml",
+        "publishedAt": "2026-12-08T08:59:22.000+08:00"
+      },
+      {
+        "title": "AI代聊、虚假人设：网络交友小心踩雷",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
+        "publishedAt": "2026-12-08T08:52:43.000+08:00"
+      },
       {
         "title": "警惕！一顿炸鸡配可乐，诱发急性胰腺炎",
         "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744625.shtml",
@@ -33,19 +43,9 @@
         "title": "中东部仍有大范围雨雪天气 江南南部华南等地有强降温",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744619.shtml",
         "publishedAt": "2026-12-08T08:32:54.000+08:00"
-      },
-      {
-        "title": "中国代表：医务人员和设施不能成为军事行动的目标",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744618.shtml",
-        "publishedAt": "2026-12-08T08:22:20.000+08:00"
-      },
-      {
-        "title": "MCN批量打造“单身离异带娃”人设骗打赏 公安网安部门查处主播及机构",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
-        "publishedAt": "2026-12-08T08:14:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:00:02.736+08:00",
+    "fetchedAt": "2026-12-08T09:10:03.628+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T14:00:07.000+08:00"
+          "resetAt": "2026-12-08T14:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T09:00:07.032+08:00",
+      "fetchedAt": "2026-12-08T09:10:08.151+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T09:00:07.039+08:00",
+      "fetchedAt": "2026-12-08T09:10:08.162+08:00",
       "error": null
     }
   }
