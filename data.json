@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:00:10.362+08:00",
+  "updatedAt": "2026-12-08T16:10:10.071+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T16:00:10.362+08:00",
+    "fetchedAt": "2026-12-08T16:10:10.072+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（经济观察）加力“四稳”，中国酝酿宏观政策提效",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744897.shtml",
+        "publishedAt": "2026-12-08T16:00:00.000+08:00"
+      },
+      {
+        "title": "（经济观察）中国外贸延续强劲增势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744898.shtml",
+        "publishedAt": "2026-12-08T15:59:46.000+08:00"
+      },
       {
         "title": "经纬度｜拿“数据造假”唱衰中国经济，是结论先行的臆断",
         "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744905.shtml",
@@ -33,19 +43,9 @@
         "title": "今年已发布近百项航空器国家标准！助力“航空强国”建设",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744892.shtml",
         "publishedAt": "2026-12-08T15:50:14.000+08:00"
-      },
-      {
-        "title": "陈茂波：内地企业出海正从产品转向技术与产供链",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744890.shtml",
-        "publishedAt": "2026-12-08T15:50:08.000+08:00"
-      },
-      {
-        "title": "泰国驻华大使：泰中友谊将由新一代继续传承和发扬",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744838.shtml",
-        "publishedAt": "2026-12-08T15:49:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T16:00:03.725+08:00",
+    "fetchedAt": "2026-12-08T16:10:03.114+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T19:57:24.000+08:00"
+          "resetAt": "2026-12-08T19:57:25.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 36,
-          "resetAt": "2026-12-14T09:22:29.000+08:00"
+          "resetAt": "2026-12-14T09:22:30.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T16:00:08.912+08:00",
+      "fetchedAt": "2026-12-08T16:10:07.353+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T16:00:08.917+08:00",
+      "fetchedAt": "2026-12-08T16:10:07.362+08:00",
       "error": null
     }
   }
