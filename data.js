@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T07:20:09.113+08:00",
+  "updatedAt": "2026-12-09T07:30:09.873+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 11.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T07:20:09.113+08:00",
+    "observedAt": "2026-12-09T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T07:30:09.873+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "如何防中招？起底境外间谍网络勾连窃密陷阱",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745241.shtml",
+        "publishedAt": "2026-12-09T07:18:01.000+08:00"
+      },
+      {
+        "title": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
+        "publishedAt": "2026-12-09T07:14:04.000+08:00"
+      },
       {
         "title": "涉及石油 美国财政部宣布针对伊朗新制裁",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
         "publishedAt": "2026-12-09T06:31:00.000+08:00"
-      },
-      {
-        "title": "美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745233.shtml",
-        "publishedAt": "2026-12-09T06:29:00.000+08:00"
-      },
-      {
-        "title": "也门胡塞武装威胁袭击沙特利雅得王国中心大厦",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745232.shtml",
-        "publishedAt": "2026-12-09T05:59:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T07:20:03.368+08:00",
+    "fetchedAt": "2026-12-09T07:30:03.224+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T12:20:08.000+08:00"
+          "resetAt": "2026-12-09T12:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T07:20:07.505+08:00",
+      "fetchedAt": "2026-12-09T07:30:08.769+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T07:20:07.511+08:00",
+      "fetchedAt": "2026-12-09T07:30:08.774+08:00",
       "error": null
     }
   }
