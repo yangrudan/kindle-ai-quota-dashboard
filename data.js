@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T17:40:08.102+08:00",
+  "updatedAt": "2026-12-08T17:50:09.466+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 9.3,
-    "feelsLikeC": 6.7,
+    "feelsLikeC": 6.9,
     "humidity": 82,
-    "windKph": 10.7,
+    "windKph": 9.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T17:40:08.102+08:00",
+    "observedAt": "2026-12-08T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T17:50:09.467+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《首善答卷·展翼十年∣宏图筑城》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744907.shtml",
-        "publishedAt": "2026-12-08T17:32:27.000+08:00"
+        "title": "警惕虚假天气信息、事故谣言（2026·12·08）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745004.shtml",
+        "publishedAt": "2026-12-08T17:42:08.000+08:00"
       },
       {
-        "title": "新疆电网智能变电站建设取得新进展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744989.shtml",
-        "publishedAt": "2026-12-08T17:30:35.000+08:00"
+        "title": "陆惠高速正式开工建设 粤东将添纵向交通走廊",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745003.shtml",
+        "publishedAt": "2026-12-08T17:39:50.000+08:00"
       },
       {
-        "title": "中欧业界代表热议中欧职业教育与高技能人才发展",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-08/10744988.shtml",
-        "publishedAt": "2026-12-08T17:30:33.000+08:00"
+        "title": "中船科技：以深蓝之名，行品牌之远",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745001.shtml",
+        "publishedAt": "2026-12-08T17:39:42.000+08:00"
       },
       {
-        "title": "2026年“中非人文交流年”闭幕式在京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744987.shtml",
-        "publishedAt": "2026-12-08T17:30:31.000+08:00"
+        "title": "宁夏银川探路算力词元化交易",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
+        "publishedAt": "2026-12-08T17:38:40.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）湖北夷陵：一坛冬味出深山",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744985.shtml",
-        "publishedAt": "2026-12-08T17:30:29.000+08:00"
+        "title": "新疆泽普县大棚养出加州鲈鱼和石斑鱼",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744998.shtml",
+        "publishedAt": "2026-12-08T17:37:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T17:40:02.814+08:00",
+    "fetchedAt": "2026-12-08T17:50:03.340+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T17:40:06.905+08:00",
+      "fetchedAt": "2026-12-08T17:50:07.446+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T17:40:06.911+08:00",
+      "fetchedAt": "2026-12-08T17:50:07.454+08:00",
       "error": null
     }
   }
