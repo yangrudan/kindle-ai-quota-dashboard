@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T07:40:08.931+08:00",
+  "updatedAt": "2026-12-09T07:50:09.032+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7,
     "feelsLikeC": 4,
-    "humidity": 88,
-    "windKph": 11.8,
-    "windDir": "西北风",
+    "humidity": 87,
+    "windKph": 11.6,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T07:40:08.932+08:00",
+    "observedAt": "2026-12-09T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T07:50:09.032+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "AI时代，人的不可替代性是什么",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745245.shtml",
+        "publishedAt": "2026-12-09T07:42:24.000+08:00"
+      },
+      {
+        "title": "WTT香港总决赛今日开赛 具体赛程→",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745244.shtml",
+        "publishedAt": "2026-12-09T07:40:24.000+08:00"
+      },
+      {
+        "title": "歼‑35A真机最新实拍！明星装备带你解锁全新空战模式",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745243.shtml",
+        "publishedAt": "2026-12-09T07:37:24.000+08:00"
+      },
       {
         "title": "如何防中招？起底境外间谍网络勾连窃密陷阱",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745241.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
         "publishedAt": "2026-12-09T07:14:04.000+08:00"
-      },
-      {
-        "title": "涉及石油 美国财政部宣布针对伊朗新制裁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745236.shtml",
-        "publishedAt": "2026-12-09T06:50:33.000+08:00"
-      },
-      {
-        "title": "12月9日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-09/10745235.shtml",
-        "publishedAt": "2026-12-09T06:45:13.000+08:00"
-      },
-      {
-        "title": "阿富汗国防部：对巴基斯坦境内目标发动报复性空袭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745234.shtml",
-        "publishedAt": "2026-12-09T06:31:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T07:40:03.411+08:00",
+    "fetchedAt": "2026-12-09T07:50:03.138+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T12:40:08.000+08:00"
+          "resetAt": "2026-12-09T12:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T07:40:07.463+08:00",
+      "fetchedAt": "2026-12-09T07:50:07.753+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T07:40:07.472+08:00",
+      "fetchedAt": "2026-12-09T07:50:07.772+08:00",
       "error": null
     }
   }
