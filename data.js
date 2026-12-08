@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T19:30:09.499+08:00",
+  "updatedAt": "2026-12-08T19:40:09.771+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T19:30:09.499+08:00",
+    "fetchedAt": "2026-12-08T19:40:09.771+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "苏翊鸣荣膺国际奥协最佳男子运动员奖",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745074.shtml",
+        "publishedAt": "2026-12-08T19:30:08.000+08:00"
+      },
       {
         "title": "下雪不冷化雪冷！雪后的寒意到底从哪来",
         "url": "https://www.chinanews.com.cn/life/2026/12-08/10745069.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中国驻莫桑比克使馆再次提醒中国公民谨慎前往莫桑比克德尔加杜角省",
         "url": "https://www.chinanews.com.cn/hr/2026/12-08/10745007.shtml",
         "publishedAt": "2026-12-08T19:19:55.000+08:00"
-      },
-      {
-        "title": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与欧委会贸易和经济安全总司副总司长雷东内开展经贸磋商",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745068.shtml",
-        "publishedAt": "2026-12-08T19:19:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T19:30:03.222+08:00",
+    "fetchedAt": "2026-12-08T19:40:03.582+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T19:30:07.837+08:00",
+      "fetchedAt": "2026-12-08T19:40:08.223+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T19:30:07.849+08:00",
+      "fetchedAt": "2026-12-08T19:40:08.227+08:00",
       "error": null
     }
   }
