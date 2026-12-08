@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:30:11.299+08:00",
+  "updatedAt": "2026-12-08T16:40:10.935+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T16:30:11.299+08:00",
+    "fetchedAt": "2026-12-08T16:40:10.935+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "数据研判风雪 吉林气象给冰雪产业装上“预报眼睛”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744920.shtml",
-        "publishedAt": "2026-12-08T16:24:20.000+08:00"
+        "title": "中国手术机器人在意大利“上岗”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744948.shtml",
+        "publishedAt": "2026-12-08T16:35:14.000+08:00"
       },
       {
-        "title": "一习话丨深植时代、扎根人民 总书记深情寄语文艺工作者",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744864.shtml",
-        "publishedAt": "2026-12-08T16:23:08.000+08:00"
+        "title": "外国游客点赞：中国“比视频里呈现的还要好”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744945.shtml",
+        "publishedAt": "2026-12-08T16:33:02.000+08:00"
       },
       {
-        "title": "2026年全国武术短兵冠军赛在佛山举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10744921.shtml",
-        "publishedAt": "2026-12-08T16:22:56.000+08:00"
+        "title": "习近平会见波兰总理图斯克",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744941.shtml",
+        "publishedAt": "2026-12-08T16:31:56.000+08:00"
       },
       {
-        "title": "银川月牙湖：大漠沙地变绿洲 特色产业托起移民幸福生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744919.shtml",
-        "publishedAt": "2026-12-08T16:22:16.000+08:00"
+        "title": "运送的奶粉罐里藏了4万元现金 网约车司机紧急报警",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744870.shtml",
+        "publishedAt": "2026-12-08T16:31:14.000+08:00"
       },
       {
-        "title": "“六张网”背后的资金密码丨资源如何配置才能1+1＞2？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744936.shtml",
-        "publishedAt": "2026-12-08T16:21:54.000+08:00"
+        "title": "中国公民横滨遇袭 中使馆再次提醒在日中国公民注意人身安全",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-08/10744938.shtml",
+        "publishedAt": "2026-12-08T16:31:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T16:30:03.169+08:00",
+    "fetchedAt": "2026-12-08T16:40:03.153+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 4,
           "resetAt": "2026-12-08T19:57:24.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T16:30:08.621+08:00",
+      "fetchedAt": "2026-12-08T16:40:08.266+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T16:30:08.625+08:00",
+      "fetchedAt": "2026-12-08T16:40:08.272+08:00",
       "error": null
     }
   }
