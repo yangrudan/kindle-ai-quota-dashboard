@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T16:20:13.358+08:00",
+  "updatedAt": "2026-12-08T16:30:11.299+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.8,
-    "feelsLikeC": 6.8,
-    "humidity": 75,
-    "windKph": 13.1,
+    "tempC": 9.6,
+    "feelsLikeC": 6.7,
+    "humidity": 77,
+    "windKph": 12.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T16:20:13.358+08:00",
+    "observedAt": "2026-12-08T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T16:30:11.299+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "贵州省贵阳市委原常委、政法委原书记彭容江接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744928.shtml",
-        "publishedAt": "2026-12-08T16:15:51.000+08:00"
+        "title": "数据研判风雪 吉林气象给冰雪产业装上“预报眼睛”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744920.shtml",
+        "publishedAt": "2026-12-08T16:24:20.000+08:00"
       },
       {
-        "title": "中国工艺美术馆展示馆藏景德镇陶瓷",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213281.shtml",
-        "publishedAt": "2026-12-08T16:15:44.000+08:00"
+        "title": "一习话丨深植时代、扎根人民 总书记深情寄语文艺工作者",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744864.shtml",
+        "publishedAt": "2026-12-08T16:23:08.000+08:00"
       },
       {
-        "title": "李家超：香港具备成为全球AI发展枢纽的独特优势",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744910.shtml",
-        "publishedAt": "2026-12-08T16:11:59.000+08:00"
+        "title": "2026年全国武术短兵冠军赛在佛山举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10744921.shtml",
+        "publishedAt": "2026-12-08T16:22:56.000+08:00"
       },
       {
-        "title": "英国计划将社交媒体账号使用年龄门槛提高至16岁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744918.shtml",
-        "publishedAt": "2026-12-08T16:11:55.000+08:00"
+        "title": "银川月牙湖：大漠沙地变绿洲 特色产业托起移民幸福生活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744919.shtml",
+        "publishedAt": "2026-12-08T16:22:16.000+08:00"
       },
       {
-        "title": "从深空探宝到天选超市 航天技术加速从“天上”走向“身边”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744902.shtml",
-        "publishedAt": "2026-12-08T16:11:53.000+08:00"
+        "title": "“六张网”背后的资金密码丨资源如何配置才能1+1＞2？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744936.shtml",
+        "publishedAt": "2026-12-08T16:21:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T16:20:03.518+08:00",
+    "fetchedAt": "2026-12-08T16:30:03.169+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
+          "usedPct": 3,
           "resetAt": "2026-12-08T19:57:24.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T16:20:10.799+08:00",
+      "fetchedAt": "2026-12-08T16:30:08.621+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T16:20:10.805+08:00",
+      "fetchedAt": "2026-12-08T16:30:08.625+08:00",
       "error": null
     }
   }
