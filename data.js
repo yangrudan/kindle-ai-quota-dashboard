@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T13:00:09.302+08:00",
+  "updatedAt": "2026-12-08T13:10:08.938+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T13:00:09.303+08:00",
+    "fetchedAt": "2026-12-08T13:10:08.939+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
+        "publishedAt": "2026-12-08T13:00:23.000+08:00"
+      },
       {
         "title": "特朗普：永远不会忘记日本偷袭珍珠港",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "时政微观察丨为人民抒怀 为时代放歌",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744744.shtml",
         "publishedAt": "2026-12-08T12:38:02.000+08:00"
-      },
-      {
-        "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml",
-        "publishedAt": "2026-12-08T12:19:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T13:00:03.128+08:00",
+    "fetchedAt": "2026-12-08T13:10:03.639+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T13:00:08.031+08:00",
+      "fetchedAt": "2026-12-08T13:10:07.637+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T13:00:08.040+08:00",
+      "fetchedAt": "2026-12-08T13:10:07.640+08:00",
       "error": null
     }
   }
