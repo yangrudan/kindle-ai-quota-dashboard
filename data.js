@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T20:10:07.901+08:00",
+  "updatedAt": "2026-12-08T20:20:08.714+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 9.5,
     "feelsLikeC": 7.4,
     "humidity": 83,
-    "windKph": 8.4,
+    "windKph": 8.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T20:10:07.901+08:00",
+    "observedAt": "2026-12-08T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T20:20:08.714+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745091.shtml",
-        "publishedAt": "2026-12-08T20:04:26.000+08:00"
+        "title": "江西援外医疗53年为非洲民众提供临床服务逾800万人次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745085.shtml",
+        "publishedAt": "2026-12-08T20:13:34.000+08:00"
       },
       {
-        "title": "网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
-        "publishedAt": "2026-12-08T20:01:21.000+08:00"
+        "title": "两岸青年福建沙县切磋厨艺：同源味道里烹出融合新意",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745084.shtml",
+        "publishedAt": "2026-12-08T20:13:02.000+08:00"
       },
       {
-        "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
-        "publishedAt": "2026-12-08T19:53:43.000+08:00"
+        "title": "哈尔滨“热雪”燃冬 180余项赛事贯穿冰雪“黄金季”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745083.shtml",
+        "publishedAt": "2026-12-08T20:10:28.000+08:00"
       },
       {
-        "title": "第二届全国住房城乡建设行业职业技能大赛在青岛开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745078.shtml",
-        "publishedAt": "2026-12-08T19:48:05.000+08:00"
+        "title": "广西与巴基斯坦建立常态化经贸交流机制",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-08/10745082.shtml",
+        "publishedAt": "2026-12-08T20:09:16.000+08:00"
       },
       {
-        "title": "青海推出多项金融便民举措 守护民众金融“钱袋子”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745079.shtml",
-        "publishedAt": "2026-12-08T19:46:39.000+08:00"
+        "title": "台湾青年走进珠海中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745081.shtml",
+        "publishedAt": "2026-12-08T20:07:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T20:10:02.642+08:00",
+    "fetchedAt": "2026-12-08T20:20:02.857+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T01:10:07.000+08:00"
+          "resetAt": "2026-12-09T01:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T20:10:06.888+08:00",
+      "fetchedAt": "2026-12-08T20:20:07.227+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T20:10:06.893+08:00",
+      "fetchedAt": "2026-12-08T20:20:07.233+08:00",
       "error": null
     }
   }
