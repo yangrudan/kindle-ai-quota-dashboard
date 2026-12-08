@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:00:08.607+08:00",
+  "updatedAt": "2026-12-08T22:10:09.309+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-08T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T22:00:08.607+08:00",
+    "fetchedAt": "2026-12-08T22:10:09.309+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "首届中非政党对话会在贵州贵阳举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745155.shtml",
+        "publishedAt": "2026-12-08T22:01:40.000+08:00"
+      },
+      {
+        "title": "国医大师经验传承论坛举行 专家建言中医药发展守正创新",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10745164.shtml",
+        "publishedAt": "2026-12-08T21:57:50.000+08:00"
+      },
       {
         "title": "奔忙有力量、运动暖朝阳——2026朝阳区新就业群体运动会收官",
         "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745165.shtml",
@@ -33,19 +43,9 @@
         "title": "一粒种子聚同心 安江农校纪念园绘就最大同心圆",
         "url": "https://www.chinanews.com.cn/txy/2026/12-08/10745162.shtml",
         "publishedAt": "2026-12-08T21:52:21.000+08:00"
-      },
-      {
-        "title": "云南鲁甸“慈善商超+积分互助”打造易地搬迁社区互助新模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745161.shtml",
-        "publishedAt": "2026-12-08T21:51:15.000+08:00"
-      },
-      {
-        "title": "西安机场全力做好今冬首场降雪保障工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745158.shtml",
-        "publishedAt": "2026-12-08T21:49:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T22:00:03.262+08:00",
+    "fetchedAt": "2026-12-08T22:10:03.539+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T03:00:08.000+08:00"
+          "resetAt": "2026-12-09T03:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T22:00:07.338+08:00",
+      "fetchedAt": "2026-12-08T22:10:08.130+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T22:00:07.346+08:00",
+      "fetchedAt": "2026-12-08T22:10:08.138+08:00",
       "error": null
     }
   }
