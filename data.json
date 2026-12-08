@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T18:10:08.119+08:00",
+  "updatedAt": "2026-12-08T18:20:08.649+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 9.3,
-    "feelsLikeC": 7.1,
+    "feelsLikeC": 7.2,
     "humidity": 83,
-    "windKph": 8.9,
+    "windKph": 8.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T18:10:08.119+08:00",
+    "observedAt": "2026-12-08T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T18:20:08.649+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "骨科医生提醒：雪天摔倒后，千万先别着急站起来",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10745005.shtml",
+        "publishedAt": "2026-12-08T18:15:12.000+08:00"
+      },
       {
         "title": "青海省成品油市场智慧监管平台全面建成投运",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745012.shtml",
@@ -38,14 +43,9 @@
         "title": "南京紫金山赏枫近尾声 枝叶层叠浓彩依旧",
         "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744978.shtml",
         "publishedAt": "2026-12-08T17:49:02.000+08:00"
-      },
-      {
-        "title": "南方人最怕的湿冷上线，北方多地寒冷堪比大寒！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745006.shtml",
-        "publishedAt": "2026-12-08T17:48:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T18:10:02.893+08:00",
+    "fetchedAt": "2026-12-08T18:20:03.223+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T18:10:07.153+08:00",
+      "fetchedAt": "2026-12-08T18:20:07.386+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T18:10:07.158+08:00",
+      "fetchedAt": "2026-12-08T18:20:07.395+08:00",
       "error": null
     }
   }
