@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T12:20:09.436+08:00",
+  "updatedAt": "2026-12-08T12:30:08.176+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.6,
-    "feelsLikeC": 7.4,
+    "tempC": 10.7,
+    "feelsLikeC": 7.5,
     "humidity": 74,
-    "windKph": 14.9,
+    "windKph": 14.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T12:20:09.436+08:00",
+    "observedAt": "2026-12-08T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T12:30:08.177+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml",
+        "publishedAt": "2026-12-08T12:19:00.000+08:00"
+      },
+      {
+        "title": "今年前11月两岸进出口贸易额同比增32.7%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744745.shtml",
+        "publishedAt": "2026-12-08T12:18:56.000+08:00"
+      },
+      {
+        "title": "台湾青年的武汉“茶”事与幸事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744742.shtml",
+        "publishedAt": "2026-12-08T12:14:06.000+08:00"
+      },
+      {
+        "title": "中国冰岛建交55周年：两张合影见证中冰民间友谊",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744738.shtml",
+        "publishedAt": "2026-12-08T12:13:52.000+08:00"
+      },
+      {
         "title": "莫让民心桥沦为闹心桥",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744741.shtml",
         "publishedAt": "2026-12-08T11:54:31.000+08:00"
-      },
-      {
-        "title": "贵州遵义汇川农商银行副行长卢椿被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744718.shtml",
-        "publishedAt": "2026-12-08T11:50:31.000+08:00"
-      },
-      {
-        "title": "涉人工智能，英伟达、OpenAI和微软正组建联盟",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744723.shtml",
-        "publishedAt": "2026-12-08T11:48:51.000+08:00"
-      },
-      {
-        "title": "百年变局中，“稳”是一种“硬通货”——中国稳定发展为全球注入确定性",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744711.shtml",
-        "publishedAt": "2026-12-08T11:46:53.000+08:00"
-      },
-      {
-        "title": "实干笃行 向新向优（财经观）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744713.shtml",
-        "publishedAt": "2026-12-08T11:46:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T12:20:02.960+08:00",
+    "fetchedAt": "2026-12-08T12:30:02.799+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T12:20:07.680+08:00",
+      "fetchedAt": "2026-12-08T12:30:07.147+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T12:20:07.684+08:00",
+      "fetchedAt": "2026-12-08T12:30:07.153+08:00",
       "error": null
     }
   }
