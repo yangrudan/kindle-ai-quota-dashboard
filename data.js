@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T05:50:08.423+08:00",
+  "updatedAt": "2026-12-09T06:00:09.525+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.3,
-    "feelsLikeC": 4.5,
+    "tempC": 7.2,
+    "feelsLikeC": 4.4,
     "humidity": 90,
-    "windKph": 11.8,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T05:50:08.424+08:00",
+    "observedAt": "2026-12-09T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T06:00:09.525+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“露天电影院”续写中柬光影之约",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745225.shtml",
-        "publishedAt": "2026-12-09T00:38:11.000+08:00"
-      },
-      {
-        "title": "德国选出二战后首名极右翼政党州长",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745224.shtml",
-        "publishedAt": "2026-12-09T00:09:13.000+08:00"
-      },
-      {
         "title": "中俄蒙举行安全事务高级代表会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745223.shtml",
-        "publishedAt": "2026-12-09T00:03:11.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745230.shtml",
+        "publishedAt": "2026-12-09T05:54:08.000+08:00"
       },
       {
-        "title": "中船黄埔文冲签约建造第二艘万吨级大型海事巡逻船",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745219.shtml",
-        "publishedAt": "2026-12-08T23:59:58.000+08:00"
+        "title": "哈萨克斯坦批准《联合国打击网络犯罪公约》",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745229.shtml",
+        "publishedAt": "2026-12-09T05:53:14.000+08:00"
       },
       {
-        "title": "柬埔寨第五座“澜湄书屋”在金边启用",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745218.shtml",
-        "publishedAt": "2026-12-08T23:59:36.000+08:00"
+        "title": "美国纽约加强地铁安保部署 增派警员和国民警卫队",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745228.shtml",
+        "publishedAt": "2026-12-09T05:52:38.000+08:00"
+      },
+      {
+        "title": "美众议员奥卡西奥－科尔特斯宣布2028年将竞选参议员接替舒默",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745227.shtml",
+        "publishedAt": "2026-12-09T05:49:50.000+08:00"
+      },
+      {
+        "title": "中国驻慕尼黑总领事：中国与德国巴伐利亚州各层级各领域交往密切",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745226.shtml",
+        "publishedAt": "2026-12-09T05:49:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T05:50:02.845+08:00",
+    "fetchedAt": "2026-12-09T06:00:03.857+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T10:50:08.000+08:00"
+          "resetAt": "2026-12-09T11:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T05:50:07.275+08:00",
+      "fetchedAt": "2026-12-09T06:00:07.887+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T05:50:07.283+08:00",
+      "fetchedAt": "2026-12-09T06:00:07.893+08:00",
       "error": null
     }
   }
