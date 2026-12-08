@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T14:40:08.382+08:00",
+  "updatedAt": "2026-12-08T14:50:09.327+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.3,
-    "feelsLikeC": 7,
-    "humidity": 72,
-    "windKph": 15.4,
+    "tempC": 10.2,
+    "feelsLikeC": 6.9,
+    "humidity": 74,
+    "windKph": 14.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T14:40:08.382+08:00",
+    "observedAt": "2026-12-08T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T14:50:09.328+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中非媒体人士在南非探讨全球南方国际传播",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744790.shtml",
-        "publishedAt": "2026-12-08T14:38:02.000+08:00"
+        "title": "“澜湄万里行”赴柬新闻部：媒体合作架起民心相通之路",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-08/10744809.shtml",
+        "publishedAt": "2026-12-08T14:43:14.000+08:00"
       },
       {
-        "title": "AI面试：冰冷机器OR效率神器？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744757.shtml",
-        "publishedAt": "2026-12-08T14:37:00.000+08:00"
+        "title": "12月8日“农产品批发价格200指数”比昨天上升0.33个点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744807.shtml",
+        "publishedAt": "2026-12-08T14:41:58.000+08:00"
       },
       {
-        "title": "云南与东盟经贸往来持续升温",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10744805.shtml",
-        "publishedAt": "2026-12-08T14:35:10.000+08:00"
+        "title": "从“自己挑”到“医生给方案” 疫苗定制化接种模式来了",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744773.shtml",
+        "publishedAt": "2026-12-08T14:40:06.000+08:00"
       },
       {
-        "title": "辐照加工食品带辐射吗？能安全、放心吃吗？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744801.shtml",
-        "publishedAt": "2026-12-08T14:29:56.000+08:00"
+        "title": "国际电工委员会垃圾转化发电技术委员会秘书处正式落户中国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744806.shtml",
+        "publishedAt": "2026-12-08T14:39:08.000+08:00"
       },
       {
-        "title": "太空“盐值”担当亮相中国航展 三大法宝“品尝”海的味道",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744791.shtml",
-        "publishedAt": "2026-12-08T14:28:15.000+08:00"
+        "title": "充电宝“防爆袋”火了，真能防爆吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-08/10744762.shtml",
+        "publishedAt": "2026-12-08T14:38:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T14:40:02.722+08:00",
+    "fetchedAt": "2026-12-08T14:50:03.723+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T19:40:08.000+08:00"
+          "resetAt": "2026-12-08T19:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T14:40:07.226+08:00",
+      "fetchedAt": "2026-12-08T14:50:08.164+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T14:40:07.232+08:00",
+      "fetchedAt": "2026-12-08T14:50:08.172+08:00",
       "error": null
     }
   }
