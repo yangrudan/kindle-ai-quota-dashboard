@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T12:40:18.319+08:00",
+  "updatedAt": "2026-12-08T12:50:08.520+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.7,
-    "feelsLikeC": 7.5,
-    "humidity": 74,
-    "windKph": 14.8,
+    "feelsLikeC": 7.6,
+    "humidity": 73,
+    "windKph": 14.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T12:40:18.319+08:00",
+    "observedAt": "2026-12-08T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T12:50:08.520+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+        "publishedAt": "2026-12-08T12:41:02.000+08:00"
+      },
+      {
+        "title": "天天学习｜十年嘱托的深沉回响",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744750.shtml",
+        "publishedAt": "2026-12-08T12:38:14.000+08:00"
+      },
       {
         "title": "习语丨“让中华优秀传统文化成为文艺创新的重要源泉”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744748.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "前三季度上海可数字化交付服务贸易进出口总额超900亿美元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744747.shtml",
         "publishedAt": "2026-12-08T12:19:00.000+08:00"
-      },
-      {
-        "title": "今年前11月两岸进出口贸易额同比增32.7%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744745.shtml",
-        "publishedAt": "2026-12-08T12:18:56.000+08:00"
-      },
-      {
-        "title": "台湾青年的武汉“茶”事与幸事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744742.shtml",
-        "publishedAt": "2026-12-08T12:14:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T12:40:12.454+08:00",
+    "fetchedAt": "2026-12-08T12:50:03.108+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T12:40:17.079+08:00",
+      "fetchedAt": "2026-12-08T12:50:07.522+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T12:40:17.084+08:00",
+      "fetchedAt": "2026-12-08T12:50:07.532+08:00",
       "error": null
     }
   }
