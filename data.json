@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:30:14.218+08:00",
+  "updatedAt": "2026-12-08T23:40:08.356+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-08T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:30:14.218+08:00",
+    "fetchedAt": "2026-12-08T23:40:08.356+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "红船根脉续“新声” 浙江“党史面对面”走进嘉兴平湖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745197.shtml",
-        "publishedAt": "2026-12-08T23:23:06.000+08:00"
+        "title": "“陇原助残创”助残障人士指尖技艺变“指尖经济”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745198.shtml",
+        "publishedAt": "2026-12-08T23:33:55.000+08:00"
       },
       {
-        "title": "留学人员汇聚湖北 携创新项目同台竞技",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745196.shtml",
-        "publishedAt": "2026-12-08T23:21:48.000+08:00"
+        "title": "第三届全国青少年三大球运动会迎来首场比赛 重庆U16男足首战告捷",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745203.shtml",
+        "publishedAt": "2026-12-08T23:32:25.000+08:00"
       },
       {
-        "title": "银川提质升级两大城市湖泊 完善城南15分钟亲水生活圈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745195.shtml",
-        "publishedAt": "2026-12-08T23:20:36.000+08:00"
+        "title": "2026年西藏墨脱县文旅宣传暨招商引资推介会在拉萨举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745202.shtml",
+        "publishedAt": "2026-12-08T23:31:03.000+08:00"
       },
       {
-        "title": "四川“十五五”将实施“三州”民族地区医疗卫生帮扶提升行动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745194.shtml",
-        "publishedAt": "2026-12-08T23:19:22.000+08:00"
+        "title": "应对极端天气 西藏统筹推进“地空天”一体化综合气象观测体系建设",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745201.shtml",
+        "publishedAt": "2026-12-08T23:30:01.000+08:00"
       },
       {
-        "title": "把服务前移至高校科创策源最前沿 第二十届上海“金洽会”闭幕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745193.shtml",
-        "publishedAt": "2026-12-08T23:18:36.000+08:00"
+        "title": "中国航展三十年，一场展如何重写一座城",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745200.shtml",
+        "publishedAt": "2026-12-08T23:28:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:30:08.332+08:00",
+    "fetchedAt": "2026-12-08T23:40:02.859+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:30:14.000+08:00"
+          "resetAt": "2026-12-09T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:30:13.026+08:00",
+      "fetchedAt": "2026-12-08T23:40:07.136+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T23:30:13.032+08:00",
+      "fetchedAt": "2026-12-08T23:40:07.143+08:00",
       "error": null
     }
   }
