@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T11:00:12.942+08:00",
+  "updatedAt": "2026-12-08T11:10:09.668+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T11:00:12.943+08:00",
+    "fetchedAt": "2026-12-08T11:10:09.668+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本政府拟大幅增加防卫费 “扩军胃口”远超财政承受力",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744696.shtml",
-        "publishedAt": "2026-12-08T10:49:42.000+08:00"
+        "title": "张忠武：一身功夫，一路禅武",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-08/10744701.shtml",
+        "publishedAt": "2026-12-08T11:05:18.000+08:00"
       },
       {
-        "title": "一居民小区查实41家“幽灵药房” 网络药品销售怎样守住安全关？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744694.shtml",
-        "publishedAt": "2026-12-08T10:45:51.000+08:00"
+        "title": "好评中国·“经”彩开局丨升级央企创新联合体 强化企业创新主体地位",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744706.shtml",
+        "publishedAt": "2026-12-08T11:03:46.000+08:00"
       },
       {
-        "title": "湖南韶山：红色IP成为青年婚俗新选择",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744690.shtml",
-        "publishedAt": "2026-12-08T10:44:59.000+08:00"
+        "title": "射击世界杯总决赛：中国队斩获4金4银5铜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10744700.shtml",
+        "publishedAt": "2026-12-08T11:03:46.000+08:00"
       },
       {
-        "title": "旧塘焕新“蟹”逅机遇 银川兴庆盐碱地里闯出振兴新路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744693.shtml",
-        "publishedAt": "2026-12-08T10:43:11.000+08:00"
+        "title": "今年前11个月我国货物贸易进出口同比增长20.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744698.shtml",
+        "publishedAt": "2026-12-08T11:02:24.000+08:00"
       },
       {
-        "title": "49.8万亿元！今年前11个月我国货物贸易进出口同比增长20.8%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744689.shtml",
-        "publishedAt": "2026-12-08T10:33:45.000+08:00"
+        "title": "下足“养地”之功（人民论坛）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744705.shtml",
+        "publishedAt": "2026-12-08T11:02:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T11:00:03.312+08:00",
+    "fetchedAt": "2026-12-08T11:10:03.921+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T11:00:08.104+08:00",
+      "fetchedAt": "2026-12-08T11:10:08.288+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T11:00:08.109+08:00",
+      "fetchedAt": "2026-12-08T11:10:08.293+08:00",
       "error": null
     }
   }
