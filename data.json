@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:30:25.605+08:00",
+  "updatedAt": "2026-12-08T15:40:09.729+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:30:25.605+08:00",
+    "fetchedAt": "2026-12-08T15:40:09.729+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "深化普惠金融改革工作交流会在广东茂名举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744859.shtml",
-        "publishedAt": "2026-12-08T15:23:04.000+08:00"
+        "title": "人民论坛网评 | 从“一贯”与“一时”看干部担当",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744879.shtml",
+        "publishedAt": "2026-12-08T15:33:47.000+08:00"
       },
       {
-        "title": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744861.shtml",
-        "publishedAt": "2026-12-08T15:22:04.000+08:00"
+        "title": "高市政权再陷“敛财”争议 民众批自民党不知反省",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744877.shtml",
+        "publishedAt": "2026-12-08T15:32:37.000+08:00"
       },
       {
-        "title": "辽墓里的茶事",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744863.shtml",
-        "publishedAt": "2026-12-08T15:20:16.000+08:00"
+        "title": "【理响中国·幸福有“理”】聚焦“用得广”，算力有更多用武之地",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744876.shtml",
+        "publishedAt": "2026-12-08T15:32:01.000+08:00"
       },
       {
-        "title": "首批南非车厘子登陆上海 正式进入中国内地市场",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744848.shtml",
-        "publishedAt": "2026-12-08T15:17:36.000+08:00"
+        "title": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
+        "publishedAt": "2026-12-08T15:27:53.000+08:00"
       },
       {
-        "title": "中国军队多型装备全域联动亮相中国航展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744853.shtml",
-        "publishedAt": "2026-12-08T15:17:12.000+08:00"
+        "title": "中方：核裁军进程不能脱离国际安全现实，须循序渐进加以推进",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744871.shtml",
+        "publishedAt": "2026-12-08T15:26:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:30:20.509+08:00",
+    "fetchedAt": "2026-12-08T15:40:03.127+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T15:30:24.490+08:00",
+      "fetchedAt": "2026-12-08T15:40:08.464+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T15:30:24.500+08:00",
+      "fetchedAt": "2026-12-08T15:40:08.473+08:00",
       "error": null
     }
   }
