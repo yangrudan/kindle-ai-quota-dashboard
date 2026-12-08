@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T17:20:09.223+08:00",
+  "updatedAt": "2026-12-08T17:30:10.786+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 9.3,
-    "feelsLikeC": 6.6,
-    "humidity": 81,
-    "windKph": 11.8,
+    "feelsLikeC": 6.7,
+    "humidity": 82,
+    "windKph": 10.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T17:20:09.223+08:00",
+    "observedAt": "2026-12-08T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T17:30:10.787+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国邮政集团广西壮族自治区分公司副总经理成利接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744991.shtml",
+        "publishedAt": "2026-12-08T17:24:09.000+08:00"
+      },
+      {
+        "title": "广东省人大常委会原委员何宁卡被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744990.shtml",
+        "publishedAt": "2026-12-08T17:23:23.000+08:00"
+      },
       {
         "title": "印度总理莫迪将访问捷克、加拿大、美国和比利时",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744992.shtml",
@@ -33,19 +43,9 @@
         "title": "中国驻日使馆提醒中国公民注意安全",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744960.shtml",
         "publishedAt": "2026-12-08T17:09:18.000+08:00"
-      },
-      {
-        "title": "省际交界路为何出现“接不上”“走不畅”？如何打通？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744980.shtml",
-        "publishedAt": "2026-12-08T17:08:58.000+08:00"
-      },
-      {
-        "title": "主播说联播丨定调明年经济工作，中央政治局会议释放有力信号",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744926.shtml",
-        "publishedAt": "2026-12-08T17:07:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T17:20:03.620+08:00",
+    "fetchedAt": "2026-12-08T17:30:02.785+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T17:20:07.645+08:00",
+      "fetchedAt": "2026-12-08T17:30:07.872+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T17:20:07.653+08:00",
+      "fetchedAt": "2026-12-08T17:30:07.882+08:00",
       "error": null
     }
   }
