@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T09:40:08.106+08:00",
+  "updatedAt": "2026-12-08T09:50:08.929+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.9,
-    "feelsLikeC": 7.1,
+    "tempC": 10,
+    "feelsLikeC": 7.2,
     "humidity": 79,
-    "windKph": 13.2,
+    "windKph": 12.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:40:08.106+08:00",
+    "observedAt": "2026-12-08T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T09:50:08.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国人寿荣获第十六届中国证券“金紫荆奖”双项大奖 长期价值与治理效能获资本市场认可",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744646.shtml",
-        "publishedAt": "2026-12-08T09:37:56.000+08:00"
+        "title": "从“眼中秤”到“心中秤”——一名青年民主党派成员的“破茧”与传承",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744649.shtml",
+        "publishedAt": "2026-12-08T09:47:14.000+08:00"
       },
       {
-        "title": "考古破圈走向“大众共享”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744653.shtml",
-        "publishedAt": "2026-12-08T09:37:38.000+08:00"
+        "title": "宜丰县：以“统战+”激活乡村振兴“新动能”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744651.shtml",
+        "publishedAt": "2026-12-08T09:46:18.000+08:00"
       },
       {
-        "title": "美国：NASA发布南希·格蕾丝·罗曼太空望远镜传回的首批图像",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213198.shtml",
-        "publishedAt": "2026-12-08T09:36:26.000+08:00"
+        "title": "万载县：同心同读、书香统战，构筑中华民族共有精神家园",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744650.shtml",
+        "publishedAt": "2026-12-08T09:45:58.000+08:00"
       },
       {
-        "title": "A股开盘：超2400只个股飘红，三大指数集体低开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744648.shtml",
-        "publishedAt": "2026-12-08T09:36:16.000+08:00"
+        "title": "国补商品拆封后遇退换难题 政策红利与售后如何兼顾？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744661.shtml",
+        "publishedAt": "2026-12-08T09:44:38.000+08:00"
       },
       {
-        "title": "豫剧《程婴救孤》压轴第十届巴黎中国戏曲节",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744643.shtml",
-        "publishedAt": "2026-12-08T09:35:54.000+08:00"
+        "title": "假洋牌优思益所属公司成失信被执行人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744660.shtml",
+        "publishedAt": "2026-12-08T09:43:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:40:03.276+08:00",
+    "fetchedAt": "2026-12-08T09:50:02.960+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T09:40:06.631+08:00",
+      "fetchedAt": "2026-12-08T09:50:07.973+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T09:40:06.640+08:00",
+      "fetchedAt": "2026-12-08T09:50:07.977+08:00",
       "error": null
     }
   }
