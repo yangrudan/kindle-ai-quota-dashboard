@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T11:20:08.202+08:00",
+  "updatedAt": "2026-12-08T11:30:09.450+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10,
-    "feelsLikeC": 7,
-    "humidity": 77,
-    "windKph": 13.7,
+    "tempC": 10.2,
+    "feelsLikeC": 7.1,
+    "humidity": 76,
+    "windKph": 14.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T11:20:08.202+08:00",
+    "observedAt": "2026-12-08T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T11:30:09.450+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "二〇二六中国经济高频词",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744714.shtml",
-        "publishedAt": "2026-12-08T11:14:59.000+08:00"
+        "title": "第九届中国百所大学经济学院院长论坛在京举办",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-08/10744719.shtml",
+        "publishedAt": "2026-12-08T11:25:52.000+08:00"
       },
       {
-        "title": "诈骗团伙按剧本“速攻” 七日织就网恋骗局",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744678.shtml",
-        "publishedAt": "2026-12-08T11:13:51.000+08:00"
+        "title": "上万元的“求职陪跑”：导师身份成谜、钱款转入私户、服务名不副实",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744722.shtml",
+        "publishedAt": "2026-12-08T11:24:12.000+08:00"
       },
       {
-        "title": "埃及电影人三亚谈埃中光影情缘：“让遥远的地方变得亲近”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744709.shtml",
-        "publishedAt": "2026-12-08T11:11:41.000+08:00"
+        "title": "东北全面振兴十年 累计进出口近12万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744721.shtml",
+        "publishedAt": "2026-12-08T11:23:25.000+08:00"
       },
       {
-        "title": "中老警方成功捣毁老挝14处电诈窝点 抓获226名犯罪嫌疑人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744704.shtml",
-        "publishedAt": "2026-12-08T11:10:45.000+08:00"
+        "title": "焦点访谈｜瞄准产业前沿 校企打通就业“最后一公里”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744720.shtml",
+        "publishedAt": "2026-12-08T11:23:21.000+08:00"
       },
       {
-        "title": "万斯回应美军机坠毁：美国尚未进入大规模作战行动阶段",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744712.shtml",
-        "publishedAt": "2026-12-08T11:09:35.000+08:00"
+        "title": "跨越城乡，绘就健康中国长卷",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744684.shtml",
+        "publishedAt": "2026-12-08T11:19:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T11:20:03.331+08:00",
+    "fetchedAt": "2026-12-08T11:30:03.462+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 35,
+          "usedPct": 46,
           "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 29,
+          "usedPct": 31,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T11:20:07.124+08:00",
+      "fetchedAt": "2026-12-08T11:30:08.327+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T11:20:07.133+08:00",
+      "fetchedAt": "2026-12-08T11:30:08.337+08:00",
       "error": null
     }
   }
