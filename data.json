@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:00:08.323+08:00",
+  "updatedAt": "2026-12-08T15:10:08.950+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:00:08.323+08:00",
+    "fetchedAt": "2026-12-08T15:10:08.950+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "银行计息每年将多出5天，“含金量”高在哪？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744808.shtml",
-        "publishedAt": "2026-12-08T14:52:39.000+08:00"
+        "title": "聚焦人工智能赋能高质量发展 第三届“京沪论坛”在京举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744832.shtml",
+        "publishedAt": "2026-12-08T15:04:15.000+08:00"
       },
       {
-        "title": "贲德院士寄语年轻一代科研人员：以笨功夫、硬骨头、大视野促成长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744820.shtml",
-        "publishedAt": "2026-12-08T14:51:23.000+08:00"
+        "title": "山东长岛南北长山旅游景区获评国家5A级旅游景区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744828.shtml",
+        "publishedAt": "2026-12-08T15:02:27.000+08:00"
       },
       {
-        "title": "内蒙古杭锦后旗委统战部开展社保政策进宗教活动场所专题宣传活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744822.shtml",
-        "publishedAt": "2026-12-08T14:50:37.000+08:00"
+        "title": "最强厄尔尼诺来了，今年是个暖冬，冬天就不会冷了？真相来了！丨中新真探",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744829.shtml",
+        "publishedAt": "2026-12-08T15:00:13.000+08:00"
       },
       {
-        "title": "“蓝色食物减肥法”靠谱吗？营养科医生解答",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744789.shtml",
-        "publishedAt": "2026-12-08T14:47:28.000+08:00"
+        "title": "陕西省安康市汉滨区委统战部开展民族团结普法宣传暨健康义诊活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744836.shtml",
+        "publishedAt": "2026-12-08T15:00:13.000+08:00"
       },
       {
-        "title": "成都：常态化整治群众身边不正之风和腐败问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744813.shtml",
-        "publishedAt": "2026-12-08T14:47:26.000+08:00"
+        "title": "@求职者 服务业就业机会等着你",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744824.shtml",
+        "publishedAt": "2026-12-08T14:59:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:00:03.541+08:00",
+    "fetchedAt": "2026-12-08T15:10:02.912+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@
         {
           "name": "周",
           "usedPct": 36,
-          "resetAt": "2026-12-14T09:22:29.000+08:00"
+          "resetAt": "2026-12-14T09:22:30.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T15:00:07.075+08:00",
+      "fetchedAt": "2026-12-08T15:10:07.152+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T15:00:07.084+08:00",
+      "fetchedAt": "2026-12-08T15:10:07.156+08:00",
       "error": null
     }
   }
