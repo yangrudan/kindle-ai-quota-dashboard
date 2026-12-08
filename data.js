@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T23:00:09.564+08:00",
+  "updatedAt": "2026-12-08T23:10:09.490+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-08T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:00:09.564+08:00",
+    "fetchedAt": "2026-12-08T23:10:09.490+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "簸箕当画案 画乡笔墨点亮沈阳市井风情",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745179.shtml",
+        "publishedAt": "2026-12-08T23:00:23.000+08:00"
+      },
+      {
+        "title": "冰雪大世界门票预售“助燃” 哈尔滨元旦假期旅游订单起量",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745178.shtml",
+        "publishedAt": "2026-12-08T22:59:13.000+08:00"
+      },
+      {
+        "title": "两岸青年走进“中国小吃之乡”——福建沙县：掌勺以味会友",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745191.shtml",
+        "publishedAt": "2026-12-08T22:57:51.000+08:00"
+      },
+      {
+        "title": "5位全国道德模范代表走进国新办 诠释向上向善的精神品格",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745176.shtml",
+        "publishedAt": "2026-12-08T22:57:47.000+08:00"
+      },
+      {
         "title": "第十六届中国航展首个专业观众日人气旺",
         "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745163.shtml",
         "publishedAt": "2026-12-08T22:24:01.000+08:00"
-      },
-      {
-        "title": "浙江义乌：仿真花迎来出口旺季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745153.shtml",
-        "publishedAt": "2026-12-08T22:22:31.000+08:00"
-      },
-      {
-        "title": "千灯璀璨耀山城 市民沉浸式体验光影艺术",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745152.shtml",
-        "publishedAt": "2026-12-08T22:21:05.000+08:00"
-      },
-      {
-        "title": "迎销售旺季 浙江嵊州小笼包工厂生产忙",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745150.shtml",
-        "publishedAt": "2026-12-08T22:20:05.000+08:00"
-      },
-      {
-        "title": "高校青年走进成都产业一线影像成果开展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745130.shtml",
-        "publishedAt": "2026-12-08T22:16:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:00:03.520+08:00",
+    "fetchedAt": "2026-12-08T23:10:03.468+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:00:09.000+08:00"
+          "resetAt": "2026-12-09T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:00:08.298+08:00",
+      "fetchedAt": "2026-12-08T23:10:08.272+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T23:00:08.308+08:00",
+      "fetchedAt": "2026-12-08T23:10:08.277+08:00",
       "error": null
     }
   }
