@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T23:10:09.490+08:00",
+  "updatedAt": "2026-12-08T23:20:09.741+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.9,
     "feelsLikeC": 5.6,
     "humidity": 93,
-    "windKph": 10.5,
+    "windKph": 10.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:10:09.490+08:00",
+    "observedAt": "2026-12-08T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T23:20:09.741+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“灵境星座”首批“九星工程”亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745181.shtml",
+        "publishedAt": "2026-12-08T23:11:26.000+08:00"
+      },
+      {
+        "title": "“欧盟皇家艺术团福建行”揭幕仪式在福州举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745180.shtml",
+        "publishedAt": "2026-12-08T23:05:51.000+08:00"
+      },
       {
         "title": "簸箕当画案 画乡笔墨点亮沈阳市井风情",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745179.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "两岸青年走进“中国小吃之乡”——福建沙县：掌勺以味会友",
         "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745191.shtml",
         "publishedAt": "2026-12-08T22:57:51.000+08:00"
-      },
-      {
-        "title": "5位全国道德模范代表走进国新办 诠释向上向善的精神品格",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745176.shtml",
-        "publishedAt": "2026-12-08T22:57:47.000+08:00"
-      },
-      {
-        "title": "第十六届中国航展首个专业观众日人气旺",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10745163.shtml",
-        "publishedAt": "2026-12-08T22:24:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:10:03.468+08:00",
+    "fetchedAt": "2026-12-08T23:20:03.408+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:10:09.000+08:00"
+          "resetAt": "2026-12-09T04:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:10:08.272+08:00",
+      "fetchedAt": "2026-12-08T23:20:08.537+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T23:10:08.277+08:00",
+      "fetchedAt": "2026-12-08T23:20:08.542+08:00",
       "error": null
     }
   }
