@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T21:00:10.275+08:00",
+  "updatedAt": "2026-12-08T21:10:09.396+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T21:00:10.276+08:00",
+    "fetchedAt": "2026-12-08T21:10:09.396+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI从数字世界走向实体工业 亿脑万象发布工业物理大模型IIINNOW",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745126.shtml",
-        "publishedAt": "2026-12-08T20:52:38.000+08:00"
+        "title": "中国首次在南海油田开展国家级重大海上溢油应急处置演习",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745119.shtml",
+        "publishedAt": "2026-12-08T21:07:21.000+08:00"
       },
       {
-        "title": "“全国美育高级人才研修班”将民族艺术资源转化为优质美育内容",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-08/10745109.shtml",
-        "publishedAt": "2026-12-08T20:37:15.000+08:00"
+        "title": "香港2025年外来直接投资总存量同比增9.4%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10745118.shtml",
+        "publishedAt": "2026-12-08T21:04:51.000+08:00"
       },
       {
-        "title": "纽约地铁悲剧折射美国治安困局",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745108.shtml",
-        "publishedAt": "2026-12-08T20:31:57.000+08:00"
+        "title": "科技考古揭示晋中盆地两汉先民“食谱”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745116.shtml",
+        "publishedAt": "2026-12-08T21:03:21.000+08:00"
       },
       {
-        "title": "习近平：把中华美学精神传递出去",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745104.shtml",
-        "publishedAt": "2026-12-08T20:31:49.000+08:00"
+        "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745115.shtml",
+        "publishedAt": "2026-12-08T21:01:19.000+08:00"
       },
       {
-        "title": "“镶嵌800颗钻石和蓝宝石”，特朗普又得到新戒指",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745105.shtml",
-        "publishedAt": "2026-12-08T20:24:07.000+08:00"
+        "title": "图灵奖得主理查德·萨顿：人类与机器人通过“共生未来”共享成功",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745124.shtml",
+        "publishedAt": "2026-12-08T21:00:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T21:00:03.481+08:00",
+    "fetchedAt": "2026-12-08T21:10:03.389+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T02:00:10.000+08:00"
+          "resetAt": "2026-12-09T02:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 51,
-          "resetAt": "2026-12-14T09:22:30.000+08:00"
+          "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T21:00:08.376+08:00",
+      "fetchedAt": "2026-12-08T21:10:08.404+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T21:00:08.386+08:00",
+      "fetchedAt": "2026-12-08T21:10:08.411+08:00",
       "error": null
     }
   }
