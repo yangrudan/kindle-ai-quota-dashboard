@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T17:10:09.205+08:00",
+  "updatedAt": "2026-12-08T17:20:09.223+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 9.3,
-    "feelsLikeC": 6.5,
-    "humidity": 80,
-    "windKph": 12.5,
+    "feelsLikeC": 6.6,
+    "humidity": 81,
+    "windKph": 11.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T17:10:09.205+08:00",
+    "observedAt": "2026-12-08T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-08T17:20:09.223+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "印度总理莫迪将访问捷克、加拿大、美国和比利时",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744992.shtml",
+        "publishedAt": "2026-12-08T17:17:51.000+08:00"
+      },
+      {
+        "title": "重庆发布民营经济高质量发展机会清单 共300个项目总投资超6800亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744981.shtml",
+        "publishedAt": "2026-12-08T17:13:14.000+08:00"
+      },
+      {
+        "title": "中国驻日使馆提醒中国公民注意安全",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744960.shtml",
+        "publishedAt": "2026-12-08T17:09:18.000+08:00"
+      },
       {
         "title": "省际交界路为何出现“接不上”“走不畅”？如何打通？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744980.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "主播说联播丨定调明年经济工作，中央政治局会议释放有力信号",
         "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744926.shtml",
         "publishedAt": "2026-12-08T17:07:42.000+08:00"
-      },
-      {
-        "title": "最高检挂牌督办福建宁德吉坑隧道火灾事故案",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744976.shtml",
-        "publishedAt": "2026-12-08T17:03:16.000+08:00"
-      },
-      {
-        "title": "婴幼儿服装国家标准升级 强化重金属等化学物质限量管控",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744975.shtml",
-        "publishedAt": "2026-12-08T17:03:14.000+08:00"
-      },
-      {
-        "title": "刘兆玄建言盘活台商在大陆投资存量、提高两岸贸易流量",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744974.shtml",
-        "publishedAt": "2026-12-08T17:03:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T17:10:02.846+08:00",
+    "fetchedAt": "2026-12-08T17:20:03.620+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T17:10:07.751+08:00",
+      "fetchedAt": "2026-12-08T17:20:07.645+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T17:10:07.754+08:00",
+      "fetchedAt": "2026-12-08T17:20:07.653+08:00",
       "error": null
     }
   }
