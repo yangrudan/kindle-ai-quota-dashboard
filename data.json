@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:50:08.244+08:00",
+  "updatedAt": "2026-12-09T00:00:12.155+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@
     "windKph": 11,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T23:50:08.245+08:00",
+    "observedAt": "2026-12-09T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T00:00:12.155+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "赵乐际同智利参议长努涅斯会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745177.shtml",
-        "publishedAt": "2026-12-08T23:48:00.000+08:00"
+        "title": "中国自主研制民用搜救机预计年内完成适航批准",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745216.shtml",
+        "publishedAt": "2026-12-08T23:57:54.000+08:00"
       },
       {
-        "title": "尼泊尔将“8·26”泥石流灾区认定期限延长3个月",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745205.shtml",
-        "publishedAt": "2026-12-08T23:47:32.000+08:00"
+        "title": "浙江衢州古城获评5A景区 将为游客发放“百万鸭头”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745214.shtml",
+        "publishedAt": "2026-12-08T23:57:02.000+08:00"
       },
       {
-        "title": "谢国民：AI时代 正大再尝 “头啖汤”",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10745204.shtml",
-        "publishedAt": "2026-12-08T23:46:50.000+08:00"
+        "title": "苏翊鸣获国际奥协最佳男子运动员奖",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745213.shtml",
+        "publishedAt": "2026-12-08T23:56:32.000+08:00"
       },
       {
-        "title": "“陇原助残创”助残障人士指尖技艺变“指尖经济”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745198.shtml",
-        "publishedAt": "2026-12-08T23:33:55.000+08:00"
+        "title": "各界人士在香港共议供应链韧性提升与贸易融资数字化",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10745212.shtml",
+        "publishedAt": "2026-12-08T23:55:54.000+08:00"
       },
       {
-        "title": "第三届全国青少年三大球运动会迎来首场比赛 重庆U16男足首战告捷",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745203.shtml",
-        "publishedAt": "2026-12-08T23:32:25.000+08:00"
+        "title": "香港签署国际体育仲裁合作备忘录 打造国际体育争议解决中心",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10745211.shtml",
+        "publishedAt": "2026-12-08T23:54:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T23:50:02.867+08:00",
+    "fetchedAt": "2026-12-09T00:00:03.112+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T04:50:08.000+08:00"
+          "resetAt": "2026-12-09T05:00:11.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T23:50:07.254+08:00",
+      "fetchedAt": "2026-12-09T00:00:10.814+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T23:50:07.262+08:00",
+      "fetchedAt": "2026-12-09T00:00:10.822+08:00",
       "error": null
     }
   }
