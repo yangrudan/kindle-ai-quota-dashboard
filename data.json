@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:00:16.925+08:00",
+  "updatedAt": "2026-12-08T20:10:07.901+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@
     "tempC": 9.5,
     "feelsLikeC": 7.4,
     "humidity": 83,
-    "windKph": 8.3,
+    "windKph": 8.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-08T20:00:16.925+08:00",
+    "observedAt": "2026-12-08T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-08T20:10:07.901+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "何立峰会见美国默沙东公司董事会主席兼首席执行官戴福睿",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745091.shtml",
+        "publishedAt": "2026-12-08T20:04:26.000+08:00"
+      },
+      {
+        "title": "网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml",
+        "publishedAt": "2026-12-08T20:01:21.000+08:00"
+      },
       {
         "title": "聚焦“AI+生命健康” 民营经济大讲堂共探产融协同新路径",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745077.shtml",
@@ -33,19 +43,9 @@
         "title": "青海推出多项金融便民举措 守护民众金融“钱袋子”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10745079.shtml",
         "publishedAt": "2026-12-08T19:46:39.000+08:00"
-      },
-      {
-        "title": "流感病毒活跃中，今冬防护要点→",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10745080.shtml",
-        "publishedAt": "2026-12-08T19:45:33.000+08:00"
-      },
-      {
-        "title": "兰西城市群建设“十五五”规划出炉：优化发展空间 推动生态共治",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745073.shtml",
-        "publishedAt": "2026-12-08T19:35:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T20:00:12.005+08:00",
+    "fetchedAt": "2026-12-08T20:10:02.642+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T01:00:16.000+08:00"
+          "resetAt": "2026-12-09T01:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T20:00:15.334+08:00",
+      "fetchedAt": "2026-12-08T20:10:06.888+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T20:00:15.340+08:00",
+      "fetchedAt": "2026-12-08T20:10:06.893+08:00",
       "error": null
     }
   }
