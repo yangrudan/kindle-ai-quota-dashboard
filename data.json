@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:30:09.686+08:00",
+  "updatedAt": "2026-12-08T14:40:08.382+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T14:30:09.686+08:00",
+    "fetchedAt": "2026-12-08T14:40:08.382+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "包装上信息不详 货架上小字难辨 新鲜零食标签信息隐身为哪般？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744797.shtml",
-        "publishedAt": "2026-12-08T14:27:05.000+08:00"
+        "title": "中非媒体人士在南非探讨全球南方国际传播",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744790.shtml",
+        "publishedAt": "2026-12-08T14:38:02.000+08:00"
       },
       {
-        "title": "习近平同冰岛总统托马斯多蒂尔就中冰建交55周年互致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744796.shtml",
-        "publishedAt": "2026-12-08T14:25:43.000+08:00"
+        "title": "AI面试：冰冷机器OR效率神器？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744757.shtml",
+        "publishedAt": "2026-12-08T14:37:00.000+08:00"
       },
       {
-        "title": "一场“建设力”实践，如何让新阶层从“聚起来”走向“有作为”？",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744792.shtml",
-        "publishedAt": "2026-12-08T14:22:17.000+08:00"
+        "title": "云南与东盟经贸往来持续升温",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10744805.shtml",
+        "publishedAt": "2026-12-08T14:35:10.000+08:00"
       },
       {
-        "title": "尼日利亚宣布本轮埃博拉疫情结束",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744780.shtml",
-        "publishedAt": "2026-12-08T14:21:35.000+08:00"
+        "title": "辐照加工食品带辐射吗？能安全、放心吃吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-08/10744801.shtml",
+        "publishedAt": "2026-12-08T14:29:56.000+08:00"
       },
       {
-        "title": "AI聊天搭子,靠谱吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744793.shtml",
-        "publishedAt": "2026-12-08T14:18:59.000+08:00"
+        "title": "太空“盐值”担当亮相中国航展 三大法宝“品尝”海的味道",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744791.shtml",
+        "publishedAt": "2026-12-08T14:28:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T14:30:03.142+08:00",
+    "fetchedAt": "2026-12-08T14:40:02.722+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-08T19:30:09.000+08:00"
+          "resetAt": "2026-12-08T19:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T14:30:08.578+08:00",
+      "fetchedAt": "2026-12-08T14:40:07.226+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T14:30:08.588+08:00",
+      "fetchedAt": "2026-12-08T14:40:07.232+08:00",
       "error": null
     }
   }
