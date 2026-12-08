@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T13:20:08.836+08:00",
+  "updatedAt": "2026-12-08T13:30:08.315+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.7,
-    "feelsLikeC": 7.5,
+    "tempC": 10.5,
+    "feelsLikeC": 7.3,
     "humidity": 73,
-    "windKph": 14.8,
+    "windKph": 15.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T13:20:08.837+08:00",
+    "observedAt": "2026-12-08T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T13:30:08.315+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "吴彦祖就梁杰财遇袭身亡案发声：应该大声表达愤怒，不能再一味低头隐忍",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744761.shtml",
+        "publishedAt": "2026-12-08T13:18:16.000+08:00"
+      },
+      {
+        "title": "（乡村行·看振兴）从活字到“码字” 浙江瑞安乡村何以链接数字文化产业",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744756.shtml",
+        "publishedAt": "2026-12-08T13:16:34.000+08:00"
+      },
       {
         "title": "近200幅都市水墨精品亮相 深圳市中国画学会会展破题湾区国画创新",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744755.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "A股午评：超5100只个股飘红，三大指数集体收涨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744754.shtml",
         "publishedAt": "2026-12-08T13:09:43.000+08:00"
-      },
-      {
-        "title": "英伟达股东就黄仁勋复职起诉董事会，英伟达市值4天蒸发超4万亿人民币，司法部长重申暂查无犯罪证据",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744752.shtml",
-        "publishedAt": "2026-12-08T13:00:23.000+08:00"
-      },
-      {
-        "title": "特朗普：永远不会忘记日本偷袭珍珠港",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
-        "publishedAt": "2026-12-08T12:41:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T13:20:03.053+08:00",
+    "fetchedAt": "2026-12-08T13:30:02.992+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T13:20:07.565+08:00",
+      "fetchedAt": "2026-12-08T13:30:07.365+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T13:20:07.575+08:00",
+      "fetchedAt": "2026-12-08T13:30:07.373+08:00",
       "error": null
     }
   }
