@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T09:30:09.817+08:00",
+  "updatedAt": "2026-12-08T09:40:08.106+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:30:09.817+08:00",
+    "fetchedAt": "2026-12-08T09:40:08.106+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "陕西湖北河南等地有强降雪 江南华南等地降温明显",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744631.shtml",
-        "publishedAt": "2026-12-08T09:27:07.000+08:00"
+        "title": "中国人寿荣获第十六届中国证券“金紫荆奖”双项大奖 长期价值与治理效能获资本市场认可",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744646.shtml",
+        "publishedAt": "2026-12-08T09:37:56.000+08:00"
       },
       {
-        "title": "香港“盛事经济”点燃全城烟火气",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744636.shtml",
-        "publishedAt": "2026-12-08T09:25:35.000+08:00"
+        "title": "考古破圈走向“大众共享”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744653.shtml",
+        "publishedAt": "2026-12-08T09:37:38.000+08:00"
       },
       {
-        "title": "【诗画中国】天冷了，这些诗一读就暖和",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213188.shtml",
-        "publishedAt": "2026-12-08T09:20:57.000+08:00"
+        "title": "美国：NASA发布南希·格蕾丝·罗曼太空望远镜传回的首批图像",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213198.shtml",
+        "publishedAt": "2026-12-08T09:36:26.000+08:00"
       },
       {
-        "title": "引优秀品牌，促多元消费，县里的店越来越好逛",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744633.shtml",
-        "publishedAt": "2026-12-08T09:19:17.000+08:00"
+        "title": "A股开盘：超2400只个股飘红，三大指数集体低开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744648.shtml",
+        "publishedAt": "2026-12-08T09:36:16.000+08:00"
       },
       {
-        "title": "一条铁路，见证老挝五年之变",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744632.shtml",
-        "publishedAt": "2026-12-08T09:11:34.000+08:00"
+        "title": "豫剧《程婴救孤》压轴第十届巴黎中国戏曲节",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744643.shtml",
+        "publishedAt": "2026-12-08T09:35:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:30:03.526+08:00",
+    "fetchedAt": "2026-12-08T09:40:03.276+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T09:30:08.805+08:00",
+      "fetchedAt": "2026-12-08T09:40:06.631+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T09:30:08.814+08:00",
+      "fetchedAt": "2026-12-08T09:40:06.640+08:00",
       "error": null
     }
   }
