@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:00:11.436+08:00",
+  "updatedAt": "2026-12-08T14:10:08.534+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-08T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-08T14:00:11.437+08:00",
+    "fetchedAt": "2026-12-08T14:10:08.534+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "F1阿布扎比大奖赛正赛：维斯塔潘夺冠",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213253.shtml",
-        "publishedAt": "2026-12-08T13:52:05.000+08:00"
+        "title": "11月中国货物贸易进出口总值同比增27.8%",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-08/10744779.shtml",
+        "publishedAt": "2026-12-08T14:03:16.000+08:00"
       },
       {
-        "title": "梁杰财案两名嫌疑人被控谋杀 特朗普称嫌疑人必须付出“更大代价”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744764.shtml",
-        "publishedAt": "2026-12-08T13:49:57.000+08:00"
+        "title": "商务部专家：中国服务贸易发展大致经历四次形态跃迁",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744776.shtml",
+        "publishedAt": "2026-12-08T14:00:52.000+08:00"
       },
       {
-        "title": "巴黎圣母院六扇现代彩色玻璃花窗正式亮相",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213247.shtml",
-        "publishedAt": "2026-12-08T13:44:17.000+08:00"
+        "title": "突破3亿！手机地震预警构筑全民“随身防线”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744772.shtml",
+        "publishedAt": "2026-12-08T14:00:14.000+08:00"
       },
       {
-        "title": "电视剧《此刻的生活》在体面生活的褶皱里，看见女性真实的自我",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744769.shtml",
-        "publishedAt": "2026-12-08T13:43:17.000+08:00"
+        "title": "中外创作者以画笔镜头呈现山西古建之美",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744774.shtml",
+        "publishedAt": "2026-12-08T14:00:04.000+08:00"
       },
       {
-        "title": "同框2026｜刷屏的是一个流行词，留下的是这一年",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213236.shtml",
-        "publishedAt": "2026-12-08T13:35:16.000+08:00"
+        "title": "梁杰财遇袭身亡案12岁嫌疑人前科较多 特朗普：绝不能放任其恶行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744781.shtml",
+        "publishedAt": "2026-12-08T13:59:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T14:00:03.836+08:00",
+    "fetchedAt": "2026-12-08T14:10:03.199+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 73,
+          "usedPct": 74,
           "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T14:00:08.846+08:00",
+      "fetchedAt": "2026-12-08T14:10:07.298+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T14:00:08.856+08:00",
+      "fetchedAt": "2026-12-08T14:10:07.309+08:00",
       "error": null
     }
   }
