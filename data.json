@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:40:09.729+08:00",
+  "updatedAt": "2026-12-08T15:50:08.638+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 10.1,
     "feelsLikeC": 7,
     "humidity": 73,
-    "windKph": 13.8,
+    "windKph": 13.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-08T15:40:09.729+08:00",
+    "observedAt": "2026-12-08T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-08T15:50:08.638+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "人民论坛网评 | 从“一贯”与“一时”看干部担当",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744879.shtml",
-        "publishedAt": "2026-12-08T15:33:47.000+08:00"
+        "title": "一封手写信 万里家国情",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744893.shtml",
+        "publishedAt": "2026-12-08T15:45:32.000+08:00"
       },
       {
-        "title": "高市政权再陷“敛财”争议 民众批自民党不知反省",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744877.shtml",
-        "publishedAt": "2026-12-08T15:32:37.000+08:00"
+        "title": "人社部等16部门印发通知部署开展服务业发展促就业行动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744885.shtml",
+        "publishedAt": "2026-12-08T15:43:05.000+08:00"
       },
       {
-        "title": "【理响中国·幸福有“理”】聚焦“用得广”，算力有更多用武之地",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-08/10744876.shtml",
-        "publishedAt": "2026-12-08T15:32:01.000+08:00"
+        "title": "【少年讲诗词】长相思——魏鑫辰（赞比亚）",
+        "url": "http://www.chinanews.com.cn/edu/shipin/2026/12-08/news1077210.shtml",
+        "publishedAt": "2026-12-08T15:40:35.000+08:00"
       },
       {
-        "title": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
-        "publishedAt": "2026-12-08T15:27:53.000+08:00"
+        "title": "中方谈太平洋战争爆发85周年：所有爱好和平的国家都应坚守和平底线",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744866.shtml",
+        "publishedAt": "2026-12-08T15:38:15.000+08:00"
       },
       {
-        "title": "中方：核裁军进程不能脱离国际安全现实，须循序渐进加以推进",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744871.shtml",
-        "publishedAt": "2026-12-08T15:26:37.000+08:00"
+        "title": "京蒙协作在通辽“造血”生金",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-08/10744882.shtml",
+        "publishedAt": "2026-12-08T15:36:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T15:40:03.127+08:00",
+    "fetchedAt": "2026-12-08T15:50:03.373+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T15:40:08.464+08:00",
+      "fetchedAt": "2026-12-08T15:50:07.310+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T15:40:08.473+08:00",
+      "fetchedAt": "2026-12-08T15:50:07.319+08:00",
       "error": null
     }
   }
