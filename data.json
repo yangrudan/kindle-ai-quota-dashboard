@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T09:20:09.836+08:00",
+  "updatedAt": "2026-12-08T09:30:09.817+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.9,
-    "feelsLikeC": 7,
-    "humidity": 80,
-    "windKph": 13.7,
+    "feelsLikeC": 7.1,
+    "humidity": 79,
+    "windKph": 13.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T09:20:09.837+08:00",
+    "observedAt": "2026-12-08T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T09:30:09.817+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "陕西湖北河南等地有强降雪 江南华南等地降温明显",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744631.shtml",
+        "publishedAt": "2026-12-08T09:27:07.000+08:00"
+      },
+      {
+        "title": "香港“盛事经济”点燃全城烟火气",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-08/10744636.shtml",
+        "publishedAt": "2026-12-08T09:25:35.000+08:00"
+      },
+      {
+        "title": "【诗画中国】天冷了，这些诗一读就暖和",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-08/1213188.shtml",
+        "publishedAt": "2026-12-08T09:20:57.000+08:00"
+      },
+      {
+        "title": "引优秀品牌，促多元消费，县里的店越来越好逛",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744633.shtml",
+        "publishedAt": "2026-12-08T09:19:17.000+08:00"
+      },
+      {
         "title": "一条铁路，见证老挝五年之变",
         "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744632.shtml",
         "publishedAt": "2026-12-08T09:11:34.000+08:00"
-      },
-      {
-        "title": "陪诊服务如何“各归其位”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744629.shtml",
-        "publishedAt": "2026-12-08T09:06:30.000+08:00"
-      },
-      {
-        "title": "新雪季到来，冰雪消费“暖”意渐浓",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744628.shtml",
-        "publishedAt": "2026-12-08T09:02:50.000+08:00"
-      },
-      {
-        "title": "存量时代的城市中，办公室如何“接住”年轻人的梦想？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744627.shtml",
-        "publishedAt": "2026-12-08T08:59:22.000+08:00"
-      },
-      {
-        "title": "AI代聊、虚假人设：网络交友小心踩雷",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-08/10744626.shtml",
-        "publishedAt": "2026-12-08T08:52:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T09:20:03.596+08:00",
+    "fetchedAt": "2026-12-08T09:30:03.526+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-08T14:20:09.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-08T14:29:19.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 23,
+          "usedPct": 24,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T09:20:08.675+08:00",
+      "fetchedAt": "2026-12-08T09:30:08.805+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T09:20:08.684+08:00",
+      "fetchedAt": "2026-12-08T09:30:08.814+08:00",
       "error": null
     }
   }
