@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-08T18:20:08.649+08:00",
+  "updatedAt": "2026-12-08T18:30:08.383+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 9.3,
     "feelsLikeC": 7.2,
-    "humidity": 83,
-    "windKph": 8.3,
+    "humidity": 84,
+    "windKph": 8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-08T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-08T18:20:08.649+08:00",
+    "observedAt": "2026-12-08T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-08T18:30:08.384+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国最高检挂牌督办福建宁德吉坑隧道火灾事故案",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745018.shtml",
+        "publishedAt": "2026-12-08T18:18:44.000+08:00"
+      },
+      {
+        "title": "本轮大范围降雪降温进入尾声 后续两股冷空气接连来袭",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10745019.shtml",
+        "publishedAt": "2026-12-08T18:17:14.000+08:00"
+      },
       {
         "title": "骨科医生提醒：雪天摔倒后，千万先别着急站起来",
         "url": "https://www.chinanews.com.cn/jk/2026/12-08/10745005.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "韩政府拟将刑责年龄下调为“不满13周岁”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745009.shtml",
         "publishedAt": "2026-12-08T18:00:11.000+08:00"
-      },
-      {
-        "title": "“国粹岐黄 健康沈阳—冬补藏安康”中医药文化市集活动在沈阳举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744979.shtml",
-        "publishedAt": "2026-12-08T17:50:48.000+08:00"
-      },
-      {
-        "title": "南京紫金山赏枫近尾声 枝叶层叠浓彩依旧",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-08/10744978.shtml",
-        "publishedAt": "2026-12-08T17:49:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-08T18:20:03.223+08:00",
+    "fetchedAt": "2026-12-08T18:30:03.061+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-08T18:20:07.386+08:00",
+      "fetchedAt": "2026-12-08T18:30:07.257+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-08T18:20:07.395+08:00",
+      "fetchedAt": "2026-12-08T18:30:07.268+08:00",
       "error": null
     }
   }
