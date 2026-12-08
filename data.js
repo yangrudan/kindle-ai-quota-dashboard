@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T00:10:08.633+08:00",
+  "updatedAt": "2026-12-09T00:20:09.100+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.9,
-    "feelsLikeC": 5.5,
+    "feelsLikeC": 5.6,
     "humidity": 94,
-    "windKph": 11,
-    "windDir": "西北风",
+    "windKph": 10.8,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T00:10:08.633+08:00",
+    "observedAt": "2026-12-09T00:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T00:20:09.100+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "德国选出二战后首名极右翼政党州长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745224.shtml",
+        "publishedAt": "2026-12-09T00:09:13.000+08:00"
+      },
       {
         "title": "中俄蒙举行安全事务高级代表会晤",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745223.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“鼓韵华章 山海和鸣——从滇地岭南到中华大地”展在西安开幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-08/10745217.shtml",
         "publishedAt": "2026-12-08T23:59:06.000+08:00"
-      },
-      {
-        "title": "中国自主研制民用搜救机预计年内完成适航批准",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745216.shtml",
-        "publishedAt": "2026-12-08T23:57:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T00:10:03.519+08:00",
+    "fetchedAt": "2026-12-09T00:20:02.580+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T05:10:08.000+08:00"
+          "resetAt": "2026-12-09T05:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T00:10:07.195+08:00",
+      "fetchedAt": "2026-12-09T00:20:07.450+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T00:10:07.205+08:00",
+      "fetchedAt": "2026-12-09T00:20:07.455+08:00",
       "error": null
     }
   }
