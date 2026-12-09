@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:10:07.966+08:00",
+  "updatedAt": "2026-12-10T06:20:10.061+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 5.4,
     "feelsLikeC": 2.4,
     "humidity": 84,
-    "windKph": 8.9,
+    "windKph": 9.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T06:10:07.966+08:00",
+    "observedAt": "2026-12-10T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T06:20:10.061+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美联储主席：通胀水平依然过高 给美民众带来沉重负担",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml",
+        "publishedAt": "2026-12-10T06:17:22.000+08:00"
+      },
+      {
+        "title": "哥伦比亚总统称遭遇未遂袭击 事件致一死一重伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745876.shtml",
+        "publishedAt": "2026-12-10T06:13:30.000+08:00"
+      },
+      {
+        "title": "巴西一输电塔倒塌 造成6人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745875.shtml",
+        "publishedAt": "2026-12-10T06:12:51.000+08:00"
+      },
       {
         "title": "俄法院延长涉间谍案日本记者羁押期至明年3月",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745874.shtml",
@@ -28,24 +43,9 @@
         "title": "俄外交部：俄外长将率团出席二十国集团峰会",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745873.shtml",
         "publishedAt": "2026-12-10T05:59:47.000+08:00"
-      },
-      {
-        "title": "美联储宣布加息25个基点",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745872.shtml",
-        "publishedAt": "2026-12-10T05:56:15.000+08:00"
-      },
-      {
-        "title": "中印尼合建电动汽车电池工厂投产",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745871.shtml",
-        "publishedAt": "2026-12-10T05:54:04.000+08:00"
-      },
-      {
-        "title": "亚洲开发银行批准3000万美元贷款支持柬埔寨公路建设",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745870.shtml",
-        "publishedAt": "2026-12-10T05:53:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T06:10:02.970+08:00",
+    "fetchedAt": "2026-12-10T06:20:03.608+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T11:10:07.000+08:00"
+          "resetAt": "2026-12-10T11:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T06:10:06.993+08:00",
+      "fetchedAt": "2026-12-10T06:20:08.434+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T06:10:06.998+08:00",
+      "fetchedAt": "2026-12-10T06:20:08.443+08:00",
       "error": null
     }
   }
