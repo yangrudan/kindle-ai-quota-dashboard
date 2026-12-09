@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T18:30:09.300+08:00",
+  "updatedAt": "2026-12-09T18:40:07.991+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T18:30:09.300+08:00",
+    "fetchedAt": "2026-12-09T18:40:07.992+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745672.shtml",
-        "publishedAt": "2026-12-09T18:08:26.000+08:00"
+        "title": "北方雪又来了！这次南方也要下？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745686.shtml",
+        "publishedAt": "2026-12-09T18:31:29.000+08:00"
       },
       {
-        "title": "错误的“清淡饮食”，正在悄悄“吃垮”中老年人的身体",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745671.shtml",
-        "publishedAt": "2026-12-09T18:06:06.000+08:00"
+        "title": "马来西亚2022年以来下架逾41万条网络诈骗内容",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745624.shtml",
+        "publishedAt": "2026-12-09T18:31:17.000+08:00"
       },
       {
-        "title": "中央军委主席习近平签署命令 发布《军队战略规划工作条例》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745669.shtml",
-        "publishedAt": "2026-12-09T18:05:30.000+08:00"
+        "title": "徐州经开区：让创新成果长在产业链上",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745663.shtml",
+        "publishedAt": "2026-12-09T18:27:55.000+08:00"
       },
       {
-        "title": "重庆市委原常委、两江新区区委原书记罗蔺严重违纪违法被开除党籍和公职",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745670.shtml",
-        "publishedAt": "2026-12-09T18:04:52.000+08:00"
+        "title": "委内瑞拉犯罪团伙“平原火车”头目被击毙",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745618.shtml",
+        "publishedAt": "2026-12-09T18:27:15.000+08:00"
       },
       {
-        "title": "安徽省政协原党组成员、副主席姚玉舟严重违纪违法被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745668.shtml",
-        "publishedAt": "2026-12-09T18:02:49.000+08:00"
+        "title": "浙江宁海：侨青携新技术项目路演 寻找落地新机遇",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745667.shtml",
+        "publishedAt": "2026-12-09T18:26:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T18:30:03.328+08:00",
+    "fetchedAt": "2026-12-09T18:40:02.453+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T18:30:07.656+08:00",
+      "fetchedAt": "2026-12-09T18:40:06.766+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T18:30:07.661+08:00",
+      "fetchedAt": "2026-12-09T18:40:06.772+08:00",
       "error": null
     }
   }
