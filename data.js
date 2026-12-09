@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:20:08.331+08:00",
+  "updatedAt": "2026-12-09T22:30:09.747+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.5,
     "feelsLikeC": 3.5,
     "humidity": 81,
-    "windKph": 10.1,
+    "windKph": 9.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:20:08.332+08:00",
+    "observedAt": "2026-12-09T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T22:30:09.747+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "党外人士谈多党合作：以制度化设计凝聚群体智慧",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745842.shtml",
+        "publishedAt": "2026-12-09T22:19:25.000+08:00"
+      },
       {
         "title": "黑河边境民警巡逻途中救助受伤赤狐",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745841.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "渝昆高铁云南段配套供电工程全部建成投产",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745839.shtml",
         "publishedAt": "2026-12-09T22:12:33.000+08:00"
-      },
-      {
-        "title": "中国航展第二个专业观众日 运-20B、运油-20A、歼-35A开展飞行表演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745829.shtml",
-        "publishedAt": "2026-12-09T22:07:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:20:03.025+08:00",
+    "fetchedAt": "2026-12-09T22:30:03.547+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T03:20:08.000+08:00"
+          "resetAt": "2026-12-10T03:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:20:07.101+08:00",
+      "fetchedAt": "2026-12-09T22:30:08.699+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T22:20:07.105+08:00",
+      "fetchedAt": "2026-12-09T22:30:08.705+08:00",
       "error": null
     }
   }
