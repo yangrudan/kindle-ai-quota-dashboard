@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:30:09.747+08:00",
+  "updatedAt": "2026-12-09T22:40:08.656+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-09T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:30:09.747+08:00",
+    "fetchedAt": "2026-12-09T22:40:08.656+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "作家蒋胜男：以实地行走书写多民族交融的历史",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745845.shtml",
+        "publishedAt": "2026-12-09T22:32:24.000+08:00"
+      },
+      {
+        "title": "WTT香港总决赛：“莎头组合”晋级混双四强",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745844.shtml",
+        "publishedAt": "2026-12-09T22:31:42.000+08:00"
+      },
       {
         "title": "党外人士谈多党合作：以制度化设计凝聚群体智慧",
         "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745842.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "旅客遗落近400克黄金饰品 宁夏铁路部门10分钟寻回",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745840.shtml",
         "publishedAt": "2026-12-09T22:15:21.000+08:00"
-      },
-      {
-        "title": "爱吃虾饺、会说粤语的“洋女婿”：中国这20年来发展太快了，在这里你会感觉很安全丨新闻会客厅",
-        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-09/news1077369.shtml",
-        "publishedAt": "2026-12-09T22:13:30.000+08:00"
-      },
-      {
-        "title": "渝昆高铁云南段配套供电工程全部建成投产",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745839.shtml",
-        "publishedAt": "2026-12-09T22:12:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:30:03.547+08:00",
+    "fetchedAt": "2026-12-09T22:40:03.852+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T03:30:09.000+08:00"
+          "resetAt": "2026-12-10T03:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:30:08.699+08:00",
+      "fetchedAt": "2026-12-09T22:40:07.443+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T22:30:08.705+08:00",
+      "fetchedAt": "2026-12-09T22:40:07.450+08:00",
       "error": null
     }
   }
