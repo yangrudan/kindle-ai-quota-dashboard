@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T19:30:09.259+08:00",
+  "updatedAt": "2026-12-09T19:40:10.242+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T19:30:09.260+08:00",
+    "fetchedAt": "2026-12-09T19:40:10.243+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东西问｜越剧120周年，“中国歌剧”如何平衡传统根脉与当代表达？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-09/10745702.shtml",
-        "publishedAt": "2026-12-09T19:25:06.000+08:00"
+        "title": "上海交大钱学森图书馆推出系列活动纪念钱学森诞辰115周年",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745720.shtml",
+        "publishedAt": "2026-12-09T19:36:06.000+08:00"
       },
       {
-        "title": "逆转取胜！王楚钦/孙颖莎晋级WTT香港总决赛混双四强",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745721.shtml",
-        "publishedAt": "2026-12-09T19:21:00.000+08:00"
+        "title": "中蒙边境牧场的“戍边古丽”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745719.shtml",
+        "publishedAt": "2026-12-09T19:35:54.000+08:00"
       },
       {
-        "title": "京津冀三地自贸试验区联手探索人工智能、数字贸易等合作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745711.shtml",
-        "publishedAt": "2026-12-09T19:13:33.000+08:00"
+        "title": "自贸港封关一年，看海南绿色发展的多彩图谱",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745718.shtml",
+        "publishedAt": "2026-12-09T19:35:42.000+08:00"
       },
       {
-        "title": "李家超与国际奥委会主席会面 冀共促全球体育发展",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745710.shtml",
-        "publishedAt": "2026-12-09T19:13:11.000+08:00"
+        "title": "“办卡奖励”背后是涉诈引流 上海警方查获18人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745717.shtml",
+        "publishedAt": "2026-12-09T19:35:40.000+08:00"
       },
       {
-        "title": "南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745708.shtml",
-        "publishedAt": "2026-12-09T19:10:57.000+08:00"
+        "title": "青海首例国产磁悬浮人工心脏植入患者迎来术后100天",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745715.shtml",
+        "publishedAt": "2026-12-09T19:34:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T19:30:03.655+08:00",
+    "fetchedAt": "2026-12-09T19:40:03.575+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T00:30:09.000+08:00"
+          "resetAt": "2026-12-10T00:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T19:30:08.102+08:00",
+      "fetchedAt": "2026-12-09T19:40:08.773+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T19:30:08.108+08:00",
+      "fetchedAt": "2026-12-09T19:40:08.779+08:00",
       "error": null
     }
   }
