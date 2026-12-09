@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:10:09.387+08:00",
+  "updatedAt": "2026-12-09T22:20:08.331+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.3,
-    "humidity": 84,
-    "windKph": 10.2,
+    "tempC": 6.5,
+    "feelsLikeC": 3.5,
+    "humidity": 81,
+    "windKph": 10.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:10:09.388+08:00",
+    "observedAt": "2026-12-09T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T22:20:08.332+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“世界绿色设计之都”揭牌仪式在广东顺德举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745838.shtml",
-        "publishedAt": "2026-12-09T22:07:05.000+08:00"
+        "title": "黑河边境民警巡逻途中救助受伤赤狐",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745841.shtml",
+        "publishedAt": "2026-12-09T22:16:57.000+08:00"
       },
       {
-        "title": "第十六届中国航展 航天主题馆人气旺",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745820.shtml",
-        "publishedAt": "2026-12-09T22:04:39.000+08:00"
+        "title": "旅客遗落近400克黄金饰品 宁夏铁路部门10分钟寻回",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745840.shtml",
+        "publishedAt": "2026-12-09T22:15:21.000+08:00"
       },
       {
-        "title": "昆明非遗“喵星人”闯出一片大市场",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745662.shtml",
-        "publishedAt": "2026-12-09T22:03:04.000+08:00"
+        "title": "爱吃虾饺、会说粤语的“洋女婿”：中国这20年来发展太快了，在这里你会感觉很安全丨新闻会客厅",
+        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-09/news1077369.shtml",
+        "publishedAt": "2026-12-09T22:13:30.000+08:00"
       },
       {
-        "title": "2026年丝绸之路电视共同体高峰论坛在京举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745833.shtml",
-        "publishedAt": "2026-12-09T22:00:46.000+08:00"
+        "title": "渝昆高铁云南段配套供电工程全部建成投产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745839.shtml",
+        "publishedAt": "2026-12-09T22:12:33.000+08:00"
       },
       {
-        "title": "中国侨商投资（广西）大会座谈交流活动在南宁举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745835.shtml",
-        "publishedAt": "2026-12-09T22:00:36.000+08:00"
+        "title": "中国航展第二个专业观众日 运-20B、运油-20A、歼-35A开展飞行表演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745829.shtml",
+        "publishedAt": "2026-12-09T22:07:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:10:03.823+08:00",
+    "fetchedAt": "2026-12-09T22:20:03.025+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T03:10:09.000+08:00"
+          "resetAt": "2026-12-10T03:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:10:08.403+08:00",
+      "fetchedAt": "2026-12-09T22:20:07.101+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T22:10:08.411+08:00",
+      "fetchedAt": "2026-12-09T22:20:07.105+08:00",
       "error": null
     }
   }
