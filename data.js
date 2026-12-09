@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T11:10:09.090+08:00",
+  "updatedAt": "2026-12-09T11:20:15.067+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
-    "feelsLikeC": 4.8,
-    "humidity": 77,
+    "tempC": 8,
+    "feelsLikeC": 4.9,
+    "humidity": 76,
     "windKph": 11.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T11:10:09.090+08:00",
+    "observedAt": "2026-12-09T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T11:20:15.067+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml",
-        "publishedAt": "2026-12-09T11:00:37.000+08:00"
+        "title": "五谷丰登仓廪实 天府粮仓“丰”景里藏着共富路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745381.shtml",
+        "publishedAt": "2026-12-09T11:16:49.000+08:00"
       },
       {
-        "title": "“医院来电”要求视频露脸？哈萨克斯坦警方提醒防范新骗术",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745266.shtml",
-        "publishedAt": "2026-12-09T10:59:59.000+08:00"
+        "title": "中美专家学者共话两国社会民间交往",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745380.shtml",
+        "publishedAt": "2026-12-09T11:15:55.000+08:00"
       },
       {
-        "title": "法国官方公布500亿欧元的气候应对计划",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745264.shtml",
-        "publishedAt": "2026-12-09T10:59:55.000+08:00"
+        "title": "世界羽联总决赛杭州开赛 国羽男双上演队内对决",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745376.shtml",
+        "publishedAt": "2026-12-09T11:15:51.000+08:00"
       },
       {
-        "title": "美国众议院为中国公民梁杰财默哀 众议员：作恶者犯下反人类罪行，联邦政府必须回应",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745373.shtml",
-        "publishedAt": "2026-12-09T10:59:25.000+08:00"
+        "title": "以数字携手促融合 苏台青年电商合作交流会举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745375.shtml",
+        "publishedAt": "2026-12-09T11:12:55.000+08:00"
       },
       {
-        "title": "国台办：中餐申遗成功两岸同胞与有荣焉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745372.shtml",
-        "publishedAt": "2026-12-09T10:58:49.000+08:00"
+        "title": "“村超”海外交流合作站在美国签约成立",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745374.shtml",
+        "publishedAt": "2026-12-09T11:12:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T11:10:03.218+08:00",
+    "fetchedAt": "2026-12-09T11:20:03.621+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T11:10:07.827+08:00",
+      "fetchedAt": "2026-12-09T11:20:10.112+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T11:10:07.834+08:00",
+      "fetchedAt": "2026-12-09T11:20:10.121+08:00",
       "error": null
     }
   }
