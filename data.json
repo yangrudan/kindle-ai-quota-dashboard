@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T17:40:09.513+08:00",
+  "updatedAt": "2026-12-09T17:50:11.494+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.8,
-    "feelsLikeC": 4.8,
+    "feelsLikeC": 4.9,
     "humidity": 76,
-    "windKph": 10.8,
+    "windKph": 10.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T17:40:09.513+08:00",
+    "observedAt": "2026-12-09T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T17:50:11.495+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "重庆金佛山冰雪季启幕 奥运冠军徐梦桃领衔首滑",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745640.shtml",
+        "publishedAt": "2026-12-09T17:37:54.000+08:00"
+      },
+      {
+        "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745641.shtml",
+        "publishedAt": "2026-12-09T17:37:32.000+08:00"
+      },
       {
         "title": "城市成AI最大应用场景 学界提醒警惕数据失真",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745637.shtml",
@@ -33,19 +43,9 @@
         "title": "美瞳为何会伤眼？安全使用指南很重要→",
         "url": "https://www.chinanews.com.cn/life/2026/12-09/10745638.shtml",
         "publishedAt": "2026-12-09T17:26:39.000+08:00"
-      },
-      {
-        "title": "“际遇艺桥”——四川美术学院赴俄交流系列展在莫斯科开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745634.shtml",
-        "publishedAt": "2026-12-09T17:25:17.000+08:00"
-      },
-      {
-        "title": "3.8万亿元社保基金投资出新规，有什么变化？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745635.shtml",
-        "publishedAt": "2026-12-09T17:23:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T17:40:03.201+08:00",
+    "fetchedAt": "2026-12-09T17:50:03.398+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T17:40:08.079+08:00",
+      "fetchedAt": "2026-12-09T17:50:09.087+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T17:40:08.086+08:00",
+      "fetchedAt": "2026-12-09T17:50:09.096+08:00",
       "error": null
     }
   }
