@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T17:20:08.016+08:00",
+  "updatedAt": "2026-12-09T17:30:08.574+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
+    "tempC": 7.8,
     "feelsLikeC": 4.8,
     "humidity": 76,
-    "windKph": 11.3,
+    "windKph": 10.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T17:20:08.016+08:00",
+    "observedAt": "2026-12-09T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T17:30:08.574+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2027年澳网正赛名单公布 中国8位选手入围",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745632.shtml",
-        "publishedAt": "2026-12-09T17:14:41.000+08:00"
+        "title": "“际遇艺桥”——四川美术学院赴俄交流系列展在莫斯科开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745634.shtml",
+        "publishedAt": "2026-12-09T17:25:17.000+08:00"
       },
       {
-        "title": "厦金大桥（厦门段）举办“交筑·超级工程”公众开放日活动",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745617.shtml",
-        "publishedAt": "2026-12-09T17:12:49.000+08:00"
+        "title": "3.8万亿元社保基金投资出新规，有什么变化？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745635.shtml",
+        "publishedAt": "2026-12-09T17:23:13.000+08:00"
       },
       {
-        "title": "网络主播把普通商品吹成神药遭封号反起诉平台 法院判了",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745628.shtml",
-        "publishedAt": "2026-12-09T17:10:31.000+08:00"
+        "title": "孩子不肯吃药怎么办？儿童流感十问十答来了",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745633.shtml",
+        "publishedAt": "2026-12-09T17:20:29.000+08:00"
       },
       {
-        "title": "（机遇香港）2026年港股集资额有望“历史第二高” 科技企业成为主动力",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745626.shtml",
-        "publishedAt": "2026-12-09T17:08:41.000+08:00"
+        "title": "学者：非遗美食凝结着中国人的生活智慧",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745631.shtml",
+        "publishedAt": "2026-12-09T17:16:33.000+08:00"
       },
       {
-        "title": "上海临港升级AI出海服务体系",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
-        "publishedAt": "2026-12-09T17:08:37.000+08:00"
+        "title": "2026年中国杯国际式摔跤团体赛在江西南昌开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745602.shtml",
+        "publishedAt": "2026-12-09T17:15:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T17:20:02.454+08:00",
+    "fetchedAt": "2026-12-09T17:30:02.853+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T17:20:06.531+08:00",
+      "fetchedAt": "2026-12-09T17:30:07.419+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T17:20:06.535+08:00",
+      "fetchedAt": "2026-12-09T17:30:07.423+08:00",
       "error": null
     }
   }
