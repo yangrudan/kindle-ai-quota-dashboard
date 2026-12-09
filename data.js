@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T20:10:08.206+08:00",
+  "updatedAt": "2026-12-09T20:20:07.984+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.4,
-    "feelsLikeC": 4.8,
+    "feelsLikeC": 4.7,
     "humidity": 85,
-    "windKph": 9.6,
+    "windKph": 9.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T20:10:08.206+08:00",
+    "observedAt": "2026-12-09T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T20:20:07.985+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海南：生活垃圾是“城市矿山”，多重利用“吃干榨尽”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745729.shtml",
+        "publishedAt": "2026-12-09T20:04:26.000+08:00"
+      },
+      {
+        "title": "中国驻南非使馆举办中南务实合作宣介会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745728.shtml",
+        "publishedAt": "2026-12-09T20:02:52.000+08:00"
+      },
+      {
+        "title": "总投资78.96亿元 海南文昌16个重大项目建设启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745726.shtml",
+        "publishedAt": "2026-12-09T20:01:38.000+08:00"
+      },
       {
         "title": "青海2030年体育产业总规模目标达13亿元以上",
         "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745733.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "山西“扶残助学圆梦工程”4年资助2.47万人次 托举残疾学子大学梦",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745732.shtml",
         "publishedAt": "2026-12-09T20:01:10.000+08:00"
-      },
-      {
-        "title": "山西为2.8万名困难毕业生建帮扶台账",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745731.shtml",
-        "publishedAt": "2026-12-09T20:01:06.000+08:00"
-      },
-      {
-        "title": "-42.1℃ “中国最冷小镇”呼中再次刷新今冬最低气温",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745724.shtml",
-        "publishedAt": "2026-12-09T19:58:06.000+08:00"
-      },
-      {
-        "title": "天禄琳琅旧藏宋版《战国策》现身拍场 学界呼吁归入公藏",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745722.shtml",
-        "publishedAt": "2026-12-09T19:53:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T20:10:02.796+08:00",
+    "fetchedAt": "2026-12-09T20:20:02.917+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T01:10:08.000+08:00"
+          "resetAt": "2026-12-10T01:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T20:10:07.111+08:00",
+      "fetchedAt": "2026-12-09T20:20:06.795+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T20:10:07.119+08:00",
+      "fetchedAt": "2026-12-09T20:20:06.803+08:00",
       "error": null
     }
   }
