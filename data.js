@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T08:40:09.454+08:00",
+  "updatedAt": "2026-12-09T08:50:08.284+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.1,
-    "humidity": 85,
+    "tempC": 7.2,
+    "feelsLikeC": 4.2,
+    "humidity": 84,
     "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T08:40:09.454+08:00",
+    "observedAt": "2026-12-09T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T08:50:08.284+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“廉价”的家教服务 昂贵的中介信息",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745261.shtml",
+        "publishedAt": "2026-12-09T08:45:09.000+08:00"
+      },
+      {
+        "title": "一加热就起火！这些东西千万别放进微波炉",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745260.shtml",
+        "publishedAt": "2026-12-09T08:42:37.000+08:00"
+      },
+      {
+        "title": "中央气象台：华南等地有较强降雨 新一轮冷空气将影响北方地区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745258.shtml",
+        "publishedAt": "2026-12-09T08:39:47.000+08:00"
+      },
       {
         "title": "AI模特展示商品，消费者如何看见“真实”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745259.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745238.shtml",
         "publishedAt": "2026-12-09T08:28:00.000+08:00"
-      },
-      {
-        "title": "李强同波兰总理图斯克会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745242.shtml",
-        "publishedAt": "2026-12-09T08:27:56.000+08:00"
-      },
-      {
-        "title": "谷爱凌、刘亦菲、杨紫琼、王嘉尔、周杰伦、吴彦祖、林书豪等，为梁杰财发声",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745257.shtml",
-        "publishedAt": "2026-12-09T08:23:50.000+08:00"
-      },
-      {
-        "title": "全球集装箱为何“南来南往”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745254.shtml",
-        "publishedAt": "2026-12-09T08:19:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T08:40:03.540+08:00",
+    "fetchedAt": "2026-12-09T08:50:02.692+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T13:40:09.000+08:00"
+          "resetAt": "2026-12-09T13:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T08:40:08.091+08:00",
+      "fetchedAt": "2026-12-09T08:50:07.151+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T08:40:08.097+08:00",
+      "fetchedAt": "2026-12-09T08:50:07.160+08:00",
       "error": null
     }
   }
