@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T11:40:08.790+08:00",
+  "updatedAt": "2026-12-09T11:50:09.767+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
+    "tempC": 8.2,
     "feelsLikeC": 4.9,
-    "humidity": 75,
-    "windKph": 11.7,
+    "humidity": 74,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T11:40:08.790+08:00",
+    "observedAt": "2026-12-09T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T11:50:09.767+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "A股午评：超4800只个股飘绿，三大指数集体收跌，科创50收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745406.shtml",
-        "publishedAt": "2026-12-09T11:38:39.000+08:00"
+        "title": "两岸近300名武者福建漳州同台切磋武艺",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745403.shtml",
+        "publishedAt": "2026-12-09T11:48:35.000+08:00"
       },
       {
-        "title": "从“两个时间”看开放中国吸引力（评论员观察）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745371.shtml",
-        "publishedAt": "2026-12-09T11:34:56.000+08:00"
+        "title": "福建明溪：4只小天鹅现身库湾 见证生态持续向好",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745402.shtml",
+        "publishedAt": "2026-12-09T11:45:27.000+08:00"
       },
       {
-        "title": "中国公安机关摧毁一个向境外非法销售敏感化学品违法犯罪网络",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745396.shtml",
-        "publishedAt": "2026-12-09T11:29:48.000+08:00"
+        "title": "中国侨联就旅美华侨梁杰财遇袭身亡事件发声",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-09/10745400.shtml",
+        "publishedAt": "2026-12-09T11:44:13.000+08:00"
       },
       {
-        "title": "锐意进取 稳健前行——“十五五”开局之年高质量发展扎实推进",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745397.shtml",
-        "publishedAt": "2026-12-09T11:28:56.000+08:00"
+        "title": "2026年冰箱行业用户满意度测评结果发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745398.shtml",
+        "publishedAt": "2026-12-09T11:44:03.000+08:00"
       },
       {
-        "title": "中非人文交流纪录片《同心而行》先导片",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745348.shtml",
-        "publishedAt": "2026-12-09T11:28:56.000+08:00"
+        "title": "日本广岛市发生疑似枪击事件 致两人死亡",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213382.shtml",
+        "publishedAt": "2026-12-09T11:42:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T11:40:03.508+08:00",
+    "fetchedAt": "2026-12-09T11:50:03.739+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T11:40:07.578+08:00",
+      "fetchedAt": "2026-12-09T11:50:08.566+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T11:40:07.584+08:00",
+      "fetchedAt": "2026-12-09T11:50:08.574+08:00",
       "error": null
     }
   }
