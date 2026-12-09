@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:40:08.656+08:00",
+  "updatedAt": "2026-12-09T22:50:08.863+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6.5,
     "feelsLikeC": 3.5,
-    "humidity": 81,
-    "windKph": 9.7,
+    "humidity": 80,
+    "windKph": 9.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:40:08.656+08:00",
+    "observedAt": "2026-12-09T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T22:50:08.863+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "作家蒋胜男：以实地行走书写多民族交融的历史",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745845.shtml",
-        "publishedAt": "2026-12-09T22:32:24.000+08:00"
+        "title": "香港特区政府成立“香港五年规划督导委员会”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745851.shtml",
+        "publishedAt": "2026-12-09T22:41:21.000+08:00"
       },
       {
-        "title": "WTT香港总决赛：“莎头组合”晋级混双四强",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745844.shtml",
-        "publishedAt": "2026-12-09T22:31:42.000+08:00"
+        "title": "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml",
+        "publishedAt": "2026-12-09T22:39:08.000+08:00"
       },
       {
-        "title": "党外人士谈多党合作：以制度化设计凝聚群体智慧",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745842.shtml",
-        "publishedAt": "2026-12-09T22:19:25.000+08:00"
+        "title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml",
+        "publishedAt": "2026-12-09T22:37:02.000+08:00"
       },
       {
-        "title": "黑河边境民警巡逻途中救助受伤赤狐",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745841.shtml",
-        "publishedAt": "2026-12-09T22:16:57.000+08:00"
+        "title": "《南亚营商环境报告2025/2026》在云南发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml",
+        "publishedAt": "2026-12-09T22:36:12.000+08:00"
       },
       {
-        "title": "旅客遗落近400克黄金饰品 宁夏铁路部门10分钟寻回",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745840.shtml",
-        "publishedAt": "2026-12-09T22:15:21.000+08:00"
+        "title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml",
+        "publishedAt": "2026-12-09T22:35:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:40:03.852+08:00",
+    "fetchedAt": "2026-12-09T22:50:03.061+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T03:40:08.000+08:00"
+          "resetAt": "2026-12-10T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:40:07.443+08:00",
+      "fetchedAt": "2026-12-09T22:50:07.784+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T22:40:07.450+08:00",
+      "fetchedAt": "2026-12-09T22:50:07.789+08:00",
       "error": null
     }
   }
