@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T09:30:09.850+08:00",
+  "updatedAt": "2026-12-09T09:40:07.749+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T09:30:09.850+08:00",
+    "fetchedAt": "2026-12-09T09:40:07.749+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国代表在联合国人权理事会涉缅甸特别会议呼吁妥善解决若开邦问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745277.shtml",
-        "publishedAt": "2026-12-09T09:24:45.000+08:00"
+        "title": "斗鱼Q3毛利率同比改善，沉淀业务底盘重视财务韧性",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745288.shtml",
+        "publishedAt": "2026-12-09T09:34:20.000+08:00"
       },
       {
-        "title": "AI微短剧爆发式增长，如何从流量狂欢到技术向善",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745280.shtml",
-        "publishedAt": "2026-12-09T09:23:41.000+08:00"
+        "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
+        "publishedAt": "2026-12-09T09:33:32.000+08:00"
       },
       {
-        "title": "同框2026｜镜头定格下那些跨越山海的相遇",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213350.shtml",
-        "publishedAt": "2026-12-09T09:21:36.000+08:00"
+        "title": "2026年11月份居民消费价格同比上涨0.6%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745289.shtml",
+        "publishedAt": "2026-12-09T09:32:50.000+08:00"
       },
       {
-        "title": "边疆的孩子想走到更广阔的天地，得握紧这块敲门砖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745276.shtml",
-        "publishedAt": "2026-12-09T09:19:27.000+08:00"
+        "title": "12月9日央行开展2425亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745284.shtml",
+        "publishedAt": "2026-12-09T09:31:48.000+08:00"
       },
       {
-        "title": "台湾自媒体人翟翾登运-20感受满满安全感",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745274.shtml",
-        "publishedAt": "2026-12-09T09:18:25.000+08:00"
+        "title": "同框2026｜从展台到街头，机器人又解锁了哪些新技能？",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213366.shtml",
+        "publishedAt": "2026-12-09T09:30:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T09:30:04.379+08:00",
+    "fetchedAt": "2026-12-09T09:40:03.162+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 10,
+          "usedPct": 15,
           "resetAt": "2026-12-09T14:08:52.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T09:30:08.884+08:00",
+      "fetchedAt": "2026-12-09T09:40:06.437+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T09:30:08.887+08:00",
+      "fetchedAt": "2026-12-09T09:40:06.443+08:00",
       "error": null
     }
   }
