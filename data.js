@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T17:10:08.407+08:00",
+  "updatedAt": "2026-12-09T17:20:08.016+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
+    "tempC": 7.9,
     "feelsLikeC": 4.8,
     "humidity": 76,
-    "windKph": 11.7,
+    "windKph": 11.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T17:10:08.408+08:00",
+    "observedAt": "2026-12-09T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T17:20:08.016+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "陶喆发文悼念梁杰财，自述曾在美国亲历种族歧视",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745625.shtml",
-        "publishedAt": "2026-12-09T17:01:24.000+08:00"
+        "title": "2027年澳网正赛名单公布 中国8位选手入围",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745632.shtml",
+        "publishedAt": "2026-12-09T17:14:41.000+08:00"
       },
       {
-        "title": "涉案金额超22亿 南京经济技术开发区管委会原常务副主任杨有林被执行死刑",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745622.shtml",
-        "publishedAt": "2026-12-09T17:01:18.000+08:00"
+        "title": "厦金大桥（厦门段）举办“交筑·超级工程”公众开放日活动",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745617.shtml",
+        "publishedAt": "2026-12-09T17:12:49.000+08:00"
       },
       {
-        "title": "上海澳门联谊会第二届理事会就职典礼在沪举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745607.shtml",
-        "publishedAt": "2026-12-09T17:00:14.000+08:00"
+        "title": "网络主播把普通商品吹成神药遭封号反起诉平台 法院判了",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745628.shtml",
+        "publishedAt": "2026-12-09T17:10:31.000+08:00"
       },
       {
-        "title": "碰撞后60分钟电池不起火不爆炸 电动汽车碰撞安全新国标征意见",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745614.shtml",
-        "publishedAt": "2026-12-09T16:57:20.000+08:00"
+        "title": "（机遇香港）2026年港股集资额有望“历史第二高” 科技企业成为主动力",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745626.shtml",
+        "publishedAt": "2026-12-09T17:08:41.000+08:00"
       },
       {
-        "title": "“六张网”加快织就",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745610.shtml",
-        "publishedAt": "2026-12-09T16:57:00.000+08:00"
+        "title": "上海临港升级AI出海服务体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
+        "publishedAt": "2026-12-09T17:08:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T17:10:03.141+08:00",
+    "fetchedAt": "2026-12-09T17:20:02.454+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T17:10:07.400+08:00",
+      "fetchedAt": "2026-12-09T17:20:06.531+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T17:10:07.408+08:00",
+      "fetchedAt": "2026-12-09T17:20:06.535+08:00",
       "error": null
     }
   }
