@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T07:50:09.032+08:00",
+  "updatedAt": "2026-12-09T08:00:09.031+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 11.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T07:50:09.032+08:00",
+    "observedAt": "2026-12-09T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T08:00:09.032+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
+        "publishedAt": "2026-12-09T07:52:24.000+08:00"
+      },
+      {
+        "title": "历史剧，到底该多真实？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745247.shtml",
+        "publishedAt": "2026-12-09T07:50:04.000+08:00"
+      },
+      {
+        "title": "四川美术学院赴俄交流系列展在莫斯科开幕",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213340.shtml",
+        "publishedAt": "2026-12-09T07:47:56.000+08:00"
+      },
       {
         "title": "AI时代，人的不可替代性是什么",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745245.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "WTT香港总决赛今日开赛 具体赛程→",
         "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745244.shtml",
         "publishedAt": "2026-12-09T07:40:24.000+08:00"
-      },
-      {
-        "title": "歼‑35A真机最新实拍！明星装备带你解锁全新空战模式",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745243.shtml",
-        "publishedAt": "2026-12-09T07:37:24.000+08:00"
-      },
-      {
-        "title": "如何防中招？起底境外间谍网络勾连窃密陷阱",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745241.shtml",
-        "publishedAt": "2026-12-09T07:18:01.000+08:00"
-      },
-      {
-        "title": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
-        "publishedAt": "2026-12-09T07:14:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T07:50:03.138+08:00",
+    "fetchedAt": "2026-12-09T08:00:03.576+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T12:50:08.000+08:00"
+          "resetAt": "2026-12-09T13:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T07:50:07.753+08:00",
+      "fetchedAt": "2026-12-09T08:00:07.687+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T07:50:07.772+08:00",
+      "fetchedAt": "2026-12-09T08:00:07.698+08:00",
       "error": null
     }
   }
