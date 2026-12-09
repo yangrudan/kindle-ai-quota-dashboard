@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T08:00:09.031+08:00",
+  "updatedAt": "2026-12-09T08:10:08.488+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T08:00:09.032+08:00",
+    "fetchedAt": "2026-12-09T08:10:08.488+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年1—11月医保基金预付927亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745252.shtml",
+        "publishedAt": "2026-12-09T08:03:27.000+08:00"
+      },
+      {
+        "title": "日渔船非法进入我钓鱼岛及其附属岛屿领海 中国海警依法警告驱离",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745251.shtml",
+        "publishedAt": "2026-12-09T08:02:23.000+08:00"
+      },
+      {
+        "title": "华盛顿举办2026年度“冬日国际”大使馆展会",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213343.shtml",
+        "publishedAt": "2026-12-09T07:56:21.000+08:00"
+      },
       {
         "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "历史剧，到底该多真实？",
         "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745247.shtml",
         "publishedAt": "2026-12-09T07:50:04.000+08:00"
-      },
-      {
-        "title": "四川美术学院赴俄交流系列展在莫斯科开幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213340.shtml",
-        "publishedAt": "2026-12-09T07:47:56.000+08:00"
-      },
-      {
-        "title": "AI时代，人的不可替代性是什么",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745245.shtml",
-        "publishedAt": "2026-12-09T07:42:24.000+08:00"
-      },
-      {
-        "title": "WTT香港总决赛今日开赛 具体赛程→",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745244.shtml",
-        "publishedAt": "2026-12-09T07:40:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T08:00:03.576+08:00",
+    "fetchedAt": "2026-12-09T08:10:02.715+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T13:00:08.000+08:00"
+          "resetAt": "2026-12-09T13:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T08:00:07.687+08:00",
+      "fetchedAt": "2026-12-09T08:10:07.456+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T08:00:07.698+08:00",
+      "fetchedAt": "2026-12-09T08:10:07.465+08:00",
       "error": null
     }
   }
