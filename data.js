@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T08:10:08.488+08:00",
+  "updatedAt": "2026-12-09T08:20:08.835+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 7,
-    "feelsLikeC": 4,
-    "humidity": 87,
+    "feelsLikeC": 4.1,
+    "humidity": 86,
     "windKph": 11.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T08:10:08.488+08:00",
+    "observedAt": "2026-12-09T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T08:20:08.835+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "巴西宣布首次在华发行熊猫债 拟募资50亿元人民币",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745250.shtml",
+        "publishedAt": "2026-12-09T08:11:09.000+08:00"
+      },
+      {
+        "title": "马克龙宣布法国将新建8座核反应堆",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745240.shtml",
+        "publishedAt": "2026-12-09T08:10:33.000+08:00"
+      },
+      {
+        "title": "美财政部制裁协助伊朗的全球运输网络",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml",
+        "publishedAt": "2026-12-09T08:10:27.000+08:00"
+      },
       {
         "title": "2026年1—11月医保基金预付927亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745252.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "日渔船非法进入我钓鱼岛及其附属岛屿领海 中国海警依法警告驱离",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745251.shtml",
         "publishedAt": "2026-12-09T08:02:23.000+08:00"
-      },
-      {
-        "title": "华盛顿举办2026年度“冬日国际”大使馆展会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213343.shtml",
-        "publishedAt": "2026-12-09T07:56:21.000+08:00"
-      },
-      {
-        "title": "为特朗普效力十年 白宫通讯主任宣布将离职",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745248.shtml",
-        "publishedAt": "2026-12-09T07:52:24.000+08:00"
-      },
-      {
-        "title": "历史剧，到底该多真实？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745247.shtml",
-        "publishedAt": "2026-12-09T07:50:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T08:10:02.715+08:00",
+    "fetchedAt": "2026-12-09T08:20:03.487+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T13:10:08.000+08:00"
+          "resetAt": "2026-12-09T13:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T08:10:07.456+08:00",
+      "fetchedAt": "2026-12-09T08:20:07.593+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T08:10:07.465+08:00",
+      "fetchedAt": "2026-12-09T08:20:07.600+08:00",
       "error": null
     }
   }
