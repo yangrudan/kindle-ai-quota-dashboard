@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:30:11.170+08:00",
+  "updatedAt": "2026-12-09T10:40:10.001+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:30:11.170+08:00",
+    "fetchedAt": "2026-12-09T10:40:10.001+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：中餐申遗成功是两岸同胞与有荣焉的事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745343.shtml",
-        "publishedAt": "2026-12-09T10:25:57.000+08:00"
+        "title": "国台办：民进党当局应尽快取消大陆电影在台公映的严苛限制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745332.shtml",
+        "publishedAt": "2026-12-09T10:34:39.000+08:00"
       },
       {
-        "title": "爱康集团荣登《经济观察报》“受尊敬企业”榜单，创始人张黎刚获评“受尊敬企业家”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745339.shtml",
-        "publishedAt": "2026-12-09T10:22:23.000+08:00"
+        "title": "【中国那些事儿】学蜡染、练咏春……“Skillcation”打开中外游客旅行新方式",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745354.shtml",
+        "publishedAt": "2026-12-09T10:34:07.000+08:00"
       },
       {
-        "title": "台胞台青参观航展后纷纷赞叹 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745341.shtml",
-        "publishedAt": "2026-12-09T10:21:20.000+08:00"
+        "title": "从“超级赛事周”看“双奥之城”新活力",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745353.shtml",
+        "publishedAt": "2026-12-09T10:33:33.000+08:00"
       },
       {
-        "title": "开启金砖合作第三个“金色十年”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745336.shtml",
-        "publishedAt": "2026-12-09T10:19:00.000+08:00"
+        "title": "日防卫费或创新高 专家：推高预算目的在于加速全面扩军",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745352.shtml",
+        "publishedAt": "2026-12-09T10:32:03.000+08:00"
       },
       {
-        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745335.shtml",
-        "publishedAt": "2026-12-09T10:17:34.000+08:00"
+        "title": "南南集装箱贸易量增长12.1%，全球集装箱为何“南来南往”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745349.shtml",
+        "publishedAt": "2026-12-09T10:29:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:30:03.020+08:00",
+    "fetchedAt": "2026-12-09T10:40:03.295+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:30:07.700+08:00",
+      "fetchedAt": "2026-12-09T10:40:08.346+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T10:30:07.709+08:00",
+      "fetchedAt": "2026-12-09T10:40:08.351+08:00",
       "error": null
     }
   }
