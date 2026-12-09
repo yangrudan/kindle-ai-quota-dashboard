@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:00:08.979+08:00",
+  "updatedAt": "2026-12-09T22:10:09.387+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-09T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:00:08.980+08:00",
+    "fetchedAt": "2026-12-09T22:10:09.388+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤港澳大湾区企业家联盟十周年庆典在港举行 新设两大产业专委会",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745831.shtml",
-        "publishedAt": "2026-12-09T21:56:02.000+08:00"
+        "title": "“世界绿色设计之都”揭牌仪式在广东顺德举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745838.shtml",
+        "publishedAt": "2026-12-09T22:07:05.000+08:00"
       },
       {
-        "title": "黄百铁路那吉1号隧道安全贯通 广西段隧道贯通数量破七成",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745830.shtml",
-        "publishedAt": "2026-12-09T21:55:42.000+08:00"
+        "title": "第十六届中国航展 航天主题馆人气旺",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745820.shtml",
+        "publishedAt": "2026-12-09T22:04:39.000+08:00"
       },
       {
-        "title": "事关每家电费！电能表计量智慧管理工作指南发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745723.shtml",
-        "publishedAt": "2026-12-09T21:53:50.000+08:00"
+        "title": "昆明非遗“喵星人”闯出一片大市场",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745662.shtml",
+        "publishedAt": "2026-12-09T22:03:04.000+08:00"
       },
       {
-        "title": "最新报告：全球基础研究前沿热度指数美国居首中国第二",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745827.shtml",
-        "publishedAt": "2026-12-09T21:53:34.000+08:00"
+        "title": "2026年丝绸之路电视共同体高峰论坛在京举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745833.shtml",
+        "publishedAt": "2026-12-09T22:00:46.000+08:00"
       },
       {
-        "title": "最新天文研究称金星宜居最长维持3亿年 自转或致其大气不再宜居",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745823.shtml",
-        "publishedAt": "2026-12-09T21:52:20.000+08:00"
+        "title": "中国侨商投资（广西）大会座谈交流活动在南宁举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745835.shtml",
+        "publishedAt": "2026-12-09T22:00:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:00:03.242+08:00",
+    "fetchedAt": "2026-12-09T22:10:03.823+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T03:00:08.000+08:00"
+          "resetAt": "2026-12-10T03:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:00:07.761+08:00",
+      "fetchedAt": "2026-12-09T22:10:08.403+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T22:00:07.764+08:00",
+      "fetchedAt": "2026-12-09T22:10:08.411+08:00",
       "error": null
     }
   }
