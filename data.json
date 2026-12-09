@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:00:10.444+08:00",
+  "updatedAt": "2026-12-09T11:10:09.090+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T11:00:10.444+08:00",
+    "fetchedAt": "2026-12-09T11:10:09.090+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "观众失望《给阿嬷的情书》未能在台上映 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745369.shtml",
-        "publishedAt": "2026-12-09T10:55:26.000+08:00"
+        "title": "古巴就飞机侵犯领空向美加交涉：绝不容忍此类行为逍遥法外",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745330.shtml",
+        "publishedAt": "2026-12-09T11:00:37.000+08:00"
       },
       {
-        "title": "两机构联合发布消费提示：警惕商品包装陷阱",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745362.shtml",
-        "publishedAt": "2026-12-09T10:53:38.000+08:00"
+        "title": "“医院来电”要求视频露脸？哈萨克斯坦警方提醒防范新骗术",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745266.shtml",
+        "publishedAt": "2026-12-09T10:59:59.000+08:00"
       },
       {
-        "title": "国台办：厦门口岸最快3分钟可领台胞证",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745367.shtml",
-        "publishedAt": "2026-12-09T10:52:28.000+08:00"
+        "title": "法国官方公布500亿欧元的气候应对计划",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745264.shtml",
+        "publishedAt": "2026-12-09T10:59:55.000+08:00"
       },
       {
-        "title": "民调称赞成派美军保卫台湾者仅11％ 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745366.shtml",
-        "publishedAt": "2026-12-09T10:52:22.000+08:00"
+        "title": "美国众议院为中国公民梁杰财默哀 众议员：作恶者犯下反人类罪行，联邦政府必须回应",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745373.shtml",
+        "publishedAt": "2026-12-09T10:59:25.000+08:00"
       },
       {
-        "title": "北京共有产权房转让拟取消“满5限制”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745365.shtml",
-        "publishedAt": "2026-12-09T10:49:38.000+08:00"
+        "title": "国台办：中餐申遗成功两岸同胞与有荣焉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745372.shtml",
+        "publishedAt": "2026-12-09T10:58:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T11:00:03.336+08:00",
+    "fetchedAt": "2026-12-09T11:10:03.218+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 64,
+          "usedPct": 100,
           "resetAt": "2026-12-09T14:08:52.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 61,
+          "usedPct": 67,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T11:00:08.633+08:00",
+      "fetchedAt": "2026-12-09T11:10:07.827+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T11:00:08.641+08:00",
+      "fetchedAt": "2026-12-09T11:10:07.834+08:00",
       "error": null
     }
   }
