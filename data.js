@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T23:10:07.876+08:00",
+  "updatedAt": "2026-12-09T23:20:09.496+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6.4,
-    "feelsLikeC": 3.5,
-    "humidity": 80,
-    "windKph": 9.3,
+    "feelsLikeC": 3.4,
+    "humidity": 79,
+    "windKph": 9.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T23:10:07.876+08:00",
+    "observedAt": "2026-12-09T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T23:20:09.496+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "猫粮广告镜头对准女性裙底，品牌致歉称“AI自动生成”......AI不是躲避责任的“免死金牌”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745863.shtml",
+        "publishedAt": "2026-12-09T23:07:54.000+08:00"
+      },
+      {
+        "title": "第三十四届台湾民情学术研讨会在西安举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745854.shtml",
+        "publishedAt": "2026-12-09T23:05:06.000+08:00"
+      },
       {
         "title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "顺丰回应被曝明知骗局仍配合发货：涉事人员已停职配合调查 相关商家暂停发货",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745852.shtml",
         "publishedAt": "2026-12-09T22:39:08.000+08:00"
-      },
-      {
-        "title": "中新网评：顺丰网点岂能沦为坑老骗局的便利通道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745850.shtml",
-        "publishedAt": "2026-12-09T22:37:02.000+08:00"
-      },
-      {
-        "title": "《南亚营商环境报告2025/2026》在云南发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml",
-        "publishedAt": "2026-12-09T22:36:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T23:10:03.151+08:00",
+    "fetchedAt": "2026-12-09T23:20:03.538+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T04:10:07.000+08:00"
+          "resetAt": "2026-12-10T04:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T23:10:06.829+08:00",
+      "fetchedAt": "2026-12-09T23:20:07.942+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T23:10:06.838+08:00",
+      "fetchedAt": "2026-12-09T23:20:07.949+08:00",
       "error": null
     }
   }
