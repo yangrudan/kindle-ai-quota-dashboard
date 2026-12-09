@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T21:40:07.782+08:00",
+  "updatedAt": "2026-12-09T21:50:08.506+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.2,
     "feelsLikeC": 4.4,
     "humidity": 84,
-    "windKph": 10.2,
+    "windKph": 10.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T21:40:07.782+08:00",
+    "observedAt": "2026-12-09T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T21:50:08.506+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "第三届穗港两地社区口述历史剧汇演在广州举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745815.shtml",
+        "publishedAt": "2026-12-09T21:42:31.000+08:00"
+      },
+      {
+        "title": "“中国西藏之窗”在尼泊尔开放运营",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745802.shtml",
+        "publishedAt": "2026-12-09T21:39:29.000+08:00"
+      },
+      {
+        "title": "巴基斯坦一警方检查站遇袭 多名警察遭绑架",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745798.shtml",
+        "publishedAt": "2026-12-09T21:38:45.000+08:00"
+      },
+      {
+        "title": "谷建芬女儿称母亲作品被侵权，已起诉维权",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745813.shtml",
+        "publishedAt": "2026-12-09T21:37:03.000+08:00"
+      },
+      {
         "title": "香港联交所宣布：恒大汽车将退市",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745812.shtml",
         "publishedAt": "2026-12-09T21:34:45.000+08:00"
-      },
-      {
-        "title": "中国经验为何赢得信任",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745811.shtml",
-        "publishedAt": "2026-12-09T21:33:11.000+08:00"
-      },
-      {
-        "title": "追觅全资子公司成被执行人，执行标的超223万元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745809.shtml",
-        "publishedAt": "2026-12-09T21:31:05.000+08:00"
-      },
-      {
-        "title": "国际调解院与中国政府签署东道国协议",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745803.shtml",
-        "publishedAt": "2026-12-09T21:28:47.000+08:00"
-      },
-      {
-        "title": "中国多用途民用直升机AC332完成取证所需全部适航试验试飞",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745804.shtml",
-        "publishedAt": "2026-12-09T21:28:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T21:40:03.174+08:00",
+    "fetchedAt": "2026-12-09T21:50:03.402+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T02:40:07.000+08:00"
+          "resetAt": "2026-12-10T02:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T21:40:06.565+08:00",
+      "fetchedAt": "2026-12-09T21:50:07.272+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T21:40:06.573+08:00",
+      "fetchedAt": "2026-12-09T21:50:07.279+08:00",
       "error": null
     }
   }
