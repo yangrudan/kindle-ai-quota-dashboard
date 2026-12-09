@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:10:08.297+08:00",
+  "updatedAt": "2026-12-09T10:20:08.939+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
-    "feelsLikeC": 4.5,
-    "humidity": 80,
-    "windKph": 13,
+    "tempC": 7.9,
+    "feelsLikeC": 4.7,
+    "humidity": 79,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:10:08.297+08:00",
+    "observedAt": "2026-12-09T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-09T10:20:08.939+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“九大模块”构建新框架 规则互认升级东盟数字生态",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-09/10745321.shtml",
-        "publishedAt": "2026-12-09T10:04:54.000+08:00"
+        "title": "三十年“四次创业”科伦集团：“做难而正确的事”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745328.shtml",
+        "publishedAt": "2026-12-09T10:14:24.000+08:00"
       },
       {
-        "title": "国家统计局：11月份CPI温和上涨 PPI涨幅有所回落",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745311.shtml",
-        "publishedAt": "2026-12-09T10:03:34.000+08:00"
+        "title": "模式转换调整 稳楼市还需努力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745329.shtml",
+        "publishedAt": "2026-12-09T10:12:34.000+08:00"
       },
       {
-        "title": "浙川协作三十载：山海携手探寻区域协同共赢之路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745309.shtml",
-        "publishedAt": "2026-12-09T09:58:57.000+08:00"
+        "title": "国家统计局：11月工业生产者出厂价格同比上涨5.3%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745304.shtml",
+        "publishedAt": "2026-12-09T10:11:42.000+08:00"
       },
       {
-        "title": "兴边富民助力高质量发展｜以“新”为笔，广西书写兴边富民新答卷",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745313.shtml",
-        "publishedAt": "2026-12-09T09:57:59.000+08:00"
+        "title": "女子谎称“产后大出血”伪造病历逃避刑罚 法院：不再适用认罪认罚从宽制度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745327.shtml",
+        "publishedAt": "2026-12-09T10:10:02.000+08:00"
       },
       {
-        "title": "兴边富民助力高质量发展｜从“守边”到“兴边”，八桂大地铺展民族团结新画卷",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745312.shtml",
-        "publishedAt": "2026-12-09T09:56:37.000+08:00"
+        "title": "第三届世界闽南语青年歌手大赛落幕 台湾选手夺冠",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745324.shtml",
+        "publishedAt": "2026-12-09T10:08:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:10:02.676+08:00",
+    "fetchedAt": "2026-12-09T10:20:03.023+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 31,
+          "usedPct": 37,
           "resetAt": "2026-12-09T14:08:52.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 56,
+          "usedPct": 57,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:10:07.004+08:00",
+      "fetchedAt": "2026-12-09T10:20:07.194+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T10:10:07.014+08:00",
+      "fetchedAt": "2026-12-09T10:20:07.209+08:00",
       "error": null
     }
   }
