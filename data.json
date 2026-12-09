@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-09T10:40:10.001+08:00",
+  "updatedAt": "2026-12-09T10:50:07.921+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.9,
-    "feelsLikeC": 4.7,
-    "humidity": 78,
-    "windKph": 12.2,
+    "feelsLikeC": 4.8,
+    "humidity": 77,
+    "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:40:10.001+08:00",
+    "observedAt": "2026-12-09T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T10:50:07.921+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：民进党当局应尽快取消大陆电影在台公映的严苛限制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745332.shtml",
-        "publishedAt": "2026-12-09T10:34:39.000+08:00"
+        "title": "国台办：欢迎台湾文艺工作者、作家加入大陆文艺社团",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745361.shtml",
+        "publishedAt": "2026-12-09T10:46:56.000+08:00"
       },
       {
-        "title": "【中国那些事儿】学蜡染、练咏春……“Skillcation”打开中外游客旅行新方式",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745354.shtml",
-        "publishedAt": "2026-12-09T10:34:07.000+08:00"
+        "title": "金价反弹，记者实探水贝黄金市场：有人一次性买二三百克黄金，检测要排队",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745360.shtml",
+        "publishedAt": "2026-12-09T10:45:12.000+08:00"
       },
       {
-        "title": "从“超级赛事周”看“双奥之城”新活力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745353.shtml",
-        "publishedAt": "2026-12-09T10:33:33.000+08:00"
+        "title": "贵州省人大常委会原委员丁治学被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745359.shtml",
+        "publishedAt": "2026-12-09T10:45:08.000+08:00"
       },
       {
-        "title": "日防卫费或创新高 专家：推高预算目的在于加速全面扩军",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745352.shtml",
-        "publishedAt": "2026-12-09T10:32:03.000+08:00"
+        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745358.shtml",
+        "publishedAt": "2026-12-09T10:41:32.000+08:00"
       },
       {
-        "title": "南南集装箱贸易量增长12.1%，全球集装箱为何“南来南往”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745349.shtml",
-        "publishedAt": "2026-12-09T10:29:31.000+08:00"
+        "title": "需求爆发，3D打印何以占据商场C位？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745357.shtml",
+        "publishedAt": "2026-12-09T10:41:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:40:03.295+08:00",
+    "fetchedAt": "2026-12-09T10:50:02.923+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 37,
+          "usedPct": 41,
           "resetAt": "2026-12-09T14:08:52.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:40:08.346+08:00",
+      "fetchedAt": "2026-12-09T10:50:06.921+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T10:40:08.351+08:00",
+      "fetchedAt": "2026-12-09T10:50:06.929+08:00",
       "error": null
     }
   }
