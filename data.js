@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T22:50:08.863+08:00",
+  "updatedAt": "2026-12-09T23:00:09.015+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.5,
+    "tempC": 6.4,
     "feelsLikeC": 3.5,
     "humidity": 80,
     "windKph": 9.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T22:50:08.863+08:00",
+    "observedAt": "2026-12-09T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T23:00:09.016+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml",
+        "publishedAt": "2026-12-09T22:43:45.000+08:00"
+      },
       {
         "title": "香港特区政府成立“香港五年规划督导委员会”",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745851.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "《南亚营商环境报告2025/2026》在云南发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745849.shtml",
         "publishedAt": "2026-12-09T22:36:12.000+08:00"
-      },
-      {
-        "title": "西班牙最高法院维持对前巴西国脚阿尔维斯涉性侵案的无罪判决",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745848.shtml",
-        "publishedAt": "2026-12-09T22:35:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T22:50:03.061+08:00",
+    "fetchedAt": "2026-12-09T23:00:02.877+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T03:50:08.000+08:00"
+          "resetAt": "2026-12-10T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T22:50:07.784+08:00",
+      "fetchedAt": "2026-12-09T23:00:07.231+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T22:50:07.789+08:00",
+      "fetchedAt": "2026-12-09T23:00:07.240+08:00",
       "error": null
     }
   }
