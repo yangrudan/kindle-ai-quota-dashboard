@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T18:50:08.681+08:00",
+  "updatedAt": "2026-12-09T19:00:08.054+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.7,
     "feelsLikeC": 5.1,
-    "humidity": 79,
-    "windKph": 8.3,
+    "humidity": 80,
+    "windKph": 8.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T18:50:08.681+08:00",
+    "observedAt": "2026-12-09T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T19:00:08.054+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广西壮族自治区贵港市人大常委会副主任叶伟腾接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745646.shtml",
-        "publishedAt": "2026-12-09T18:44:06.000+08:00"
+        "title": "宁夏探索校地共建新模式 “戏剧思政+山海寻访”打造行走的思政课",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745693.shtml",
+        "publishedAt": "2026-12-09T18:47:26.000+08:00"
       },
       {
-        "title": "青岛机场今年往返韩国旅客吞吐量突破200万人次 同比增长16%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745677.shtml",
-        "publishedAt": "2026-12-09T18:43:54.000+08:00"
+        "title": "2026亚洲体操训练营在广西南宁结营",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745691.shtml",
+        "publishedAt": "2026-12-09T18:47:22.000+08:00"
       },
       {
-        "title": "广西交通投资集团有限公司副总经理冯春萌接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745644.shtml",
-        "publishedAt": "2026-12-09T18:43:12.000+08:00"
+        "title": "宜涪高铁大山隧道贯通 沿江高铁“最难段”加速攻坚",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
+        "publishedAt": "2026-12-09T18:46:40.000+08:00"
       },
       {
-        "title": "广西壮族自治区人大常委会副秘书长管理年接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745630.shtml",
-        "publishedAt": "2026-12-09T18:39:57.000+08:00"
+        "title": "重庆市首届校园美食节启幕 川渝两地共促烹饪产教融合",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745689.shtml",
+        "publishedAt": "2026-12-09T18:45:56.000+08:00"
       },
       {
-        "title": "安徽省淮南市人大常委会原副主任程俊华被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745629.shtml",
-        "publishedAt": "2026-12-09T18:38:49.000+08:00"
+        "title": "藏医药传承创新发展研讨会在北京召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745688.shtml",
+        "publishedAt": "2026-12-09T18:45:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T18:50:02.805+08:00",
+    "fetchedAt": "2026-12-09T19:00:02.684+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T18:50:07.080+08:00",
+      "fetchedAt": "2026-12-09T19:00:06.728+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T18:50:07.087+08:00",
+      "fetchedAt": "2026-12-09T19:00:06.733+08:00",
       "error": null
     }
   }
