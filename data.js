@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T19:00:08.054+08:00",
+  "updatedAt": "2026-12-09T19:10:09.242+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T19:00:08.054+08:00",
+    "fetchedAt": "2026-12-09T19:10:09.243+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745674.shtml",
+        "publishedAt": "2026-12-09T19:01:59.000+08:00"
+      },
+      {
+        "title": "（走进中国乡村）黄土塬上党参串起中药材经济链",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745696.shtml",
+        "publishedAt": "2026-12-09T18:58:28.000+08:00"
+      },
+      {
+        "title": "国台办新闻发布会关注“双城论坛”等热点",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745695.shtml",
+        "publishedAt": "2026-12-09T18:57:02.000+08:00"
+      },
+      {
+        "title": "从“配角”到“明星” 中国“反无”装备走向体系化",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745694.shtml",
+        "publishedAt": "2026-12-09T18:56:08.000+08:00"
+      },
+      {
         "title": "宁夏探索校地共建新模式 “戏剧思政+山海寻访”打造行走的思政课",
         "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745693.shtml",
         "publishedAt": "2026-12-09T18:47:26.000+08:00"
-      },
-      {
-        "title": "2026亚洲体操训练营在广西南宁结营",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745691.shtml",
-        "publishedAt": "2026-12-09T18:47:22.000+08:00"
-      },
-      {
-        "title": "宜涪高铁大山隧道贯通 沿江高铁“最难段”加速攻坚",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745690.shtml",
-        "publishedAt": "2026-12-09T18:46:40.000+08:00"
-      },
-      {
-        "title": "重庆市首届校园美食节启幕 川渝两地共促烹饪产教融合",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745689.shtml",
-        "publishedAt": "2026-12-09T18:45:56.000+08:00"
-      },
-      {
-        "title": "藏医药传承创新发展研讨会在北京召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745688.shtml",
-        "publishedAt": "2026-12-09T18:45:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T19:00:02.684+08:00",
+    "fetchedAt": "2026-12-09T19:10:03.127+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 83,
-          "resetAt": "2026-12-14T09:22:29.000+08:00"
+          "resetAt": "2026-12-14T09:22:30.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T19:00:06.728+08:00",
+      "fetchedAt": "2026-12-09T19:10:07.763+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T19:00:06.733+08:00",
+      "fetchedAt": "2026-12-09T19:10:07.772+08:00",
       "error": null
     }
   }
