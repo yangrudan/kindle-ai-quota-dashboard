@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T10:50:07.921+08:00",
+  "updatedAt": "2026-12-09T11:00:10.444+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.9,
     "feelsLikeC": 4.8,
     "humidity": 77,
-    "windKph": 11.7,
+    "windKph": 11.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T10:50:07.921+08:00",
+    "observedAt": "2026-12-09T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T11:00:10.444+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：欢迎台湾文艺工作者、作家加入大陆文艺社团",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745361.shtml",
-        "publishedAt": "2026-12-09T10:46:56.000+08:00"
+        "title": "观众失望《给阿嬷的情书》未能在台上映 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745369.shtml",
+        "publishedAt": "2026-12-09T10:55:26.000+08:00"
       },
       {
-        "title": "金价反弹，记者实探水贝黄金市场：有人一次性买二三百克黄金，检测要排队",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745360.shtml",
-        "publishedAt": "2026-12-09T10:45:12.000+08:00"
+        "title": "两机构联合发布消费提示：警惕商品包装陷阱",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745362.shtml",
+        "publishedAt": "2026-12-09T10:53:38.000+08:00"
       },
       {
-        "title": "贵州省人大常委会原委员丁治学被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745359.shtml",
-        "publishedAt": "2026-12-09T10:45:08.000+08:00"
+        "title": "国台办：厦门口岸最快3分钟可领台胞证",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745367.shtml",
+        "publishedAt": "2026-12-09T10:52:28.000+08:00"
       },
       {
-        "title": "国台办：沈伯洋是唯利是图、无赖双标的伪君子",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745358.shtml",
-        "publishedAt": "2026-12-09T10:41:32.000+08:00"
+        "title": "民调称赞成派美军保卫台湾者仅11％ 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745366.shtml",
+        "publishedAt": "2026-12-09T10:52:22.000+08:00"
       },
       {
-        "title": "需求爆发，3D打印何以占据商场C位？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745357.shtml",
-        "publishedAt": "2026-12-09T10:41:20.000+08:00"
+        "title": "北京共有产权房转让拟取消“满5限制”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745365.shtml",
+        "publishedAt": "2026-12-09T10:49:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T10:50:02.923+08:00",
+    "fetchedAt": "2026-12-09T11:00:03.336+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 41,
+          "usedPct": 64,
           "resetAt": "2026-12-09T14:08:52.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 57,
+          "usedPct": 61,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T10:50:06.921+08:00",
+      "fetchedAt": "2026-12-09T11:00:08.633+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T10:50:06.929+08:00",
+      "fetchedAt": "2026-12-09T11:00:08.641+08:00",
       "error": null
     }
   }
