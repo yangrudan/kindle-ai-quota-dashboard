@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T13:20:08.815+08:00",
+  "updatedAt": "2026-12-09T13:30:07.816+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.5,
-    "feelsLikeC": 6.3,
+    "tempC": 9.3,
+    "feelsLikeC": 6.1,
     "humidity": 69,
     "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T13:20:08.815+08:00",
+    "observedAt": "2026-12-09T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T13:30:07.816+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "11月中国CPI同比涨幅回落至0.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745427.shtml",
-        "publishedAt": "2026-12-09T13:02:55.000+08:00"
+        "title": "皖港澳法律服务合作交流会将在合肥启幕",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745436.shtml",
+        "publishedAt": "2026-12-09T13:21:26.000+08:00"
       },
       {
-        "title": "贵州—非洲国家经贸投资合作推介会在贵阳举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745426.shtml",
-        "publishedAt": "2026-12-09T13:02:49.000+08:00"
+        "title": "梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml",
+        "publishedAt": "2026-12-09T13:19:06.000+08:00"
       },
       {
-        "title": "美国“战争部”更名条款，删了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745429.shtml",
-        "publishedAt": "2026-12-09T13:01:41.000+08:00"
+        "title": "寒江起琼花 吉林迎来今冬首场“五星级”雾凇",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745432.shtml",
+        "publishedAt": "2026-12-09T13:16:36.000+08:00"
       },
       {
-        "title": "阿富汗称对巴基斯坦发动报复性空袭已致24人伤亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745425.shtml",
-        "publishedAt": "2026-12-09T12:59:23.000+08:00"
+        "title": "沉到基层，奔向一线，砥砺奋进谋发展（党旗在基层一线高高飘扬·特别策划）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-09/10745411.shtml",
+        "publishedAt": "2026-12-09T13:16:10.000+08:00"
       },
       {
-        "title": "沙特首都利雅得一大楼遭袭致13人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745395.shtml",
-        "publishedAt": "2026-12-09T12:59:15.000+08:00"
+        "title": "11月中国PPI环比由涨转降",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745430.shtml",
+        "publishedAt": "2026-12-09T13:15:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T13:20:03.041+08:00",
+    "fetchedAt": "2026-12-09T13:30:03.347+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T13:20:07.563+08:00",
+      "fetchedAt": "2026-12-09T13:30:06.811+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T13:20:07.568+08:00",
+      "fetchedAt": "2026-12-09T13:30:06.814+08:00",
       "error": null
     }
   }
