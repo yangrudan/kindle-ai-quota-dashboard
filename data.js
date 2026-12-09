@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T09:40:07.749+08:00",
+  "updatedAt": "2026-12-09T09:50:08.641+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
-    "feelsLikeC": 4.1,
-    "humidity": 84,
-    "windKph": 12.6,
+    "tempC": 7.6,
+    "feelsLikeC": 4.4,
+    "humidity": 82,
+    "windKph": 13,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T09:40:07.749+08:00",
+    "observedAt": "2026-12-09T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T09:50:08.641+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "斗鱼Q3毛利率同比改善，沉淀业务底盘重视财务韧性",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745288.shtml",
-        "publishedAt": "2026-12-09T09:34:20.000+08:00"
+        "title": "“2026上海台北城市论坛”将于12月16日举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745298.shtml",
+        "publishedAt": "2026-12-09T09:44:53.000+08:00"
       },
       {
-        "title": "九旬母亲起诉女儿要求撤销房屋赠与 法院：支持，受赠人未充分履行赡养义务",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745291.shtml",
-        "publishedAt": "2026-12-09T09:33:32.000+08:00"
+        "title": "拼多多千亿资金兜底商家现金流：让中小商家敢投入，让产业带工厂敢上设备",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745297.shtml",
+        "publishedAt": "2026-12-09T09:43:26.000+08:00"
       },
       {
-        "title": "2026年11月份居民消费价格同比上涨0.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745289.shtml",
-        "publishedAt": "2026-12-09T09:32:50.000+08:00"
+        "title": "斗鱼Q3总收入7.71亿元，创新业务、广告及其他收入占比超四成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745294.shtml",
+        "publishedAt": "2026-12-09T09:42:30.000+08:00"
       },
       {
-        "title": "12月9日央行开展2425亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745284.shtml",
-        "publishedAt": "2026-12-09T09:31:48.000+08:00"
+        "title": "今明两天雨雪天气有所减弱 广东福建等地降雨明显",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745268.shtml",
+        "publishedAt": "2026-12-09T09:41:10.000+08:00"
       },
       {
-        "title": "同框2026｜从展台到街头，机器人又解锁了哪些新技能？",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213366.shtml",
-        "publishedAt": "2026-12-09T09:30:58.000+08:00"
+        "title": "“脖子前倾”是个预警信号 上交叉综合征引发热议，医生给出自测方法",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745299.shtml",
+        "publishedAt": "2026-12-09T09:40:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T09:40:03.162+08:00",
+    "fetchedAt": "2026-12-09T09:50:02.919+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 15,
+          "usedPct": 19,
           "resetAt": "2026-12-09T14:08:52.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 53,
+          "usedPct": 54,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T09:40:06.437+08:00",
+      "fetchedAt": "2026-12-09T09:50:07.207+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T09:40:06.443+08:00",
+      "fetchedAt": "2026-12-09T09:50:07.216+08:00",
       "error": null
     }
   }
