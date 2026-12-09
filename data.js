@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T15:30:09.238+08:00",
+  "updatedAt": "2026-12-09T15:40:09.519+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T15:30:09.238+08:00",
+    "fetchedAt": "2026-12-09T15:40:09.519+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中方：望欧方恪守市场开放承诺和公平竞争原则，避免继续出台限制性歧视性措施",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745533.shtml",
-        "publishedAt": "2026-12-09T15:25:41.000+08:00"
+        "title": "房企以“五年回购”为噱头非法集资九百余万元",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745501.shtml",
+        "publishedAt": "2026-12-09T15:36:28.000+08:00"
       },
       {
-        "title": "中方：美情报机构混淆安全与竞争边界窃取别国商业机密扰乱全球经贸秩序",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745532.shtml",
-        "publishedAt": "2026-12-09T15:24:39.000+08:00"
+        "title": "吉林市召开铸牢中华民族共同体意识思政课程建设交流研讨会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745543.shtml",
+        "publishedAt": "2026-12-09T15:35:13.000+08:00"
       },
       {
-        "title": "中国第二艘国产大型邮轮首次开启“海丝发现之旅”长航线",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745513.shtml",
-        "publishedAt": "2026-12-09T15:23:11.000+08:00"
+        "title": "阎崇年推出四十二万字新作 解读功过交织的历史面相",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745528.shtml",
+        "publishedAt": "2026-12-09T15:33:39.000+08:00"
       },
       {
-        "title": "北京首都机场今年旅客吞吐量已突破7000万人次",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745512.shtml",
-        "publishedAt": "2026-12-09T15:22:25.000+08:00"
+        "title": "云南勐腊县多方联动，救助一只被困中华鬣羚",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745525.shtml",
+        "publishedAt": "2026-12-09T15:32:41.000+08:00"
       },
       {
-        "title": "VR演唱会、赛事直播、AI漫剧，影院还能看什么？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745527.shtml",
-        "publishedAt": "2026-12-09T15:21:55.000+08:00"
+        "title": "“古都绘影——艺术名家笔下的北京”吸引民众参观",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213446.shtml",
+        "publishedAt": "2026-12-09T15:32:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T15:30:03.560+08:00",
+    "fetchedAt": "2026-12-09T15:40:03.440+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T15:30:08.174+08:00",
+      "fetchedAt": "2026-12-09T15:40:08.262+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T15:30:08.185+08:00",
+      "fetchedAt": "2026-12-09T15:40:08.270+08:00",
       "error": null
     }
   }
