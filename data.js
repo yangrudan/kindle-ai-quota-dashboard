@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T13:50:08.760+08:00",
+  "updatedAt": "2026-12-09T14:00:08.792+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.1,
-    "feelsLikeC": 6,
-    "humidity": 70,
+    "tempC": 9,
+    "feelsLikeC": 5.8,
+    "humidity": 71,
     "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T13:50:08.760+08:00",
+    "observedAt": "2026-12-09T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T14:00:08.792+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "促绿网协同、赋产业新能，上海电气输配电集团亮相2026EP电力展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745448.shtml",
+        "publishedAt": "2026-12-09T13:53:02.000+08:00"
+      },
+      {
+        "title": "月亮被“创”飞的那一小块？中国探测器可能逮到它了",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745449.shtml",
+        "publishedAt": "2026-12-09T13:52:40.000+08:00"
+      },
+      {
+        "title": "从体验者到传播者 2026侨界新生代新媒体交流营在杭州结营",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745445.shtml",
+        "publishedAt": "2026-12-09T13:44:05.000+08:00"
+      },
       {
         "title": "（乡村行·看振兴）湖北咸丰：“一黑一白”串起绿色富民链",
         "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745442.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745441.shtml",
         "publishedAt": "2026-12-09T13:38:07.000+08:00"
-      },
-      {
-        "title": "【这个城市有点潮】广东珠海：乘风好去，长空万里，直下看山海",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213386.shtml",
-        "publishedAt": "2026-12-09T13:37:22.000+08:00"
-      },
-      {
-        "title": "怎样判断孩子是否出现情绪问题？专家提醒",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-09/10745440.shtml",
-        "publishedAt": "2026-12-09T13:30:23.000+08:00"
-      },
-      {
-        "title": "皖港澳法律服务合作交流会将在合肥启幕",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745436.shtml",
-        "publishedAt": "2026-12-09T13:21:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T13:50:03.008+08:00",
+    "fetchedAt": "2026-12-09T14:00:03.031+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T13:50:07.430+08:00",
+      "fetchedAt": "2026-12-09T14:00:07.446+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T13:50:07.439+08:00",
+      "fetchedAt": "2026-12-09T14:00:07.453+08:00",
       "error": null
     }
   }
