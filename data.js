@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T12:20:08.182+08:00",
+  "updatedAt": "2026-12-09T12:30:09.128+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.6,
-    "feelsLikeC": 5.3,
-    "humidity": 72,
-    "windKph": 12.3,
+    "tempC": 9,
+    "feelsLikeC": 5.7,
+    "humidity": 71,
+    "windKph": 12.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T12:20:08.183+08:00",
+    "observedAt": "2026-12-09T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T12:30:09.128+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国台办批民进党操弄所谓“反渗透法”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745414.shtml",
+        "publishedAt": "2026-12-09T12:16:19.000+08:00"
+      },
       {
         "title": "国台办称陈玉珍来大陆交流光明正大",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745413.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一团面的远行：山东栖霞“00后”把花饽饽带进首尔课堂",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745407.shtml",
         "publishedAt": "2026-12-09T11:56:44.000+08:00"
-      },
-      {
-        "title": "山西籍导演携纪录片亮相洛杉矶：用童话映照自闭青年",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745405.shtml",
-        "publishedAt": "2026-12-09T11:55:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T12:20:02.885+08:00",
+    "fetchedAt": "2026-12-09T12:30:03.081+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T12:20:06.848+08:00",
+      "fetchedAt": "2026-12-09T12:30:07.835+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T12:20:06.855+08:00",
+      "fetchedAt": "2026-12-09T12:30:07.842+08:00",
       "error": null
     }
   }
