@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T16:00:08.944+08:00",
+  "updatedAt": "2026-12-09T16:10:09.596+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T16:00:08.944+08:00",
+    "fetchedAt": "2026-12-09T16:10:09.597+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "财经深一度丨金融加码促消费 多方发力优供给",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745565.shtml",
+        "publishedAt": "2026-12-09T16:01:33.000+08:00"
+      },
+      {
+        "title": "我国将建立全国统一的数字人身份标识体系",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745559.shtml",
+        "publishedAt": "2026-12-09T15:58:17.000+08:00"
+      },
+      {
+        "title": "二〇二六中国经济微镜头",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745558.shtml",
+        "publishedAt": "2026-12-09T15:57:25.000+08:00"
+      },
+      {
+        "title": "“中国阀门之乡”河南荥阳：“十五五”推动泵阀产业向高端化迈进",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745556.shtml",
+        "publishedAt": "2026-12-09T15:57:21.000+08:00"
+      },
+      {
         "title": "外交部：对于美国输华芯片问题，中方立场是一贯的",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745553.shtml",
         "publishedAt": "2026-12-09T15:53:43.000+08:00"
-      },
-      {
-        "title": "全国铁路12月28日起实行新的列车运行图",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745552.shtml",
-        "publishedAt": "2026-12-09T15:51:24.000+08:00"
-      },
-      {
-        "title": "资阳：探索全链条园区统战工作路径",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745550.shtml",
-        "publishedAt": "2026-12-09T15:50:20.000+08:00"
-      },
-      {
-        "title": "网络直播“代管藏品”涉案流水近千万元 警方揭秘骗局",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-09/10745551.shtml",
-        "publishedAt": "2026-12-09T15:50:12.000+08:00"
-      },
-      {
-        "title": "九三学社山东省委八届八次全会在济南召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-09/10745548.shtml",
-        "publishedAt": "2026-12-09T15:48:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T16:00:03.314+08:00",
+    "fetchedAt": "2026-12-09T16:10:03.496+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T16:00:07.959+08:00",
+      "fetchedAt": "2026-12-09T16:10:08.076+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T16:00:07.964+08:00",
+      "fetchedAt": "2026-12-09T16:10:08.086+08:00",
       "error": null
     }
   }
