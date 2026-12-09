@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T07:40:07.815+08:00",
+  "updatedAt": "2026-12-10T07:50:08.345+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.4,
-    "feelsLikeC": 2.2,
+    "feelsLikeC": 2.1,
     "humidity": 82,
-    "windKph": 10.5,
+    "windKph": 10.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T07:40:07.815+08:00",
+    "observedAt": "2026-12-10T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T07:50:08.345+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美媒：美联邦调查局局长秘访俄罗斯",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745888.shtml",
+        "publishedAt": "2026-12-10T07:41:28.000+08:00"
+      },
+      {
+        "title": "中方强调刚果（金）东部必须立即实现停火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745887.shtml",
+        "publishedAt": "2026-12-10T07:39:18.000+08:00"
+      },
       {
         "title": "菲法院下令逮捕多名政客 被指有政治动机",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745885.shtml",
@@ -33,19 +43,9 @@
         "title": "主食只吃米饭馒头就亏大了 一个小改变帮你抗炎减重",
         "url": "https://www.chinanews.com.cn/life/2026/12-10/10745883.shtml",
         "publishedAt": "2026-12-10T07:22:13.000+08:00"
-      },
-      {
-        "title": "特朗普批美联储加息：他们患上了通胀“焦虑症”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745882.shtml",
-        "publishedAt": "2026-12-10T07:17:47.000+08:00"
-      },
-      {
-        "title": "中华鲟首次天然水域自然繁殖试验成功",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745881.shtml",
-        "publishedAt": "2026-12-10T07:17:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T07:40:02.857+08:00",
+    "fetchedAt": "2026-12-10T07:50:03.177+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T12:40:07.000+08:00"
+          "resetAt": "2026-12-10T12:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T07:40:06.502+08:00",
+      "fetchedAt": "2026-12-10T07:50:07.341+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T07:40:06.507+08:00",
+      "fetchedAt": "2026-12-10T07:50:07.346+08:00",
       "error": null
     }
   }
