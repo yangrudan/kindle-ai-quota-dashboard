@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T05:50:08.828+08:00",
+  "updatedAt": "2026-12-10T06:00:09.254+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.4,
     "feelsLikeC": 2.4,
-    "humidity": 85,
-    "windKph": 9.1,
+    "humidity": 84,
+    "windKph": 8.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T05:50:08.828+08:00",
+    "observedAt": "2026-12-10T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T06:00:09.254+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国政府向国际调解院赠送“和韵梅瓶” 寓意和合共生、韵致悠长",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745864.shtml",
-        "publishedAt": "2026-12-09T23:19:27.000+08:00"
+        "title": "中印尼合建电动汽车电池工厂投产",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745871.shtml",
+        "publishedAt": "2026-12-10T05:54:04.000+08:00"
       },
       {
-        "title": "猫粮广告镜头对准女性裙底，品牌致歉称“AI自动生成”......AI不是躲避责任的“免死金牌”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745863.shtml",
-        "publishedAt": "2026-12-09T23:07:54.000+08:00"
+        "title": "亚洲开发银行批准3000万美元贷款支持柬埔寨公路建设",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745870.shtml",
+        "publishedAt": "2026-12-10T05:53:18.000+08:00"
       },
       {
-        "title": "第三十四届台湾民情学术研讨会在西安举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745854.shtml",
-        "publishedAt": "2026-12-09T23:05:06.000+08:00"
+        "title": "尼泊尔一校车坠崖致3人遇难40余人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745869.shtml",
+        "publishedAt": "2026-12-10T05:52:46.000+08:00"
       },
       {
-        "title": "亚马逊全球副总裁：中国卖家持续创新，满足了全球消费者新需求",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745853.shtml",
-        "publishedAt": "2026-12-09T22:43:45.000+08:00"
+        "title": "涉外交人员监视指控 英国召见伊朗驻英大使",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745868.shtml",
+        "publishedAt": "2026-12-10T05:52:14.000+08:00"
       },
       {
-        "title": "香港特区政府成立“香港五年规划督导委员会”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-09/10745851.shtml",
-        "publishedAt": "2026-12-09T22:41:21.000+08:00"
+        "title": "尼泊尔推介约250亿美元基础设施项目",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745867.shtml",
+        "publishedAt": "2026-12-10T05:51:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T05:50:03.363+08:00",
+    "fetchedAt": "2026-12-10T06:00:03.125+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T10:50:08.000+08:00"
+          "resetAt": "2026-12-10T11:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T05:50:07.776+08:00",
+      "fetchedAt": "2026-12-10T06:00:07.917+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T05:50:07.785+08:00",
+      "fetchedAt": "2026-12-10T06:00:07.923+08:00",
       "error": null
     }
   }
