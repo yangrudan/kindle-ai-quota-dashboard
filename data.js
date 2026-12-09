@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T20:00:09.499+08:00",
+  "updatedAt": "2026-12-09T20:10:08.206+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-09T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-09T20:00:09.499+08:00",
+    "fetchedAt": "2026-12-09T20:10:08.206+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "青海2030年体育产业总规模目标达13亿元以上",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745733.shtml",
+        "publishedAt": "2026-12-09T20:01:16.000+08:00"
+      },
+      {
+        "title": "山西“扶残助学圆梦工程”4年资助2.47万人次 托举残疾学子大学梦",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745732.shtml",
+        "publishedAt": "2026-12-09T20:01:10.000+08:00"
+      },
+      {
+        "title": "山西为2.8万名困难毕业生建帮扶台账",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745731.shtml",
+        "publishedAt": "2026-12-09T20:01:06.000+08:00"
+      },
+      {
+        "title": "-42.1℃ “中国最冷小镇”呼中再次刷新今冬最低气温",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745724.shtml",
+        "publishedAt": "2026-12-09T19:58:06.000+08:00"
+      },
+      {
         "title": "天禄琳琅旧藏宋版《战国策》现身拍场 学界呼吁归入公藏",
         "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745722.shtml",
         "publishedAt": "2026-12-09T19:53:37.000+08:00"
-      },
-      {
-        "title": "内塔尼亚胡遭“双重打击”：司法改革关键法律被废，总理职位面临挑战",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745737.shtml",
-        "publishedAt": "2026-12-09T19:48:51.000+08:00"
-      },
-      {
-        "title": "上海交大钱学森图书馆推出系列活动纪念钱学森诞辰115周年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745720.shtml",
-        "publishedAt": "2026-12-09T19:36:06.000+08:00"
-      },
-      {
-        "title": "中蒙边境牧场的“戍边古丽”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745719.shtml",
-        "publishedAt": "2026-12-09T19:35:54.000+08:00"
-      },
-      {
-        "title": "自贸港封关一年，看海南绿色发展的多彩图谱",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745718.shtml",
-        "publishedAt": "2026-12-09T19:35:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T20:00:03.088+08:00",
+    "fetchedAt": "2026-12-09T20:10:02.796+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T01:00:09.000+08:00"
+          "resetAt": "2026-12-10T01:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T20:00:07.808+08:00",
+      "fetchedAt": "2026-12-09T20:10:07.111+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T20:00:07.815+08:00",
+      "fetchedAt": "2026-12-09T20:10:07.119+08:00",
       "error": null
     }
   }
