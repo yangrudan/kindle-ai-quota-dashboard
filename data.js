@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T07:30:09.060+08:00",
+  "updatedAt": "2026-12-10T07:40:07.815+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T07:30:09.060+08:00",
+    "fetchedAt": "2026-12-10T07:40:07.815+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "菲法院下令逮捕多名政客 被指有政治动机",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745885.shtml",
+        "publishedAt": "2026-12-10T07:30:46.000+08:00"
+      },
       {
         "title": "孙颖莎女单首轮遇队友陈幸同 WTT香港总决赛今日赛程→",
         "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745884.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中华鲟首次天然水域自然繁殖试验成功",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745881.shtml",
         "publishedAt": "2026-12-10T07:17:43.000+08:00"
-      },
-      {
-        "title": "人这一辈子，一定要去一趟池州：在千载诗人地，赴一场康养之约！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745880.shtml",
-        "publishedAt": "2026-12-10T06:59:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T07:30:03.799+08:00",
+    "fetchedAt": "2026-12-10T07:40:02.857+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T12:30:08.000+08:00"
+          "resetAt": "2026-12-10T12:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T07:30:08.056+08:00",
+      "fetchedAt": "2026-12-10T07:40:06.502+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T07:30:08.060+08:00",
+      "fetchedAt": "2026-12-10T07:40:06.507+08:00",
       "error": null
     }
   }
