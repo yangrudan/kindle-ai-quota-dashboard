@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T06:50:09.397+08:00",
+  "updatedAt": "2026-12-10T07:00:10.903+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.4,
     "feelsLikeC": 2.3,
     "humidity": 83,
-    "windKph": 9.3,
+    "windKph": 9.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T06:50:09.397+08:00",
+    "observedAt": "2026-12-10T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T07:00:10.904+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以军宣布：打死两名哈马斯指挥官",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745879.shtml",
+        "publishedAt": "2026-12-10T06:48:15.000+08:00"
+      },
+      {
+        "title": "12月10日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-10/10745878.shtml",
+        "publishedAt": "2026-12-10T06:44:21.000+08:00"
+      },
       {
         "title": "美联储主席：通胀水平依然过高 给美民众带来沉重负担",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745877.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "巴西一输电塔倒塌 造成6人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745875.shtml",
         "publishedAt": "2026-12-10T06:12:51.000+08:00"
-      },
-      {
-        "title": "俄法院延长涉间谍案日本记者羁押期至明年3月",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745874.shtml",
-        "publishedAt": "2026-12-10T06:03:27.000+08:00"
-      },
-      {
-        "title": "俄外交部：俄外长将率团出席二十国集团峰会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745873.shtml",
-        "publishedAt": "2026-12-10T05:59:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T06:50:03.073+08:00",
+    "fetchedAt": "2026-12-10T07:00:03.341+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T11:50:08.000+08:00"
+          "resetAt": "2026-12-10T12:00:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T06:50:07.754+08:00",
+      "fetchedAt": "2026-12-10T07:00:09.668+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T06:50:07.759+08:00",
+      "fetchedAt": "2026-12-10T07:00:09.675+08:00",
       "error": null
     }
   }
