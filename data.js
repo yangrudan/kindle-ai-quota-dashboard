@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T07:00:10.903+08:00",
+  "updatedAt": "2026-12-10T07:10:09.280+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T07:00:10.904+08:00",
+    "fetchedAt": "2026-12-10T07:10:09.280+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "人这一辈子，一定要去一趟池州：在千载诗人地，赴一场康养之约！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745880.shtml",
+        "publishedAt": "2026-12-10T06:59:12.000+08:00"
+      },
       {
         "title": "以军宣布：打死两名哈马斯指挥官",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745879.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "哥伦比亚总统称遭遇未遂袭击 事件致一死一重伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745876.shtml",
         "publishedAt": "2026-12-10T06:13:30.000+08:00"
-      },
-      {
-        "title": "巴西一输电塔倒塌 造成6人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745875.shtml",
-        "publishedAt": "2026-12-10T06:12:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T07:00:03.341+08:00",
+    "fetchedAt": "2026-12-10T07:10:03.683+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T12:00:10.000+08:00"
+          "resetAt": "2026-12-10T12:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T07:00:09.668+08:00",
+      "fetchedAt": "2026-12-10T07:10:08.217+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T07:00:09.675+08:00",
+      "fetchedAt": "2026-12-10T07:10:08.222+08:00",
       "error": null
     }
   }
