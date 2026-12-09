@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T20:50:09.063+08:00",
+  "updatedAt": "2026-12-09T21:00:08.954+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.4,
-    "feelsLikeC": 4.7,
+    "tempC": 7.3,
+    "feelsLikeC": 4.6,
     "humidity": 85,
-    "windKph": 10,
+    "windKph": 10.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T20:50:09.063+08:00",
+    "observedAt": "2026-12-09T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T21:00:08.954+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "30岁珠海籍飞行员薛皓：中国航展见证我圆梦蓝天",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745751.shtml",
+        "publishedAt": "2026-12-09T20:52:21.000+08:00"
+      },
+      {
+        "title": "7天时间，这些侨界新生代“拼”出了怎样的中国？",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-09/10745759.shtml",
+        "publishedAt": "2026-12-09T20:50:33.000+08:00"
+      },
+      {
         "title": "2026空中舞蹈冠军赛在天津举行 舞者空中竞逐展风采",
         "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745743.shtml",
         "publishedAt": "2026-12-09T20:38:44.000+08:00"
       },
       {
+        "title": "中国航发系统机载产品系列和“太行”燃机矩阵在航展组团亮相",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745744.shtml",
+        "publishedAt": "2026-12-09T20:38:42.000+08:00"
+      },
+      {
         "title": "内塔尼亚胡或将失去总理职位",
         "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745749.shtml",
         "publishedAt": "2026-12-09T20:31:56.000+08:00"
-      },
-      {
-        "title": "2026—2027赛季国际剑联花剑世界杯将在上海举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745741.shtml",
-        "publishedAt": "2026-12-09T20:30:13.000+08:00"
-      },
-      {
-        "title": "2026光伏储能产业发展大会在四川宜宾举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745740.shtml",
-        "publishedAt": "2026-12-09T20:29:21.000+08:00"
-      },
-      {
-        "title": "同济大学“熊猫叨叨”培训班开讲 赋能来华留学生讲好中国故事",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745739.shtml",
-        "publishedAt": "2026-12-09T20:28:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T20:50:03.413+08:00",
+    "fetchedAt": "2026-12-09T21:00:03.171+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T01:50:08.000+08:00"
+          "resetAt": "2026-12-10T02:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T20:50:08.015+08:00",
+      "fetchedAt": "2026-12-09T21:00:07.795+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T20:50:08.024+08:00",
+      "fetchedAt": "2026-12-09T21:00:07.802+08:00",
       "error": null
     }
   }
