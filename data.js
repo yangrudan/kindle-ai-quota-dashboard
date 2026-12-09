@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T12:40:08.255+08:00",
+  "updatedAt": "2026-12-09T12:50:08.919+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9,
-    "feelsLikeC": 5.7,
-    "humidity": 71,
-    "windKph": 12.2,
+    "tempC": 9.3,
+    "feelsLikeC": 6.1,
+    "humidity": 69,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-09T12:40:08.256+08:00",
+    "observedAt": "2026-12-09T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-09T12:50:08.919+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745422.shtml",
+        "publishedAt": "2026-12-09T12:39:28.000+08:00"
+      },
       {
         "title": "国台办驳斥所谓“未统先治”论调",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745416.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "XXXXL月亮要来了 这份观测指南请收好",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745412.shtml",
         "publishedAt": "2026-12-09T12:09:00.000+08:00"
-      },
-      {
-        "title": "湖北咸安打造刘家桥非遗馆 赋能古村落活态传承",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745409.shtml",
-        "publishedAt": "2026-12-09T11:58:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T12:40:02.906+08:00",
+    "fetchedAt": "2026-12-09T12:50:03.156+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T12:40:07.064+08:00",
+      "fetchedAt": "2026-12-09T12:50:07.674+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T12:40:07.071+08:00",
+      "fetchedAt": "2026-12-09T12:50:07.683+08:00",
       "error": null
     }
   }
