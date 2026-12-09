@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T21:20:08.783+08:00",
+  "updatedAt": "2026-12-09T21:30:08.448+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.3,
-    "feelsLikeC": 4.5,
-    "humidity": 85,
+    "tempC": 7.2,
+    "feelsLikeC": 4.4,
+    "humidity": 84,
     "windKph": 10.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-09T21:20:08.784+08:00",
+    "observedAt": "2026-12-09T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-09T21:30:08.448+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山城热辣邂逅大漠长风 渝陇文旅携手拓客源",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745782.shtml",
-        "publishedAt": "2026-12-09T21:12:40.000+08:00"
+        "title": "哈尔滨太阳岛“雪人先生”大部分完成 即将迎客",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-09/10745660.shtml",
+        "publishedAt": "2026-12-09T21:25:18.000+08:00"
       },
       {
-        "title": "上海发布乡村振兴投资基金 首期规模10亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745781.shtml",
-        "publishedAt": "2026-12-09T21:12:34.000+08:00"
+        "title": "中柬“金龙—2026”联合演习落下帷幕",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-09/1213490.shtml",
+        "publishedAt": "2026-12-09T21:24:53.000+08:00"
       },
       {
-        "title": "青春挺膺担使命 天津举办青少年宣讲展示活动",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-09/10745780.shtml",
-        "publishedAt": "2026-12-09T21:12:30.000+08:00"
+        "title": "韩国歌手张贤胜炒股赔光全部身家，“早知道就不炒股了，真的没辙了，这次把钱全投进去了”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745807.shtml",
+        "publishedAt": "2026-12-09T21:24:02.000+08:00"
       },
       {
-        "title": "辽宁亮剑不正当竞争 厚植营商沃土",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745776.shtml",
-        "publishedAt": "2026-12-09T21:12:28.000+08:00"
+        "title": "雪漫青海三江源",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745794.shtml",
+        "publishedAt": "2026-12-09T21:22:24.000+08:00"
       },
       {
-        "title": "西大团队合作研究揭示甘青地区3000年人群遗传历史",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745775.shtml",
-        "publishedAt": "2026-12-09T21:12:26.000+08:00"
+        "title": "中国铁路12月28日起实行新的列车运行图 香港西九站有安排",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745792.shtml",
+        "publishedAt": "2026-12-09T21:22:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T21:20:02.952+08:00",
+    "fetchedAt": "2026-12-09T21:30:02.953+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T02:20:08.000+08:00"
+          "resetAt": "2026-12-10T02:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T21:20:07.542+08:00",
+      "fetchedAt": "2026-12-09T21:30:07.264+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T21:20:07.548+08:00",
+      "fetchedAt": "2026-12-09T21:30:07.269+08:00",
       "error": null
     }
   }
