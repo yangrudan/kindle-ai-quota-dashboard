@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T08:50:08.284+08:00",
+  "updatedAt": "2026-12-09T09:00:09.948+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
-    "feelsLikeC": 4.2,
+    "tempC": 7.3,
+    "feelsLikeC": 4.3,
     "humidity": 84,
-    "windKph": 11.7,
+    "windKph": 12,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T08:50:08.284+08:00",
+    "observedAt": "2026-12-09T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T09:00:09.948+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "消费品国家标准升级工作方案发布 如何筑牢质量安全防线？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745262.shtml",
+        "publishedAt": "2026-12-09T08:52:52.000+08:00"
+      },
       {
         "title": "“廉价”的家教服务 昂贵的中介信息",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745261.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "AI模特展示商品，消费者如何看见“真实”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745259.shtml",
         "publishedAt": "2026-12-09T08:37:17.000+08:00"
-      },
-      {
-        "title": "王毅会见蒙古国家安全委员会秘书宾巴扎尔格勒",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745238.shtml",
-        "publishedAt": "2026-12-09T08:28:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T08:50:02.692+08:00",
+    "fetchedAt": "2026-12-09T09:00:03.289+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-09T13:50:08.000+08:00"
+          "resetAt": "2026-12-09T14:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T08:50:07.151+08:00",
+      "fetchedAt": "2026-12-09T09:00:08.582+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T08:50:07.160+08:00",
+      "fetchedAt": "2026-12-09T09:00:08.589+08:00",
       "error": null
     }
   }
