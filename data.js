@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-09T17:50:11.494+08:00",
+  "updatedAt": "2026-12-09T18:00:07.496+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.8,
     "feelsLikeC": 4.9,
-    "humidity": 76,
-    "windKph": 10.2,
+    "humidity": 77,
+    "windKph": 9.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-09T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-09T17:50:11.495+08:00",
+    "observedAt": "2026-12-09T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-09T18:00:07.496+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "湖北恩施：从“远客难至”到“客满山乡”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745652.shtml",
+        "publishedAt": "2026-12-09T17:50:41.000+08:00"
+      },
+      {
+        "title": "山区企业如何破解引才困境？畲乡景宁探索人才共享机制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745651.shtml",
+        "publishedAt": "2026-12-09T17:50:25.000+08:00"
+      },
+      {
+        "title": "两岸种苗厦门“联姻” 从“单向输入”到“两向奔赴”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745650.shtml",
+        "publishedAt": "2026-12-09T17:49:27.000+08:00"
+      },
       {
         "title": "重庆金佛山冰雪季启幕 奥运冠军徐梦桃领衔首滑",
         "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745640.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "习近平致电祝贺内韦斯当选连任佛得角总统",
         "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745641.shtml",
         "publishedAt": "2026-12-09T17:37:32.000+08:00"
-      },
-      {
-        "title": "城市成AI最大应用场景 学界提醒警惕数据失真",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745637.shtml",
-        "publishedAt": "2026-12-09T17:30:42.000+08:00"
-      },
-      {
-        "title": "报告：中国消费正从价值追寻走向价值求真",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745636.shtml",
-        "publishedAt": "2026-12-09T17:29:00.000+08:00"
-      },
-      {
-        "title": "美瞳为何会伤眼？安全使用指南很重要→",
-        "url": "https://www.chinanews.com.cn/life/2026/12-09/10745638.shtml",
-        "publishedAt": "2026-12-09T17:26:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-09T17:50:03.398+08:00",
+    "fetchedAt": "2026-12-09T18:00:02.496+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-09T17:50:09.087+08:00",
+      "fetchedAt": "2026-12-09T18:00:06.304+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-09T17:50:09.096+08:00",
+      "fetchedAt": "2026-12-09T18:00:06.316+08:00",
       "error": null
     }
   }
