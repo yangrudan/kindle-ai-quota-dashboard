@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T00:30:07.925+08:00",
+  "updatedAt": "2026-12-11T00:40:09.771+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-11T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T00:30:07.925+08:00",
+    "fetchedAt": "2026-12-11T00:40:09.771+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "韩国国会通过最高法院院长弹劾动议案",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746606.shtml",
+        "publishedAt": "2026-12-11T00:26:57.000+08:00"
+      },
+      {
+        "title": "王毅会见慕尼黑安全会议主席伊辛格",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746605.shtml",
+        "publishedAt": "2026-12-11T00:26:27.000+08:00"
+      },
       {
         "title": "美国11月CPI环比下降0.1%",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746604.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "英国暂停向厄立特里亚公民发放访客签证",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746602.shtml",
         "publishedAt": "2026-12-10T23:55:41.000+08:00"
-      },
-      {
-        "title": "（经济观察）中央经济工作会议12字定调对外开放新格局",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746590.shtml",
-        "publishedAt": "2026-12-10T23:54:07.000+08:00"
-      },
-      {
-        "title": "杭州举办“布达与佩斯”特展汇集141件珍贵文物",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746589.shtml",
-        "publishedAt": "2026-12-10T23:53:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T00:30:02.773+08:00",
+    "fetchedAt": "2026-12-11T00:40:03.695+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T05:30:07.000+08:00"
+          "resetAt": "2026-12-11T05:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T00:30:06.627+08:00",
+      "fetchedAt": "2026-12-11T00:40:08.742+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T00:30:06.632+08:00",
+      "fetchedAt": "2026-12-11T00:40:08.745+08:00",
       "error": null
     }
   }
