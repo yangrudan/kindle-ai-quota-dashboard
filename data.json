@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:00:08.988+08:00",
+  "updatedAt": "2026-12-11T06:10:09.060+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T06:00:08.988+08:00",
+    "fetchedAt": "2026-12-11T06:10:09.061+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "欧盟第22轮对俄制裁谈判陷入僵局",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml",
+        "publishedAt": "2026-12-11T05:57:21.000+08:00"
+      },
+      {
+        "title": "黎巴嫩总理发表电视讲话 强调维护国家安全",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746613.shtml",
+        "publishedAt": "2026-12-11T05:56:05.000+08:00"
+      },
+      {
+        "title": "西藏阿里地区改则县发生3.9级地震 震源深度10千米",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746612.shtml",
+        "publishedAt": "2026-12-11T05:55:59.000+08:00"
+      },
       {
         "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746611.shtml",
@@ -28,24 +43,9 @@
         "title": "美国30年期贷款利率升至7.23%",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746610.shtml",
         "publishedAt": "2026-12-11T05:50:25.000+08:00"
-      },
-      {
-        "title": "北英格兰政商界期待把握对华合作“新窗口”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746609.shtml",
-        "publishedAt": "2026-12-11T05:49:33.000+08:00"
-      },
-      {
-        "title": "普京“年度盘点”：俄安全保障依托“三大支柱” 大国对话能够达成共识",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746608.shtml",
-        "publishedAt": "2026-12-11T01:05:45.000+08:00"
-      },
-      {
-        "title": "王毅同法国外长巴罗会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746607.shtml",
-        "publishedAt": "2026-12-11T01:05:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T06:00:02.775+08:00",
+    "fetchedAt": "2026-12-11T06:10:03.267+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T11:00:08.000+08:00"
+          "resetAt": "2026-12-11T11:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T06:00:07.620+08:00",
+      "fetchedAt": "2026-12-11T06:10:07.526+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T06:00:07.623+08:00",
+      "fetchedAt": "2026-12-11T06:10:07.533+08:00",
       "error": null
     }
   }
