@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T23:30:08.286+08:00",
+  "updatedAt": "2026-12-10T23:40:08.706+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T23:30:08.286+08:00",
+    "fetchedAt": "2026-12-10T23:40:08.706+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西大学举办“山海同心·晋享风华”国际学生文艺晚会",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746569.shtml",
+        "publishedAt": "2026-12-10T23:33:56.000+08:00"
+      },
+      {
+        "title": "轮椅上的助农主播：直播间里带火家乡货",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746568.shtml",
+        "publishedAt": "2026-12-10T23:33:02.000+08:00"
+      },
       {
         "title": "一张贴纸“造”出微缩世界 浙江龙港“造景贴纸”走俏市场",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746561.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“企呼即应、接诉即办” 海南儋州以改革活水护航企业发展",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746557.shtml",
         "publishedAt": "2026-12-10T23:09:41.000+08:00"
-      },
-      {
-        "title": "2027年粤港澳大湾区灯会（庙会）元旦亮灯",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746556.shtml",
-        "publishedAt": "2026-12-10T23:08:47.000+08:00"
-      },
-      {
-        "title": "海内外专家学者在香港探讨气候变化与城市韧性",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746554.shtml",
-        "publishedAt": "2026-12-10T23:07:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T23:30:03.022+08:00",
+    "fetchedAt": "2026-12-10T23:40:03.486+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T04:30:08.000+08:00"
+          "resetAt": "2026-12-11T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T23:30:07.076+08:00",
+      "fetchedAt": "2026-12-10T23:40:07.593+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T23:30:07.084+08:00",
+      "fetchedAt": "2026-12-10T23:40:07.598+08:00",
       "error": null
     }
   }
