@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T10:50:08.963+08:00",
+  "updatedAt": "2026-12-10T11:00:18.261+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T10:50:08.963+08:00",
+    "fetchedAt": "2026-12-10T11:00:18.261+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "努力为人民群众多办实事",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746013.shtml",
-        "publishedAt": "2026-12-10T10:43:18.000+08:00"
+        "title": "民生调查局｜神奇手表给鼠标、空气测完血糖， 建议它们“及时就医”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746020.shtml",
+        "publishedAt": "2026-12-10T10:55:19.000+08:00"
       },
       {
-        "title": "国产自主品牌汽车为何受年轻人认可？性价比高是首因",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745958.shtml",
-        "publishedAt": "2026-12-10T10:42:00.000+08:00"
+        "title": "羽绒服是否保暖 不在于是鹅绒还是鸭绒",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746022.shtml",
+        "publishedAt": "2026-12-10T10:53:19.000+08:00"
       },
       {
-        "title": "中餐申遗成功 民调显示青年愈发重视“吃”的智慧",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745944.shtml",
-        "publishedAt": "2026-12-10T10:39:48.000+08:00"
+        "title": "中新网评：别让民生刚需沦为抱团涨价筹码",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746018.shtml",
+        "publishedAt": "2026-12-10T10:53:17.000+08:00"
       },
       {
-        "title": "政务直播，要降温吗？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746008.shtml",
-        "publishedAt": "2026-12-10T10:36:24.000+08:00"
+        "title": "白宫美联储拉锯式博弈 折射美国经济困局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746011.shtml",
+        "publishedAt": "2026-12-10T10:50:30.000+08:00"
       },
       {
-        "title": "北京增设全国首个脑机接口职称评审专业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746003.shtml",
-        "publishedAt": "2026-12-10T10:35:48.000+08:00"
+        "title": "金融支持激发县域消费活力——下沉市场火起来④",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746017.shtml",
+        "publishedAt": "2026-12-10T10:48:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T10:50:03.084+08:00",
+    "fetchedAt": "2026-12-10T11:00:12.223+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 25,
+          "usedPct": 26,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 86,
+          "usedPct": 87,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T10:50:07.584+08:00",
+      "fetchedAt": "2026-12-10T11:00:17.226+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T10:50:07.591+08:00",
+      "fetchedAt": "2026-12-10T11:00:17.235+08:00",
       "error": null
     }
   }
