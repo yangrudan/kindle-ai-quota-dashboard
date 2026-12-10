@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T12:20:09.176+08:00",
+  "updatedAt": "2026-12-10T12:30:09.069+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.4,
-    "feelsLikeC": 5,
-    "humidity": 66,
-    "windKph": 11.2,
+    "tempC": 8.6,
+    "feelsLikeC": 5.2,
+    "humidity": 65,
+    "windKph": 11.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T12:20:09.176+08:00",
+    "observedAt": "2026-12-10T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T12:30:09.069+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "来南沙，DIY一杯特别“土咖啡”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746025.shtml",
+        "publishedAt": "2026-12-10T12:24:38.000+08:00"
+      },
+      {
+        "title": "多家车企宣布将对智驾收费 权责边界要厘清",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746037.shtml",
+        "publishedAt": "2026-12-10T12:18:23.000+08:00"
+      },
+      {
+        "title": "全球单月平均气温首次较工业化前高出2摄氏度",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746071.shtml",
+        "publishedAt": "2026-12-10T12:18:05.000+08:00"
+      },
       {
         "title": "河南年内进出口规模首次突破万亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746068.shtml",
@@ -28,24 +43,9 @@
         "title": "浙江推进统战理论政策进高校 统筹赋能高校统战与思政育人",
         "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746062.shtml",
         "publishedAt": "2026-12-10T12:10:51.000+08:00"
-      },
-      {
-        "title": "从“装得多”到“用得好” 中国光伏产业探索光储融合新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746052.shtml",
-        "publishedAt": "2026-12-10T12:10:27.000+08:00"
-      },
-      {
-        "title": "体育盛会“邂逅”冬训热 广西北海绘体旅融合活力画卷",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746048.shtml",
-        "publishedAt": "2026-12-10T12:09:55.000+08:00"
-      },
-      {
-        "title": "吃个饭健个身，咋就成了“免费群演”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745942.shtml",
-        "publishedAt": "2026-12-10T12:06:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T12:20:03.715+08:00",
+    "fetchedAt": "2026-12-10T12:30:03.170+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T12:20:07.931+08:00",
+      "fetchedAt": "2026-12-10T12:30:08.031+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T12:20:07.940+08:00",
+      "fetchedAt": "2026-12-10T12:30:08.040+08:00",
       "error": null
     }
   }
