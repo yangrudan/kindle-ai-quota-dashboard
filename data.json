@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:00:08.985+08:00",
+  "updatedAt": "2026-12-10T09:10:08.152+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T09:00:08.985+08:00",
+    "fetchedAt": "2026-12-10T09:10:08.152+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "往返公司食堂吃饭时摔了一跤，算工伤吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745910.shtml",
-        "publishedAt": "2026-12-10T08:57:36.000+08:00"
+        "title": "“一键转人工”，咋就这么难？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745915.shtml",
+        "publishedAt": "2026-12-10T09:08:31.000+08:00"
       },
       {
-        "title": "AI“破壁”，9平方米摊位装下世界生意",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745909.shtml",
-        "publishedAt": "2026-12-10T08:55:02.000+08:00"
+        "title": "新规出台！全面规范推进海域分层立体利用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745913.shtml",
+        "publishedAt": "2026-12-10T09:02:27.000+08:00"
       },
       {
-        "title": "中央气象台：广东福建等地有较强降雨 12日起中东部将有低温雨雪冰冻天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745904.shtml",
-        "publishedAt": "2026-12-10T08:43:20.000+08:00"
+        "title": "《榨菜国际标准》正式发布 系全球榨菜领域首项统一国际标准",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745908.shtml",
+        "publishedAt": "2026-12-10T09:01:33.000+08:00"
       },
       {
-        "title": "日本机场系统“大罢工” 源头竟在一家西班牙科技公司",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745906.shtml",
-        "publishedAt": "2026-12-10T08:38:25.000+08:00"
+        "title": "云南与东盟经贸往来持续升温",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10745911.shtml",
+        "publishedAt": "2026-12-10T08:59:42.000+08:00"
       },
       {
-        "title": "同款服饰线上线下却两种价格 是经营策略还是价格欺诈？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745902.shtml",
-        "publishedAt": "2026-12-10T08:24:19.000+08:00"
+        "title": "从中国航展看强军之路",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745912.shtml",
+        "publishedAt": "2026-12-10T08:59:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T09:00:03.002+08:00",
+    "fetchedAt": "2026-12-10T09:10:02.731+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T14:00:08.000+08:00"
+          "resetAt": "2026-12-10T14:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T09:00:07.666+08:00",
+      "fetchedAt": "2026-12-10T09:10:07.115+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T09:00:07.673+08:00",
+      "fetchedAt": "2026-12-10T09:10:07.118+08:00",
       "error": null
     }
   }
