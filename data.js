@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T07:00:09.479+08:00",
+  "updatedAt": "2026-12-11T07:10:09.359+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T07:00:09.479+08:00",
+    "fetchedAt": "2026-12-11T07:10:09.360+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "近300名美国师生在纽约参加“青春遇见中国”开放日活动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746618.shtml",
+        "publishedAt": "2026-12-11T07:00:02.000+08:00"
+      },
       {
         "title": "试飞前写下遗书、“升空不久意外就发生了”......空军试飞员亮相中国航展分享背后故事",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746617.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "欧盟第22轮对俄制裁谈判陷入僵局",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml",
         "publishedAt": "2026-12-11T05:57:21.000+08:00"
-      },
-      {
-        "title": "黎巴嫩总理发表电视讲话 强调维护国家安全",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746613.shtml",
-        "publishedAt": "2026-12-11T05:56:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T07:00:03.475+08:00",
+    "fetchedAt": "2026-12-11T07:10:03.494+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T12:00:09.000+08:00"
+          "resetAt": "2026-12-11T12:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T07:00:08.457+08:00",
+      "fetchedAt": "2026-12-11T07:10:08.219+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T07:00:08.466+08:00",
+      "fetchedAt": "2026-12-11T07:10:08.226+08:00",
       "error": null
     }
   }
