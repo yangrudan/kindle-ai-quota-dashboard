@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T21:50:09.093+08:00",
+  "updatedAt": "2026-12-10T22:00:09.522+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6.6,
-    "feelsLikeC": 4.3,
+    "feelsLikeC": 4.2,
     "humidity": 76,
-    "windKph": 4.5,
+    "windKph": 4.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:50:09.093+08:00",
+    "observedAt": "2026-12-10T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T22:00:09.522+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆铁路签约2027年协议运量2.14亿吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746465.shtml",
-        "publishedAt": "2026-12-10T21:41:36.000+08:00"
+        "title": "澳门青年联合会广东办事处揭牌",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746503.shtml",
+        "publishedAt": "2026-12-10T21:57:25.000+08:00"
       },
       {
-        "title": "海南万宁市发布暴雨红色预警",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
-        "publishedAt": "2026-12-10T21:40:28.000+08:00"
+        "title": "九三学社乐山市委会调研三江岸线 助力筑牢长江上游生态屏障",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746501.shtml",
+        "publishedAt": "2026-12-10T21:57:17.000+08:00"
       },
       {
-        "title": "中外专家杭州共话AI公共产品开放共享促技术向善",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746464.shtml",
-        "publishedAt": "2026-12-10T21:38:22.000+08:00"
+        "title": "12月10日夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-10/10746515.shtml",
+        "publishedAt": "2026-12-10T21:55:47.000+08:00"
       },
       {
-        "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
-        "publishedAt": "2026-12-10T21:37:58.000+08:00"
+        "title": "浙江以标准品牌质量集成夯实县域产业根基",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746499.shtml",
+        "publishedAt": "2026-12-10T21:55:43.000+08:00"
       },
       {
-        "title": "浙江省无人机安全防控检测实训研究基地等平台正式启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746491.shtml",
-        "publishedAt": "2026-12-10T21:37:18.000+08:00"
+        "title": "四川“西宁高速”幸福隧道双幅贯通 预计2027年建成通车",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746500.shtml",
+        "publishedAt": "2026-12-10T21:55:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:50:03.236+08:00",
+    "fetchedAt": "2026-12-10T22:00:03.377+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T02:50:09.000+08:00"
+          "resetAt": "2026-12-11T03:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T21:50:07.736+08:00",
+      "fetchedAt": "2026-12-10T22:00:07.653+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T21:50:07.742+08:00",
+      "fetchedAt": "2026-12-10T22:00:07.662+08:00",
       "error": null
     }
   }
