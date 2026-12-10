@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:00:09.355+08:00",
+  "updatedAt": "2026-12-10T12:10:08.708+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T12:00:09.355+08:00",
+    "fetchedAt": "2026-12-10T12:10:08.708+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“你是什么原因没买一架歼-35A呢？”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746061.shtml",
-        "publishedAt": "2026-12-10T11:53:46.000+08:00"
+        "title": "号称“零本万利”的副业培训瞄准银发群体 专家提醒",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745988.shtml",
+        "publishedAt": "2026-12-10T12:04:18.000+08:00"
       },
       {
-        "title": "CPI温和上涨 PPI涨幅有所回落——透视11月物价数据",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746060.shtml",
-        "publishedAt": "2026-12-10T11:53:08.000+08:00"
+        "title": "湖南江永马蹄喜丰收 冬闲田变瑶乡“增收田”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746043.shtml",
+        "publishedAt": "2026-12-10T12:04:04.000+08:00"
       },
       {
-        "title": "“北上追雪”拓宽冰雪消费新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746059.shtml",
-        "publishedAt": "2026-12-10T11:52:48.000+08:00"
+        "title": "玩乡村版rap火了！新疆兵团“村官”花式说唱助农",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746042.shtml",
+        "publishedAt": "2026-12-10T12:03:36.000+08:00"
       },
       {
-        "title": "视频 | 2026年“中非人文交流年”：全球南方的互鉴之约",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746057.shtml",
-        "publishedAt": "2026-12-10T11:50:08.000+08:00"
+        "title": "“中餐”申遗成功庆祝活动亮相联合国教科文组织总部",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213593.shtml",
+        "publishedAt": "2026-12-10T12:02:29.000+08:00"
       },
       {
-        "title": "守护地球，中国值得一张“感谢卡”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746056.shtml",
-        "publishedAt": "2026-12-10T11:50:06.000+08:00"
+        "title": "携手合作，共赴第三个“金色十年”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745977.shtml",
+        "publishedAt": "2026-12-10T12:02:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T12:00:03.635+08:00",
+    "fetchedAt": "2026-12-10T12:10:03.175+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 50,
+          "usedPct": 52,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 90,
+          "usedPct": 91,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T12:00:08.068+08:00",
+      "fetchedAt": "2026-12-10T12:10:07.555+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T12:00:08.073+08:00",
+      "fetchedAt": "2026-12-10T12:10:07.565+08:00",
       "error": null
     }
   }
