@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T18:50:09.678+08:00",
+  "updatedAt": "2026-12-10T19:00:09.933+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
+    "tempC": 7.7,
     "feelsLikeC": 5.1,
     "humidity": 70,
-    "windKph": 6.8,
+    "windKph": 6.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T18:50:09.678+08:00",
+    "observedAt": "2026-12-10T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T19:00:09.934+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中央经济工作会议：适当提高城乡居民基础养老金和退休人员基本养老金",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746359.shtml",
+        "publishedAt": "2026-12-10T18:57:55.000+08:00"
+      },
+      {
+        "title": "贵州石阡：万株野生红豆杉硕果累累映青山",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746349.shtml",
+        "publishedAt": "2026-12-10T18:53:31.000+08:00"
+      },
+      {
+        "title": "专家：中美各有优势，AI竞争与博弈并非坏事，但不可将其过度政治化丨新闻会客厅",
+        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-10/news1077480.shtml",
+        "publishedAt": "2026-12-10T18:50:16.000+08:00"
+      },
+      {
+        "title": "梵净山雾凇云海齐现 玉树凝霜峰峦如画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746348.shtml",
+        "publishedAt": "2026-12-10T18:47:04.000+08:00"
+      },
+      {
         "title": "宁夏财政厅原副厅长朱剑被提起公诉",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746350.shtml",
         "publishedAt": "2026-12-10T18:36:52.000+08:00"
-      },
-      {
-        "title": "我国提出的IEC农业生产系统电气化技术委员会正式成立",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746351.shtml",
-        "publishedAt": "2026-12-10T18:35:08.000+08:00"
-      },
-      {
-        "title": "美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746345.shtml",
-        "publishedAt": "2026-12-10T18:14:27.000+08:00"
-      },
-      {
-        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
-        "publishedAt": "2026-12-10T18:10:06.000+08:00"
-      },
-      {
-        "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746344.shtml",
-        "publishedAt": "2026-12-10T18:04:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T18:50:03.599+08:00",
+    "fetchedAt": "2026-12-10T19:00:03.719+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T18:50:08.239+08:00",
+      "fetchedAt": "2026-12-10T19:00:08.651+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T18:50:08.242+08:00",
+      "fetchedAt": "2026-12-10T19:00:08.658+08:00",
       "error": null
     }
   }
