@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T21:40:10.250+08:00",
+  "updatedAt": "2026-12-10T21:50:09.093+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.7,
+    "tempC": 6.6,
     "feelsLikeC": 4.3,
-    "humidity": 75,
+    "humidity": 76,
     "windKph": 4.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:40:10.250+08:00",
+    "observedAt": "2026-12-10T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T21:50:09.093+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2027年经济工作要把握好6个重大问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746488.shtml",
-        "publishedAt": "2026-12-10T21:27:11.000+08:00"
+        "title": "新疆铁路签约2027年协议运量2.14亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746465.shtml",
+        "publishedAt": "2026-12-10T21:41:36.000+08:00"
       },
       {
-        "title": "一图读懂中央经济工作会议",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746484.shtml",
-        "publishedAt": "2026-12-10T21:25:43.000+08:00"
+        "title": "海南万宁市发布暴雨红色预警",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746506.shtml",
+        "publishedAt": "2026-12-10T21:40:28.000+08:00"
       },
       {
-        "title": "登上热搜：艺考现场多名考生睫毛被剪掉，原生睫毛太长也不行？艺考需要怎样的“素颜测试”？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-10/10746495.shtml",
-        "publishedAt": "2026-12-10T21:24:39.000+08:00"
+        "title": "中外专家杭州共话AI公共产品开放共享促技术向善",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746464.shtml",
+        "publishedAt": "2026-12-10T21:38:22.000+08:00"
       },
       {
-        "title": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746485.shtml",
-        "publishedAt": "2026-12-10T21:15:12.000+08:00"
+        "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
+        "publishedAt": "2026-12-10T21:37:58.000+08:00"
       },
       {
-        "title": "IEC时隔5年再批准成立新技术委员会 秘书处设在中国",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746466.shtml",
-        "publishedAt": "2026-12-10T21:12:46.000+08:00"
+        "title": "浙江省无人机安全防控检测实训研究基地等平台正式启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746491.shtml",
+        "publishedAt": "2026-12-10T21:37:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:40:04.276+08:00",
+    "fetchedAt": "2026-12-10T21:50:03.236+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T02:40:10.000+08:00"
+          "resetAt": "2026-12-11T02:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T21:40:08.686+08:00",
+      "fetchedAt": "2026-12-10T21:50:07.736+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T21:40:08.694+08:00",
+      "fetchedAt": "2026-12-10T21:50:07.742+08:00",
       "error": null
     }
   }
