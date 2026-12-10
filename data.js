@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T23:10:09.902+08:00",
+  "updatedAt": "2026-12-10T23:20:09.929+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.5,
+    "tempC": 6.4,
     "feelsLikeC": 4.1,
     "humidity": 77,
-    "windKph": 4.3,
+    "windKph": 4.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T23:10:09.902+08:00",
+    "observedAt": "2026-12-10T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T23:20:09.929+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "护航企业发展 福建漳州持续深化构建全周期涉企执行工作体系建设",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746550.shtml",
-        "publishedAt": "2026-12-10T22:57:34.000+08:00"
+        "title": "一张贴纸“造”出微缩世界 浙江龙港“造景贴纸”走俏市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746561.shtml",
+        "publishedAt": "2026-12-10T23:12:41.000+08:00"
       },
       {
-        "title": "上海宗教界聚力以文化润教厚植我国宗教中国化根基",
-        "url": "https://www.chinanews.com.cn/zj/2026/12-10/10746548.shtml",
-        "publishedAt": "2026-12-10T22:55:26.000+08:00"
+        "title": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746560.shtml",
+        "publishedAt": "2026-12-10T23:11:41.000+08:00"
       },
       {
-        "title": "都江堰通报女子赵公山失联情况 已找到无生命体征",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746547.shtml",
-        "publishedAt": "2026-12-10T22:53:58.000+08:00"
+        "title": "“企呼即应、接诉即办” 海南儋州以改革活水护航企业发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746557.shtml",
+        "publishedAt": "2026-12-10T23:09:41.000+08:00"
       },
       {
-        "title": "台湾歌手吴克群：走过各地，多了“家人”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746559.shtml",
-        "publishedAt": "2026-12-10T22:53:30.000+08:00"
+        "title": "2027年粤港澳大湾区灯会（庙会）元旦亮灯",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746556.shtml",
+        "publishedAt": "2026-12-10T23:08:47.000+08:00"
       },
       {
-        "title": "广州地铁将再开两条新段 “硬骨头”车站建筑面积为标准站三倍",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746546.shtml",
-        "publishedAt": "2026-12-10T22:52:52.000+08:00"
+        "title": "海内外专家学者在香港探讨气候变化与城市韧性",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746554.shtml",
+        "publishedAt": "2026-12-10T23:07:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T23:10:03.314+08:00",
+    "fetchedAt": "2026-12-10T23:20:03.013+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T04:10:09.000+08:00"
+          "resetAt": "2026-12-11T04:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T23:10:08.096+08:00",
+      "fetchedAt": "2026-12-10T23:20:07.848+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T23:10:08.103+08:00",
+      "fetchedAt": "2026-12-10T23:20:07.855+08:00",
       "error": null
     }
   }
