@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T11:00:18.261+08:00",
+  "updatedAt": "2026-12-10T11:10:08.641+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.4,
-    "feelsLikeC": 3.8,
-    "humidity": 72,
-    "windKph": 12.4,
+    "tempC": 7.5,
+    "feelsLikeC": 4,
+    "humidity": 71,
+    "windKph": 12.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T11:00:18.261+08:00",
+    "observedAt": "2026-12-10T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T11:10:08.641+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民生调查局｜神奇手表给鼠标、空气测完血糖， 建议它们“及时就医”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746020.shtml",
-        "publishedAt": "2026-12-10T10:55:19.000+08:00"
+        "title": "德国联邦国防军未来三年拟增设约150个部队单位和机构",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745930.shtml",
+        "publishedAt": "2026-12-10T11:04:31.000+08:00"
       },
       {
-        "title": "羽绒服是否保暖 不在于是鹅绒还是鸭绒",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746022.shtml",
-        "publishedAt": "2026-12-10T10:53:19.000+08:00"
+        "title": "算力计价走向C端，AI如何兼顾商业造血与普惠公平？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746023.shtml",
+        "publishedAt": "2026-12-10T11:02:23.000+08:00"
       },
       {
-        "title": "中新网评：别让民生刚需沦为抱团涨价筹码",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746018.shtml",
-        "publishedAt": "2026-12-10T10:53:17.000+08:00"
+        "title": "哥伦比亚军方对“海湾帮”实施空袭 约20名武装人员身亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745907.shtml",
+        "publishedAt": "2026-12-10T11:02:17.000+08:00"
       },
       {
-        "title": "白宫美联储拉锯式博弈 折射美国经济困局",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746011.shtml",
-        "publishedAt": "2026-12-10T10:50:30.000+08:00"
+        "title": "南非总统：“中国是一个庞大的市场”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745905.shtml",
+        "publishedAt": "2026-12-10T11:00:37.000+08:00"
       },
       {
-        "title": "金融支持激发县域消费活力——下沉市场火起来④",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746017.shtml",
-        "publishedAt": "2026-12-10T10:48:08.000+08:00"
+        "title": "广东阳山首次发现小天鹅",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746021.shtml",
+        "publishedAt": "2026-12-10T10:59:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T11:00:12.223+08:00",
+    "fetchedAt": "2026-12-10T11:10:02.873+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 26,
+          "usedPct": 39,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 87,
+          "usedPct": 89,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T11:00:17.226+08:00",
+      "fetchedAt": "2026-12-10T11:10:07.380+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T11:00:17.235+08:00",
+      "fetchedAt": "2026-12-10T11:10:07.386+08:00",
       "error": null
     }
   }
