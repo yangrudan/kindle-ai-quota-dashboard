@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:30:08.910+08:00",
+  "updatedAt": "2026-12-10T16:40:08.370+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T16:30:08.910+08:00",
+    "fetchedAt": "2026-12-10T16:40:08.370+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "为星际空间做高精度三维“CT” 中国团队破解“泡泡银河”起源之谜",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746231.shtml",
-        "publishedAt": "2026-12-10T16:25:01.000+08:00"
+        "title": "海南补短板推进物流网建设",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746240.shtml",
+        "publishedAt": "2026-12-10T16:35:31.000+08:00"
       },
       {
-        "title": "李成钢：中国是“超级买家” 愿与贸易伙伴共同做大蛋糕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746212.shtml",
-        "publishedAt": "2026-12-10T16:22:42.000+08:00"
+        "title": "台湾65岁及以上人口占比升至20.88%",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746242.shtml",
+        "publishedAt": "2026-12-10T16:35:27.000+08:00"
       },
       {
-        "title": "香港教育局将拨款4亿港元支持港高校科研",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746203.shtml",
-        "publishedAt": "2026-12-10T16:19:38.000+08:00"
+        "title": "慎用“小太阳”取暖器 严防非职业性一氧化碳中毒",
+        "url": "https://www.chinanews.com.cn/life/2026/12-10/10746157.shtml",
+        "publishedAt": "2026-12-10T16:35:17.000+08:00"
       },
       {
-        "title": "检察机关依法分别对喻晓社、徐湘平、钟书俊、朱剑、蓝海鹏提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746207.shtml",
-        "publishedAt": "2026-12-10T16:18:42.000+08:00"
+        "title": "西部陆海新通道航运安全发展联盟成员达成多项合作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746236.shtml",
+        "publishedAt": "2026-12-10T16:33:59.000+08:00"
       },
       {
-        "title": "沪渝蓉高铁崇太长江隧道实现全隧贯通",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746202.shtml",
-        "publishedAt": "2026-12-10T16:17:56.000+08:00"
+        "title": "海南物流行业数字化发展惠企业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746235.shtml",
+        "publishedAt": "2026-12-10T16:33:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T16:30:02.936+08:00",
+    "fetchedAt": "2026-12-10T16:40:03.073+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 8,
           "resetAt": "2026-12-10T21:24:08.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T16:30:07.629+08:00",
+      "fetchedAt": "2026-12-10T16:40:07.082+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T16:30:07.635+08:00",
+      "fetchedAt": "2026-12-10T16:40:07.091+08:00",
       "error": null
     }
   }
