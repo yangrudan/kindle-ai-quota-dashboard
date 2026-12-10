@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T20:40:09.467+08:00",
+  "updatedAt": "2026-12-10T20:50:14.366+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.8,
+    "tempC": 6.7,
     "feelsLikeC": 4.3,
-    "humidity": 74,
-    "windKph": 4.8,
+    "humidity": 75,
+    "windKph": 4.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T20:40:09.467+08:00",
+    "observedAt": "2026-12-10T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T20:50:14.366+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "普京：若泽连斯基希望举行会晤 可前往莫斯科",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746441.shtml",
-        "publishedAt": "2026-12-10T20:36:58.000+08:00"
+        "title": "海南万宁“一月八赛、山海联动” 滨海运动城市IP凸显",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746450.shtml",
+        "publishedAt": "2026-12-10T20:47:09.000+08:00"
       },
       {
-        "title": "黄群慧：传统产业要以新技术赋能走开放式创新之路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746438.shtml",
-        "publishedAt": "2026-12-10T20:34:32.000+08:00"
+        "title": "全球最大级别甲醇双燃料集装箱船从江苏南通出江试航",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746448.shtml",
+        "publishedAt": "2026-12-10T20:47:07.000+08:00"
       },
       {
-        "title": "甘肃前11个月安全生产四项主要指标降幅居全国首位",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746430.shtml",
-        "publishedAt": "2026-12-10T20:32:02.000+08:00"
+        "title": "云南昆明：一河见美景 滇朴披金甲",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746447.shtml",
+        "publishedAt": "2026-12-10T20:47:07.000+08:00"
       },
       {
-        "title": "川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746437.shtml",
-        "publishedAt": "2026-12-10T20:30:58.000+08:00"
+        "title": "山西省消协发布七方面乡村消费提示 涉及农资选购、直播带货等",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746446.shtml",
+        "publishedAt": "2026-12-10T20:47:05.000+08:00"
       },
       {
-        "title": "川渝地区立下目标：到2030年基本建成美丽中国先行区",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746436.shtml",
-        "publishedAt": "2026-12-10T20:30:48.000+08:00"
+        "title": "共筑陆海联动大通道 2026共建共用新亚欧陆海联运通道恳谈会在连云港举行",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-10/10746444.shtml",
+        "publishedAt": "2026-12-10T20:47:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T20:40:03.155+08:00",
+    "fetchedAt": "2026-12-10T20:50:02.750+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T20:40:08.404+08:00",
+      "fetchedAt": "2026-12-10T20:50:13.082+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T20:40:08.410+08:00",
+      "fetchedAt": "2026-12-10T20:50:13.087+08:00",
       "error": null
     }
   }
