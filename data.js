@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T10:20:08.434+08:00",
+  "updatedAt": "2026-12-10T10:30:09.147+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 3.6,
+    "tempC": 7.2,
+    "feelsLikeC": 3.7,
     "humidity": 73,
-    "windKph": 12.7,
+    "windKph": 12.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T10:20:08.434+08:00",
+    "observedAt": "2026-12-10T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T10:30:09.147+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“学生盛两碗饭被定性为重大违纪”？河南滑县教育局通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745974.shtml",
+        "publishedAt": "2026-12-10T10:21:33.000+08:00"
+      },
+      {
+        "title": "同框2026｜我们与山河，走过四季",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213558.shtml",
+        "publishedAt": "2026-12-10T10:20:07.000+08:00"
+      },
+      {
+        "title": "发挥专业优势 多名党外人士分享建言献策故事",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10745979.shtml",
+        "publishedAt": "2026-12-10T10:18:25.000+08:00"
+      },
+      {
+        "title": "同框2026｜当世界落进他们的关键帧",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213540.shtml",
+        "publishedAt": "2026-12-10T10:16:03.000+08:00"
+      },
+      {
         "title": "从军迷狂欢到全民奔赴 中国航展为何“一票难求”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745965.shtml",
         "publishedAt": "2026-12-10T10:14:15.000+08:00"
-      },
-      {
-        "title": "从一问一答转向事务托管，个人智能时代来了吗？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745971.shtml",
-        "publishedAt": "2026-12-10T10:13:26.000+08:00"
-      },
-      {
-        "title": "雄安图书馆：读者共创图书盲盒活动启动",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10745959.shtml",
-        "publishedAt": "2026-12-10T10:06:54.000+08:00"
-      },
-      {
-        "title": "四川男篮72比82不敌广东男篮",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745953.shtml",
-        "publishedAt": "2026-12-10T10:03:40.000+08:00"
-      },
-      {
-        "title": "2026年1-11月，省内家庭共济574.78亿元，医保钱包2.0跨省共济30.96亿元",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745957.shtml",
-        "publishedAt": "2026-12-10T10:03:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T10:20:02.726+08:00",
+    "fetchedAt": "2026-12-10T10:30:03.470+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 21,
+          "usedPct": 24,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T10:20:07.442+08:00",
+      "fetchedAt": "2026-12-10T10:30:08.140+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T10:20:07.445+08:00",
+      "fetchedAt": "2026-12-10T10:30:08.149+08:00",
       "error": null
     }
   }
