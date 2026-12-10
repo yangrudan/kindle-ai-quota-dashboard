@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:10:09.882+08:00",
+  "updatedAt": "2026-12-10T14:20:18.148+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T14:10:09.883+08:00",
+    "fetchedAt": "2026-12-10T14:20:18.148+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "我国汽车1至11月出口量首次突破千万辆 新能源汽车占比过半",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746114.shtml",
-        "publishedAt": "2026-12-10T14:03:23.000+08:00"
+        "title": "印度任命帕万·卡普尔为新任外交秘书",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746121.shtml",
+        "publishedAt": "2026-12-10T14:14:10.000+08:00"
       },
       {
-        "title": "2026年1-11月，跨省异地就医直接结算3.4亿人次，减少群众垫付2007.58亿元",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746112.shtml",
-        "publishedAt": "2026-12-10T14:02:31.000+08:00"
+        "title": "用保温杯喝饮料，能喝出啥风险？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-10/10746119.shtml",
+        "publishedAt": "2026-12-10T14:10:53.000+08:00"
       },
       {
-        "title": "梁杰财表弟发长文：我一定会为你讨回公道，等待法律公正的审判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746113.shtml",
-        "publishedAt": "2026-12-10T14:02:25.000+08:00"
+        "title": "钻石都能人工合成了，黄金怎么还不行？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746118.shtml",
+        "publishedAt": "2026-12-10T14:10:33.000+08:00"
       },
       {
-        "title": "烟台科技学院针对师生争执发布情况通报",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746106.shtml",
-        "publishedAt": "2026-12-10T13:57:57.000+08:00"
+        "title": "揭秘话剧《大地英雄》：塑造有血有肉的测绘职工群像",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746111.shtml",
+        "publishedAt": "2026-12-10T14:09:33.000+08:00"
       },
       {
-        "title": "斯诺克单局限时赛：白雨露胜吴宜泽 中国军团首日五人晋级",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746107.shtml",
-        "publishedAt": "2026-12-10T13:56:41.000+08:00"
+        "title": "《小城良方》火出圈 现实题材剧如何拍出佳作？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746110.shtml",
+        "publishedAt": "2026-12-10T14:07:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T14:10:03.242+08:00",
+    "fetchedAt": "2026-12-10T14:20:12.262+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 68,
-          "resetAt": "2026-12-10T14:12:15.000+08:00"
+          "usedPct": 4,
+          "resetAt": "2026-12-10T19:15:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 93,
+          "usedPct": 94,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T14:10:08.009+08:00",
+      "fetchedAt": "2026-12-10T14:20:17.053+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T14:10:08.016+08:00",
+      "fetchedAt": "2026-12-10T14:20:17.063+08:00",
       "error": null
     }
   }
