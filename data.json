@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T18:20:08.681+08:00",
+  "updatedAt": "2026-12-10T18:30:08.642+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
+    "tempC": 7.8,
     "feelsLikeC": 5.1,
-    "humidity": 69,
-    "windKph": 7,
+    "humidity": 70,
+    "windKph": 6.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T18:20:08.681+08:00",
+    "observedAt": "2026-12-10T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T18:30:08.642+08:00",
     "error": null
   },
   "news": {
@@ -23,6 +23,11 @@
         "title": "美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746345.shtml",
         "publishedAt": "2026-12-10T18:14:27.000+08:00"
+      },
+      {
+        "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml",
+        "publishedAt": "2026-12-10T18:10:06.000+08:00"
       },
       {
         "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
@@ -38,14 +43,9 @@
         "title": "“滇批”里的国防线——抗战烽火中的信义与廉洁",
         "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746323.shtml",
         "publishedAt": "2026-12-10T18:00:04.000+08:00"
-      },
-      {
-        "title": "上海打造国际组织落地发展首选地和集聚新高地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746335.shtml",
-        "publishedAt": "2026-12-10T17:55:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T18:20:02.870+08:00",
+    "fetchedAt": "2026-12-10T18:30:02.795+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T18:20:07.621+08:00",
+      "fetchedAt": "2026-12-10T18:30:07.428+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T18:20:07.630+08:00",
+      "fetchedAt": "2026-12-10T18:30:07.435+08:00",
       "error": null
     }
   }
