@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T23:40:08.706+08:00",
+  "updatedAt": "2026-12-10T23:50:14.733+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.4,
-    "feelsLikeC": 4,
+    "tempC": 6.3,
+    "feelsLikeC": 3.9,
     "humidity": 77,
-    "windKph": 4.7,
+    "windKph": 5.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T23:40:08.706+08:00",
+    "observedAt": "2026-12-10T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T23:50:14.734+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山西大学举办“山海同心·晋享风华”国际学生文艺晚会",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746569.shtml",
-        "publishedAt": "2026-12-10T23:33:56.000+08:00"
+        "title": "今年前11个月京津冀进出口突破5万亿元 再创历史同期新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746579.shtml",
+        "publishedAt": "2026-12-10T23:44:22.000+08:00"
       },
       {
-        "title": "轮椅上的助农主播：直播间里带火家乡货",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746568.shtml",
-        "publishedAt": "2026-12-10T23:33:02.000+08:00"
+        "title": "甘肃现代寒旱特色农业更具辨识促“甘味”出海",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746578.shtml",
+        "publishedAt": "2026-12-10T23:43:28.000+08:00"
       },
       {
-        "title": "一张贴纸“造”出微缩世界 浙江龙港“造景贴纸”走俏市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746561.shtml",
-        "publishedAt": "2026-12-10T23:12:41.000+08:00"
+        "title": "广州出台跨境电商领域地方性法规",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746577.shtml",
+        "publishedAt": "2026-12-10T23:42:16.000+08:00"
       },
       {
-        "title": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746560.shtml",
-        "publishedAt": "2026-12-10T23:11:41.000+08:00"
+        "title": "天津推进老年人意定监护制度落地 明确三步办理路径",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746576.shtml",
+        "publishedAt": "2026-12-10T23:41:40.000+08:00"
       },
       {
-        "title": "“企呼即应、接诉即办” 海南儋州以改革活水护航企业发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746557.shtml",
-        "publishedAt": "2026-12-10T23:09:41.000+08:00"
+        "title": "宁夏城乡居民养老保险集体经济补助实现县级试点全覆盖",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746575.shtml",
+        "publishedAt": "2026-12-10T23:40:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T23:40:03.486+08:00",
+    "fetchedAt": "2026-12-10T23:50:02.826+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T04:40:08.000+08:00"
+          "resetAt": "2026-12-11T04:50:12.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T23:40:07.593+08:00",
+      "fetchedAt": "2026-12-10T23:50:11.568+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T23:40:07.598+08:00",
+      "fetchedAt": "2026-12-10T23:50:11.576+08:00",
       "error": null
     }
   }
