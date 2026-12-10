@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T08:30:09.679+08:00",
+  "updatedAt": "2026-12-10T08:40:07.970+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T08:30:09.679+08:00",
+    "fetchedAt": "2026-12-10T08:40:07.970+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "同款服饰线上线下却两种价格 是经营策略还是价格欺诈？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745902.shtml",
+        "publishedAt": "2026-12-10T08:24:19.000+08:00"
+      },
       {
         "title": "俄外交部：日本计划在北海道部署导弹属“蓄意敌对”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745901.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美众议院通过临时预算案以避免政府“停摆”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745896.shtml",
         "publishedAt": "2026-12-10T08:15:38.000+08:00"
-      },
-      {
-        "title": "早高峰注意！北京再迎降雪气温低迷 今晨至上午大部地区有小雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745898.shtml",
-        "publishedAt": "2026-12-10T08:15:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T08:30:04.094+08:00",
+    "fetchedAt": "2026-12-10T08:40:03.312+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-10T13:30:09.000+08:00"
+          "resetAt": "2026-12-10T13:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T08:30:08.654+08:00",
+      "fetchedAt": "2026-12-10T08:40:06.661+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T08:30:08.661+08:00",
+      "fetchedAt": "2026-12-10T08:40:06.665+08:00",
       "error": null
     }
   }
