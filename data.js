@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T06:30:08.374+08:00",
+  "updatedAt": "2026-12-11T06:40:08.946+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T06:30:08.374+08:00",
+    "fetchedAt": "2026-12-11T06:40:08.946+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国新增4个联合国旅游组织“最佳旅游乡村”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746615.shtml",
+        "publishedAt": "2026-12-11T06:32:49.000+08:00"
+      },
       {
         "title": "欧盟第22轮对俄制裁谈判陷入僵局",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以色列新一届政府宣誓就职 埃森科特出任总理",
         "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746611.shtml",
         "publishedAt": "2026-12-11T05:52:19.000+08:00"
-      },
-      {
-        "title": "美国30年期贷款利率升至7.23%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746610.shtml",
-        "publishedAt": "2026-12-11T05:50:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T06:30:02.837+08:00",
+    "fetchedAt": "2026-12-11T06:40:02.980+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T11:30:08.000+08:00"
+          "resetAt": "2026-12-11T11:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T06:30:07.059+08:00",
+      "fetchedAt": "2026-12-11T06:40:07.516+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T06:30:07.068+08:00",
+      "fetchedAt": "2026-12-11T06:40:07.522+08:00",
       "error": null
     }
   }
