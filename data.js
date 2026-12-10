@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T09:50:08.086+08:00",
+  "updatedAt": "2026-12-10T10:00:11.418+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.8,
-    "feelsLikeC": 3.3,
-    "humidity": 75,
-    "windKph": 12.6,
-    "windDir": "北风",
+    "tempC": 7,
+    "feelsLikeC": 3.4,
+    "humidity": 74,
+    "windKph": 12.7,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T09:50:08.086+08:00",
+    "observedAt": "2026-12-10T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T10:00:11.418+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“求职陪跑”服务动辄收费上万元 相关服务如何规范？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745943.shtml",
+        "publishedAt": "2026-12-10T09:50:27.000+08:00"
+      },
+      {
+        "title": "直播：国新办就中国加入世贸组织25周年有关情况举行新闻发布会",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-10/10745940.shtml",
+        "publishedAt": "2026-12-10T09:47:01.000+08:00"
+      },
       {
         "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745937.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "欧盟中国商会对欧盟委员会“多元化欧盟”一揽子方案表示失望和关切",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745933.shtml",
         "publishedAt": "2026-12-10T09:40:49.000+08:00"
-      },
-      {
-        "title": "AI眼镜产业呼唤协同开放应用生态",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745934.shtml",
-        "publishedAt": "2026-12-10T09:40:09.000+08:00"
-      },
-      {
-        "title": "近300名主播编剧本骗打赏！谁在批量生产“苦命人”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745929.shtml",
-        "publishedAt": "2026-12-10T09:34:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T09:50:02.858+08:00",
+    "fetchedAt": "2026-12-10T10:00:04.136+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 17,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 83,
+          "usedPct": 85,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T09:50:06.672+08:00",
+      "fetchedAt": "2026-12-10T10:00:09.200+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T09:50:06.675+08:00",
+      "fetchedAt": "2026-12-10T10:00:09.206+08:00",
       "error": null
     }
   }
