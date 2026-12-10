@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:00:11.418+08:00",
+  "updatedAt": "2026-12-10T10:10:07.389+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T10:00:11.418+08:00",
+    "fetchedAt": "2026-12-10T10:10:07.389+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“求职陪跑”服务动辄收费上万元 相关服务如何规范？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745943.shtml",
-        "publishedAt": "2026-12-10T09:50:27.000+08:00"
+        "title": "四川男篮72比82不敌广东男篮",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745953.shtml",
+        "publishedAt": "2026-12-10T10:03:40.000+08:00"
       },
       {
-        "title": "直播：国新办就中国加入世贸组织25周年有关情况举行新闻发布会",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-10/10745940.shtml",
-        "publishedAt": "2026-12-10T09:47:01.000+08:00"
+        "title": "2026年1-11月，省内家庭共济574.78亿元，医保钱包2.0跨省共济30.96亿元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745957.shtml",
+        "publishedAt": "2026-12-10T10:03:06.000+08:00"
       },
       {
-        "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745937.shtml",
-        "publishedAt": "2026-12-10T09:41:51.000+08:00"
+        "title": "“雄安一卡通”功能上新 京雄城际6站刷卡即乘",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745956.shtml",
+        "publishedAt": "2026-12-10T10:02:58.000+08:00"
       },
       {
-        "title": "英伟达：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745935.shtml",
-        "publishedAt": "2026-12-10T09:41:17.000+08:00"
+        "title": "中国成功发射遥感五十六号22-27星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745950.shtml",
+        "publishedAt": "2026-12-10T10:00:54.000+08:00"
       },
       {
-        "title": "欧盟中国商会对欧盟委员会“多元化欧盟”一揽子方案表示失望和关切",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745933.shtml",
-        "publishedAt": "2026-12-10T09:40:49.000+08:00"
+        "title": "迈向第三个“金色十年”，金砖国家何以聚力重塑全球治理？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745941.shtml",
+        "publishedAt": "2026-12-10T09:57:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T10:00:04.136+08:00",
+    "fetchedAt": "2026-12-10T10:10:02.497+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T10:00:09.200+08:00",
+      "fetchedAt": "2026-12-10T10:10:06.231+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T10:00:09.206+08:00",
+      "fetchedAt": "2026-12-10T10:10:06.240+08:00",
       "error": null
     }
   }
