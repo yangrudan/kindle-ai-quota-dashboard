@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T10:30:09.147+08:00",
+  "updatedAt": "2026-12-10T10:40:09.517+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T10:30:09.147+08:00",
+    "fetchedAt": "2026-12-10T10:40:09.517+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美媒：美FBI局长秘密访俄",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745983.shtml",
+        "publishedAt": "2026-12-10T10:32:36.000+08:00"
+      },
+      {
+        "title": "艾夫曼芭蕾舞团三部曲开启上海驻演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-10/10745987.shtml",
+        "publishedAt": "2026-12-10T10:25:45.000+08:00"
+      },
+      {
+        "title": "U型场地世界杯云顶站资格赛 中国队多名选手挺进决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745981.shtml",
+        "publishedAt": "2026-12-10T10:24:45.000+08:00"
+      },
       {
         "title": "“学生盛两碗饭被定性为重大违纪”？河南滑县教育局通报",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745974.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "同框2026｜我们与山河，走过四季",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213558.shtml",
         "publishedAt": "2026-12-10T10:20:07.000+08:00"
-      },
-      {
-        "title": "发挥专业优势 多名党外人士分享建言献策故事",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10745979.shtml",
-        "publishedAt": "2026-12-10T10:18:25.000+08:00"
-      },
-      {
-        "title": "同框2026｜当世界落进他们的关键帧",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213540.shtml",
-        "publishedAt": "2026-12-10T10:16:03.000+08:00"
-      },
-      {
-        "title": "从军迷狂欢到全民奔赴 中国航展为何“一票难求”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745965.shtml",
-        "publishedAt": "2026-12-10T10:14:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T10:30:03.470+08:00",
+    "fetchedAt": "2026-12-10T10:40:03.717+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T10:30:08.140+08:00",
+      "fetchedAt": "2026-12-10T10:40:08.257+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T10:30:08.149+08:00",
+      "fetchedAt": "2026-12-10T10:40:08.263+08:00",
       "error": null
     }
   }
