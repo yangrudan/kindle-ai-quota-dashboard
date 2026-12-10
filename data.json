@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T12:10:08.708+08:00",
+  "updatedAt": "2026-12-10T12:20:09.176+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.3,
-    "feelsLikeC": 4.9,
-    "humidity": 67,
-    "windKph": 11.4,
+    "tempC": 8.4,
+    "feelsLikeC": 5,
+    "humidity": 66,
+    "windKph": 11.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T12:10:08.708+08:00",
+    "observedAt": "2026-12-10T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T12:20:09.176+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "号称“零本万利”的副业培训瞄准银发群体 专家提醒",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745988.shtml",
-        "publishedAt": "2026-12-10T12:04:18.000+08:00"
+        "title": "河南年内进出口规模首次突破万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746068.shtml",
+        "publishedAt": "2026-12-10T12:11:59.000+08:00"
       },
       {
-        "title": "湖南江永马蹄喜丰收 冬闲田变瑶乡“增收田”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746043.shtml",
-        "publishedAt": "2026-12-10T12:04:04.000+08:00"
+        "title": "浙江推进统战理论政策进高校 统筹赋能高校统战与思政育人",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746062.shtml",
+        "publishedAt": "2026-12-10T12:10:51.000+08:00"
       },
       {
-        "title": "玩乡村版rap火了！新疆兵团“村官”花式说唱助农",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746042.shtml",
-        "publishedAt": "2026-12-10T12:03:36.000+08:00"
+        "title": "从“装得多”到“用得好” 中国光伏产业探索光储融合新路径",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746052.shtml",
+        "publishedAt": "2026-12-10T12:10:27.000+08:00"
       },
       {
-        "title": "“中餐”申遗成功庆祝活动亮相联合国教科文组织总部",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213593.shtml",
-        "publishedAt": "2026-12-10T12:02:29.000+08:00"
+        "title": "体育盛会“邂逅”冬训热 广西北海绘体旅融合活力画卷",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746048.shtml",
+        "publishedAt": "2026-12-10T12:09:55.000+08:00"
       },
       {
-        "title": "携手合作，共赴第三个“金色十年”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745977.shtml",
-        "publishedAt": "2026-12-10T12:02:12.000+08:00"
+        "title": "吃个饭健个身，咋就成了“免费群演”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745942.shtml",
+        "publishedAt": "2026-12-10T12:06:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T12:10:03.175+08:00",
+    "fetchedAt": "2026-12-10T12:20:03.715+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T12:10:07.555+08:00",
+      "fetchedAt": "2026-12-10T12:20:07.931+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T12:10:07.565+08:00",
+      "fetchedAt": "2026-12-10T12:20:07.940+08:00",
       "error": null
     }
   }
