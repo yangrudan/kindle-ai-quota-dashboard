@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T18:00:08.792+08:00",
+  "updatedAt": "2026-12-10T18:10:10.487+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T18:00:08.792+08:00",
+    "fetchedAt": "2026-12-10T18:10:10.487+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国牵头的鲍鱼繁育养殖ISO国际标准成功立项",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746344.shtml",
+        "publishedAt": "2026-12-10T18:04:32.000+08:00"
+      },
+      {
+        "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml",
+        "publishedAt": "2026-12-10T18:00:12.000+08:00"
+      },
+      {
+        "title": "“滇批”里的国防线——抗战烽火中的信义与廉洁",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746323.shtml",
+        "publishedAt": "2026-12-10T18:00:04.000+08:00"
+      },
       {
         "title": "上海打造国际组织落地发展首选地和集聚新高地",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746335.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "肖捷将出席马来西亚东海岸铁路运营启动仪式",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746334.shtml",
         "publishedAt": "2026-12-10T17:54:32.000+08:00"
-      },
-      {
-        "title": "2026年烟台港中非件杂货班轮发运量突破1000万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746338.shtml",
-        "publishedAt": "2026-12-10T17:52:35.000+08:00"
-      },
-      {
-        "title": "《新花路放》节目镜头下新疆兵团边境团场的深情与荣光",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746336.shtml",
-        "publishedAt": "2026-12-10T17:52:03.000+08:00"
-      },
-      {
-        "title": "河南宁陵警方辟谣“逻岗镇英雄救人出意外壮烈牺牲”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746280.shtml",
-        "publishedAt": "2026-12-10T17:51:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T18:00:03.392+08:00",
+    "fetchedAt": "2026-12-10T18:10:03.543+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T18:00:07.463+08:00",
+      "fetchedAt": "2026-12-10T18:10:08.582+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T18:00:07.471+08:00",
+      "fetchedAt": "2026-12-10T18:10:08.585+08:00",
       "error": null
     }
   }
