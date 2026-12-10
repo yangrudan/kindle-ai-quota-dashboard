@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T11:10:08.641+08:00",
+  "updatedAt": "2026-12-10T11:20:08.658+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.5,
-    "feelsLikeC": 4,
-    "humidity": 71,
-    "windKph": 12.2,
+    "tempC": 7.7,
+    "feelsLikeC": 4.2,
+    "humidity": 70,
+    "windKph": 12.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T11:10:08.641+08:00",
+    "observedAt": "2026-12-10T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T11:20:08.659+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "德国联邦国防军未来三年拟增设约150个部队单位和机构",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745930.shtml",
-        "publishedAt": "2026-12-10T11:04:31.000+08:00"
+        "title": "巴拉圭遭强风暴袭击造成至少11人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745999.shtml",
+        "publishedAt": "2026-12-10T11:17:52.000+08:00"
       },
       {
-        "title": "算力计价走向C端，AI如何兼顾商业造血与普惠公平？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746023.shtml",
-        "publishedAt": "2026-12-10T11:02:23.000+08:00"
+        "title": "守好药食同源产业“第一公里”：无限极牵头制定的3个团体标准在京发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746032.shtml",
+        "publishedAt": "2026-12-10T11:17:42.000+08:00"
       },
       {
-        "title": "哥伦比亚军方对“海湾帮”实施空袭 约20名武装人员身亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745907.shtml",
-        "publishedAt": "2026-12-10T11:02:17.000+08:00"
+        "title": "哥伦比亚总统称疑似遭未遂恐怖袭击 事件致1死1重伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745948.shtml",
+        "publishedAt": "2026-12-10T11:16:50.000+08:00"
       },
       {
-        "title": "南非总统：“中国是一个庞大的市场”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745905.shtml",
-        "publishedAt": "2026-12-10T11:00:37.000+08:00"
+        "title": "带状疱疹本质是神经损伤 专家：警惕“忍一忍”错过黄金72小时",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-10/10746028.shtml",
+        "publishedAt": "2026-12-10T11:15:44.000+08:00"
       },
       {
-        "title": "广东阳山首次发现小天鹅",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746021.shtml",
-        "publishedAt": "2026-12-10T10:59:05.000+08:00"
+        "title": "从试一试到留下来 “青春小店”如何激发城市活力?",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746031.shtml",
+        "publishedAt": "2026-12-10T11:14:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T11:10:02.873+08:00",
+    "fetchedAt": "2026-12-10T11:20:02.452+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 39,
+          "usedPct": 46,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 89,
+          "usedPct": 90,
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T11:10:07.380+08:00",
+      "fetchedAt": "2026-12-10T11:20:07.389+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T11:10:07.386+08:00",
+      "fetchedAt": "2026-12-10T11:20:07.393+08:00",
       "error": null
     }
   }
