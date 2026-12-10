@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:10:10.081+08:00",
+  "updatedAt": "2026-12-10T21:20:09.262+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 6.7,
     "feelsLikeC": 4.3,
     "humidity": 75,
-    "windKph": 4.6,
+    "windKph": 4.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:10:10.082+08:00",
+    "observedAt": "2026-12-10T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T21:20:09.263+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东西问丨许中荣：从“五金厂之子”到“开路人”，如何打开中菲民间交往之门？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-10/10746453.shtml",
-        "publishedAt": "2026-12-10T21:01:54.000+08:00"
+        "title": "IEC时隔5年再批准成立新技术委员会 秘书处设在中国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746466.shtml",
+        "publishedAt": "2026-12-10T21:12:46.000+08:00"
       },
       {
-        "title": "海南万宁“一月八赛、山海联动” 滨海运动城市IP凸显",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746450.shtml",
-        "publishedAt": "2026-12-10T20:47:09.000+08:00"
+        "title": "筑牢算力底座 中国电力行业首套全国产化超算集群投运",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746462.shtml",
+        "publishedAt": "2026-12-10T21:12:24.000+08:00"
       },
       {
-        "title": "全球最大级别甲醇双燃料集装箱船从江苏南通出江试航",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746448.shtml",
-        "publishedAt": "2026-12-10T20:47:07.000+08:00"
+        "title": "百余位境外采购商赴辽宁寻商机",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746460.shtml",
+        "publishedAt": "2026-12-10T21:09:38.000+08:00"
       },
       {
-        "title": "云南昆明：一河见美景 滇朴披金甲",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746447.shtml",
-        "publishedAt": "2026-12-10T20:47:07.000+08:00"
+        "title": "商务部：中方愿与各方就产业补贴问题加强沟通",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746461.shtml",
+        "publishedAt": "2026-12-10T21:09:30.000+08:00"
       },
       {
-        "title": "山西省消协发布七方面乡村消费提示 涉及农资选购、直播带货等",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746446.shtml",
-        "publishedAt": "2026-12-10T20:47:05.000+08:00"
+        "title": "辽宁：政银企合作推动文旅产业高质量发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746473.shtml",
+        "publishedAt": "2026-12-10T21:09:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:10:03.636+08:00",
+    "fetchedAt": "2026-12-10T21:20:02.804+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T21:10:08.454+08:00",
+      "fetchedAt": "2026-12-10T21:20:08.015+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T21:10:08.462+08:00",
+      "fetchedAt": "2026-12-10T21:20:08.020+08:00",
       "error": null
     }
   }
