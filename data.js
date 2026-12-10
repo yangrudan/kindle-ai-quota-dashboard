@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T19:00:09.933+08:00",
+  "updatedAt": "2026-12-10T19:10:09.249+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T19:00:09.934+08:00",
+    "fetchedAt": "2026-12-10T19:10:09.249+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中央经济工作会议：适当提高城乡居民基础养老金和退休人员基本养老金",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746359.shtml",
-        "publishedAt": "2026-12-10T18:57:55.000+08:00"
+        "title": "普京：发展对华关系是俄罗斯外交优先方向",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746374.shtml",
+        "publishedAt": "2026-12-10T19:07:52.000+08:00"
       },
       {
-        "title": "贵州石阡：万株野生红豆杉硕果累累映青山",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746349.shtml",
-        "publishedAt": "2026-12-10T18:53:31.000+08:00"
+        "title": "习近平出席中央经济工作会议并发表重要讲话",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213602.shtml",
+        "publishedAt": "2026-12-10T19:05:32.000+08:00"
       },
       {
-        "title": "专家：中美各有优势，AI竞争与博弈并非坏事，但不可将其过度政治化丨新闻会客厅",
-        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-10/news1077480.shtml",
-        "publishedAt": "2026-12-10T18:50:16.000+08:00"
+        "title": "中央经济工作会议：努力稳住房地产市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746364.shtml",
+        "publishedAt": "2026-12-10T19:02:53.000+08:00"
       },
       {
-        "title": "梵净山雾凇云海齐现 玉树凝霜峰峦如画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746348.shtml",
-        "publishedAt": "2026-12-10T18:47:04.000+08:00"
+        "title": "中央经济工作会议：提高劳动报酬和居民收入两个比重",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746363.shtml",
+        "publishedAt": "2026-12-10T19:02:07.000+08:00"
       },
       {
-        "title": "宁夏财政厅原副厅长朱剑被提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746350.shtml",
-        "publishedAt": "2026-12-10T18:36:52.000+08:00"
+        "title": "中央经济工作会议：强化就业优先政策",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746362.shtml",
+        "publishedAt": "2026-12-10T19:01:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T19:00:03.719+08:00",
+    "fetchedAt": "2026-12-10T19:10:03.514+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T19:00:08.651+08:00",
+      "fetchedAt": "2026-12-10T19:10:07.937+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T19:00:08.658+08:00",
+      "fetchedAt": "2026-12-10T19:10:07.944+08:00",
       "error": null
     }
   }
