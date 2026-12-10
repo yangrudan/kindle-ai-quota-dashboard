@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T09:10:08.152+08:00",
+  "updatedAt": "2026-12-10T09:20:08.933+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.3,
-    "feelsLikeC": 2.8,
-    "humidity": 77,
-    "windKph": 11.8,
+    "tempC": 6.5,
+    "feelsLikeC": 3,
+    "humidity": 76,
+    "windKph": 12,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T09:10:08.152+08:00",
+    "observedAt": "2026-12-10T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T09:20:08.933+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "各地拓展观赛场景，让更多人享受体育激情",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745916.shtml",
+        "publishedAt": "2026-12-10T09:12:15.000+08:00"
+      },
       {
         "title": "“一键转人工”，咋就这么难？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745915.shtml",
@@ -38,14 +43,9 @@
         "title": "云南与东盟经贸往来持续升温",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10745911.shtml",
         "publishedAt": "2026-12-10T08:59:42.000+08:00"
-      },
-      {
-        "title": "从中国航展看强军之路",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745912.shtml",
-        "publishedAt": "2026-12-10T08:59:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T09:10:02.731+08:00",
+    "fetchedAt": "2026-12-10T09:20:02.966+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-10T14:10:08.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T09:10:07.115+08:00",
+      "fetchedAt": "2026-12-10T09:20:07.358+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T09:10:07.118+08:00",
+      "fetchedAt": "2026-12-10T09:20:07.368+08:00",
       "error": null
     }
   }
