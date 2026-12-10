@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T11:40:10.526+08:00",
+  "updatedAt": "2026-12-10T11:50:09.388+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
-    "feelsLikeC": 4.4,
-    "humidity": 69,
-    "windKph": 11.8,
+    "tempC": 8.1,
+    "feelsLikeC": 4.7,
+    "humidity": 68,
+    "windKph": 11.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T11:40:10.527+08:00",
+    "observedAt": "2026-12-10T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T11:50:09.388+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日政府被曝企图绕开国会 强行修订“安保三文件”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746051.shtml",
+        "publishedAt": "2026-12-10T11:42:55.000+08:00"
+      },
+      {
+        "title": "把合作共识转化为务实举措",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-10/10746050.shtml",
+        "publishedAt": "2026-12-10T11:42:07.000+08:00"
+      },
+      {
+        "title": "国际人士：在中国到处都能感受到面向未来的创新思路",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746045.shtml",
+        "publishedAt": "2026-12-10T11:38:19.000+08:00"
+      },
       {
         "title": "河北一动物医院接诊多类动物 被称为现实版“疯狂动物城”",
         "url": "https://www.chinanews.com.cn/tp/2026/12-10/10745990.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "四川凉山邛海：一湖清水与一群候鸟的生态答卷",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746038.shtml",
         "publishedAt": "2026-12-10T11:30:45.000+08:00"
-      },
-      {
-        "title": "开局之年 动能向新 一图看懂中国经济如何“向新而行”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746041.shtml",
-        "publishedAt": "2026-12-10T11:30:37.000+08:00"
-      },
-      {
-        "title": "创新既要“造锤子”，也要“找钉子”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746040.shtml",
-        "publishedAt": "2026-12-10T11:30:29.000+08:00"
-      },
-      {
-        "title": "连续两轮“超长”朔望月上线 今年为何没有“年三十”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746039.shtml",
-        "publishedAt": "2026-12-10T11:30:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T11:40:04.126+08:00",
+    "fetchedAt": "2026-12-10T11:50:02.756+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T11:40:08.884+08:00",
+      "fetchedAt": "2026-12-10T11:50:07.984+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T11:40:08.889+08:00",
+      "fetchedAt": "2026-12-10T11:50:07.993+08:00",
       "error": null
     }
   }
