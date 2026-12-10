@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T14:50:08.632+08:00",
+  "updatedAt": "2026-12-10T15:00:09.897+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.5,
-    "feelsLikeC": 6.1,
-    "humidity": 61,
-    "windKph": 11.1,
+    "tempC": 9.2,
+    "feelsLikeC": 5.8,
+    "humidity": 62,
+    "windKph": 11,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T14:50:08.633+08:00",
+    "observedAt": "2026-12-10T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T15:00:09.897+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月10日“农产品批发价格200指数”比前一天上升0.18个点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746136.shtml",
+        "publishedAt": "2026-12-10T14:48:21.000+08:00"
+      },
+      {
+        "title": "樊国志任巴西大西南同乡总会第九届理监事会长",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-10/10746138.shtml",
+        "publishedAt": "2026-12-10T14:47:01.000+08:00"
+      },
       {
         "title": "“十四五”以来贵州累计增殖放流鱼苗1.26亿尾",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746137.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "诱导打赏、卖“三无”药酒 广州“街头卖艺”骗局调查",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746102.shtml",
         "publishedAt": "2026-12-10T14:38:27.000+08:00"
-      },
-      {
-        "title": "上海统战一周要闻（2026.11.30-12.6）",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746133.shtml",
-        "publishedAt": "2026-12-10T14:38:11.000+08:00"
-      },
-      {
-        "title": "苏州外贸进出口额单年首次突破4万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746130.shtml",
-        "publishedAt": "2026-12-10T14:36:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T14:50:02.896+08:00",
+    "fetchedAt": "2026-12-10T15:00:03.549+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T14:50:07.537+08:00",
+      "fetchedAt": "2026-12-10T15:00:08.301+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T14:50:07.545+08:00",
+      "fetchedAt": "2026-12-10T15:00:08.306+08:00",
       "error": null
     }
   }
