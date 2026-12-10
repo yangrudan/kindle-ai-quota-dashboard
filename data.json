@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:50:10.027+08:00",
+  "updatedAt": "2026-12-10T20:00:09.273+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 7.5,
     "feelsLikeC": 5.1,
     "humidity": 72,
-    "windKph": 5.2,
+    "windKph": 4.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-10T19:50:10.027+08:00",
+    "observedAt": "2026-12-10T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-10T20:00:09.273+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "李成钢：中国是“超级买家” 愿与贸易伙伴共同做大蛋糕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746383.shtml",
-        "publishedAt": "2026-12-10T19:43:29.000+08:00"
+        "title": "中央财政安排5.23亿元助力畜牧业生产平稳越冬",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746404.shtml",
+        "publishedAt": "2026-12-10T19:48:08.000+08:00"
       },
       {
-        "title": "河北冰雪装备加速出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746382.shtml",
-        "publishedAt": "2026-12-10T19:43:11.000+08:00"
+        "title": "普京：发展对华关系是俄罗斯外交优先方向",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746402.shtml",
+        "publishedAt": "2026-12-10T19:47:10.000+08:00"
       },
       {
-        "title": "第五届福建省海洋文化论坛在石狮开幕：赓续海丝文脉 赋能蓝色产业",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746378.shtml",
-        "publishedAt": "2026-12-10T19:43:09.000+08:00"
+        "title": "【有聊】当战机像艺术品：歼-35A“真身”亮相的硬核与从容",
+        "url": "http://www.chinanews.com.cn/mil/shipin/cns/2026/12-10/news1077487.shtml",
+        "publishedAt": "2026-12-10T19:46:36.000+08:00"
       },
       {
-        "title": "中国机器人行业年会举行 启动机器人产教协同创新路线图",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746377.shtml",
-        "publishedAt": "2026-12-10T19:43:05.000+08:00"
+        "title": "世界人工智能大会“全球启新盛会”在港开幕 李家超以三个“更”推介香港AI产业发展优势",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746390.shtml",
+        "publishedAt": "2026-12-10T19:46:34.000+08:00"
       },
       {
-        "title": "江西德兴：乡贤同心兴产业 小窗帘铺就共富路",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746376.shtml",
-        "publishedAt": "2026-12-10T19:42:29.000+08:00"
+        "title": "中国研究团队揭示阿尔茨海默病“认知韧性”关键线索",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-10/10746388.shtml",
+        "publishedAt": "2026-12-10T19:46:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T19:50:03.675+08:00",
+    "fetchedAt": "2026-12-10T20:00:02.984+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T19:50:08.464+08:00",
+      "fetchedAt": "2026-12-10T20:00:08.111+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T19:50:08.473+08:00",
+      "fetchedAt": "2026-12-10T20:00:08.117+08:00",
       "error": null
     }
   }
