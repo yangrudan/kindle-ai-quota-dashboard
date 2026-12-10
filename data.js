@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T13:20:09.626+08:00",
+  "updatedAt": "2026-12-10T13:30:08.800+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9,
-    "feelsLikeC": 5.6,
+    "tempC": 9.1,
+    "feelsLikeC": 5.7,
     "humidity": 63,
     "windKph": 10.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T13:20:09.626+08:00",
+    "observedAt": "2026-12-10T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T13:30:08.800+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "英国起诉一名涉嫌为伊朗情报机构从事间谍活动的男子",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746087.shtml",
+        "publishedAt": "2026-12-10T13:18:35.000+08:00"
+      },
+      {
+        "title": "韧性足亮点多潜力大 解读前11个月我国外贸数据",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746085.shtml",
+        "publishedAt": "2026-12-10T13:16:16.000+08:00"
+      },
       {
         "title": "尼日利亚一学校遭袭 至少25名学生遭绑架",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746069.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“中国智造出海文化季·巴西行”活动走进里约",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746058.shtml",
         "publishedAt": "2026-12-10T13:00:16.000+08:00"
-      },
-      {
-        "title": "“中巴科创之路”开幕式暨“中巴青年科技文创之星”比赛颁奖典礼在巴西利亚举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746035.shtml",
-        "publishedAt": "2026-12-10T12:57:59.000+08:00"
-      },
-      {
-        "title": "哥伦比亚发生疑似针对总统的恐怖袭击 致一死一重伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746075.shtml",
-        "publishedAt": "2026-12-10T12:55:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T13:20:03.551+08:00",
+    "fetchedAt": "2026-12-10T13:30:03.547+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T13:20:08.373+08:00",
+      "fetchedAt": "2026-12-10T13:30:07.602+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T13:20:08.378+08:00",
+      "fetchedAt": "2026-12-10T13:30:07.608+08:00",
       "error": null
     }
   }
