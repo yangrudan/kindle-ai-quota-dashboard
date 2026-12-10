@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T19:20:08.086+08:00",
+  "updatedAt": "2026-12-10T19:30:07.430+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.7,
+    "tempC": 7.6,
     "feelsLikeC": 5.1,
     "humidity": 71,
-    "windKph": 6,
+    "windKph": 5.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T19:20:08.087+08:00",
+    "observedAt": "2026-12-10T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T19:30:07.431+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多连发：聚焦中央经济工作会议",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-10/10746381.shtml",
+        "publishedAt": "2026-12-10T19:19:16.000+08:00"
+      },
+      {
+        "title": "我国提出的IEC农业生产系统电气化技术委员会正式成立",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746352.shtml",
+        "publishedAt": "2026-12-10T19:18:46.000+08:00"
+      },
       {
         "title": "马斯克再就梁杰财案发声，一周内四次公开回应",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746380.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "百余名侨商“环北部湾”调研“AI+”产业",
         "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746366.shtml",
         "publishedAt": "2026-12-10T19:12:26.000+08:00"
-      },
-      {
-        "title": "普京：发展对华关系是俄罗斯外交优先方向",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746374.shtml",
-        "publishedAt": "2026-12-10T19:07:52.000+08:00"
-      },
-      {
-        "title": "习近平出席中央经济工作会议并发表重要讲话",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213602.shtml",
-        "publishedAt": "2026-12-10T19:05:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T19:20:03.516+08:00",
+    "fetchedAt": "2026-12-10T19:30:03.113+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T19:20:07.015+08:00",
+      "fetchedAt": "2026-12-10T19:30:06.206+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T19:20:07.022+08:00",
+      "fetchedAt": "2026-12-10T19:30:06.213+08:00",
       "error": null
     }
   }
