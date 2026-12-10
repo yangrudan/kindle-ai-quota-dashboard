@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T13:00:09.064+08:00",
+  "updatedAt": "2026-12-10T13:10:07.898+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T13:00:09.064+08:00",
+    "fetchedAt": "2026-12-10T13:10:07.898+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香港金管局上调基本利率至4.5% 余伟文：强劲经济表现可抵消利率影响",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-10/10746074.shtml",
-        "publishedAt": "2026-12-10T12:45:25.000+08:00"
+        "title": "尼日利亚一学校遭袭 至少25名学生遭绑架",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746069.shtml",
+        "publishedAt": "2026-12-10T13:01:26.000+08:00"
       },
       {
-        "title": "12日起中东部大范围雨雪冰冻上线 雪线或将跨过长江抵达湖南",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746076.shtml",
-        "publishedAt": "2026-12-10T12:40:44.000+08:00"
+        "title": "加拿大央行将基准利率上调25个基点",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746067.shtml",
+        "publishedAt": "2026-12-10T13:01:00.000+08:00"
       },
       {
-        "title": "中国空军藏族飞行员格桑白珍：用行动证明“女生也能做到”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746070.shtml",
-        "publishedAt": "2026-12-10T12:29:52.000+08:00"
+        "title": "“中国智造出海文化季·巴西行”活动走进里约",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746058.shtml",
+        "publishedAt": "2026-12-10T13:00:16.000+08:00"
       },
       {
-        "title": "来南沙，DIY一杯特别“土咖啡”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746025.shtml",
-        "publishedAt": "2026-12-10T12:24:38.000+08:00"
+        "title": "“中巴科创之路”开幕式暨“中巴青年科技文创之星”比赛颁奖典礼在巴西利亚举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746035.shtml",
+        "publishedAt": "2026-12-10T12:57:59.000+08:00"
       },
       {
-        "title": "习言道｜人民幸福生活是最大的人权",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-10/news1077425.shtml",
-        "publishedAt": "2026-12-10T12:22:47.000+08:00"
+        "title": "哥伦比亚发生疑似针对总统的恐怖袭击 致一死一重伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746075.shtml",
+        "publishedAt": "2026-12-10T12:55:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T13:00:03.077+08:00",
+    "fetchedAt": "2026-12-10T13:10:02.993+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T13:00:07.732+08:00",
+      "fetchedAt": "2026-12-10T13:10:06.910+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T13:00:07.738+08:00",
+      "fetchedAt": "2026-12-10T13:10:06.917+08:00",
       "error": null
     }
   }
