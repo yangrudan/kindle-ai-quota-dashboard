@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T19:30:07.430+08:00",
+  "updatedAt": "2026-12-10T19:40:07.930+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T19:30:07.431+08:00",
+    "fetchedAt": "2026-12-10T19:40:07.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "多连发：聚焦中央经济工作会议",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-10/10746381.shtml",
-        "publishedAt": "2026-12-10T19:19:16.000+08:00"
+        "title": "从整机制造到航空服务 天津港保税区企业借中国航展拓展产业合作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746375.shtml",
+        "publishedAt": "2026-12-10T19:36:05.000+08:00"
       },
       {
-        "title": "我国提出的IEC农业生产系统电气化技术委员会正式成立",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746352.shtml",
-        "publishedAt": "2026-12-10T19:18:46.000+08:00"
+        "title": "景南九低空装备集群跻身国家先进制造业集群 去年集群营收601.4亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746373.shtml",
+        "publishedAt": "2026-12-10T19:35:59.000+08:00"
       },
       {
-        "title": "马斯克再就梁杰财案发声，一周内四次公开回应",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746380.shtml",
-        "publishedAt": "2026-12-10T19:17:06.000+08:00"
+        "title": "冬暖花开游云南 交通气象有保障",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746372.shtml",
+        "publishedAt": "2026-12-10T19:35:53.000+08:00"
       },
       {
-        "title": "北京交通部门指导网约车平台开展车内“异味”治理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746379.shtml",
-        "publishedAt": "2026-12-10T19:14:20.000+08:00"
+        "title": "吉林省能源行业首家AEO高级认证企业获批",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746368.shtml",
+        "publishedAt": "2026-12-10T19:35:27.000+08:00"
       },
       {
-        "title": "百余名侨商“环北部湾”调研“AI+”产业",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746366.shtml",
-        "publishedAt": "2026-12-10T19:12:26.000+08:00"
+        "title": "山西统一实施城乡居民养老保险丧葬补助金制度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746371.shtml",
+        "publishedAt": "2026-12-10T19:34:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T19:30:03.113+08:00",
+    "fetchedAt": "2026-12-10T19:40:02.787+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T19:30:06.206+08:00",
+      "fetchedAt": "2026-12-10T19:40:06.581+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T19:30:06.213+08:00",
+      "fetchedAt": "2026-12-10T19:40:06.588+08:00",
       "error": null
     }
   }
