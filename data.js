@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T09:30:08.628+08:00",
+  "updatedAt": "2026-12-10T09:40:08.961+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T09:30:08.629+08:00",
+    "fetchedAt": "2026-12-10T09:40:08.961+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "美联储加息25个基点 沃什称前瞻性通胀指标呈积极变化",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213525.shtml",
-        "publishedAt": "2026-12-10T09:22:45.000+08:00"
+        "title": "A股开盘：三大指数集体高开，超3900只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745927.shtml",
+        "publishedAt": "2026-12-10T09:31:56.000+08:00"
       },
       {
-        "title": "黄仁勋年薪，降至1美元",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745922.shtml",
-        "publishedAt": "2026-12-10T09:22:34.000+08:00"
+        "title": "12月10日人民币对美元中间价报6.7053 上调28个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745921.shtml",
+        "publishedAt": "2026-12-10T09:27:18.000+08:00"
       },
       {
-        "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745920.shtml",
-        "publishedAt": "2026-12-10T09:22:20.000+08:00"
+        "title": "从实验室到生产线 新华网《中国创新力量》聚焦康弘药业基因治疗创新突破",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745925.shtml",
+        "publishedAt": "2026-12-10T09:27:06.000+08:00"
       },
       {
-        "title": "2026年1-10月广西进出口贸易分类统计表",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10745919.shtml",
-        "publishedAt": "2026-12-10T09:19:20.000+08:00"
+        "title": "国内20款主流AI办公智能体月访问量已超3亿次——“AI办公”争用户",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745924.shtml",
+        "publishedAt": "2026-12-10T09:24:02.000+08:00"
       },
       {
-        "title": "越来越多人爱上攀岩，如何攀岩更安全？",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745917.shtml",
-        "publishedAt": "2026-12-10T09:17:11.000+08:00"
+        "title": "海域分层立体利用出新政 积极推进海域资源节约集约利用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745914.shtml",
+        "publishedAt": "2026-12-10T09:23:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T09:30:03.314+08:00",
+    "fetchedAt": "2026-12-10T09:40:03.084+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T09:30:07.521+08:00",
+      "fetchedAt": "2026-12-10T09:40:07.414+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T09:30:07.531+08:00",
+      "fetchedAt": "2026-12-10T09:40:07.421+08:00",
       "error": null
     }
   }
