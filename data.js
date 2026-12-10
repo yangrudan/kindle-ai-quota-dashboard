@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T20:30:08.683+08:00",
+  "updatedAt": "2026-12-10T20:40:09.467+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-10T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T20:30:08.683+08:00",
+    "fetchedAt": "2026-12-10T20:40:09.467+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中央经济工作会议，极简版要点来了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746433.shtml",
-        "publishedAt": "2026-12-10T20:25:52.000+08:00"
+        "title": "普京：若泽连斯基希望举行会晤 可前往莫斯科",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746441.shtml",
+        "publishedAt": "2026-12-10T20:36:58.000+08:00"
       },
       {
-        "title": "多地政府参事在沪聚焦智慧城市建设与超大城市高效能治理",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746434.shtml",
-        "publishedAt": "2026-12-10T20:24:36.000+08:00"
+        "title": "黄群慧：传统产业要以新技术赋能走开放式创新之路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746438.shtml",
+        "publishedAt": "2026-12-10T20:34:32.000+08:00"
       },
       {
-        "title": "台湾“Z世代”青年福州推广巧固球 从拓荒到扎根",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746432.shtml",
-        "publishedAt": "2026-12-10T20:22:16.000+08:00"
+        "title": "甘肃前11个月安全生产四项主要指标降幅居全国首位",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746430.shtml",
+        "publishedAt": "2026-12-10T20:32:02.000+08:00"
       },
       {
-        "title": "西宁至成都铁路四川段玛莫柯2号隧道贯通",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213617.shtml",
-        "publishedAt": "2026-12-10T20:17:40.000+08:00"
+        "title": "川渝构筑“十五五”生态环境协同共治框架体系 让生态颜值与价值并存",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746437.shtml",
+        "publishedAt": "2026-12-10T20:30:58.000+08:00"
       },
       {
-        "title": "河北任丘就业增收“有门路” “技能照亮前程”惠及4000人",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746428.shtml",
-        "publishedAt": "2026-12-10T20:15:31.000+08:00"
+        "title": "川渝地区立下目标：到2030年基本建成美丽中国先行区",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746436.shtml",
+        "publishedAt": "2026-12-10T20:30:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T20:30:03.173+08:00",
+    "fetchedAt": "2026-12-10T20:40:03.155+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T20:30:07.520+08:00",
+      "fetchedAt": "2026-12-10T20:40:08.404+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T20:30:07.529+08:00",
+      "fetchedAt": "2026-12-10T20:40:08.410+08:00",
       "error": null
     }
   }
