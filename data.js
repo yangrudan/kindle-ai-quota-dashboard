@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T09:20:08.933+08:00",
+  "updatedAt": "2026-12-10T09:30:08.628+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.5,
-    "feelsLikeC": 3,
+    "tempC": 6.6,
+    "feelsLikeC": 3.1,
     "humidity": 76,
-    "windKph": 12,
+    "windKph": 12.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T09:20:08.933+08:00",
+    "observedAt": "2026-12-10T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T09:30:08.629+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "各地拓展观赛场景，让更多人享受体育激情",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745916.shtml",
-        "publishedAt": "2026-12-10T09:12:15.000+08:00"
+        "title": "美联储加息25个基点 沃什称前瞻性通胀指标呈积极变化",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-10/1213525.shtml",
+        "publishedAt": "2026-12-10T09:22:45.000+08:00"
       },
       {
-        "title": "“一键转人工”，咋就这么难？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745915.shtml",
-        "publishedAt": "2026-12-10T09:08:31.000+08:00"
+        "title": "黄仁勋年薪，降至1美元",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745922.shtml",
+        "publishedAt": "2026-12-10T09:22:34.000+08:00"
       },
       {
-        "title": "新规出台！全面规范推进海域分层立体利用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745913.shtml",
-        "publishedAt": "2026-12-10T09:02:27.000+08:00"
+        "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745920.shtml",
+        "publishedAt": "2026-12-10T09:22:20.000+08:00"
       },
       {
-        "title": "《榨菜国际标准》正式发布 系全球榨菜领域首项统一国际标准",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745908.shtml",
-        "publishedAt": "2026-12-10T09:01:33.000+08:00"
+        "title": "2026年1-10月广西进出口贸易分类统计表",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10745919.shtml",
+        "publishedAt": "2026-12-10T09:19:20.000+08:00"
       },
       {
-        "title": "云南与东盟经贸往来持续升温",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-10/10745911.shtml",
-        "publishedAt": "2026-12-10T08:59:42.000+08:00"
+        "title": "越来越多人爱上攀岩，如何攀岩更安全？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10745917.shtml",
+        "publishedAt": "2026-12-10T09:17:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T09:20:02.966+08:00",
+    "fetchedAt": "2026-12-10T09:30:03.314+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 4,
           "resetAt": "2026-12-10T14:12:15.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T09:20:07.358+08:00",
+      "fetchedAt": "2026-12-10T09:30:07.521+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T09:20:07.368+08:00",
+      "fetchedAt": "2026-12-10T09:30:07.531+08:00",
       "error": null
     }
   }
