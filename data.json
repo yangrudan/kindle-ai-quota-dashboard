@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T22:10:08.196+08:00",
+  "updatedAt": "2026-12-10T22:20:07.980+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.6,
+    "tempC": 6.5,
     "feelsLikeC": 4.2,
     "humidity": 76,
     "windKph": 4.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T22:10:08.196+08:00",
+    "observedAt": "2026-12-10T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T22:20:07.980+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年“青春华章·青知讲说人”网络大思政课在京举行",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-10/10746504.shtml",
+        "publishedAt": "2026-12-10T22:07:55.000+08:00"
+      },
       {
         "title": "侨商侨领广西北部湾畔寻新机",
         "url": "https://www.chinanews.com.cn/hr/2026/12-10/10746487.shtml",
@@ -38,14 +43,9 @@
         "title": "衢丽铁路建设迎关键突破 智能技术助万吨梁体精准“转身”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746505.shtml",
         "publishedAt": "2026-12-10T22:05:41.000+08:00"
-      },
-      {
-        "title": "广东珠海：俄罗斯联邦空天军“勇士”飞行表演队蓝天炫技",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746489.shtml",
-        "publishedAt": "2026-12-10T22:03:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T22:10:02.955+08:00",
+    "fetchedAt": "2026-12-10T22:20:02.998+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T03:10:08.000+08:00"
+          "resetAt": "2026-12-11T03:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T22:10:06.886+08:00",
+      "fetchedAt": "2026-12-10T22:20:07.015+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T22:10:06.895+08:00",
+      "fetchedAt": "2026-12-10T22:20:07.020+08:00",
       "error": null
     }
   }
