@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T21:20:09.262+08:00",
+  "updatedAt": "2026-12-10T21:30:09.269+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 4.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T21:20:09.263+08:00",
+    "observedAt": "2026-12-10T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T21:30:09.270+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "商务部新闻发言人就欧盟发布“多元化欧盟”一揽子方案答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746485.shtml",
+        "publishedAt": "2026-12-10T21:15:12.000+08:00"
+      },
       {
         "title": "IEC时隔5年再批准成立新技术委员会 秘书处设在中国",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746466.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "商务部：中方愿与各方就产业补贴问题加强沟通",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746461.shtml",
         "publishedAt": "2026-12-10T21:09:30.000+08:00"
-      },
-      {
-        "title": "辽宁：政银企合作推动文旅产业高质量发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746473.shtml",
-        "publishedAt": "2026-12-10T21:09:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T21:20:02.804+08:00",
+    "fetchedAt": "2026-12-10T21:30:03.395+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 27,
-          "resetAt": "2026-12-10T21:24:08.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-11T02:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T21:20:08.015+08:00",
+      "fetchedAt": "2026-12-10T21:30:08.028+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T21:20:08.020+08:00",
+      "fetchedAt": "2026-12-10T21:30:08.031+08:00",
       "error": null
     }
   }
