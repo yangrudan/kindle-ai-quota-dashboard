@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T09:40:08.961+08:00",
+  "updatedAt": "2026-12-10T09:50:08.086+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.6,
-    "feelsLikeC": 3.1,
-    "humidity": 76,
-    "windKph": 12.3,
+    "tempC": 6.8,
+    "feelsLikeC": 3.3,
+    "humidity": 75,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T09:40:08.961+08:00",
+    "observedAt": "2026-12-10T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-10T09:50:08.086+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "A股开盘：三大指数集体高开，超3900只个股飘红",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745927.shtml",
-        "publishedAt": "2026-12-10T09:31:56.000+08:00"
+        "title": "世界最大直径高铁盾构机“领航号”贯通穿越长江隧道",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745937.shtml",
+        "publishedAt": "2026-12-10T09:41:51.000+08:00"
       },
       {
-        "title": "12月10日人民币对美元中间价报6.7053 上调28个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745921.shtml",
-        "publishedAt": "2026-12-10T09:27:18.000+08:00"
+        "title": "英伟达：黄仁勋基本年薪降至1美元，丧失价值上亿美元期权",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745935.shtml",
+        "publishedAt": "2026-12-10T09:41:17.000+08:00"
       },
       {
-        "title": "从实验室到生产线 新华网《中国创新力量》聚焦康弘药业基因治疗创新突破",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745925.shtml",
-        "publishedAt": "2026-12-10T09:27:06.000+08:00"
+        "title": "欧盟中国商会对欧盟委员会“多元化欧盟”一揽子方案表示失望和关切",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745933.shtml",
+        "publishedAt": "2026-12-10T09:40:49.000+08:00"
       },
       {
-        "title": "国内20款主流AI办公智能体月访问量已超3亿次——“AI办公”争用户",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10745924.shtml",
-        "publishedAt": "2026-12-10T09:24:02.000+08:00"
+        "title": "AI眼镜产业呼唤协同开放应用生态",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745934.shtml",
+        "publishedAt": "2026-12-10T09:40:09.000+08:00"
       },
       {
-        "title": "海域分层立体利用出新政 积极推进海域资源节约集约利用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745914.shtml",
-        "publishedAt": "2026-12-10T09:23:48.000+08:00"
+        "title": "近300名主播编剧本骗打赏！谁在批量生产“苦命人”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10745929.shtml",
+        "publishedAt": "2026-12-10T09:34:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T09:40:03.084+08:00",
+    "fetchedAt": "2026-12-10T09:50:02.858+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T09:40:07.414+08:00",
+      "fetchedAt": "2026-12-10T09:50:06.672+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T09:40:07.421+08:00",
+      "fetchedAt": "2026-12-10T09:50:06.675+08:00",
       "error": null
     }
   }
