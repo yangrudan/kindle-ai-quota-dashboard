@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T12:30:09.069+08:00",
+  "updatedAt": "2026-12-10T12:40:09.814+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-10T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-10T12:30:09.069+08:00",
+    "fetchedAt": "2026-12-10T12:40:09.814+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,19 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国空军藏族飞行员格桑白珍：用行动证明“女生也能做到”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746070.shtml",
+        "publishedAt": "2026-12-10T12:29:52.000+08:00"
+      },
+      {
         "title": "来南沙，DIY一杯特别“土咖啡”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746025.shtml",
         "publishedAt": "2026-12-10T12:24:38.000+08:00"
+      },
+      {
+        "title": "习言道｜人民幸福生活是最大的人权",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-10/news1077425.shtml",
+        "publishedAt": "2026-12-10T12:22:47.000+08:00"
       },
       {
         "title": "多家车企宣布将对智驾收费 权责边界要厘清",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "全球单月平均气温首次较工业化前高出2摄氏度",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746071.shtml",
         "publishedAt": "2026-12-10T12:18:05.000+08:00"
-      },
-      {
-        "title": "河南年内进出口规模首次突破万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746068.shtml",
-        "publishedAt": "2026-12-10T12:11:59.000+08:00"
-      },
-      {
-        "title": "浙江推进统战理论政策进高校 统筹赋能高校统战与思政育人",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-10/10746062.shtml",
-        "publishedAt": "2026-12-10T12:10:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T12:30:03.170+08:00",
+    "fetchedAt": "2026-12-10T12:40:04.292+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T12:30:08.031+08:00",
+      "fetchedAt": "2026-12-10T12:40:08.375+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T12:30:08.040+08:00",
+      "fetchedAt": "2026-12-10T12:40:08.381+08:00",
       "error": null
     }
   }
