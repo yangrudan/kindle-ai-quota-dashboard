@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10T15:20:08.387+08:00",
+  "updatedAt": "2026-12-10T15:30:08.862+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.2,
-    "feelsLikeC": 6,
+    "tempC": 9.1,
+    "feelsLikeC": 5.9,
     "humidity": 63,
-    "windKph": 10.1,
+    "windKph": 9.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-10T15:20:08.388+08:00",
+    "observedAt": "2026-12-10T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-10T15:30:08.862+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国众议院通过对中国汽车禁令 中方：保护主义措施损害的是美国消费者利益",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746163.shtml",
+        "publishedAt": "2026-12-10T15:23:53.000+08:00"
+      },
+      {
+        "title": "外交部回应日本提出所谓“拒止能力”：必须高度警惕，坚决遏制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746161.shtml",
+        "publishedAt": "2026-12-10T15:22:27.000+08:00"
+      },
+      {
+        "title": "超600亿元金融“活水”赋能“十五五”广东林业发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746149.shtml",
+        "publishedAt": "2026-12-10T15:12:53.000+08:00"
+      },
       {
         "title": "登顶全球最佳购物城市，上海凭什么“被全球买”？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746155.shtml",
@@ -28,24 +43,9 @@
         "title": "厄瓜多尔一名省长候选人遭枪杀",
         "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746147.shtml",
         "publishedAt": "2026-12-10T15:10:25.000+08:00"
-      },
-      {
-        "title": "中国关税总水平降至7.3%，低于加入世贸组织承诺",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746154.shtml",
-        "publishedAt": "2026-12-10T15:09:25.000+08:00"
-      },
-      {
-        "title": "A股收评：超4600只个股飘红，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746152.shtml",
-        "publishedAt": "2026-12-10T15:07:26.000+08:00"
-      },
-      {
-        "title": "特朗普向众人炫耀会中文的外孙女：她全科都得A",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746153.shtml",
-        "publishedAt": "2026-12-10T15:07:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T15:20:02.853+08:00",
+    "fetchedAt": "2026-12-10T15:30:03.261+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 6,
+          "usedPct": 7,
           "resetAt": "2026-12-10T19:15:08.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-14T09:22:29.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T15:20:07.043+08:00",
+      "fetchedAt": "2026-12-10T15:30:07.904+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T15:20:07.051+08:00",
+      "fetchedAt": "2026-12-10T15:30:07.912+08:00",
       "error": null
     }
   }
