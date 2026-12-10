@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-10T17:10:09.773+08:00",
+  "updatedAt": "2026-12-10T17:20:08.785+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 5.3,
-    "humidity": 68,
-    "windKph": 7.3,
+    "tempC": 8,
+    "feelsLikeC": 5.2,
+    "humidity": 69,
+    "windKph": 7.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-10T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-10T17:10:09.773+08:00",
+    "observedAt": "2026-12-10T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-10T17:20:08.785+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重点布局机器人等前沿赛道 第四批创新联合体公布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746292.shtml",
-        "publishedAt": "2026-12-10T17:05:43.000+08:00"
+        "title": "一口山海鲜甜 浙江台州申创“世界美食之都”有何底气？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746298.shtml",
+        "publishedAt": "2026-12-10T17:15:21.000+08:00"
       },
       {
-        "title": "从喝热水到来华旅游 中式生活何以走红海外",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746290.shtml",
-        "publishedAt": "2026-12-10T17:04:43.000+08:00"
+        "title": "冷上加冷！全国冻手冻脚地图来了 看哪里将体验彻骨寒",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746304.shtml",
+        "publishedAt": "2026-12-10T17:14:31.000+08:00"
       },
       {
-        "title": "渤海海峡东部水域船舶定线制发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746289.shtml",
-        "publishedAt": "2026-12-10T17:02:29.000+08:00"
+        "title": "疆电外送“朋友圈”扩大至25个",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746295.shtml",
+        "publishedAt": "2026-12-10T17:14:31.000+08:00"
       },
       {
-        "title": "波兰副总理多曼斯基：构建持久互利的中波经贸合作模式符合双方共同利益",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746288.shtml",
-        "publishedAt": "2026-12-10T17:02:25.000+08:00"
+        "title": "从校园泳池到水立方 18岁重庆姑娘罗名钰如何扛起最后一棒？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746293.shtml",
+        "publishedAt": "2026-12-10T17:14:05.000+08:00"
       },
       {
-        "title": "计划闭店的成都小店，因外国食客打卡意外走红",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746287.shtml",
-        "publishedAt": "2026-12-10T16:58:36.000+08:00"
+        "title": "外媒关注中国经济稳健前行、动能向新",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-10/10746301.shtml",
+        "publishedAt": "2026-12-10T17:13:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-10T17:10:03.032+08:00",
+    "fetchedAt": "2026-12-10T17:20:03.465+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 10,
+          "usedPct": 19,
           "resetAt": "2026-12-10T21:24:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 2,
+          "usedPct": 3,
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-10T17:10:08.306+08:00",
+      "fetchedAt": "2026-12-10T17:20:07.852+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-10T17:10:08.315+08:00",
+      "fetchedAt": "2026-12-10T17:20:07.855+08:00",
       "error": null
     }
   }
