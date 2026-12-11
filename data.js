@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T16:40:09.305+08:00",
+  "updatedAt": "2026-12-11T16:50:08.163+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.5,
-    "feelsLikeC": 5.6,
-    "humidity": 75,
-    "windKph": 2.1,
+    "tempC": 7.4,
+    "feelsLikeC": 5.7,
+    "humidity": 77,
+    "windKph": 1.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-11T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:40:09.305+08:00",
+    "observedAt": "2026-12-11T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T16:50:08.163+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一个“新”字连起今年明年经济工作重点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746942.shtml",
-        "publishedAt": "2026-12-11T16:36:54.000+08:00"
+        "title": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746961.shtml",
+        "publishedAt": "2026-12-11T16:47:18.000+08:00"
       },
       {
-        "title": "专家学者齐聚昆明研讨边疆民族地区高质量发展",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746945.shtml",
-        "publishedAt": "2026-12-11T16:35:46.000+08:00"
+        "title": "办好“敞开门”的教育",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746949.shtml",
+        "publishedAt": "2026-12-11T16:45:42.000+08:00"
       },
       {
-        "title": "湖北建立网络餐饮“互联网+AI监管”系统",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
-        "publishedAt": "2026-12-11T16:34:34.000+08:00"
+        "title": "全国颠覆性技术创新成果展（雄安）活动在雄安新区举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746952.shtml",
+        "publishedAt": "2026-12-11T16:44:44.000+08:00"
       },
       {
-        "title": "“多彩贵州·缤纷有约”贵州黎平侗年之旅列车发车",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746933.shtml",
-        "publishedAt": "2026-12-11T16:32:39.000+08:00"
+        "title": "香格里拉牧民央宗家的冬夜：山下的家，山上的牵挂",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746951.shtml",
+        "publishedAt": "2026-12-11T16:43:46.000+08:00"
       },
       {
-        "title": "从字里行间读懂中国经济运行逻辑",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746940.shtml",
-        "publishedAt": "2026-12-11T16:32:23.000+08:00"
+        "title": "【最华人】辞别银行高薪，她接过父亲的武馆：在海外，把中国功夫教成三代人的日常",
+        "url": "http://www.chinanews.com.cn/hr/shipin/2026/12-11/news1077574.shtml",
+        "publishedAt": "2026-12-11T16:41:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:40:03.049+08:00",
+    "fetchedAt": "2026-12-11T16:50:02.979+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T16:40:07.863+08:00",
+      "fetchedAt": "2026-12-11T16:50:06.960+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T16:40:07.866+08:00",
+      "fetchedAt": "2026-12-11T16:50:06.963+08:00",
       "error": null
     }
   }
