@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:00:10.274+08:00",
+  "updatedAt": "2026-12-11T16:10:09.698+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:00:10.274+08:00",
+    "fetchedAt": "2026-12-11T16:10:09.698+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "习近平将赴美国出席二十国集团领导人峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746880.shtml",
-        "publishedAt": "2026-12-11T15:51:53.000+08:00"
+        "title": "浙江宁波北仑一厂房起火致3人死亡33人受伤",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746909.shtml",
+        "publishedAt": "2026-12-11T16:06:14.000+08:00"
       },
       {
-        "title": "幼儿园要招2岁娃了 如何托得住、托得好？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746875.shtml",
-        "publishedAt": "2026-12-11T15:51:37.000+08:00"
+        "title": "关系肉、盐、奶等 23项食品安全新国标“亮相”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746913.shtml",
+        "publishedAt": "2026-12-11T16:04:46.000+08:00"
       },
       {
-        "title": "中方回应美国芯片相关问题：中国科技发展靠的是自主创新和开放合作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746900.shtml",
-        "publishedAt": "2026-12-11T15:50:49.000+08:00"
+        "title": "新疆兵团节水设备企业冬闲赶订单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746907.shtml",
+        "publishedAt": "2026-12-11T16:04:32.000+08:00"
       },
       {
-        "title": "中方：中俄美元首深圳会晤就防止核战争、减少核风险、防止核扩散释放了正面信号",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746898.shtml",
-        "publishedAt": "2026-12-11T15:49:27.000+08:00"
+        "title": "建议别把装菜的塑料袋放进冰箱！这个习惯暗藏健康风险",
+        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746893.shtml",
+        "publishedAt": "2026-12-11T16:03:52.000+08:00"
       },
       {
-        "title": "超600只大天鹅飞抵红村 为何选择来东北越冬？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746870.shtml",
-        "publishedAt": "2026-12-11T15:49:07.000+08:00"
+        "title": "厦门“组团式”医疗援疆留下一支带不走的中医队伍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746904.shtml",
+        "publishedAt": "2026-12-11T16:03:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:00:03.053+08:00",
+    "fetchedAt": "2026-12-11T16:10:03.397+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 37,
-          "resetAt": "2026-12-11T19:19:22.000+08:00"
+          "usedPct": 39,
+          "resetAt": "2026-12-11T19:19:23.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T16:00:09.259+08:00",
+      "fetchedAt": "2026-12-11T16:10:08.383+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T16:00:09.265+08:00",
+      "fetchedAt": "2026-12-11T16:10:08.396+08:00",
       "error": null
     }
   }
