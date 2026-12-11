@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T14:20:08.736+08:00",
+  "updatedAt": "2026-12-11T14:30:08.172+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.9,
-    "feelsLikeC": 5.3,
-    "humidity": 67,
-    "windKph": 5.9,
+    "feelsLikeC": 5.2,
+    "humidity": 68,
+    "windKph": 6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T14:20:08.736+08:00",
+    "observedAt": "2026-12-11T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T14:30:08.172+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "特朗普签署行政令加强暴力犯罪打击力度",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746759.shtml",
+        "publishedAt": "2026-12-11T14:21:56.000+08:00"
+      },
+      {
+        "title": "日本正式在北海道部署远程导弹",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746758.shtml",
+        "publishedAt": "2026-12-11T14:21:22.000+08:00"
+      },
+      {
+        "title": "要挂“尊界”车标了？玛莎拉蒂官宣与鸿蒙智行合作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746839.shtml",
+        "publishedAt": "2026-12-11T14:19:28.000+08:00"
+      },
+      {
+        "title": "学者、业界精英在沪聚焦三省一市协同发展新路径",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746836.shtml",
+        "publishedAt": "2026-12-11T14:18:36.000+08:00"
+      },
+      {
         "title": "3D打印骨骼模型、手术机器人…… 治骨折用上黑科技",
         "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746837.shtml",
         "publishedAt": "2026-12-11T14:17:44.000+08:00"
-      },
-      {
-        "title": "把“大道理”说成“家常话” 草原小城宣传大使的“翻译”活儿",
-        "url": "https://www.chinanews.com.cn/mz/2026/12-11/10746835.shtml",
-        "publishedAt": "2026-12-11T14:17:38.000+08:00"
-      },
-      {
-        "title": "亚洲杯延期备战不停歇 国足本月底海口集结冬训",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746822.shtml",
-        "publishedAt": "2026-12-11T14:16:36.000+08:00"
-      },
-      {
-        "title": "厨房小家电忙升级，老人用着方便吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746838.shtml",
-        "publishedAt": "2026-12-11T14:16:04.000+08:00"
-      },
-      {
-        "title": "独居老人遭遇电诈 女婿自学法律起诉银行获赔",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746832.shtml",
-        "publishedAt": "2026-12-11T14:15:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T14:20:02.961+08:00",
+    "fetchedAt": "2026-12-11T14:30:03.371+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-11T19:19:23.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-11T19:19:22.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 8,
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T14:20:07.490+08:00",
+      "fetchedAt": "2026-12-11T14:30:07.263+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T14:20:07.495+08:00",
+      "fetchedAt": "2026-12-11T14:30:07.270+08:00",
       "error": null
     }
   }
