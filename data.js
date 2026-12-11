@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T18:50:09.101+08:00",
+  "updatedAt": "2026-12-11T19:00:15.232+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.4,
-    "feelsLikeC": 5.7,
-    "humidity": 79,
+    "feelsLikeC": 5.8,
+    "humidity": 80,
     "windKph": 1.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T18:50:09.102+08:00",
+    "observedAt": "2026-12-11T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T19:00:15.232+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747071.shtml",
+        "publishedAt": "2026-12-11T18:54:19.000+08:00"
+      },
+      {
+        "title": "广西海警局系列纪念活动缅怀谯禾林烈士",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747067.shtml",
+        "publishedAt": "2026-12-11T18:47:55.000+08:00"
+      },
       {
         "title": "贵阳警方开展“筑安”工作以来 累计破获各类刑事案件1300余起",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747070.shtml",
@@ -30,22 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-11T18:44:13.000+08:00"
       },
       {
-        "title": "山东阳谷供暖延迟后续：多个小区室温回升至20℃以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746912.shtml",
-        "publishedAt": "2026-12-11T18:44:01.000+08:00"
-      },
-      {
-        "title": "宁夏农特产品经空港腹舱前11月出口量增近两倍",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747069.shtml",
-        "publishedAt": "2026-12-11T18:41:57.000+08:00"
-      },
-      {
-        "title": "贵州黎平：侗年盛装大巡游举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747062.shtml",
-        "publishedAt": "2026-12-11T18:39:54.000+08:00"
+        "title": "中管干部学习贯彻党的二十届五中全会精神研讨班在京举办 蔡奇出席开班式并讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747068.shtml",
+        "publishedAt": "2026-12-11T18:44:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T18:50:03.076+08:00",
+    "fetchedAt": "2026-12-11T19:00:02.712+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 39,
-          "resetAt": "2026-12-11T19:19:22.000+08:00"
+          "resetAt": "2026-12-11T19:19:23.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T18:50:07.641+08:00",
+      "fetchedAt": "2026-12-11T19:00:14.269+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T18:50:07.645+08:00",
+      "fetchedAt": "2026-12-11T19:00:14.272+08:00",
       "error": null
     }
   }
