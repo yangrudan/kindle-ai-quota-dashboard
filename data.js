@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T23:00:09.046+08:00",
+  "updatedAt": "2026-12-11T23:10:08.789+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T23:00:09.046+08:00",
+    "fetchedAt": "2026-12-11T23:10:08.789+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "多部门推动工业和信息化领域非常规水利用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
-        "publishedAt": "2026-12-11T22:52:20.000+08:00"
+        "title": "品读岭南绿韵 第七届广东省森林文化周启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747219.shtml",
+        "publishedAt": "2026-12-11T23:07:21.000+08:00"
       },
       {
-        "title": "2026年中国杯国际式摔跤团体赛：江苏队获女子自由跤冠军",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747190.shtml",
-        "publishedAt": "2026-12-11T22:52:06.000+08:00"
+        "title": "前11月黄埔海关监管出口匹克球拍货值2.1亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747220.shtml",
+        "publishedAt": "2026-12-11T23:06:55.000+08:00"
       },
       {
-        "title": "西藏里孜口岸：民族团结之花在“云上国门”绽放",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747199.shtml",
-        "publishedAt": "2026-12-11T22:51:18.000+08:00"
+        "title": "“岁华常新”故宫年度大展揭幕 花木题材文物珍品在澳门亮相",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747217.shtml",
+        "publishedAt": "2026-12-11T23:05:37.000+08:00"
       },
       {
-        "title": "2026年黑龙江产粮846亿公斤 连续17年居我国第一",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml",
-        "publishedAt": "2026-12-11T22:50:14.000+08:00"
+        "title": "湾区XAIR大会：广东亮出AI家底 核心企业超3900家",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747216.shtml",
+        "publishedAt": "2026-12-11T23:05:15.000+08:00"
       },
       {
-        "title": "“文旅+”擦出新火花 山东开局“热”力迸发",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747197.shtml",
-        "publishedAt": "2026-12-11T22:47:50.000+08:00"
+        "title": "青海省知识产权一体化综合服务平台上线",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747215.shtml",
+        "publishedAt": "2026-12-11T23:04:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T23:00:03.086+08:00",
+    "fetchedAt": "2026-12-11T23:10:03.377+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T04:00:08.000+08:00"
+          "resetAt": "2026-12-12T04:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T23:00:07.660+08:00",
+      "fetchedAt": "2026-12-11T23:10:07.499+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T23:00:07.663+08:00",
+      "fetchedAt": "2026-12-11T23:10:07.503+08:00",
       "error": null
     }
   }
