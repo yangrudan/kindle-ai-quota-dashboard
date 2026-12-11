@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:00:08.511+08:00",
+  "updatedAt": "2026-12-11T18:10:08.488+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-11T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T18:00:08.511+08:00",
+    "fetchedAt": "2026-12-11T18:10:08.488+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "图灵奖得主共建！不靠人类演示，北京这家“幼儿园”让机器人从零开始“试错成长”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747022.shtml",
-        "publishedAt": "2026-12-11T17:49:56.000+08:00"
+        "title": "定调2027！这些新提法与你有关→",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747028.shtml",
+        "publishedAt": "2026-12-11T18:01:34.000+08:00"
       },
       {
-        "title": "英国工人党领袖驳斥“中国产能过剩”论：西方虚伪双标暴露无遗",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747018.shtml",
-        "publishedAt": "2026-12-11T17:40:15.000+08:00"
+        "title": "内地-澳门跨境支付通14日上线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747027.shtml",
+        "publishedAt": "2026-12-11T18:01:24.000+08:00"
       },
       {
-        "title": "探访南京大屠杀幸存者｜刘民生：再也没有人敢来欺负我们中国人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747017.shtml",
-        "publishedAt": "2026-12-11T17:40:09.000+08:00"
+        "title": "四问超强厄尔尼诺：预计冬季气温整体偏高 为何寒潮还会频繁出现？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747024.shtml",
+        "publishedAt": "2026-12-11T17:57:04.000+08:00"
       },
       {
-        "title": "查明实际打赏人 细化未成年人退款规则",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747014.shtml",
-        "publishedAt": "2026-12-11T17:39:41.000+08:00"
+        "title": "看不见海的水兵，守着军舰的“心脏”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747023.shtml",
+        "publishedAt": "2026-12-11T17:54:12.000+08:00"
       },
       {
-        "title": "从看剧到入戏，外国游客用“落地签”打开中国故事",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747016.shtml",
-        "publishedAt": "2026-12-11T17:39:21.000+08:00"
+        "title": "中国水利代表团出席2026年联合国水大会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747020.shtml",
+        "publishedAt": "2026-12-11T17:53:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T18:00:02.898+08:00",
+    "fetchedAt": "2026-12-11T18:10:02.753+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T18:00:07.408+08:00",
+      "fetchedAt": "2026-12-11T18:10:06.963+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T18:00:07.411+08:00",
+      "fetchedAt": "2026-12-11T18:10:06.966+08:00",
       "error": null
     }
   }
