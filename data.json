@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:50:07.682+08:00",
+  "updatedAt": "2026-12-11T20:00:08.755+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 7.4,
     "feelsLikeC": 5.8,
     "humidity": 81,
-    "windKph": 1.7,
+    "windKph": 2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:50:07.682+08:00",
+    "observedAt": "2026-12-11T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T20:00:08.755+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "山西省肉类制品首次进入俄罗斯市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747113.shtml",
+        "publishedAt": "2026-12-11T19:50:08.000+08:00"
+      },
+      {
+        "title": "中国大型客机C919载客突破1000万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747114.shtml",
+        "publishedAt": "2026-12-11T19:49:30.000+08:00"
+      },
+      {
+        "title": "农村自来水普及率达99% 山西多举措筑牢农村供水保障线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747115.shtml",
+        "publishedAt": "2026-12-11T19:49:10.000+08:00"
+      },
+      {
+        "title": "模拟寒潮大风天气险情 平陆运河通航以来首次水上突发事件综合应急演练举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747120.shtml",
+        "publishedAt": "2026-12-11T19:48:00.000+08:00"
+      },
+      {
         "title": "“风景”变“课堂” 海南环岛专列引游人来康养旅居",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747112.shtml",
         "publishedAt": "2026-12-11T19:41:14.000+08:00"
-      },
-      {
-        "title": "不见“海”，亦有“鲜”：新疆盐碱水里的特色水产",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747111.shtml",
-        "publishedAt": "2026-12-11T19:40:08.000+08:00"
-      },
-      {
-        "title": "贵州黎平举行侗年千人盛装大巡游",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747108.shtml",
-        "publishedAt": "2026-12-11T19:39:04.000+08:00"
-      },
-      {
-        "title": "“通”当选2026海峡两岸年度汉字",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747107.shtml",
-        "publishedAt": "2026-12-11T19:37:10.000+08:00"
-      },
-      {
-        "title": "东西问丨布鲁诺·布里斯杰拉：同一种“编木拱”造桥智慧，为何在东西方走向不同命运？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-11/10747106.shtml",
-        "publishedAt": "2026-12-11T19:34:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:50:02.477+08:00",
+    "fetchedAt": "2026-12-11T20:00:03.806+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T00:50:07.000+08:00"
+          "resetAt": "2026-12-12T01:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T19:50:06.400+08:00",
+      "fetchedAt": "2026-12-11T20:00:07.628+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T19:50:06.403+08:00",
+      "fetchedAt": "2026-12-11T20:00:07.631+08:00",
       "error": null
     }
   }
