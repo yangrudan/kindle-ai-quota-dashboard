@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T10:40:09.469+08:00",
+  "updatedAt": "2026-12-11T10:50:11.665+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.4,
-    "feelsLikeC": 3.6,
-    "humidity": 67,
-    "windKph": 5.7,
+    "tempC": 6.5,
+    "feelsLikeC": 3.7,
+    "humidity": 66,
+    "windKph": 5.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T10:40:09.470+08:00",
+    "observedAt": "2026-12-11T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T10:50:11.665+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "南京大屠杀幸存者后人夏媛：外婆的八十九年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746723.shtml",
-        "publishedAt": "2026-12-11T10:36:36.000+08:00"
+        "title": "“严实作风砺初心·留学报国担使命”市欧美同学会召开学习贯彻中共二十届五中全会精神座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746731.shtml",
+        "publishedAt": "2026-12-11T10:47:05.000+08:00"
       },
       {
-        "title": "中国越发展，世界越受益",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746717.shtml",
-        "publishedAt": "2026-12-11T10:36:10.000+08:00"
+        "title": "以花为媒促交融 以业为基筑同心——富源县胜境街道洗洋塘社区发家村探索互嵌式社区建设新路径",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746733.shtml",
+        "publishedAt": "2026-12-11T10:46:59.000+08:00"
       },
       {
-        "title": "西藏米林：以赛促养兴畜牧 良种赋能促振兴",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746716.shtml",
-        "publishedAt": "2026-12-11T10:31:38.000+08:00"
+        "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746730.shtml",
+        "publishedAt": "2026-12-11T10:46:49.000+08:00"
       },
       {
-        "title": "习语丨“锐始者必图其终，成功者先计于始”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746676.shtml",
-        "publishedAt": "2026-12-11T10:31:12.000+08:00"
+        "title": "巴西总统卢拉和副总统阿尔克明获颁连任当选证书",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746649.shtml",
+        "publishedAt": "2026-12-11T10:46:05.000+08:00"
       },
       {
-        "title": "西藏拉萨：严查交通违法乱象 筑牢道路安全防线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746715.shtml",
-        "publishedAt": "2026-12-11T10:31:00.000+08:00"
+        "title": "因受强气旋风暴“卡尼”影响 马尔代夫宣布进入国家灾害状态",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213689.shtml",
+        "publishedAt": "2026-12-11T10:45:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T10:40:03.884+08:00",
+    "fetchedAt": "2026-12-11T10:50:05.848+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T10:40:08.277+08:00",
+      "fetchedAt": "2026-12-11T10:50:10.345+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T10:40:08.287+08:00",
+      "fetchedAt": "2026-12-11T10:50:10.355+08:00",
       "error": null
     }
   }
