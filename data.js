@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T17:00:09.907+08:00",
+  "updatedAt": "2026-12-11T17:10:08.958+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-11T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T17:00:09.907+08:00",
+    "fetchedAt": "2026-12-11T17:10:08.959+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "电影贺岁档票房超5亿 岁末大银幕等着你！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746970.shtml",
-        "publishedAt": "2026-12-11T16:57:11.000+08:00"
+        "title": "吉林省立法护航“一张蓝图绘到底”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746976.shtml",
+        "publishedAt": "2026-12-11T17:02:29.000+08:00"
       },
       {
-        "title": "德国国家科学与工程院院士葛兴福：“我很高兴自己像个中国人”丨新闻会客厅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746965.shtml",
-        "publishedAt": "2026-12-11T16:56:29.000+08:00"
+        "title": "全国首部梅花鹿产业省级法规落地吉林 明年5月施行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746975.shtml",
+        "publishedAt": "2026-12-11T17:02:23.000+08:00"
       },
       {
-        "title": "如何选购添加活性菌种的糕点面包？新国标给出三个要点",
-        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746947.shtml",
-        "publishedAt": "2026-12-11T16:53:17.000+08:00"
+        "title": "从“亮起来”到“入故事” 北京八达岭夜长城近4年接待游客80多万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746973.shtml",
+        "publishedAt": "2026-12-11T17:01:55.000+08:00"
       },
       {
-        "title": "中国电商物流指数连续四个月环比上升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746969.shtml",
-        "publishedAt": "2026-12-11T16:52:49.000+08:00"
+        "title": "波及20余省份！两轮大范围雨雪冰冻无缝衔接 雪线将抵今冬来最南",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746978.shtml",
+        "publishedAt": "2026-12-11T17:01:27.000+08:00"
       },
       {
-        "title": "打造消费新场景 激发冬季消费活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746966.shtml",
-        "publishedAt": "2026-12-11T16:50:36.000+08:00"
+        "title": "从家门口的烟火气到街巷里的国际范 成都让老空间焕发新活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746972.shtml",
+        "publishedAt": "2026-12-11T16:58:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T17:00:03.363+08:00",
+    "fetchedAt": "2026-12-11T17:10:03.084+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T17:00:08.668+08:00",
+      "fetchedAt": "2026-12-11T17:10:07.794+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T17:00:08.671+08:00",
+      "fetchedAt": "2026-12-11T17:10:07.797+08:00",
       "error": null
     }
   }
