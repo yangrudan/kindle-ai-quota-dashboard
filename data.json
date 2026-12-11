@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T22:50:12.822+08:00",
+  "updatedAt": "2026-12-11T23:00:09.046+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
-    "feelsLikeC": 5.1,
-    "humidity": 89,
-    "windKph": 6.6,
+    "tempC": 7.3,
+    "feelsLikeC": 5,
+    "humidity": 88,
+    "windKph": 7.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T22:50:12.822+08:00",
+    "observedAt": "2026-12-11T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T23:00:09.046+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国公安部派工作组赴柬埔寨与柬警方实地踏勘13个电诈园区",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747183.shtml",
-        "publishedAt": "2026-12-11T22:43:28.000+08:00"
+        "title": "多部门推动工业和信息化领域非常规水利用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747200.shtml",
+        "publishedAt": "2026-12-11T22:52:20.000+08:00"
       },
       {
-        "title": "旅韩双胞胎大熊猫在韩国告别亮相",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747182.shtml",
-        "publishedAt": "2026-12-11T22:42:10.000+08:00"
+        "title": "2026年中国杯国际式摔跤团体赛：江苏队获女子自由跤冠军",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747190.shtml",
+        "publishedAt": "2026-12-11T22:52:06.000+08:00"
       },
       {
-        "title": "两轮大范围雨雪“接踵而至” 中国中东部将现持续低温冰冻天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
-        "publishedAt": "2026-12-11T22:38:03.000+08:00"
+        "title": "西藏里孜口岸：民族团结之花在“云上国门”绽放",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747199.shtml",
+        "publishedAt": "2026-12-11T22:51:18.000+08:00"
       },
       {
-        "title": "香港“转数快”接通银联支付网络 12月14日起覆盖全球逾亿商户",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747179.shtml",
-        "publishedAt": "2026-12-11T22:36:17.000+08:00"
+        "title": "2026年黑龙江产粮846亿公斤 连续17年居我国第一",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747198.shtml",
+        "publishedAt": "2026-12-11T22:50:14.000+08:00"
       },
       {
-        "title": "西藏札达文旅走进成都 街头上演“最炫民族风”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747193.shtml",
-        "publishedAt": "2026-12-11T22:30:21.000+08:00"
+        "title": "“文旅+”擦出新火花 山东开局“热”力迸发",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747197.shtml",
+        "publishedAt": "2026-12-11T22:47:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T22:50:03.200+08:00",
+    "fetchedAt": "2026-12-11T23:00:03.086+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T03:40:08.000+08:00"
+          "resetAt": "2026-12-12T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,10 +79,8 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T22:40:07.384+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2026-12-11T22:50:07.675+08:00"
+      "fetchedAt": "2026-12-11T23:00:07.660+08:00",
+      "error": null
     },
     "mimo": {
       "ok": true,
@@ -100,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T22:50:07.678+08:00",
+      "fetchedAt": "2026-12-11T23:00:07.663+08:00",
       "error": null
     }
   }
