@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T06:30:09.021+08:00",
+  "updatedAt": "2026-12-12T06:40:08.703+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-12T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T06:30:09.022+08:00",
+    "fetchedAt": "2026-12-12T06:40:08.703+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "世界花样滑冰大奖赛总决赛决出五金 美国选手马里宁夺四连冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747270.shtml",
-        "publishedAt": "2026-12-12T00:45:29.000+08:00"
+        "title": "2027年巴西女足世界杯分组揭晓 中国队与加拿大、意大利同组",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747278.shtml",
+        "publishedAt": "2026-12-12T06:36:16.000+08:00"
       },
       {
-        "title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml",
-        "publishedAt": "2026-12-11T23:40:29.000+08:00"
+        "title": "俄美总统通电话 普京提议俄乌“节日停火”并大规模换俘",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml",
+        "publishedAt": "2026-12-12T06:35:52.000+08:00"
       },
       {
-        "title": "国家发改委部署明年重点任务 要求激活民间投资",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747268.shtml",
-        "publishedAt": "2026-12-11T23:40:23.000+08:00"
+        "title": "英国10月经济增长停滞",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747276.shtml",
+        "publishedAt": "2026-12-12T06:34:52.000+08:00"
       },
       {
-        "title": "日本拟大幅增加未来5年防卫预算",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747266.shtml",
-        "publishedAt": "2026-12-11T23:39:15.000+08:00"
+        "title": "巴西一渔船沉没致15人失联10人获救",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747275.shtml",
+        "publishedAt": "2026-12-12T06:34:40.000+08:00"
       },
       {
-        "title": "国际汽联主席：期待与中国在汽车可持续发展方面展开合作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747267.shtml",
-        "publishedAt": "2026-12-11T23:39:07.000+08:00"
+        "title": "德国前三季度企业破产申请数量同比增长7.3%",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747274.shtml",
+        "publishedAt": "2026-12-12T06:33:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T06:30:03.704+08:00",
+    "fetchedAt": "2026-12-12T06:40:03.066+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T11:30:08.000+08:00"
+          "resetAt": "2026-12-12T11:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T06:30:07.915+08:00",
+      "fetchedAt": "2026-12-12T06:40:07.703+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T06:30:07.919+08:00",
+      "fetchedAt": "2026-12-12T06:40:07.706+08:00",
       "error": null
     }
   }
