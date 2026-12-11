@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T15:30:09.683+08:00",
+  "updatedAt": "2026-12-11T15:40:09.400+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T15:30:09.684+08:00",
+    "fetchedAt": "2026-12-11T15:40:09.400+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外交部：南京大屠杀是日本军国主义犯下的严重反人类罪行，铁证如山不容抵赖",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746886.shtml",
+        "publishedAt": "2026-12-11T15:32:22.000+08:00"
+      },
+      {
+        "title": "伊拉克博物馆重新对公众开放",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213740.shtml",
+        "publishedAt": "2026-12-11T15:31:54.000+08:00"
+      },
+      {
+        "title": "外交部谈欧洲多国政要相继来华：中欧关系的主流是合作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746879.shtml",
+        "publishedAt": "2026-12-11T15:25:58.000+08:00"
+      },
+      {
+        "title": "中方对以色列新政府表示祝贺",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746876.shtml",
+        "publishedAt": "2026-12-11T15:24:18.000+08:00"
+      },
+      {
         "title": "外交部：中方对以色列新政府表示祝贺",
         "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746873.shtml",
         "publishedAt": "2026-12-11T15:22:00.000+08:00"
-      },
-      {
-        "title": "外交部：南京大屠杀是日本军国主义犯下的严重反人类罪行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746872.shtml",
-        "publishedAt": "2026-12-11T15:20:52.000+08:00"
-      },
-      {
-        "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
-        "publishedAt": "2026-12-11T15:18:17.000+08:00"
-      },
-      {
-        "title": "A股收评：超2900只个股飘红，三大指数收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746868.shtml",
-        "publishedAt": "2026-12-11T15:11:55.000+08:00"
-      },
-      {
-        "title": "习近平将赴美国出席二十国集团领导人峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746864.shtml",
-        "publishedAt": "2026-12-11T15:04:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T15:30:03.261+08:00",
+    "fetchedAt": "2026-12-11T15:40:03.494+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 28,
+          "usedPct": 32,
           "resetAt": "2026-12-11T19:19:22.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T15:30:08.185+08:00",
+      "fetchedAt": "2026-12-11T15:40:08.257+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T15:30:08.190+08:00",
+      "fetchedAt": "2026-12-11T15:40:08.268+08:00",
       "error": null
     }
   }
