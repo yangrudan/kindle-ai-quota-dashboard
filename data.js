@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T22:00:09.023+08:00",
+  "updatedAt": "2026-12-11T22:10:09.463+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-11T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T22:00:09.023+08:00",
+    "fetchedAt": "2026-12-11T22:10:09.463+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "让微短剧从“流量优先”走向“质量优先”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746874.shtml",
-        "publishedAt": "2026-12-11T21:55:17.000+08:00"
+        "title": "从马背行医到讲台宣讲 新疆兵团七旬“最美五老”发挥余热育“新苗”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747168.shtml",
+        "publishedAt": "2026-12-11T22:06:06.000+08:00"
       },
       {
-        "title": "中外青年在四川外国语大学感受中国传统文化魅力",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747156.shtml",
-        "publishedAt": "2026-12-11T21:46:37.000+08:00"
+        "title": "“文心剑影”兵器专题展在杭州启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747158.shtml",
+        "publishedAt": "2026-12-11T22:05:06.000+08:00"
       },
       {
-        "title": "台湾大学前校长管中闵安徽游记走红，网友：无论走多远，两岸中国人对故土的眷恋是刻在骨子里的",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747159.shtml",
-        "publishedAt": "2026-12-11T21:46:21.000+08:00"
+        "title": "第十八届广东省宋庆龄奖学金颁奖大会在广州举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10747161.shtml",
+        "publishedAt": "2026-12-11T22:05:04.000+08:00"
       },
       {
-        "title": "2026超硬材料产业对接合作大会在河南柘城举办",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747154.shtml",
-        "publishedAt": "2026-12-11T21:44:52.000+08:00"
+        "title": "南开大学支教团西藏接力十余年 700余封书信连起“津藏情”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747160.shtml",
+        "publishedAt": "2026-12-11T22:05:00.000+08:00"
       },
       {
-        "title": "新变化！普通纪念币这样预约兑换",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747152.shtml",
-        "publishedAt": "2026-12-11T21:35:50.000+08:00"
+        "title": "汉阳陵博物院“当年万里觅封侯”年度临展开展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747157.shtml",
+        "publishedAt": "2026-12-11T22:04:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T22:00:03.107+08:00",
+    "fetchedAt": "2026-12-11T22:10:03.030+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T03:00:09.000+08:00"
+          "resetAt": "2026-12-12T03:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T22:00:08.114+08:00",
+      "fetchedAt": "2026-12-11T22:10:07.753+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T22:00:08.117+08:00",
+      "fetchedAt": "2026-12-11T22:10:07.757+08:00",
       "error": null
     }
   }
