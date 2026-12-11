@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T14:30:08.172+08:00",
+  "updatedAt": "2026-12-11T14:40:15.329+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T14:30:08.172+08:00",
+    "fetchedAt": "2026-12-11T14:40:15.329+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普签署行政令加强暴力犯罪打击力度",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746759.shtml",
-        "publishedAt": "2026-12-11T14:21:56.000+08:00"
+        "title": "反复心慌、出冷汗、眩晕，又不是低血糖 55岁女子患上少见的胰岛细胞瘤",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746849.shtml",
+        "publishedAt": "2026-12-11T14:31:19.000+08:00"
       },
       {
-        "title": "日本正式在北海道部署远程导弹",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746758.shtml",
-        "publishedAt": "2026-12-11T14:21:22.000+08:00"
+        "title": "车祸受伤诱发其他疾病死亡，怎么赔？法院判决来了",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746844.shtml",
+        "publishedAt": "2026-12-11T14:31:03.000+08:00"
       },
       {
-        "title": "要挂“尊界”车标了？玛莎拉蒂官宣与鸿蒙智行合作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746839.shtml",
-        "publishedAt": "2026-12-11T14:19:28.000+08:00"
+        "title": "中国驻委内瑞拉使馆再次提醒在委中国公民注意人身安全",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-11/10746840.shtml",
+        "publishedAt": "2026-12-11T14:30:43.000+08:00"
       },
       {
-        "title": "学者、业界精英在沪聚焦三省一市协同发展新路径",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746836.shtml",
-        "publishedAt": "2026-12-11T14:18:36.000+08:00"
+        "title": "从太空归来到田埂“阅卷”：四川凉山土地里的科技密码",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746846.shtml",
+        "publishedAt": "2026-12-11T14:30:37.000+08:00"
       },
       {
-        "title": "3D打印骨骼模型、手术机器人…… 治骨折用上黑科技",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746837.shtml",
-        "publishedAt": "2026-12-11T14:17:44.000+08:00"
+        "title": "新一轮雨雪冰冻天气即将开启，交通运输部启动低温雨雪冰冻四级防御响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746850.shtml",
+        "publishedAt": "2026-12-11T14:30:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T14:30:03.371+08:00",
+    "fetchedAt": "2026-12-11T14:40:05.452+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
-          "resetAt": "2026-12-11T19:19:22.000+08:00"
+          "usedPct": 7,
+          "resetAt": "2026-12-11T19:19:23.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T14:30:07.263+08:00",
+      "fetchedAt": "2026-12-11T14:40:10.184+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T14:30:07.270+08:00",
+      "fetchedAt": "2026-12-11T14:40:10.192+08:00",
       "error": null
     }
   }
