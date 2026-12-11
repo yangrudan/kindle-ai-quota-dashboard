@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:00:15.232+08:00",
+  "updatedAt": "2026-12-11T19:10:08.899+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-11T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:00:15.232+08:00",
+    "fetchedAt": "2026-12-11T19:10:08.899+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747071.shtml",
-        "publishedAt": "2026-12-11T18:54:19.000+08:00"
+        "title": "中国援莱索托医疗队多地义诊 普及慢病防治",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml",
+        "publishedAt": "2026-12-11T19:05:46.000+08:00"
       },
       {
-        "title": "广西海警局系列纪念活动缅怀谯禾林烈士",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747067.shtml",
-        "publishedAt": "2026-12-11T18:47:55.000+08:00"
+        "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
+        "publishedAt": "2026-12-11T19:04:48.000+08:00"
       },
       {
-        "title": "贵阳警方开展“筑安”工作以来 累计破获各类刑事案件1300余起",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747070.shtml",
-        "publishedAt": "2026-12-11T18:44:47.000+08:00"
+        "title": "港金结算公司与伦敦金银市场协会签订协议 引入国际认可黄金交割标准",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747076.shtml",
+        "publishedAt": "2026-12-11T19:00:58.000+08:00"
       },
       {
-        "title": "中国农展品企业探路印尼市场",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747057.shtml",
-        "publishedAt": "2026-12-11T18:44:13.000+08:00"
+        "title": "李强主持召开国务院常务会议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747083.shtml",
+        "publishedAt": "2026-12-11T18:58:43.000+08:00"
       },
       {
-        "title": "中管干部学习贯彻党的二十届五中全会精神研讨班在京举办 蔡奇出席开班式并讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747068.shtml",
-        "publishedAt": "2026-12-11T18:44:05.000+08:00"
+        "title": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747075.shtml",
+        "publishedAt": "2026-12-11T18:58:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:00:02.712+08:00",
+    "fetchedAt": "2026-12-11T19:10:03.280+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T19:00:14.269+08:00",
+      "fetchedAt": "2026-12-11T19:10:07.412+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T19:00:14.272+08:00",
+      "fetchedAt": "2026-12-11T19:10:07.416+08:00",
       "error": null
     }
   }
