@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T11:20:09.029+08:00",
+  "updatedAt": "2026-12-11T11:30:09.107+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.8,
-    "feelsLikeC": 4.1,
-    "humidity": 66,
-    "windKph": 4.8,
+    "tempC": 7,
+    "feelsLikeC": 4.4,
+    "humidity": 65,
+    "windKph": 4.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T11:20:09.029+08:00",
+    "observedAt": "2026-12-11T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T11:30:09.107+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "让“流动的中国”在提速中积蓄更强动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746761.shtml",
-        "publishedAt": "2026-12-11T11:16:50.000+08:00"
+        "title": "沈阳开启2026—2027冬季游 200余项活动主打“圆梦”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746769.shtml",
+        "publishedAt": "2026-12-11T11:24:21.000+08:00"
       },
       {
-        "title": "日遗化武销毁，不容日方一拖再拖（钟声）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746760.shtml",
-        "publishedAt": "2026-12-11T11:15:20.000+08:00"
+        "title": "广西集中展示推广新型农机 提升糖料蔗生产机械化水平",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746767.shtml",
+        "publishedAt": "2026-12-11T11:23:25.000+08:00"
       },
       {
-        "title": "理响中国·党校微讲堂 | 第二讲：新大众文艺新在哪，如何繁荣？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746756.shtml",
-        "publishedAt": "2026-12-11T11:12:24.000+08:00"
+        "title": "（乡村行·看振兴）广西融安小金桔串起百亿大产业 带动10多万人从业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746766.shtml",
+        "publishedAt": "2026-12-11T11:22:29.000+08:00"
       },
       {
-        "title": "从零售市场到高技术赛道 外资加码中国的“新流向”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746751.shtml",
-        "publishedAt": "2026-12-11T11:06:54.000+08:00"
+        "title": "外贸“量稳质升”，以“进”的确定性为世界注入中国信心之源",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746762.shtml",
+        "publishedAt": "2026-12-11T11:22:19.000+08:00"
       },
       {
-        "title": "金观平：“积极有为”底色不变 “效”字提上新高度",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746748.shtml",
-        "publishedAt": "2026-12-11T11:06:10.000+08:00"
+        "title": "一线调研丨从30天到11天 一船大豆如何提速入川？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746768.shtml",
+        "publishedAt": "2026-12-11T11:21:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T11:20:03.082+08:00",
+    "fetchedAt": "2026-12-11T11:30:03.669+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T11:20:07.859+08:00",
+      "fetchedAt": "2026-12-11T11:30:07.881+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T11:20:07.865+08:00",
+      "fetchedAt": "2026-12-11T11:30:07.887+08:00",
       "error": null
     }
   }
