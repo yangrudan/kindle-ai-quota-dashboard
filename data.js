@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T08:50:09.254+08:00",
+  "updatedAt": "2026-12-11T09:00:09.943+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.3,
-    "feelsLikeC": 3,
+    "tempC": 5.4,
+    "feelsLikeC": 3.1,
     "humidity": 81,
-    "windKph": 3.5,
+    "windKph": 3.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T08:50:09.255+08:00",
+    "observedAt": "2026-12-11T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T09:00:09.943+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "脂肪肝不只是胖人的烦恼",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746645.shtml",
+        "publishedAt": "2026-12-11T08:55:17.000+08:00"
+      },
+      {
+        "title": "今天，我们如何以美育人、以文化人",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746644.shtml",
+        "publishedAt": "2026-12-11T08:50:57.000+08:00"
+      },
       {
         "title": "劳动教育课的“圈粉”密码",
         "url": "https://www.chinanews.com.cn/edu/2026/12-11/10746643.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "利用黑客技术窃取公民个人信息 公安网安部门打掉犯罪团伙",
         "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
         "publishedAt": "2026-12-11T08:29:07.000+08:00"
-      },
-      {
-        "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746633.shtml",
-        "publishedAt": "2026-12-11T08:24:19.000+08:00"
-      },
-      {
-        "title": "叱咤风云近二十载，内塔尼亚胡下台，以色列真能走出“内塔尼亚胡时代”吗？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746625.shtml",
-        "publishedAt": "2026-12-11T08:18:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T08:50:03.245+08:00",
+    "fetchedAt": "2026-12-11T09:00:03.837+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T13:50:09.000+08:00"
+          "resetAt": "2026-12-11T14:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T08:50:08.231+08:00",
+      "fetchedAt": "2026-12-11T09:00:08.529+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T08:50:08.238+08:00",
+      "fetchedAt": "2026-12-11T09:00:08.532+08:00",
       "error": null
     }
   }
