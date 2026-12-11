@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T22:40:08.414+08:00",
+  "updatedAt": "2026-12-11T22:50:12.822+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.2,
-    "feelsLikeC": 5.3,
+    "feelsLikeC": 5.1,
     "humidity": 89,
-    "windKph": 4.9,
+    "windKph": 6.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T22:40:08.414+08:00",
+    "observedAt": "2026-12-11T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T22:50:12.822+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国公安部派工作组赴柬埔寨与柬警方实地踏勘13个电诈园区",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747183.shtml",
+        "publishedAt": "2026-12-11T22:43:28.000+08:00"
+      },
+      {
+        "title": "旅韩双胞胎大熊猫在韩国告别亮相",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747182.shtml",
+        "publishedAt": "2026-12-11T22:42:10.000+08:00"
+      },
       {
         "title": "两轮大范围雨雪“接踵而至” 中国中东部将现持续低温冰冻天气",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747181.shtml",
@@ -33,19 +43,9 @@
         "title": "西藏札达文旅走进成都 街头上演“最炫民族风”",
         "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747193.shtml",
         "publishedAt": "2026-12-11T22:30:21.000+08:00"
-      },
-      {
-        "title": "昆明一小学在银杏道旁上起实景美育课",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747192.shtml",
-        "publishedAt": "2026-12-11T22:28:27.000+08:00"
-      },
-      {
-        "title": "“当年万里觅封侯——关中地区西汉列侯墓考古成果展”正式开放",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747188.shtml",
-        "publishedAt": "2026-12-11T22:27:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T22:40:03.422+08:00",
+    "fetchedAt": "2026-12-11T22:50:03.200+08:00",
     "error": null
   },
   "sources": {
@@ -80,7 +80,9 @@
         }
       ],
       "fetchedAt": "2026-12-11T22:40:07.384+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-11T22:50:07.675+08:00"
     },
     "mimo": {
       "ok": true,
@@ -98,7 +100,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T22:40:07.387+08:00",
+      "fetchedAt": "2026-12-11T22:50:07.678+08:00",
       "error": null
     }
   }
