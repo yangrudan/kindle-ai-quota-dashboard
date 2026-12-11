@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T21:00:09.306+08:00",
+  "updatedAt": "2026-12-11T21:10:08.813+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.6,
-    "feelsLikeC": 5.8,
-    "humidity": 80,
-    "windKph": 2.9,
-    "windDir": "北风",
+    "tempC": 6.9,
+    "feelsLikeC": 5.4,
+    "humidity": 88,
+    "windKph": 1.4,
+    "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-11T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T21:00:09.306+08:00",
+    "fetchedAt": "2026-12-11T21:10:08.813+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "内蒙古自治区乌兰察布市人大常委会党组成员付海青接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747144.shtml",
+        "publishedAt": "2026-12-11T21:06:46.000+08:00"
+      },
+      {
+        "title": "中国向世界递出机遇清单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747143.shtml",
+        "publishedAt": "2026-12-11T21:06:26.000+08:00"
+      },
       {
         "title": "首个陪诊国标实施月余 陪诊服务快速升温 如何放心托付？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746971.shtml",
@@ -33,19 +43,9 @@
         "title": "市场监管总局：前三季度严厉打击侵权假冒 查处相关案件55.5万件",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746990.shtml",
         "publishedAt": "2026-12-11T20:42:47.000+08:00"
-      },
-      {
-        "title": "中国证监会严肃查处晶华微财务造假案件",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747142.shtml",
-        "publishedAt": "2026-12-11T20:40:41.000+08:00"
-      },
-      {
-        "title": "沪深北交易所：住宅房地产开发企业新增发行债券募集资金可以用于建设、收购住宅项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747141.shtml",
-        "publishedAt": "2026-12-11T20:39:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T21:00:02.816+08:00",
+    "fetchedAt": "2026-12-11T21:10:03.142+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T02:00:09.000+08:00"
+          "resetAt": "2026-12-12T02:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T21:00:07.956+08:00",
+      "fetchedAt": "2026-12-11T21:10:07.328+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T21:00:07.959+08:00",
+      "fetchedAt": "2026-12-11T21:10:07.332+08:00",
       "error": null
     }
   }
