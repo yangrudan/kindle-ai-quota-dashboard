@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T13:30:08.732+08:00",
+  "updatedAt": "2026-12-11T13:40:08.561+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T13:30:08.732+08:00",
+    "fetchedAt": "2026-12-11T13:40:08.561+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "辽宁省葫芦岛市绥中县精准规范使用少数民族发展资金赋能民族乡村振兴",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746798.shtml",
-        "publishedAt": "2026-12-11T13:25:23.000+08:00"
+        "title": "连续两年纳入民生实事 江西扎实推进“口袋体育公园”建设",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746803.shtml",
+        "publishedAt": "2026-12-11T13:33:18.000+08:00"
       },
       {
-        "title": "中国国际农业合作（东盟）博览会在印尼开幕",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10746795.shtml",
-        "publishedAt": "2026-12-11T13:24:01.000+08:00"
+        "title": "重庆北站北广场微改造纪实：打通城市门户“最后百米” 市民旅客“归途有光”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746802.shtml",
+        "publishedAt": "2026-12-11T13:33:10.000+08:00"
       },
       {
-        "title": "艾森科特就任以色列新一任总理",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213721.shtml",
-        "publishedAt": "2026-12-11T13:21:43.000+08:00"
+        "title": "四川成都2026年“蓉城同心”大讲堂（第四期）暨民族团结进步促进法宣讲会圆满举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746804.shtml",
+        "publishedAt": "2026-12-11T13:32:52.000+08:00"
       },
       {
-        "title": "泰国总理阿努廷在下议院不信任投票中过关",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746791.shtml",
-        "publishedAt": "2026-12-11T13:07:40.000+08:00"
+        "title": "上市公司漳州行：推动优质资本与产业项目落地集聚",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746800.shtml",
+        "publishedAt": "2026-12-11T13:30:54.000+08:00"
       },
       {
-        "title": "（走进中国乡村）千年橘乡丰收 台州涌泉拉长产业链致富",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746790.shtml",
-        "publishedAt": "2026-12-11T12:49:23.000+08:00"
+        "title": "伊春推出“林都冰雪秘境” 打造森林冰雪新地标",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746797.shtml",
+        "publishedAt": "2026-12-11T13:30:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T13:30:03.393+08:00",
+    "fetchedAt": "2026-12-11T13:40:03.318+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T13:30:07.201+08:00",
+      "fetchedAt": "2026-12-11T13:40:07.315+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T13:30:07.204+08:00",
+      "fetchedAt": "2026-12-11T13:40:07.322+08:00",
       "error": null
     }
   }
