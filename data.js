@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T23:30:09.273+08:00",
+  "updatedAt": "2026-12-11T23:40:08.387+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-11T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T23:30:09.273+08:00",
+    "fetchedAt": "2026-12-11T23:40:08.387+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年京津冀职业院校教师AI+教学能力大赛在天津启动",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-11/10747242.shtml",
-        "publishedAt": "2026-12-11T23:24:10.000+08:00"
+        "title": "国际汽联主席：期待与中国在汽车可持续发展方面展开合作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747267.shtml",
+        "publishedAt": "2026-12-11T23:39:07.000+08:00"
       },
       {
-        "title": "绘就发展新蓝图 湖北襄阳未来五年将打造“六城”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747241.shtml",
-        "publishedAt": "2026-12-11T23:23:36.000+08:00"
+        "title": "王毅会见英国首相国家安全事务顾问鲍威尔",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747265.shtml",
+        "publishedAt": "2026-12-11T23:37:47.000+08:00"
       },
       {
-        "title": "黑龙江首批俄罗斯进境马匹抵达绥芬河",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747240.shtml",
-        "publishedAt": "2026-12-11T23:22:22.000+08:00"
+        "title": "广西华侨博物馆建成开馆",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-11/10747264.shtml",
+        "publishedAt": "2026-12-11T23:37:21.000+08:00"
       },
       {
-        "title": "《广西高等植物名录》出版 广西野生高等植物增至10767种",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747239.shtml",
-        "publishedAt": "2026-12-11T23:21:50.000+08:00"
+        "title": "跨境支付通（内地-澳门）将上线 首批22家机构参与",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747263.shtml",
+        "publishedAt": "2026-12-11T23:36:21.000+08:00"
       },
       {
-        "title": "助力“中澳旅游年” 深圳⇌悉尼直飞航线将启航",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747238.shtml",
-        "publishedAt": "2026-12-11T23:20:50.000+08:00"
+        "title": "专家谈AI三重风险 提倡“敏捷治理”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747262.shtml",
+        "publishedAt": "2026-12-11T23:36:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T23:30:02.766+08:00",
+    "fetchedAt": "2026-12-11T23:40:03.196+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T04:30:09.000+08:00"
+          "resetAt": "2026-12-12T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T23:30:07.967+08:00",
+      "fetchedAt": "2026-12-11T23:40:07.161+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T23:30:07.970+08:00",
+      "fetchedAt": "2026-12-11T23:40:07.164+08:00",
       "error": null
     }
   }
