@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T15:20:09.247+08:00",
+  "updatedAt": "2026-12-11T15:30:09.683+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.7,
     "feelsLikeC": 5.2,
-    "humidity": 67,
-    "windKph": 5.2,
+    "humidity": 69,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T15:20:09.247+08:00",
+    "observedAt": "2026-12-11T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T15:30:09.684+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "外交部：中方对以色列新政府表示祝贺",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746873.shtml",
+        "publishedAt": "2026-12-11T15:22:00.000+08:00"
+      },
+      {
+        "title": "外交部：南京大屠杀是日本军国主义犯下的严重反人类罪行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746872.shtml",
+        "publishedAt": "2026-12-11T15:20:52.000+08:00"
+      },
+      {
+        "title": "罚没金额1.99亿元 市场监管总局公布13件民生领域违法广告典型案例",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746867.shtml",
+        "publishedAt": "2026-12-11T15:18:17.000+08:00"
+      },
       {
         "title": "A股收评：超2900只个股飘红，三大指数收跌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746868.shtml",
@@ -28,24 +43,9 @@
         "title": "习近平将赴美国出席二十国集团领导人峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746864.shtml",
         "publishedAt": "2026-12-11T15:04:17.000+08:00"
-      },
-      {
-        "title": "WTT香港总决赛：王楚钦孙颖莎晋级混双决赛",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213738.shtml",
-        "publishedAt": "2026-12-11T14:57:53.000+08:00"
-      },
-      {
-        "title": "习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746859.shtml",
-        "publishedAt": "2026-12-11T14:55:16.000+08:00"
-      },
-      {
-        "title": "习近平《坚定信心，勇毅前行 共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746858.shtml",
-        "publishedAt": "2026-12-11T14:54:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T15:20:03.124+08:00",
+    "fetchedAt": "2026-12-11T15:30:03.261+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T15:20:07.701+08:00",
+      "fetchedAt": "2026-12-11T15:30:08.185+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T15:20:07.710+08:00",
+      "fetchedAt": "2026-12-11T15:30:08.190+08:00",
       "error": null
     }
   }
