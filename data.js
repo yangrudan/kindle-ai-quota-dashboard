@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T21:40:09.937+08:00",
+  "updatedAt": "2026-12-11T21:50:08.796+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7,
     "feelsLikeC": 5.5,
     "humidity": 88,
-    "windKph": 1.9,
+    "windKph": 2.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T21:40:09.937+08:00",
+    "observedAt": "2026-12-11T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T21:50:08.797+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,19 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "新变化！普通纪念币这样预约兑换",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747152.shtml",
+        "publishedAt": "2026-12-11T21:35:50.000+08:00"
+      },
+      {
         "title": "12月11日夜读",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-11/10747151.shtml",
         "publishedAt": "2026-12-11T21:34:20.000+08:00"
+      },
+      {
+        "title": "陈文清在第十七届中国法学家论坛上表示 深入学习贯彻习近平法治思想 加快构建中国法学自主知识体系",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747146.shtml",
+        "publishedAt": "2026-12-11T21:32:14.000+08:00"
       },
       {
         "title": "（近观中国）从习近平引述的谚语，读懂G20合作之道",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "内蒙古自治区乌兰察布市人大常委会党组成员付海青接受审查调查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747144.shtml",
         "publishedAt": "2026-12-11T21:06:46.000+08:00"
-      },
-      {
-        "title": "中国向世界递出机遇清单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747143.shtml",
-        "publishedAt": "2026-12-11T21:06:26.000+08:00"
-      },
-      {
-        "title": "首个陪诊国标实施月余 陪诊服务快速升温 如何放心托付？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746971.shtml",
-        "publishedAt": "2026-12-11T20:56:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T21:40:03.805+08:00",
+    "fetchedAt": "2026-12-11T21:50:03.091+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T02:40:09.000+08:00"
+          "resetAt": "2026-12-12T02:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T21:40:09.035+08:00",
+      "fetchedAt": "2026-12-11T21:50:07.511+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T21:40:09.038+08:00",
+      "fetchedAt": "2026-12-11T21:50:07.514+08:00",
       "error": null
     }
   }
