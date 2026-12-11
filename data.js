@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T20:30:09.596+08:00",
+  "updatedAt": "2026-12-11T20:40:08.951+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-11T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T20:30:09.596+08:00",
+    "fetchedAt": "2026-12-11T20:40:08.951+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国作协新一届领导机构产生 张宏森连任中国作协主席",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747137.shtml",
-        "publishedAt": "2026-12-11T20:20:36.000+08:00"
+        "title": "旅韩双胞胎大熊猫在韩最后一次公开亮相",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213747.shtml",
+        "publishedAt": "2026-12-11T20:32:45.000+08:00"
       },
       {
-        "title": "《走到人生边上——自问自答》（手稿珍藏本·纪念版）首发",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747136.shtml",
-        "publishedAt": "2026-12-11T20:19:18.000+08:00"
+        "title": "西成铁路客运专线陕西有限责任公司原董事长晋志毅接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747025.shtml",
+        "publishedAt": "2026-12-11T20:31:42.000+08:00"
       },
       {
-        "title": "中国文联新一届领导机构产生 铁凝连任中国文联主席",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747138.shtml",
-        "publishedAt": "2026-12-11T20:19:14.000+08:00"
+        "title": "广发银行杭州分行原党委书记、行长毛锦被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746982.shtml",
+        "publishedAt": "2026-12-11T20:30:50.000+08:00"
       },
       {
-        "title": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747134.shtml",
-        "publishedAt": "2026-12-11T20:19:14.000+08:00"
+        "title": "明起将有两轮大范围雨雪冰冻过程 多部门及14省份会商防范应对",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747118.shtml",
+        "publishedAt": "2026-12-11T20:29:44.000+08:00"
       },
       {
-        "title": "重庆司法机关受理盗窃案件数量近三年逐年下降",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10747128.shtml",
-        "publishedAt": "2026-12-11T20:09:13.000+08:00"
+        "title": "蔡奇在中国文联中国作协全委会上强调 深入学习贯彻习近平总书记重要讲话精神 书写文化强国建设的精彩文艺篇章",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747135.shtml",
+        "publishedAt": "2026-12-11T20:22:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T20:30:03.718+08:00",
+    "fetchedAt": "2026-12-11T20:40:03.060+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T01:30:09.000+08:00"
+          "resetAt": "2026-12-12T01:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T20:30:07.737+08:00",
+      "fetchedAt": "2026-12-11T20:40:07.872+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T20:30:07.740+08:00",
+      "fetchedAt": "2026-12-11T20:40:07.875+08:00",
       "error": null
     }
   }
