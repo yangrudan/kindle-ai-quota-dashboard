@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:10:08.899+08:00",
+  "updatedAt": "2026-12-11T19:20:08.460+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 7.4,
     "feelsLikeC": 5.8,
     "humidity": 80,
-    "windKph": 1.6,
+    "windKph": 1.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T19:10:08.899+08:00",
+    "observedAt": "2026-12-11T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T19:20:08.461+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国援莱索托医疗队多地义诊 普及慢病防治",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml",
-        "publishedAt": "2026-12-11T19:05:46.000+08:00"
+        "title": "海外华人科技社团境内代表处集聚区（天津）交流活动举行 9组中外机构签约",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747089.shtml",
+        "publishedAt": "2026-12-11T19:09:14.000+08:00"
       },
       {
-        "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml",
-        "publishedAt": "2026-12-11T19:04:48.000+08:00"
+        "title": "青海海北让民生实事从“政府配餐”变“群众点菜”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747091.shtml",
+        "publishedAt": "2026-12-11T19:09:10.000+08:00"
       },
       {
-        "title": "港金结算公司与伦敦金银市场协会签订协议 引入国际认可黄金交割标准",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10747076.shtml",
-        "publishedAt": "2026-12-11T19:00:58.000+08:00"
+        "title": "浙江东阳：借微短剧拓宽两岸文化交流新空间",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747092.shtml",
+        "publishedAt": "2026-12-11T19:09:04.000+08:00"
       },
       {
-        "title": "李强主持召开国务院常务会议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747083.shtml",
-        "publishedAt": "2026-12-11T18:58:43.000+08:00"
+        "title": "海南发出“健康邀约” 今年省外职工超14万人次来疗休养",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747097.shtml",
+        "publishedAt": "2026-12-11T19:09:00.000+08:00"
       },
       {
-        "title": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747075.shtml",
-        "publishedAt": "2026-12-11T18:58:15.000+08:00"
+        "title": "安徽深化药品监管改革 一年来获批药品批准文号219个",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747087.shtml",
+        "publishedAt": "2026-12-11T19:08:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T19:10:03.280+08:00",
+    "fetchedAt": "2026-12-11T19:20:02.724+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 39,
-          "resetAt": "2026-12-11T19:19:23.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-12T00:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T19:10:07.412+08:00",
+      "fetchedAt": "2026-12-11T19:20:07.427+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T19:10:07.416+08:00",
+      "fetchedAt": "2026-12-11T19:20:07.430+08:00",
       "error": null
     }
   }
