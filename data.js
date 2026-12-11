@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T08:20:07.974+08:00",
+  "updatedAt": "2026-12-11T08:30:08.098+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.4,
     "feelsLikeC": 3.1,
-    "humidity": 77,
+    "humidity": 79,
     "windKph": 3.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T08:20:07.974+08:00",
+    "observedAt": "2026-12-11T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T08:30:08.098+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“手搓论文”也有“AI味儿”？AIGC检测正在扰乱“原创”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746633.shtml",
+        "publishedAt": "2026-12-11T08:24:19.000+08:00"
+      },
+      {
+        "title": "叱咤风云近二十载，内塔尼亚胡下台，以色列真能走出“内塔尼亚胡时代”吗？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746625.shtml",
+        "publishedAt": "2026-12-11T08:18:07.000+08:00"
+      },
       {
         "title": "下雪后，这些小地方最容易让人滑倒，很多人还不知道！",
         "url": "https://www.chinanews.com.cn/life/2026/12-11/10746632.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "网传“无人机打药坑害百姓”，是谣言！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746629.shtml",
         "publishedAt": "2026-12-11T07:51:25.000+08:00"
-      },
-      {
-        "title": "WTT香港总决赛：孙颖莎战胜陈幸同 晋级女单八强",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213650.shtml",
-        "publishedAt": "2026-12-11T07:50:50.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：北京首钢队战胜长白山恩都里队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213641.shtml",
-        "publishedAt": "2026-12-11T07:45:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T08:20:03.305+08:00",
+    "fetchedAt": "2026-12-11T08:30:02.772+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T13:20:07.000+08:00"
+          "resetAt": "2026-12-11T13:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T08:20:06.952+08:00",
+      "fetchedAt": "2026-12-11T08:30:07.183+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T08:20:06.960+08:00",
+      "fetchedAt": "2026-12-11T08:30:07.187+08:00",
       "error": null
     }
   }
