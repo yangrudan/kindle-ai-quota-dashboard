@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T20:20:09.323+08:00",
+  "updatedAt": "2026-12-11T20:30:09.596+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.5,
     "feelsLikeC": 5.8,
     "humidity": 81,
-    "windKph": 2.2,
+    "windKph": 2.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T20:20:09.323+08:00",
+    "observedAt": "2026-12-11T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T20:30:09.596+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国作协新一届领导机构产生 张宏森连任中国作协主席",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747137.shtml",
+        "publishedAt": "2026-12-11T20:20:36.000+08:00"
+      },
+      {
+        "title": "《走到人生边上——自问自答》（手稿珍藏本·纪念版）首发",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747136.shtml",
+        "publishedAt": "2026-12-11T20:19:18.000+08:00"
+      },
+      {
+        "title": "中国文联新一届领导机构产生 铁凝连任中国文联主席",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747138.shtml",
+        "publishedAt": "2026-12-11T20:19:14.000+08:00"
+      },
+      {
+        "title": "两轮大范围雨雪将来袭！局地降雪量或突破历史同期极值",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747134.shtml",
+        "publishedAt": "2026-12-11T20:19:14.000+08:00"
+      },
+      {
         "title": "重庆司法机关受理盗窃案件数量近三年逐年下降",
         "url": "https://www.chinanews.com.cn/fz/2026/12-11/10747128.shtml",
         "publishedAt": "2026-12-11T20:09:13.000+08:00"
-      },
-      {
-        "title": "推百余场公益活动 国家大剧院2026年公众开放日艺术节将启",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747127.shtml",
-        "publishedAt": "2026-12-11T20:07:31.000+08:00"
-      },
-      {
-        "title": "历经56次比对 上海警方助63岁男子圆梦寻亲",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747130.shtml",
-        "publishedAt": "2026-12-11T20:06:39.000+08:00"
-      },
-      {
-        "title": "演员侯京健：打动观众的，永远是最真实的那一面",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747119.shtml",
-        "publishedAt": "2026-12-11T20:06:33.000+08:00"
-      },
-      {
-        "title": "青海今年累计助力近4.6万残疾人就业",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747129.shtml",
-        "publishedAt": "2026-12-11T20:05:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T20:20:03.632+08:00",
+    "fetchedAt": "2026-12-11T20:30:03.718+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T01:20:09.000+08:00"
+          "resetAt": "2026-12-12T01:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T20:20:08.350+08:00",
+      "fetchedAt": "2026-12-11T20:30:07.737+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T20:20:08.353+08:00",
+      "fetchedAt": "2026-12-11T20:30:07.740+08:00",
       "error": null
     }
   }
