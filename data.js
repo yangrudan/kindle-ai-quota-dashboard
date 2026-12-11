@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T11:50:09.116+08:00",
+  "updatedAt": "2026-12-11T12:00:09.290+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.6,
+    "tempC": 7.3,
+    "feelsLikeC": 4.8,
     "humidity": 65,
-    "windKph": 3.9,
+    "windKph": 3.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-11T11:50:09.116+08:00",
+    "observedAt": "2026-12-11T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-11T12:00:09.291+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "A股午评：超3800只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746779.shtml",
+        "publishedAt": "2026-12-11T11:45:16.000+08:00"
+      },
+      {
+        "title": "“尝鲜客”变“回头客”——关于首发经济的一线调研",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746778.shtml",
+        "publishedAt": "2026-12-11T11:44:42.000+08:00"
+      },
+      {
+        "title": "“中国与APEC实现了互利共赢”（APEC中国年：开放 创新 合作）——访美国库恩基金会主席罗伯特·劳伦",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746777.shtml",
+        "publishedAt": "2026-12-11T11:42:46.000+08:00"
+      },
+      {
         "title": "“千问大小姐”一夜爆红，网友接力将打工千金送入千问APP",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746772.shtml",
         "publishedAt": "2026-12-11T11:41:58.000+08:00"
       },
       {
-        "title": "日本正式在北海道部署远程导弹",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746775.shtml",
-        "publishedAt": "2026-12-11T11:41:28.000+08:00"
-      },
-      {
-        "title": "我国成功发射高分七号02星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746774.shtml",
-        "publishedAt": "2026-12-11T11:38:52.000+08:00"
-      },
-      {
-        "title": "巴拉圭遭强风暴袭击引发大面积停电",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213715.shtml",
-        "publishedAt": "2026-12-11T11:32:51.000+08:00"
-      },
-      {
-        "title": "沈阳开启2026—2027冬季游 200余项活动主打“圆梦”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746769.shtml",
-        "publishedAt": "2026-12-11T11:24:21.000+08:00"
+        "title": "是日常，还是震撼？澳洲分析师眼中的中国之变",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746776.shtml",
+        "publishedAt": "2026-12-11T11:41:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T11:50:03.058+08:00",
+    "fetchedAt": "2026-12-11T12:00:04.235+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T11:50:07.707+08:00",
+      "fetchedAt": "2026-12-11T12:00:08.306+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T11:50:07.712+08:00",
+      "fetchedAt": "2026-12-11T12:00:08.311+08:00",
       "error": null
     }
   }
