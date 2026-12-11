@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T16:30:07.016+08:00",
+  "updatedAt": "2026-12-11T16:40:09.305+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-11T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T16:30:07.016+08:00",
+    "fetchedAt": "2026-12-11T16:40:09.305+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重庆巫山：雪后初霁 群山披雪村落如画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746925.shtml",
-        "publishedAt": "2026-12-11T16:25:21.000+08:00"
+        "title": "一个“新”字连起今年明年经济工作重点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746942.shtml",
+        "publishedAt": "2026-12-11T16:36:54.000+08:00"
       },
       {
-        "title": "海南推出要素保障“组合拳” 打通“六张网”落地快车道",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746923.shtml",
-        "publishedAt": "2026-12-11T16:21:51.000+08:00"
+        "title": "专家学者齐聚昆明研讨边疆民族地区高质量发展",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746945.shtml",
+        "publishedAt": "2026-12-11T16:35:46.000+08:00"
       },
       {
-        "title": "17岁少女为何瞒着家人打赏50万元？钱款能否追回？",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746911.shtml",
-        "publishedAt": "2026-12-11T16:15:03.000+08:00"
+        "title": "湖北建立网络餐饮“互联网+AI监管”系统",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746943.shtml",
+        "publishedAt": "2026-12-11T16:34:34.000+08:00"
       },
       {
-        "title": "雪落嵩山 千年古建绘水墨意境",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746916.shtml",
-        "publishedAt": "2026-12-11T16:11:22.000+08:00"
+        "title": "“多彩贵州·缤纷有约”贵州黎平侗年之旅列车发车",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10746933.shtml",
+        "publishedAt": "2026-12-11T16:32:39.000+08:00"
       },
       {
-        "title": "海南洋浦：今年前10月粮食进口超160万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746915.shtml",
-        "publishedAt": "2026-12-11T16:09:28.000+08:00"
+        "title": "从字里行间读懂中国经济运行逻辑",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746940.shtml",
+        "publishedAt": "2026-12-11T16:32:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T16:30:02.730+08:00",
+    "fetchedAt": "2026-12-11T16:40:03.049+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T16:30:05.951+08:00",
+      "fetchedAt": "2026-12-11T16:40:07.863+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T16:30:05.955+08:00",
+      "fetchedAt": "2026-12-11T16:40:07.866+08:00",
       "error": null
     }
   }
