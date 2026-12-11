@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:30:08.646+08:00",
+  "updatedAt": "2026-12-11T17:40:08.203+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-11T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T17:30:08.646+08:00",
+    "fetchedAt": "2026-12-11T17:40:08.203+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国际油价跌至今年8月以来最低水平",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747002.shtml",
-        "publishedAt": "2026-12-11T17:22:08.000+08:00"
+        "title": "突破“无核三原则” 日本将付出代价！",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747009.shtml",
+        "publishedAt": "2026-12-11T17:32:19.000+08:00"
       },
       {
-        "title": "一曲黄梅香四海",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747001.shtml",
-        "publishedAt": "2026-12-11T17:21:06.000+08:00"
+        "title": "山海赴约，护航有声——中国人寿书写开放与温度的“双向答卷”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747008.shtml",
+        "publishedAt": "2026-12-11T17:32:11.000+08:00"
       },
       {
-        "title": "侨青筑梦 与时代同行——侨界新生代创新创业对接会活动侧记",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746981.shtml",
-        "publishedAt": "2026-12-11T17:20:10.000+08:00"
+        "title": "中国新发展为世界提供新机遇！“入世”25周年我国交出亮眼成绩单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747006.shtml",
+        "publishedAt": "2026-12-11T17:26:36.000+08:00"
       },
       {
-        "title": "香薰污染堪比汽车尾气？真相来了！丨中新真探",
-        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746998.shtml",
-        "publishedAt": "2026-12-11T17:19:20.000+08:00"
+        "title": "外媒关注2027年中国经济将“稳中求进”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747005.shtml",
+        "publishedAt": "2026-12-11T17:26:20.000+08:00"
       },
       {
-        "title": "斯诺克单局限时赛：赵心童首轮出局 中国军团12人晋级64强",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746994.shtml",
-        "publishedAt": "2026-12-11T17:19:08.000+08:00"
+        "title": "快手安全中心：警惕这5类高发诈骗，近半年永封涉诈账号52万个",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747004.shtml",
+        "publishedAt": "2026-12-11T17:25:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T17:30:03.312+08:00",
+    "fetchedAt": "2026-12-11T17:40:03.609+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T17:30:07.501+08:00",
+      "fetchedAt": "2026-12-11T17:40:07.174+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T17:30:07.504+08:00",
+      "fetchedAt": "2026-12-11T17:40:07.177+08:00",
       "error": null
     }
   }
