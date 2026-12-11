@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T18:30:07.924+08:00",
+  "updatedAt": "2026-12-11T18:40:08.839+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-11T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T18:30:07.924+08:00",
+    "fetchedAt": "2026-12-11T18:40:08.839+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "WCBA常规赛第10轮：广东队战胜新疆队",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10747043.shtml",
-        "publishedAt": "2026-12-11T18:21:09.000+08:00"
+        "title": "十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法被开除党籍和公职",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747064.shtml",
+        "publishedAt": "2026-12-11T18:33:22.000+08:00"
       },
       {
-        "title": "广西打造微短剧精品生态 拓展东盟视听合作",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10747042.shtml",
-        "publishedAt": "2026-12-11T18:21:05.000+08:00"
+        "title": "新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747063.shtml",
+        "publishedAt": "2026-12-11T18:32:28.000+08:00"
       },
       {
-        "title": "中国铁矿石现货交易平台第十二届会员大会在北京召开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747046.shtml",
-        "publishedAt": "2026-12-11T18:20:59.000+08:00"
+        "title": "公安部派工作组赴柬埔寨与柬警方实地踏勘电诈园区",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747061.shtml",
+        "publishedAt": "2026-12-11T18:31:42.000+08:00"
       },
       {
-        "title": "广州口岸今年出入境人员超2000万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747044.shtml",
-        "publishedAt": "2026-12-11T18:20:51.000+08:00"
+        "title": "广西防城港峒中边民互市贸易区启动运营",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747058.shtml",
+        "publishedAt": "2026-12-11T18:29:18.000+08:00"
       },
       {
-        "title": "院士专家齐聚江苏阜宁 共议环保滤料产业“下一个十年”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747039.shtml",
-        "publishedAt": "2026-12-11T18:19:45.000+08:00"
+        "title": "“中国粮食国家队”北大荒：2026年粮食产量首次突破470亿斤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747052.shtml",
+        "publishedAt": "2026-12-11T18:27:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T18:30:02.493+08:00",
+    "fetchedAt": "2026-12-11T18:40:03.104+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 39,
-          "resetAt": "2026-12-11T19:19:22.000+08:00"
+          "resetAt": "2026-12-11T19:19:23.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T18:30:06.744+08:00",
+      "fetchedAt": "2026-12-11T18:40:07.886+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T18:30:06.747+08:00",
+      "fetchedAt": "2026-12-11T18:40:07.889+08:00",
       "error": null
     }
   }
