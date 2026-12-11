@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T13:40:08.561+08:00",
+  "updatedAt": "2026-12-11T13:50:08.822+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
+    "tempC": 7.9,
     "feelsLikeC": 5.2,
     "humidity": 66,
-    "windKph": 5.1,
+    "windKph": 5.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T13:40:08.561+08:00",
+    "observedAt": "2026-12-11T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T13:50:08.823+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京亦庄综合保税区开关一周年贸易额达162.87亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746807.shtml",
+        "publishedAt": "2026-12-11T13:46:34.000+08:00"
+      },
+      {
+        "title": "四川遂宁市欧美同学会举办“成渝之心・巴蜀同源”中意国际研学活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746805.shtml",
+        "publishedAt": "2026-12-11T13:41:44.000+08:00"
+      },
       {
         "title": "连续两年纳入民生实事 江西扎实推进“口袋体育公园”建设",
         "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746803.shtml",
@@ -33,19 +43,9 @@
         "title": "四川成都2026年“蓉城同心”大讲堂（第四期）暨民族团结进步促进法宣讲会圆满举办",
         "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746804.shtml",
         "publishedAt": "2026-12-11T13:32:52.000+08:00"
-      },
-      {
-        "title": "上市公司漳州行：推动优质资本与产业项目落地集聚",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746800.shtml",
-        "publishedAt": "2026-12-11T13:30:54.000+08:00"
-      },
-      {
-        "title": "伊春推出“林都冰雪秘境” 打造森林冰雪新地标",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746797.shtml",
-        "publishedAt": "2026-12-11T13:30:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T13:40:03.318+08:00",
+    "fetchedAt": "2026-12-11T13:50:02.981+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 15,
+          "usedPct": 16,
           "resetAt": "2026-12-11T14:19:05.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T13:40:07.315+08:00",
+      "fetchedAt": "2026-12-11T13:50:07.586+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T13:40:07.322+08:00",
+      "fetchedAt": "2026-12-11T13:50:07.593+08:00",
       "error": null
     }
   }
