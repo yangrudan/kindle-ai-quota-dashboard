@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T17:20:08.792+08:00",
+  "updatedAt": "2026-12-11T17:30:08.646+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -8,10 +8,10 @@ window.DASH_DATA = {
     "feelsLikeC": 5.8,
     "humidity": 79,
     "windKph": 0.3,
-    "windDir": "东南风",
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-11T17:20:08.792+08:00",
+    "observedAt": "2026-12-11T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-11T17:30:08.646+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国成功发射高分七号02星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746985.shtml",
-        "publishedAt": "2026-12-11T17:12:30.000+08:00"
+        "title": "国际油价跌至今年8月以来最低水平",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747002.shtml",
+        "publishedAt": "2026-12-11T17:22:08.000+08:00"
       },
       {
-        "title": "好评中国|顶压前行这一年，中国经济的底气从哪儿来",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746968.shtml",
-        "publishedAt": "2026-12-11T17:06:49.000+08:00"
+        "title": "一曲黄梅香四海",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747001.shtml",
+        "publishedAt": "2026-12-11T17:21:06.000+08:00"
       },
       {
-        "title": "我国首个饮用水水源地水质国标发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746980.shtml",
-        "publishedAt": "2026-12-11T17:04:19.000+08:00"
+        "title": "侨青筑梦 与时代同行——侨界新生代创新创业对接会活动侧记",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10746981.shtml",
+        "publishedAt": "2026-12-11T17:20:10.000+08:00"
       },
       {
-        "title": "吉林省立法护航“一张蓝图绘到底”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746976.shtml",
-        "publishedAt": "2026-12-11T17:02:29.000+08:00"
+        "title": "香薰污染堪比汽车尾气？真相来了！丨中新真探",
+        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746998.shtml",
+        "publishedAt": "2026-12-11T17:19:20.000+08:00"
       },
       {
-        "title": "全国首部梅花鹿产业省级法规落地吉林 明年5月施行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746975.shtml",
-        "publishedAt": "2026-12-11T17:02:23.000+08:00"
+        "title": "斯诺克单局限时赛：赵心童首轮出局 中国军团12人晋级64强",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746994.shtml",
+        "publishedAt": "2026-12-11T17:19:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T17:20:03.284+08:00",
+    "fetchedAt": "2026-12-11T17:30:03.312+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T17:20:07.751+08:00",
+      "fetchedAt": "2026-12-11T17:30:07.501+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T17:20:07.754+08:00",
+      "fetchedAt": "2026-12-11T17:30:07.504+08:00",
       "error": null
     }
   }
