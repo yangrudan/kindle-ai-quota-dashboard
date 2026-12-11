@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:40:08.387+08:00",
+  "updatedAt": "2026-12-11T23:50:10.225+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 7.3,
     "feelsLikeC": 4.9,
     "humidity": 87,
-    "windKph": 8.6,
+    "windKph": 8.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-11T23:40:08.387+08:00",
+    "observedAt": "2026-12-11T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-11T23:50:10.225+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "内地与澳门“跨境支付通”12月14日上线 支持双向即时跨境转账",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747269.shtml",
+        "publishedAt": "2026-12-11T23:40:29.000+08:00"
+      },
+      {
+        "title": "国家发改委部署明年重点任务 要求激活民间投资",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747268.shtml",
+        "publishedAt": "2026-12-11T23:40:23.000+08:00"
+      },
+      {
+        "title": "日本拟大幅增加未来5年防卫预算",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747266.shtml",
+        "publishedAt": "2026-12-11T23:39:15.000+08:00"
+      },
       {
         "title": "国际汽联主席：期待与中国在汽车可持续发展方面展开合作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747267.shtml",
@@ -28,24 +43,9 @@
         "title": "王毅会见英国首相国家安全事务顾问鲍威尔",
         "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747265.shtml",
         "publishedAt": "2026-12-11T23:37:47.000+08:00"
-      },
-      {
-        "title": "广西华侨博物馆建成开馆",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-11/10747264.shtml",
-        "publishedAt": "2026-12-11T23:37:21.000+08:00"
-      },
-      {
-        "title": "跨境支付通（内地-澳门）将上线 首批22家机构参与",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747263.shtml",
-        "publishedAt": "2026-12-11T23:36:21.000+08:00"
-      },
-      {
-        "title": "专家谈AI三重风险 提倡“敏捷治理”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747262.shtml",
-        "publishedAt": "2026-12-11T23:36:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T23:40:03.196+08:00",
+    "fetchedAt": "2026-12-11T23:50:03.680+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T04:40:08.000+08:00"
+          "resetAt": "2026-12-12T04:50:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T23:40:07.161+08:00",
+      "fetchedAt": "2026-12-11T23:50:08.653+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T23:40:07.164+08:00",
+      "fetchedAt": "2026-12-11T23:50:08.656+08:00",
       "error": null
     }
   }
