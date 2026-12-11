@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T22:10:09.463+08:00",
+  "updatedAt": "2026-12-11T22:20:09.383+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.1,
-    "feelsLikeC": 5.5,
+    "feelsLikeC": 5.4,
     "humidity": 88,
-    "windKph": 2.6,
+    "windKph": 3.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T22:10:09.463+08:00",
+    "observedAt": "2026-12-11T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T22:20:09.383+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从马背行医到讲台宣讲 新疆兵团七旬“最美五老”发挥余热育“新苗”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747168.shtml",
-        "publishedAt": "2026-12-11T22:06:06.000+08:00"
+        "title": "第七届广东省森林文化周活动在广东惠州举办",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747191.shtml",
+        "publishedAt": "2026-12-11T22:14:56.000+08:00"
       },
       {
-        "title": "“文心剑影”兵器专题展在杭州启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747158.shtml",
-        "publishedAt": "2026-12-11T22:05:06.000+08:00"
+        "title": "“多家车企智驾要收费”上热搜 智驾该收费还是继续免费？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746871.shtml",
+        "publishedAt": "2026-12-11T22:14:52.000+08:00"
       },
       {
-        "title": "第十八届广东省宋庆龄奖学金颁奖大会在广州举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-11/10747161.shtml",
-        "publishedAt": "2026-12-11T22:05:04.000+08:00"
+        "title": "（走进中国乡村）“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747177.shtml",
+        "publishedAt": "2026-12-11T22:14:30.000+08:00"
       },
       {
-        "title": "南开大学支教团西藏接力十余年 700余封书信连起“津藏情”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747160.shtml",
-        "publishedAt": "2026-12-11T22:05:00.000+08:00"
+        "title": "广西华侨博物馆建成开馆",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-11/10747189.shtml",
+        "publishedAt": "2026-12-11T22:13:10.000+08:00"
       },
       {
-        "title": "汉阳陵博物院“当年万里觅封侯”年度临展开展",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747157.shtml",
-        "publishedAt": "2026-12-11T22:04:54.000+08:00"
+        "title": "尿毒症患者大量食用橘子险些诱发心脏骤停？专家提醒",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746979.shtml",
+        "publishedAt": "2026-12-11T22:12:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T22:10:03.030+08:00",
+    "fetchedAt": "2026-12-11T22:20:03.463+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T03:10:08.000+08:00"
+          "resetAt": "2026-12-12T03:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T22:10:07.753+08:00",
+      "fetchedAt": "2026-12-11T22:20:08.322+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T22:10:07.757+08:00",
+      "fetchedAt": "2026-12-11T22:20:08.325+08:00",
       "error": null
     }
   }
