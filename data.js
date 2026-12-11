@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T14:10:08.635+08:00",
+  "updatedAt": "2026-12-11T14:20:08.736+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.9,
     "feelsLikeC": 5.3,
     "humidity": 67,
-    "windKph": 5.8,
+    "windKph": 5.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T14:10:08.635+08:00",
+    "observedAt": "2026-12-11T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T14:20:08.736+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北上追雪+南下避寒 广东正迎来冬游“双向热潮”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-11/10746811.shtml",
-        "publishedAt": "2026-12-11T14:06:48.000+08:00"
+        "title": "3D打印骨骼模型、手术机器人…… 治骨折用上黑科技",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746837.shtml",
+        "publishedAt": "2026-12-11T14:17:44.000+08:00"
       },
       {
-        "title": "从打一针到吞一片药 “方便”减重如何守住“不随便”底线",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746821.shtml",
-        "publishedAt": "2026-12-11T14:06:38.000+08:00"
+        "title": "把“大道理”说成“家常话” 草原小城宣传大使的“翻译”活儿",
+        "url": "https://www.chinanews.com.cn/mz/2026/12-11/10746835.shtml",
+        "publishedAt": "2026-12-11T14:17:38.000+08:00"
       },
       {
-        "title": "今年前11个月福建省对共建“一带一路”国家进出口规模超万亿元 进出口值、进口值创历史同期新高",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-11/10746827.shtml",
-        "publishedAt": "2026-12-11T14:05:50.000+08:00"
+        "title": "亚洲杯延期备战不停歇 国足本月底海口集结冬训",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746822.shtml",
+        "publishedAt": "2026-12-11T14:16:36.000+08:00"
       },
       {
-        "title": "中央定调楼市股市，同提一个字",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746820.shtml",
-        "publishedAt": "2026-12-11T14:05:16.000+08:00"
+        "title": "厨房小家电忙升级，老人用着方便吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746838.shtml",
+        "publishedAt": "2026-12-11T14:16:04.000+08:00"
       },
       {
-        "title": "保研辅导机构乱象调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746823.shtml",
-        "publishedAt": "2026-12-11T14:01:19.000+08:00"
+        "title": "独居老人遭遇电诈 女婿自学法律起诉银行获赔",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746832.shtml",
+        "publishedAt": "2026-12-11T14:15:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T14:10:02.675+08:00",
+    "fetchedAt": "2026-12-11T14:20:02.961+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 17,
-          "resetAt": "2026-12-11T14:19:05.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-11T19:19:23.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T14:10:07.462+08:00",
+      "fetchedAt": "2026-12-11T14:20:07.490+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T14:10:07.471+08:00",
+      "fetchedAt": "2026-12-11T14:20:07.495+08:00",
       "error": null
     }
   }
