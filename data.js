@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T08:10:08.717+08:00",
+  "updatedAt": "2026-12-11T08:20:07.974+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.5,
+    "tempC": 5.4,
     "feelsLikeC": 3.1,
-    "humidity": 75,
+    "humidity": 77,
     "windKph": 3.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-11T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-11T08:10:08.717+08:00",
+    "observedAt": "2026-12-11T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-11T08:20:07.974+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "下雪后，这些小地方最容易让人滑倒，很多人还不知道！",
+        "url": "https://www.chinanews.com.cn/life/2026/12-11/10746632.shtml",
+        "publishedAt": "2026-12-11T08:12:40.000+08:00"
+      },
       {
         "title": "孩子有4个表现需警惕先天性心脏病 这份提示请收好",
         "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746630.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "CBA常规赛：北京首钢队战胜长白山恩都里队",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213641.shtml",
         "publishedAt": "2026-12-11T07:45:48.000+08:00"
-      },
-      {
-        "title": "内塔尼亚胡，下台！艾森科特，任新总理；以色列政坛“一夜变天”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746627.shtml",
-        "publishedAt": "2026-12-11T07:44:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-11T08:10:03.535+08:00",
+    "fetchedAt": "2026-12-11T08:20:03.305+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T13:10:08.000+08:00"
+          "resetAt": "2026-12-11T13:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T08:10:07.551+08:00",
+      "fetchedAt": "2026-12-11T08:20:06.952+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-11T08:10:07.556+08:00",
+      "fetchedAt": "2026-12-11T08:20:06.960+08:00",
       "error": null
     }
   }
