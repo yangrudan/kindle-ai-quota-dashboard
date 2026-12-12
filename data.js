@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T05:50:06.947+08:00",
+  "updatedAt": "2026-12-13T06:00:08.435+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.5,
+    "tempC": 11.6,
     "feelsLikeC": 10.8,
     "humidity": 99,
-    "windKph": 7.6,
+    "windKph": 8.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T05:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T05:50:06.947+08:00",
+    "observedAt": "2026-12-13T06:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T06:00:08.435+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界羽联巡回赛总决赛：王祉怡、陈雨菲会师女单决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747647.shtml",
+        "publishedAt": "2026-12-13T05:57:14.000+08:00"
+      },
       {
         "title": "2026年泰国登革热病例累计逾4万例 年末疫情防控压力持续",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747646.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "人民锐评：读懂购物车里的2026",
         "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747642.shtml",
         "publishedAt": "2026-12-12T23:38:51.000+08:00"
-      },
-      {
-        "title": "青春华章·青知讲说人|青春这道题，他们这样作答",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747643.shtml",
-        "publishedAt": "2026-12-12T23:37:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T05:50:02.691+08:00",
+    "fetchedAt": "2026-12-13T06:00:02.708+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T10:50:06.000+08:00"
+          "resetAt": "2026-12-13T11:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T05:50:05.890+08:00",
+      "fetchedAt": "2026-12-13T06:00:07.204+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T05:50:05.894+08:00",
+      "fetchedAt": "2026-12-13T06:00:07.207+08:00",
       "error": null
     }
   }
