@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T08:20:08.552+08:00",
+  "updatedAt": "2026-12-12T08:30:09.037+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
-    "feelsLikeC": 5.9,
+    "tempC": 8.1,
+    "feelsLikeC": 6.1,
     "humidity": 79,
-    "windKph": 5.4,
-    "windDir": "东北风",
+    "windKph": 5.2,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T08:20:08.552+08:00",
+    "observedAt": "2026-12-12T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T08:30:09.037+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美军称在东太平洋对一艘“贩毒船”实施打击 致2人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747285.shtml",
+        "publishedAt": "2026-12-12T08:25:20.000+08:00"
+      },
       {
         "title": "“全麻一次，记忆力退三年”？真相来了",
         "url": "https://www.chinanews.com.cn/jk/2026/12-12/10747284.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美国密尔沃基市发生枪击案 造成人员死伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747281.shtml",
         "publishedAt": "2026-12-12T06:41:34.000+08:00"
-      },
-      {
-        "title": "法国国民议会否决对勒科尔尼政府的不信任动议",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747280.shtml",
-        "publishedAt": "2026-12-12T06:37:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T08:20:03.409+08:00",
+    "fetchedAt": "2026-12-12T08:30:03.251+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T13:20:08.000+08:00"
+          "resetAt": "2026-12-12T13:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T08:20:07.639+08:00",
+      "fetchedAt": "2026-12-12T08:30:07.906+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T08:20:07.642+08:00",
+      "fetchedAt": "2026-12-12T08:30:07.909+08:00",
       "error": null
     }
   }
