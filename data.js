@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T14:50:08.867+08:00",
+  "updatedAt": "2026-12-12T15:00:08.454+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.8,
-    "feelsLikeC": 11.2,
-    "humidity": 88,
-    "windKph": 4.2,
-    "windDir": "北风",
+    "tempC": 13,
+    "feelsLikeC": 11.8,
+    "humidity": 83,
+    "windKph": 8.2,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:50:08.867+08:00",
+    "observedAt": "2026-12-12T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T15:00:08.454+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山东省招考院回应艺考生睫毛被剪：相关人员受到严肃批评教育",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747415.shtml",
+        "publishedAt": "2026-12-12T14:51:27.000+08:00"
+      },
+      {
+        "title": "一路山海一路跑 2026宁德马拉松鸣枪开跑",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747414.shtml",
+        "publishedAt": "2026-12-12T14:48:52.000+08:00"
+      },
+      {
+        "title": "澳门举办“腾风展艺体操大汇演” 国家金牌运动员呈献精彩演出",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747412.shtml",
+        "publishedAt": "2026-12-12T14:47:54.000+08:00"
+      },
       {
         "title": "百支队伍齐聚湖南张家界 第四届“贺龙杯”湖南省气排球比赛开幕",
         "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747411.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "柬埔寨首家全本土资本国际医院在金边奠基",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747410.shtml",
         "publishedAt": "2026-12-12T14:46:40.000+08:00"
-      },
-      {
-        "title": "中国对世界经济的贡献正在跃升",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747417.shtml",
-        "publishedAt": "2026-12-12T14:46:32.000+08:00"
-      },
-      {
-        "title": "国际随笔丨这些中国乡村，何以“世界最佳”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747413.shtml",
-        "publishedAt": "2026-12-12T14:34:34.000+08:00"
-      },
-      {
-        "title": "特朗普的“私人度假村”，何以成为G20峰会主会场？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747409.shtml",
-        "publishedAt": "2026-12-12T14:30:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:50:03.175+08:00",
+    "fetchedAt": "2026-12-12T15:00:02.576+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:50:07.872+08:00",
+      "fetchedAt": "2026-12-12T15:00:07.127+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T14:50:07.875+08:00",
+      "fetchedAt": "2026-12-12T15:00:07.130+08:00",
       "error": null
     }
   }
