@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T13:40:07.668+08:00",
+  "updatedAt": "2026-12-12T13:50:09.273+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.7,
-    "feelsLikeC": 10.7,
-    "humidity": 78,
-    "windKph": 3.5,
+    "tempC": 11.9,
+    "feelsLikeC": 11,
+    "humidity": 77,
+    "windKph": 2.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T13:40:07.668+08:00",
+    "observedAt": "2026-12-12T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T13:50:09.273+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“算启万象·科创未来”人工智能赋能高质量发展论坛在京举行",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747387.shtml",
+        "publishedAt": "2026-12-12T13:41:09.000+08:00"
+      },
       {
         "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全新视角诠释家国情怀 电视剧《不见英雄花不开》正式开机",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747384.shtml",
         "publishedAt": "2026-12-12T13:31:06.000+08:00"
-      },
-      {
-        "title": "湾区XAIR大会：从“能动”到“好用” 具身智能加速进化",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747382.shtml",
-        "publishedAt": "2026-12-12T13:28:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T13:40:02.793+08:00",
+    "fetchedAt": "2026-12-12T13:50:03.527+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T18:40:07.000+08:00"
+          "resetAt": "2026-12-12T18:50:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-19T13:40:07.000+08:00"
+          "resetAt": "2026-12-19T13:50:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T13:40:06.716+08:00",
+      "fetchedAt": "2026-12-12T13:50:08.104+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T13:40:06.719+08:00",
+      "fetchedAt": "2026-12-12T13:50:08.107+08:00",
       "error": null
     }
   }
