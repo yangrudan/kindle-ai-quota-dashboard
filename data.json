@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:00:08.923+08:00",
+  "updatedAt": "2026-12-12T19:10:17.799+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-12T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T19:00:08.923+08:00",
+    "fetchedAt": "2026-12-12T19:10:17.799+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国美协全国地铁壁画和公共艺术大展邀观众“与美同行”",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-12/1213763.shtml",
+        "publishedAt": "2026-12-12T18:59:09.000+08:00"
+      },
+      {
+        "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747506.shtml",
+        "publishedAt": "2026-12-12T18:52:38.000+08:00"
+      },
+      {
+        "title": "一夜顶流：辽构、汉墓出圈记",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747507.shtml",
+        "publishedAt": "2026-12-12T18:50:11.000+08:00"
+      },
       {
         "title": "塞尔维亚一军工厂发生爆炸 残骸碎片散落一地",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-12/1213759.shtml",
@@ -28,24 +43,9 @@
         "title": "多所高校给师生发Token",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747504.shtml",
         "publishedAt": "2026-12-12T18:44:47.000+08:00"
-      },
-      {
-        "title": "商务部新闻发言人就约谈通用汽车等美国车企有关问题答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747502.shtml",
-        "publishedAt": "2026-12-12T18:28:10.000+08:00"
-      },
-      {
-        "title": "时政微观察丨从良好开局看中国经济的韧性与活力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747491.shtml",
-        "publishedAt": "2026-12-12T18:26:12.000+08:00"
-      },
-      {
-        "title": "“回到废墟上的家”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml",
-        "publishedAt": "2026-12-12T18:25:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T19:00:02.973+08:00",
+    "fetchedAt": "2026-12-12T19:10:12.416+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T00:00:08.000+08:00"
+          "resetAt": "2026-12-13T00:10:17.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T19:00:07.426+08:00",
+      "fetchedAt": "2026-12-12T19:10:16.906+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T19:00:07.429+08:00",
+      "fetchedAt": "2026-12-12T19:10:16.910+08:00",
       "error": null
     }
   }
