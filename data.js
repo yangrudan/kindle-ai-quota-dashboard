@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T12:20:08.419+08:00",
+  "updatedAt": "2026-12-12T12:30:08.166+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.4,
-    "feelsLikeC": 9.1,
+    "tempC": 10.7,
+    "feelsLikeC": 9.4,
     "humidity": 80,
-    "windKph": 3.6,
+    "windKph": 4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T12:20:08.419+08:00",
+    "observedAt": "2026-12-12T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T12:30:08.166+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海南锦绣世界文化周开幕 上演非遗主题服饰大秀",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747333.shtml",
+        "publishedAt": "2026-12-12T12:21:02.000+08:00"
+      },
       {
         "title": "辟谣：铁路畅行积分不会12月31日统一清零",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747345.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广西培育入境消费新增长点 离境退税网点突破千家",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747338.shtml",
         "publishedAt": "2026-12-12T11:57:13.000+08:00"
-      },
-      {
-        "title": "宋强太：5年来，铁路文艺百花竞放、硕果累累",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747340.shtml",
-        "publishedAt": "2026-12-12T11:56:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T12:20:02.869+08:00",
+    "fetchedAt": "2026-12-12T12:30:03.094+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T17:20:08.000+08:00"
+          "resetAt": "2026-12-12T17:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T12:20:07.502+08:00",
+      "fetchedAt": "2026-12-12T12:30:06.968+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T12:20:07.505+08:00",
+      "fetchedAt": "2026-12-12T12:30:06.971+08:00",
       "error": null
     }
   }
