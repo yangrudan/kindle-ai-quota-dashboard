@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T12:40:08.288+08:00",
+  "updatedAt": "2026-12-12T12:50:12.468+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.7,
-    "feelsLikeC": 9.4,
+    "tempC": 10.9,
+    "feelsLikeC": 9.6,
     "humidity": 80,
-    "windKph": 4,
+    "windKph": 4.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T12:40:08.288+08:00",
+    "observedAt": "2026-12-12T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T12:50:12.468+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“不以利益为重，大家才会把你当家人；只想挣钱，就别做医生” ，一对父子村医守了乡邻一辈子",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747350.shtml",
+        "publishedAt": "2026-12-12T12:32:31.000+08:00"
+      },
       {
         "title": "2026年侗年村晚·村歌盛典暨贵州村歌冬季展示活动举行",
         "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747341.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "辟谣：铁路畅行积分不会12月31日统一清零",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747345.shtml",
         "publishedAt": "2026-12-12T12:06:06.000+08:00"
-      },
-      {
-        "title": "闪评｜日本安保经费拟翻倍 军事扩张野心挤压民生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747344.shtml",
-        "publishedAt": "2026-12-12T12:04:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T12:40:02.680+08:00",
+    "fetchedAt": "2026-12-12T12:50:03.254+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T17:40:08.000+08:00"
+          "resetAt": "2026-12-12T17:50:12.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-19T12:40:08.000+08:00"
+          "resetAt": "2026-12-19T12:50:12.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T12:40:07.210+08:00",
+      "fetchedAt": "2026-12-12T12:50:11.246+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T12:40:07.213+08:00",
+      "fetchedAt": "2026-12-12T12:50:11.249+08:00",
       "error": null
     }
   }
