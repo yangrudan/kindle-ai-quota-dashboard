@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T09:00:09.525+08:00",
+  "updatedAt": "2026-12-12T09:10:09.542+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-12T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T09:00:09.525+08:00",
+    "fetchedAt": "2026-12-12T09:10:09.542+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "4项行动8个计划 《家庭教育发展“十五五”规划》印发",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747296.shtml",
+        "publishedAt": "2026-12-12T09:01:26.000+08:00"
+      },
+      {
+        "title": "中国人能飞，还能带你飞",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747295.shtml",
+        "publishedAt": "2026-12-12T08:59:09.000+08:00"
+      },
       {
         "title": "中国公民在美遇袭身亡案15岁嫌疑人关键听证会延期",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747291.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜大家都好，世界才能更美好",
         "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-12/news1077616.shtml",
         "publishedAt": "2026-12-12T08:45:48.000+08:00"
-      },
-      {
-        "title": "天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-12/10747287.shtml",
-        "publishedAt": "2026-12-12T08:34:48.000+08:00"
-      },
-      {
-        "title": "真的建议，别把装菜的塑料袋放进冰箱！",
-        "url": "https://www.chinanews.com.cn/life/2026/12-12/10747286.shtml",
-        "publishedAt": "2026-12-12T08:32:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T09:00:03.445+08:00",
+    "fetchedAt": "2026-12-12T09:10:03.382+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T14:00:09.000+08:00"
+          "resetAt": "2026-12-12T14:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T09:00:08.035+08:00",
+      "fetchedAt": "2026-12-12T09:10:08.315+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T09:00:08.038+08:00",
+      "fetchedAt": "2026-12-12T09:10:08.318+08:00",
       "error": null
     }
   }
