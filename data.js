@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T08:50:08.765+08:00",
+  "updatedAt": "2026-12-12T09:00:09.525+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.2,
-    "feelsLikeC": 6.2,
+    "tempC": 8.4,
+    "feelsLikeC": 6.5,
     "humidity": 80,
-    "windKph": 5.1,
+    "windKph": 4.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T08:50:08.765+08:00",
+    "observedAt": "2026-12-12T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T09:00:09.525+08:00",
     "error": null
   },
   "news": {
@@ -20,9 +20,19 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国公民在美遇袭身亡案15岁嫌疑人关键听证会延期",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747291.shtml",
+        "publishedAt": "2026-12-12T08:48:55.000+08:00"
+      },
+      {
         "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747290.shtml",
         "publishedAt": "2026-12-12T08:46:45.000+08:00"
+      },
+      {
+        "title": "习言道｜大家都好，世界才能更美好",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-12/news1077616.shtml",
+        "publishedAt": "2026-12-12T08:45:48.000+08:00"
       },
       {
         "title": "天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "真的建议，别把装菜的塑料袋放进冰箱！",
         "url": "https://www.chinanews.com.cn/life/2026/12-12/10747286.shtml",
         "publishedAt": "2026-12-12T08:32:34.000+08:00"
-      },
-      {
-        "title": "美军称在东太平洋对一艘“贩毒船”实施打击 致2人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747285.shtml",
-        "publishedAt": "2026-12-12T08:25:20.000+08:00"
-      },
-      {
-        "title": "“全麻一次，记忆力退三年”？真相来了",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-12/10747284.shtml",
-        "publishedAt": "2026-12-12T07:50:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T08:50:03.346+08:00",
+    "fetchedAt": "2026-12-12T09:00:03.445+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T13:50:08.000+08:00"
+          "resetAt": "2026-12-12T14:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T08:50:07.540+08:00",
+      "fetchedAt": "2026-12-12T09:00:08.035+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T08:50:07.543+08:00",
+      "fetchedAt": "2026-12-12T09:00:08.038+08:00",
       "error": null
     }
   }
