@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T20:50:18.263+08:00",
+  "updatedAt": "2026-12-12T21:00:08.814+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.5,
-    "feelsLikeC": 10,
+    "tempC": 11.4,
+    "feelsLikeC": 10.4,
     "humidity": 96,
-    "windKph": 12.1,
+    "windKph": 8.1,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T20:50:18.263+08:00",
+    "observedAt": "2026-12-12T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T21:00:08.814+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "外媒：塞尔维亚爆炸事故已致7人死亡 1300人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747567.shtml",
-        "publishedAt": "2026-12-12T20:44:20.000+08:00"
+        "title": "中国商务部约谈通用汽车等美国车企",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
+        "publishedAt": "2026-12-12T20:55:20.000+08:00"
       },
       {
-        "title": "培育和激发内需潜力——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747449.shtml",
-        "publishedAt": "2026-12-12T20:41:09.000+08:00"
+        "title": "甘肃“秦人第一陵园”添新“秦公礼乐器”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747539.shtml",
+        "publishedAt": "2026-12-12T20:55:08.000+08:00"
       },
       {
-        "title": "游客“林都”伊春邂逅冰瀑玫瑰浪漫",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747547.shtml",
-        "publishedAt": "2026-12-12T20:37:53.000+08:00"
+        "title": "中老两军合作协调委员会第十次会议在老挝举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747540.shtml",
+        "publishedAt": "2026-12-12T20:53:12.000+08:00"
       },
       {
-        "title": "2026传感器大会在河南郑州举办",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747485.shtml",
-        "publishedAt": "2026-12-12T20:36:35.000+08:00"
+        "title": "侵略者笔下的战争：长春高校打捞日本民间侵华战争罪证",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747535.shtml",
+        "publishedAt": "2026-12-12T20:50:52.000+08:00"
       },
       {
-        "title": "高端访谈丨专访世界贸易组织总干事伊维拉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747435.shtml",
-        "publishedAt": "2026-12-12T20:33:45.000+08:00"
+        "title": "湾区XAIR大会：AI进入下半场 专家称必须坚持长期主义",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747533.shtml",
+        "publishedAt": "2026-12-12T20:50:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T20:50:12.256+08:00",
+    "fetchedAt": "2026-12-12T21:00:04.325+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T01:50:18.000+08:00"
+          "resetAt": "2026-12-13T02:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T20:50:17.372+08:00",
+      "fetchedAt": "2026-12-12T21:00:07.604+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T20:50:17.376+08:00",
+      "fetchedAt": "2026-12-12T21:00:07.607+08:00",
       "error": null
     }
   }
