@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T14:00:07.797+08:00",
+  "updatedAt": "2026-12-12T14:10:08.113+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-12T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:00:07.797+08:00",
+    "fetchedAt": "2026-12-12T14:10:08.113+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "潇湘兴算力：永州布局绿能智算打造湘南具身智能产业高地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747398.shtml",
+        "publishedAt": "2026-12-12T14:03:26.000+08:00"
+      },
       {
         "title": "濮存昕领衔《建筑大师》首演二十周年纪念版登陆天津大剧院",
         "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747360.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
         "publishedAt": "2026-12-12T13:32:36.000+08:00"
-      },
-      {
-        "title": "武汉科研团队发现植物新种粉花石莲",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747386.shtml",
-        "publishedAt": "2026-12-12T13:31:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:00:02.914+08:00",
+    "fetchedAt": "2026-12-12T14:10:03.135+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 6,
           "resetAt": "2026-12-12T18:56:25.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:00:06.750+08:00",
+      "fetchedAt": "2026-12-12T14:10:07.017+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T14:00:06.753+08:00",
+      "fetchedAt": "2026-12-12T14:10:07.020+08:00",
       "error": null
     }
   }
