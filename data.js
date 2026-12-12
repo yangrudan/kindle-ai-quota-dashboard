@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T10:00:07.689+08:00",
+  "updatedAt": "2026-12-12T10:10:14.377+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-12T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T10:00:07.689+08:00",
+    "fetchedAt": "2026-12-12T10:10:14.377+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国威斯康星州一清真寺外发生枪击事件 致两亡一伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747311.shtml",
+        "publishedAt": "2026-12-12T09:55:29.000+08:00"
+      },
+      {
+        "title": "德国联邦议院通过燃油价格上限法案",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747302.shtml",
+        "publishedAt": "2026-12-12T09:55:25.000+08:00"
+      },
       {
         "title": "从“首单”到“回头客”：海南自贸港飞机维修的境外生意经",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747309.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2027年新增107种药品可由医保报销",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747310.shtml",
         "publishedAt": "2026-12-12T09:39:42.000+08:00"
-      },
-      {
-        "title": "全国基本实现生育保险政策范围内住院分娩“无自付”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747308.shtml",
-        "publishedAt": "2026-12-12T09:37:18.000+08:00"
-      },
-      {
-        "title": "国家医保局：截至11月底 共追回医保基金312亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747307.shtml",
-        "publishedAt": "2026-12-12T09:35:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T10:00:02.481+08:00",
+    "fetchedAt": "2026-12-12T10:10:08.406+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:00:07.000+08:00"
+          "resetAt": "2026-12-12T15:10:14.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T10:00:06.675+08:00",
+      "fetchedAt": "2026-12-12T10:10:13.043+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T10:00:06.678+08:00",
+      "fetchedAt": "2026-12-12T10:10:13.046+08:00",
       "error": null
     }
   }
