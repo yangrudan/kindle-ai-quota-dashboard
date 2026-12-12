@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T18:00:08.900+08:00",
+  "updatedAt": "2026-12-12T18:10:09.437+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-12T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T18:00:08.900+08:00",
+    "fetchedAt": "2026-12-12T18:10:09.438+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "塞尔维亚一军工厂爆炸“几乎被夷为平地” 已确认一名消防员殉职、700余人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747479.shtml",
+        "publishedAt": "2026-12-12T17:54:42.000+08:00"
+      },
+      {
+        "title": "2026年中央经济工作会议侧记",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747459.shtml",
+        "publishedAt": "2026-12-12T17:52:32.000+08:00"
+      },
       {
         "title": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2026“智创未来”福建文旅高质量发展研讨活动在泉州举办",
         "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747490.shtml",
         "publishedAt": "2026-12-12T17:41:50.000+08:00"
-      },
-      {
-        "title": "河南柘城：人造金刚石生产忙",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747482.shtml",
-        "publishedAt": "2026-12-12T17:41:46.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml",
-        "publishedAt": "2026-12-12T17:40:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T18:00:02.797+08:00",
+    "fetchedAt": "2026-12-12T18:10:03.419+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T18:00:07.488+08:00",
+      "fetchedAt": "2026-12-12T18:10:08.419+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T18:00:07.491+08:00",
+      "fetchedAt": "2026-12-12T18:10:08.422+08:00",
       "error": null
     }
   }
