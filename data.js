@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T07:30:08.280+08:00",
+  "updatedAt": "2026-12-13T07:40:09.700+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-13T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T07:30:08.280+08:00",
+    "fetchedAt": "2026-12-13T07:40:09.700+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播：南京大屠杀死难者国家公祭日：勿忘国殇 以史砺行",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-13/10747653.shtml",
+        "publishedAt": "2026-12-13T07:30:51.000+08:00"
+      },
       {
         "title": "12月13日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-13/10747652.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以色列总理任命新任驻美大使",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747649.shtml",
         "publishedAt": "2026-12-13T05:59:52.000+08:00"
-      },
-      {
-        "title": "全球有记录在世最长寿老人卡特哈姆离世 享年117岁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml",
-        "publishedAt": "2026-12-13T05:58:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T07:30:02.899+08:00",
+    "fetchedAt": "2026-12-13T07:40:02.849+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T12:30:08.000+08:00"
+          "resetAt": "2026-12-13T12:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T07:30:07.354+08:00",
+      "fetchedAt": "2026-12-13T07:40:08.396+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T07:30:07.357+08:00",
+      "fetchedAt": "2026-12-13T07:40:08.400+08:00",
       "error": null
     }
   }
