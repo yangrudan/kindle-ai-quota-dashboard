@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T16:20:10.235+08:00",
+  "updatedAt": "2026-12-12T16:30:08.016+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 13.1,
-    "feelsLikeC": 12.1,
-    "humidity": 81,
-    "windKph": 6.7,
+    "tempC": 12.7,
+    "feelsLikeC": 11.7,
+    "humidity": 84,
+    "windKph": 6.9,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T16:20:10.235+08:00",
+    "observedAt": "2026-12-12T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T16:30:08.016+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "《喜人奇妙夜3》开播 马东：喜剧创作的“愿心”无法被AI替代",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747450.shtml",
+        "publishedAt": "2026-12-12T16:25:50.000+08:00"
+      },
+      {
+        "title": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747451.shtml",
+        "publishedAt": "2026-12-12T16:25:14.000+08:00"
+      },
       {
         "title": "壹时评：读懂高质量发展的底气和信心",
         "url": "https://www.chinanews.com.cn/ll/2026/12-12/10747447.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
         "publishedAt": "2026-12-12T16:04:14.000+08:00"
-      },
-      {
-        "title": "从“三不管”到“一起管” 这里如何共建统一大市场？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747444.shtml",
-        "publishedAt": "2026-12-12T16:02:20.000+08:00"
-      },
-      {
-        "title": "海外客商看中国航展：创新规模与系统能力令人赞叹",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747441.shtml",
-        "publishedAt": "2026-12-12T15:56:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T16:20:03.065+08:00",
+    "fetchedAt": "2026-12-12T16:30:03.003+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T16:20:07.541+08:00",
+      "fetchedAt": "2026-12-12T16:30:07.032+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T16:20:07.544+08:00",
+      "fetchedAt": "2026-12-12T16:30:07.035+08:00",
       "error": null
     }
   }
