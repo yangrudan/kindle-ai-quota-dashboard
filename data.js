@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T13:10:07.971+08:00",
+  "updatedAt": "2026-12-12T13:20:07.754+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.2,
-    "feelsLikeC": 9.9,
+    "tempC": 11.4,
+    "feelsLikeC": 10.2,
     "humidity": 79,
-    "windKph": 4.6,
+    "windKph": 4.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T13:10:07.971+08:00",
+    "observedAt": "2026-12-12T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T13:20:07.754+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "斯诺克单局限时赛：白雨露连胜两场创历史 中国9人晋级32强",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747366.shtml",
-        "publishedAt": "2026-12-12T13:01:19.000+08:00"
+        "title": "六重胜境赏琼花 “雾凇之都”吉林市升级赏凇体验迎客",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747379.shtml",
+        "publishedAt": "2026-12-12T13:13:21.000+08:00"
       },
       {
-        "title": "学者：“一带一路”合作理念应从建设思维转向全生命周期思维",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-12/10747365.shtml",
-        "publishedAt": "2026-12-12T12:58:16.000+08:00"
+        "title": "天津铁路运输法院发布白皮书 实质化解环保行政争议",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747378.shtml",
+        "publishedAt": "2026-12-12T13:13:13.000+08:00"
       },
       {
-        "title": "海口让数据“活”起来 数字产业“链”起来",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747363.shtml",
-        "publishedAt": "2026-12-12T12:56:42.000+08:00"
+        "title": "中国文化产业投资年会举办 515亿元文投基金签约发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747377.shtml",
+        "publishedAt": "2026-12-12T13:11:29.000+08:00"
       },
       {
-        "title": "安徽创新“产业链+涉外法律服务”模式 为皖企出海护航",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747361.shtml",
-        "publishedAt": "2026-12-12T12:55:14.000+08:00"
+        "title": "冀鄂两省公安侦破4起涉敏感化学品案件 嫌疑人向境外销售兴奋剂",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747374.shtml",
+        "publishedAt": "2026-12-12T13:10:47.000+08:00"
       },
       {
-        "title": "美国会参议院通过短期政府支出法案",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747364.shtml",
-        "publishedAt": "2026-12-12T12:54:44.000+08:00"
+        "title": "第五届链博会在巴西推介 巴企冀对华产业链合作",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747354.shtml",
+        "publishedAt": "2026-12-12T13:07:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T13:10:02.890+08:00",
+    "fetchedAt": "2026-12-12T13:20:02.748+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T18:10:07.000+08:00"
+          "resetAt": "2026-12-12T18:20:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-19T13:10:07.000+08:00"
+          "resetAt": "2026-12-19T13:20:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T13:10:06.414+08:00",
+      "fetchedAt": "2026-12-12T13:20:06.690+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T13:10:06.418+08:00",
+      "fetchedAt": "2026-12-12T13:20:06.694+08:00",
       "error": null
     }
   }
