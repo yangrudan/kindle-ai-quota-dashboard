@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T09:30:09.031+08:00",
+  "updatedAt": "2026-12-12T09:40:08.773+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-12T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T09:30:09.031+08:00",
+    "fetchedAt": "2026-12-12T09:40:08.773+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国居民医保个人缴费三年不涨 财政补助三年连涨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747306.shtml",
+        "publishedAt": "2026-12-12T09:33:43.000+08:00"
+      },
+      {
+        "title": "中东部大范围雨雪冰冻天气开启 多地气温将全天处于冰点之下",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747305.shtml",
+        "publishedAt": "2026-12-12T09:30:15.000+08:00"
+      },
       {
         "title": "“星星很大”的云南丽江进入最佳观星季 10条观星线路供选",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747303.shtml",
@@ -30,22 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-12T09:23:27.000+08:00"
       },
       {
-        "title": "从蓝天盛会到产业蓝海：珠海借中国航展撬动航空全产业链",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747298.shtml",
-        "publishedAt": "2026-12-12T09:20:49.000+08:00"
-      },
-      {
-        "title": "香港建筑及工程全部专业领域被纳入内地职称评价机制",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747297.shtml",
-        "publishedAt": "2026-12-12T09:18:47.000+08:00"
-      },
-      {
-        "title": "WTT香港总决赛：王楚钦晋级男单八强",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747293.shtml",
-        "publishedAt": "2026-12-12T09:13:22.000+08:00"
+        "title": "王楚钦回应连续两天一日双赛：不需要过度解读",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747304.shtml",
+        "publishedAt": "2026-12-12T09:23:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T09:30:03.147+08:00",
+    "fetchedAt": "2026-12-12T09:40:02.798+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T14:30:08.000+08:00"
+          "resetAt": "2026-12-12T14:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T09:30:07.825+08:00",
+      "fetchedAt": "2026-12-12T09:40:07.812+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T09:30:07.828+08:00",
+      "fetchedAt": "2026-12-12T09:40:07.815+08:00",
       "error": null
     }
   }
