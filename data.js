@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T10:40:08.635+08:00",
+  "updatedAt": "2026-12-12T10:50:09.118+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 8.9,
     "feelsLikeC": 7,
-    "humidity": 81,
-    "windKph": 5.5,
+    "humidity": 82,
+    "windKph": 6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T10:40:08.635+08:00",
+    "observedAt": "2026-12-12T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T10:50:09.118+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本政府强军扩武引各界担忧：“战争的脚步声正在逼近”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747329.shtml",
-        "publishedAt": "2026-12-12T10:32:19.000+08:00"
+        "title": "“中国味道”推介活动在尼泊尔举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747330.shtml",
+        "publishedAt": "2026-12-12T10:43:05.000+08:00"
       },
       {
-        "title": "从手织玫瑰到仿生手 外方学员感知中国助残实践",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747326.shtml",
-        "publishedAt": "2026-12-12T10:32:11.000+08:00"
+        "title": "“中国味道·旅途有味”主题推介会在巴黎举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747328.shtml",
+        "publishedAt": "2026-12-12T10:42:21.000+08:00"
       },
       {
-        "title": "公安部公布4起涉敏感化学品典型案件",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747323.shtml",
-        "publishedAt": "2026-12-12T10:31:47.000+08:00"
+        "title": "泽连斯基称乌方支持节日停火 俄乌拟交换3404名被俘人员",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747324.shtml",
+        "publishedAt": "2026-12-12T10:42:13.000+08:00"
       },
       {
-        "title": "2026年豫非经贸合作洽谈会在北京举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747325.shtml",
-        "publishedAt": "2026-12-12T10:30:22.000+08:00"
+        "title": "中央气象台：12月12日起中东部将有低温雨雪冰冻天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747288.shtml",
+        "publishedAt": "2026-12-12T10:39:45.000+08:00"
       },
       {
-        "title": "湖南娄底南站一旅客衣服被车门夹住 官方通报",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747301.shtml",
-        "publishedAt": "2026-12-12T10:30:04.000+08:00"
+        "title": "2026年（第六届）海南锦绣世界文化周开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747327.shtml",
+        "publishedAt": "2026-12-12T10:34:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T10:40:03.088+08:00",
+    "fetchedAt": "2026-12-12T10:50:03.609+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:40:08.000+08:00"
+          "resetAt": "2026-12-12T15:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T10:40:07.720+08:00",
+      "fetchedAt": "2026-12-12T10:50:07.685+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T10:40:07.723+08:00",
+      "fetchedAt": "2026-12-12T10:50:07.688+08:00",
       "error": null
     }
   }
