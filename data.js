@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T19:20:09.595+08:00",
+  "updatedAt": "2026-12-12T19:30:09.031+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 11.5,
-    "feelsLikeC": 10.2,
+    "feelsLikeC": 10.1,
     "humidity": 95,
-    "windKph": 10.6,
+    "windKph": 11.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T19:20:09.596+08:00",
+    "observedAt": "2026-12-12T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T19:30:09.031+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "探访百年西澳中华会馆：华社的守望与新生",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747498.shtml",
-        "publishedAt": "2026-12-12T19:12:15.000+08:00"
+        "title": "上下游配套技术集中亮相中国航展 国产航空产业链呈现哪些新特点？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747529.shtml",
+        "publishedAt": "2026-12-12T19:21:23.000+08:00"
       },
       {
-        "title": "2026年流行语里的中国经济新动能（每周经济评论）",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747519.shtml",
-        "publishedAt": "2026-12-12T19:11:43.000+08:00"
+        "title": "从“看展品”到“懂礼仪” 上博教育嘉年华让文明观展成为习惯",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747521.shtml",
+        "publishedAt": "2026-12-12T19:18:49.000+08:00"
       },
       {
-        "title": "马来西亚东海岸铁路首段工程正式开通运营",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747510.shtml",
-        "publishedAt": "2026-12-12T19:09:50.000+08:00"
+        "title": "湖北启动低温雨雪冰冻灾害四级应急响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747515.shtml",
+        "publishedAt": "2026-12-12T19:18:23.000+08:00"
       },
       {
-        "title": "从“单一感知”到“感算一体” 中国智能传感器加速链接AI新赛道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747497.shtml",
-        "publishedAt": "2026-12-12T19:09:04.000+08:00"
+        "title": "“百万英才汇南粤”2026秋招吸引逾20万名青年报名",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747513.shtml",
+        "publishedAt": "2026-12-12T19:18:17.000+08:00"
       },
       {
-        "title": "中国美协全国地铁壁画和公共艺术大展邀观众“与美同行”",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-12/1213763.shtml",
-        "publishedAt": "2026-12-12T18:59:09.000+08:00"
+        "title": "外媒：塞尔维亚爆炸事故已致超1000人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747526.shtml",
+        "publishedAt": "2026-12-12T19:18:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T19:20:03.605+08:00",
+    "fetchedAt": "2026-12-12T19:30:03.172+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T00:20:09.000+08:00"
+          "resetAt": "2026-12-13T00:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T19:20:08.265+08:00",
+      "fetchedAt": "2026-12-12T19:30:07.845+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T19:20:08.268+08:00",
+      "fetchedAt": "2026-12-12T19:30:07.848+08:00",
       "error": null
     }
   }
