@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T14:30:19.661+08:00",
+  "updatedAt": "2026-12-12T14:40:08.716+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.1,
+    "tempC": 12,
     "feelsLikeC": 11.3,
-    "humidity": 80,
-    "windKph": 2.9,
+    "humidity": 84,
+    "windKph": 3.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:30:19.661+08:00",
+    "observedAt": "2026-12-12T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T14:40:08.716+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北海道政界人士：日本政府在北海道部署导弹加剧紧张局势",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747406.shtml",
-        "publishedAt": "2026-12-12T14:25:33.000+08:00"
+        "title": "国际随笔丨这些中国乡村，何以“世界最佳”？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747413.shtml",
+        "publishedAt": "2026-12-12T14:34:34.000+08:00"
       },
       {
-        "title": "防卫预算创新高 远程导弹进驻 日本“再军事化”步伐加快",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747404.shtml",
-        "publishedAt": "2026-12-12T14:22:05.000+08:00"
+        "title": "特朗普的“私人度假村”，何以成为G20峰会主会场？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747409.shtml",
+        "publishedAt": "2026-12-12T14:30:01.000+08:00"
       },
       {
-        "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747403.shtml",
-        "publishedAt": "2026-12-12T14:17:31.000+08:00"
+        "title": "长春经银川至芒市航线开通 搭建东北通往滇西空中走廊",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747408.shtml",
+        "publishedAt": "2026-12-12T14:29:23.000+08:00"
       },
       {
-        "title": "交通运输部启动低温雨雪冰冻三级防御响应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747402.shtml",
-        "publishedAt": "2026-12-12T14:16:47.000+08:00"
+        "title": "联动文旅业态 第七届庐山国际爱情电影周将打造爱情文旅场景",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747407.shtml",
+        "publishedAt": "2026-12-12T14:28:31.000+08:00"
       },
       {
-        "title": "西藏阿里发布公告：严禁非法穿越羌塘国家级自然保护区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747359.shtml",
-        "publishedAt": "2026-12-12T14:14:25.000+08:00"
+        "title": "以汉语为桥话交流 2026江西高校人文交流周闭幕",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747405.shtml",
+        "publishedAt": "2026-12-12T14:28:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:30:12.595+08:00",
+    "fetchedAt": "2026-12-12T14:40:02.604+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:30:17.836+08:00",
+      "fetchedAt": "2026-12-12T14:40:07.485+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T14:30:17.839+08:00",
+      "fetchedAt": "2026-12-12T14:40:07.489+08:00",
       "error": null
     }
   }
