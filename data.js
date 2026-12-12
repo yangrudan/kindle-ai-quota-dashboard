@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T22:40:09.053+08:00",
+  "updatedAt": "2026-12-12T22:50:08.664+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
     "tempC": 11.5,
-    "feelsLikeC": 10.3,
+    "feelsLikeC": 10.2,
     "humidity": 97,
-    "windKph": 10.1,
+    "windKph": 10.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T22:40:09.053+08:00",
+    "observedAt": "2026-12-12T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T22:50:08.665+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml",
+        "publishedAt": "2026-12-12T22:37:56.000+08:00"
+      },
       {
         "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
         "publishedAt": "2026-12-12T22:28:41.000+08:00"
-      },
-      {
-        "title": "旅澳艺术家陈妍音：以笔墨心境，寻艺术本心",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747614.shtml",
-        "publishedAt": "2026-12-12T22:27:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T22:40:03.405+08:00",
+    "fetchedAt": "2026-12-12T22:50:03.322+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T03:40:08.000+08:00"
+          "resetAt": "2026-12-13T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T22:40:07.585+08:00",
+      "fetchedAt": "2026-12-12T22:50:07.645+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T22:40:07.588+08:00",
+      "fetchedAt": "2026-12-12T22:50:07.648+08:00",
       "error": null
     }
   }
