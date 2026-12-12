@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T14:40:08.716+08:00",
+  "updatedAt": "2026-12-12T14:50:08.867+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12,
-    "feelsLikeC": 11.3,
-    "humidity": 84,
-    "windKph": 3.4,
+    "tempC": 11.8,
+    "feelsLikeC": 11.2,
+    "humidity": 88,
+    "windKph": 4.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:40:08.716+08:00",
+    "observedAt": "2026-12-12T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T14:50:08.867+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "百支队伍齐聚湖南张家界 第四届“贺龙杯”湖南省气排球比赛开幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747411.shtml",
+        "publishedAt": "2026-12-12T14:46:46.000+08:00"
+      },
+      {
+        "title": "柬埔寨首家全本土资本国际医院在金边奠基",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747410.shtml",
+        "publishedAt": "2026-12-12T14:46:40.000+08:00"
+      },
+      {
+        "title": "中国对世界经济的贡献正在跃升",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747417.shtml",
+        "publishedAt": "2026-12-12T14:46:32.000+08:00"
+      },
       {
         "title": "国际随笔丨这些中国乡村，何以“世界最佳”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747413.shtml",
@@ -28,24 +43,9 @@
         "title": "特朗普的“私人度假村”，何以成为G20峰会主会场？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747409.shtml",
         "publishedAt": "2026-12-12T14:30:01.000+08:00"
-      },
-      {
-        "title": "长春经银川至芒市航线开通 搭建东北通往滇西空中走廊",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747408.shtml",
-        "publishedAt": "2026-12-12T14:29:23.000+08:00"
-      },
-      {
-        "title": "联动文旅业态 第七届庐山国际爱情电影周将打造爱情文旅场景",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747407.shtml",
-        "publishedAt": "2026-12-12T14:28:31.000+08:00"
-      },
-      {
-        "title": "以汉语为桥话交流 2026江西高校人文交流周闭幕",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747405.shtml",
-        "publishedAt": "2026-12-12T14:28:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:40:02.604+08:00",
+    "fetchedAt": "2026-12-12T14:50:03.175+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:40:07.485+08:00",
+      "fetchedAt": "2026-12-12T14:50:07.872+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T14:40:07.489+08:00",
+      "fetchedAt": "2026-12-12T14:50:07.875+08:00",
       "error": null
     }
   }
