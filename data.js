@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T22:50:08.664+08:00",
+  "updatedAt": "2026-12-12T23:00:08.836+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 11.5,
     "feelsLikeC": 10.2,
     "humidity": 97,
-    "windKph": 10.3,
+    "windKph": 10.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T22:50:08.665+08:00",
+    "observedAt": "2026-12-12T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T23:00:08.836+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "西藏隆子：千里取“医”经 常隆续“医”缘",
+        "url": "https://www.chinanews.com.cn/mz/2026/12-12/10747627.shtml",
+        "publishedAt": "2026-12-12T22:51:58.000+08:00"
+      },
       {
         "title": "定调2027 中国经济这样干丨筑牢“三农”基本盘 增强发展底气和信心",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747626.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "一铺一折一冲一泡见真功 山西餐饮饭店服务业精英角逐“技能状元”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747616.shtml",
         "publishedAt": "2026-12-12T22:30:25.000+08:00"
-      },
-      {
-        "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
-        "publishedAt": "2026-12-12T22:28:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T22:50:03.322+08:00",
+    "fetchedAt": "2026-12-12T23:00:03.554+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T03:50:08.000+08:00"
+          "resetAt": "2026-12-13T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T22:50:07.645+08:00",
+      "fetchedAt": "2026-12-12T23:00:07.572+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T22:50:07.648+08:00",
+      "fetchedAt": "2026-12-12T23:00:07.575+08:00",
       "error": null
     }
   }
