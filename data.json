@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T14:10:08.113+08:00",
+  "updatedAt": "2026-12-12T14:20:08.636+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
+    "description": "雨",
+    "iconKey": "rain",
     "tempC": 12.1,
-    "feelsLikeC": 11.2,
-    "humidity": 78,
-    "windKph": 2.5,
+    "feelsLikeC": 11.3,
+    "humidity": 80,
+    "windKph": 2.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T14:10:08.113+08:00",
+    "observedAt": "2026-12-12T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T14:20:08.636+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "西藏阿里发布公告：严禁非法穿越羌塘国家级自然保护区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747359.shtml",
+        "publishedAt": "2026-12-12T14:14:25.000+08:00"
+      },
+      {
+        "title": "福州新增一条至新加坡往返定期直飞航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747401.shtml",
+        "publishedAt": "2026-12-12T14:09:50.000+08:00"
+      },
+      {
+        "title": "以“村气排”为媒 全国600余名球友汇聚闽南小城切磋球艺",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747400.shtml",
+        "publishedAt": "2026-12-12T14:08:44.000+08:00"
+      },
+      {
+        "title": "（侨乡新貌）从“搬运风味”到深耕制造 侨乡青田开拓侨贸新空间",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747399.shtml",
+        "publishedAt": "2026-12-12T14:08:40.000+08:00"
+      },
+      {
         "title": "潇湘兴算力：永州布局绿能智算打造湘南具身智能产业高地",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747398.shtml",
         "publishedAt": "2026-12-12T14:03:26.000+08:00"
-      },
-      {
-        "title": "濮存昕领衔《建筑大师》首演二十周年纪念版登陆天津大剧院",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747360.shtml",
-        "publishedAt": "2026-12-12T13:50:45.000+08:00"
-      },
-      {
-        "title": "临床试验乱象背后：谁来为受试者的安全“兜底”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747394.shtml",
-        "publishedAt": "2026-12-12T13:46:01.000+08:00"
-      },
-      {
-        "title": "“算启万象·科创未来”人工智能赋能高质量发展论坛在京举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747387.shtml",
-        "publishedAt": "2026-12-12T13:41:09.000+08:00"
-      },
-      {
-        "title": "微短剧专项治理新规落地 平台内容推荐发生了什么变化？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747389.shtml",
-        "publishedAt": "2026-12-12T13:32:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T14:10:03.135+08:00",
+    "fetchedAt": "2026-12-12T14:20:02.843+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T14:10:07.017+08:00",
+      "fetchedAt": "2026-12-12T14:20:07.184+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T14:10:07.020+08:00",
+      "fetchedAt": "2026-12-12T14:20:07.187+08:00",
       "error": null
     }
   }
