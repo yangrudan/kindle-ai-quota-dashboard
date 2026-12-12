@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T22:30:07.517+08:00",
+  "updatedAt": "2026-12-12T22:40:09.053+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-12T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T22:30:07.518+08:00",
+    "fetchedAt": "2026-12-12T22:40:09.053+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "育衡高等教育论坛在沪举办 共话教育强国与数智新财经高质量发展",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747612.shtml",
-        "publishedAt": "2026-12-12T22:06:52.000+08:00"
+        "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
+        "publishedAt": "2026-12-12T22:32:17.000+08:00"
       },
       {
-        "title": "西安事变90周年：民众瞻仰旧址重温历史",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747610.shtml",
-        "publishedAt": "2026-12-12T22:05:52.000+08:00"
+        "title": "巴彦淖尔百年乡土年俗进城 冬日年猪宴烹出浓浓河套年味",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747617.shtml",
+        "publishedAt": "2026-12-12T22:31:41.000+08:00"
       },
       {
-        "title": "民生调查局|海狸家跑了，牙套还在孩子们嘴里",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747608.shtml",
-        "publishedAt": "2026-12-12T21:50:19.000+08:00"
+        "title": "一铺一折一冲一泡见真功 山西餐饮饭店服务业精英角逐“技能状元”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747616.shtml",
+        "publishedAt": "2026-12-12T22:30:25.000+08:00"
       },
       {
-        "title": "联播+｜定调2027：新部署里的民生主线",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747607.shtml",
-        "publishedAt": "2026-12-12T21:49:47.000+08:00"
+        "title": "一条牛仔裤的突围：广西“世界裤都”逐绿向新",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747615.shtml",
+        "publishedAt": "2026-12-12T22:28:41.000+08:00"
       },
       {
-        "title": "我眼中的习主席｜一位可靠的伙伴",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747587.shtml",
-        "publishedAt": "2026-12-12T21:47:49.000+08:00"
+        "title": "旅澳艺术家陈妍音：以笔墨心境，寻艺术本心",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747614.shtml",
+        "publishedAt": "2026-12-12T22:27:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T22:30:02.818+08:00",
+    "fetchedAt": "2026-12-12T22:40:03.405+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T03:30:07.000+08:00"
+          "resetAt": "2026-12-13T03:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T22:30:06.621+08:00",
+      "fetchedAt": "2026-12-12T22:40:07.585+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T22:30:06.624+08:00",
+      "fetchedAt": "2026-12-12T22:40:07.588+08:00",
       "error": null
     }
   }
