@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T08:40:08.613+08:00",
+  "updatedAt": "2026-12-12T08:50:08.765+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 6.1,
-    "humidity": 79,
-    "windKph": 5.2,
+    "tempC": 8.2,
+    "feelsLikeC": 6.2,
+    "humidity": 80,
+    "windKph": 5.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T08:40:08.613+08:00",
+    "observedAt": "2026-12-12T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T08:50:08.765+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "因政府机构遭到网络攻击 美国马里兰州进入紧急状态",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747290.shtml",
+        "publishedAt": "2026-12-12T08:46:45.000+08:00"
+      },
+      {
+        "title": "天冷情绪低落、入睡困难？3个时段调理方案+3类危险信号，建议收藏",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-12/10747287.shtml",
+        "publishedAt": "2026-12-12T08:34:48.000+08:00"
+      },
+      {
+        "title": "真的建议，别把装菜的塑料袋放进冰箱！",
+        "url": "https://www.chinanews.com.cn/life/2026/12-12/10747286.shtml",
+        "publishedAt": "2026-12-12T08:32:34.000+08:00"
+      },
       {
         "title": "美军称在东太平洋对一艘“贩毒船”实施打击 致2人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747285.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "“全麻一次，记忆力退三年”？真相来了",
         "url": "https://www.chinanews.com.cn/jk/2026/12-12/10747284.shtml",
         "publishedAt": "2026-12-12T07:50:32.000+08:00"
-      },
-      {
-        "title": "12月12日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-12/10747283.shtml",
-        "publishedAt": "2026-12-12T06:56:57.000+08:00"
-      },
-      {
-        "title": "冯德莱恩：欧盟各国代表同意对俄第22轮制裁方案",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747282.shtml",
-        "publishedAt": "2026-12-12T06:42:52.000+08:00"
-      },
-      {
-        "title": "美国密尔沃基市发生枪击案 造成人员死伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747281.shtml",
-        "publishedAt": "2026-12-12T06:41:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T08:40:02.931+08:00",
+    "fetchedAt": "2026-12-12T08:50:03.346+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T13:40:08.000+08:00"
+          "resetAt": "2026-12-12T13:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T08:40:06.726+08:00",
+      "fetchedAt": "2026-12-12T08:50:07.540+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T08:40:06.729+08:00",
+      "fetchedAt": "2026-12-12T08:50:07.543+08:00",
       "error": null
     }
   }
