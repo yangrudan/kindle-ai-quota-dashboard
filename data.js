@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T11:40:07.636+08:00",
+  "updatedAt": "2026-12-12T11:50:08.509+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.5,
-    "feelsLikeC": 7.9,
-    "humidity": 82,
-    "windKph": 5.1,
+    "tempC": 9.9,
+    "feelsLikeC": 8.4,
+    "humidity": 81,
+    "windKph": 4.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T11:40:07.637+08:00",
+    "observedAt": "2026-12-12T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-12T11:50:08.509+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "两岸交流门户厦门翔安国际机场将于2027年1月投用",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747337.shtml",
+        "publishedAt": "2026-12-12T11:45:24.000+08:00"
+      },
       {
         "title": "经纬线·三个引擎 一盘大棋｜京津冀协同发展",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747318.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“中国味道”推介活动在尼泊尔举行",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747330.shtml",
         "publishedAt": "2026-12-12T10:43:05.000+08:00"
-      },
-      {
-        "title": "“中国味道·旅途有味”主题推介会在巴黎举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747328.shtml",
-        "publishedAt": "2026-12-12T10:42:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T11:40:03.275+08:00",
+    "fetchedAt": "2026-12-12T11:50:02.762+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:40:07.000+08:00"
+          "resetAt": "2026-12-12T16:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T11:40:06.516+08:00",
+      "fetchedAt": "2026-12-12T11:50:07.178+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T11:40:06.519+08:00",
+      "fetchedAt": "2026-12-12T11:50:07.181+08:00",
       "error": null
     }
   }
