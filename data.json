@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:00:08.603+08:00",
+  "updatedAt": "2026-12-12T17:10:09.222+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-12T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T17:00:08.603+08:00",
+    "fetchedAt": "2026-12-12T17:10:09.222+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江西省委原常委、宣传部原部长卢小青被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747467.shtml",
+        "publishedAt": "2026-12-12T17:02:28.000+08:00"
+      },
+      {
+        "title": "东西问丨马丁·乔赞帕：从移动支付到AI，中美合作机遇何在？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-12/10747457.shtml",
+        "publishedAt": "2026-12-12T16:58:49.000+08:00"
+      },
       {
         "title": "琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747455.shtml",
@@ -33,19 +43,9 @@
         "title": "美参议院通过临时预算案以避免联邦政府“停摆”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747432.shtml",
         "publishedAt": "2026-12-12T16:28:56.000+08:00"
-      },
-      {
-        "title": "“风景与记忆——第三届中澳对话展”在悉尼举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747442.shtml",
-        "publishedAt": "2026-12-12T16:28:50.000+08:00"
-      },
-      {
-        "title": "《喜人奇妙夜3》开播 马东：喜剧创作的“愿心”无法被AI替代",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747450.shtml",
-        "publishedAt": "2026-12-12T16:25:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T17:00:03.363+08:00",
+    "fetchedAt": "2026-12-12T17:10:03.444+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T17:00:07.434+08:00",
+      "fetchedAt": "2026-12-12T17:10:08.323+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T17:00:07.437+08:00",
+      "fetchedAt": "2026-12-12T17:10:08.326+08:00",
       "error": null
     }
   }
