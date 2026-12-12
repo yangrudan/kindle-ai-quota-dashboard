@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T17:30:08.232+08:00",
+  "updatedAt": "2026-12-12T17:40:09.464+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-12T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T17:30:08.232+08:00",
+    "fetchedAt": "2026-12-12T17:40:09.464+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "太锡铁路河北段进入铺轨施工阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747468.shtml",
-        "publishedAt": "2026-12-12T17:28:23.000+08:00"
+        "title": "柬埔寨吊销或暂停全国49家赌场营业执照",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747476.shtml",
+        "publishedAt": "2026-12-12T17:39:06.000+08:00"
       },
       {
-        "title": "广珠（澳）高铁鹤洲至横琴段正式开工",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747466.shtml",
-        "publishedAt": "2026-12-12T17:28:17.000+08:00"
+        "title": "2026柬埔寨中文教育年终工作交流会在金边举行",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747488.shtml",
+        "publishedAt": "2026-12-12T17:39:00.000+08:00"
       },
       {
-        "title": "湖北遭强低温雨雪冰冻天气 多部门出台应急措施",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747465.shtml",
-        "publishedAt": "2026-12-12T17:28:15.000+08:00"
+        "title": "2026人才势能大会在沪举行 共探AI时代人才发展新路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747487.shtml",
+        "publishedAt": "2026-12-12T17:37:01.000+08:00"
       },
       {
-        "title": "在阿斯塔纳，品中餐里的“百味”中国",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-12/10747464.shtml",
-        "publishedAt": "2026-12-12T17:27:31.000+08:00"
+        "title": "全球首艘11.4万吨阿芙拉型甲醇双燃料油船在扬州首航出境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747486.shtml",
+        "publishedAt": "2026-12-12T17:36:53.000+08:00"
       },
       {
-        "title": "雄安“未来农业”的三块试验田：让“会种地”变“慧种地”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747463.shtml",
-        "publishedAt": "2026-12-12T17:27:25.000+08:00"
+        "title": "把混凝土变浪漫：奥斯卡·尼迈耶“流动的曲线”首次亮相北京",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747481.shtml",
+        "publishedAt": "2026-12-12T17:36:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T17:30:03.008+08:00",
+    "fetchedAt": "2026-12-12T17:40:03.262+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T17:30:07.345+08:00",
+      "fetchedAt": "2026-12-12T17:40:07.728+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T17:30:07.349+08:00",
+      "fetchedAt": "2026-12-12T17:40:07.731+08:00",
       "error": null
     }
   }
