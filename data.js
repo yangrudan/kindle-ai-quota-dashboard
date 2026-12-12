@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T11:50:08.509+08:00",
+  "updatedAt": "2026-12-12T12:00:09.336+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.9,
-    "feelsLikeC": 8.4,
-    "humidity": 81,
-    "windKph": 4.2,
+    "tempC": 10.2,
+    "feelsLikeC": 8.8,
+    "humidity": 80,
+    "windKph": 3.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T11:50:08.509+08:00",
+    "observedAt": "2026-12-12T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T12:00:09.336+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球洞察｜美国学者：中国推动创新 与世界共享发展",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747342.shtml",
+        "publishedAt": "2026-12-12T11:55:05.000+08:00"
+      },
+      {
+        "title": "中国气象局启动重大气象灾害（暴雪、低温、冰冻）Ⅲ级应急响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747339.shtml",
+        "publishedAt": "2026-12-12T11:49:35.000+08:00"
+      },
       {
         "title": "两岸交流门户厦门翔安国际机场将于2027年1月投用",
         "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747337.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "我眼中的习主席｜平易近人的领袖",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747316.shtml",
         "publishedAt": "2026-12-12T11:05:12.000+08:00"
-      },
-      {
-        "title": "封关一年聚力奋进 海南工会多举措服务171.9万职工",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747331.shtml",
-        "publishedAt": "2026-12-12T10:57:18.000+08:00"
-      },
-      {
-        "title": "“中国味道”推介活动在尼泊尔举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747330.shtml",
-        "publishedAt": "2026-12-12T10:43:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T11:50:02.762+08:00",
+    "fetchedAt": "2026-12-12T12:00:03.058+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T16:50:08.000+08:00"
+          "resetAt": "2026-12-12T17:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T11:50:07.178+08:00",
+      "fetchedAt": "2026-12-12T12:00:08.198+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T11:50:07.181+08:00",
+      "fetchedAt": "2026-12-12T12:00:08.201+08:00",
       "error": null
     }
   }
