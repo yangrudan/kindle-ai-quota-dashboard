@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T06:10:10.309+08:00",
+  "updatedAt": "2026-12-13T06:20:08.177+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
+    "description": "阵雨",
     "iconKey": "rain",
     "tempC": 11.6,
     "feelsLikeC": 10.8,
     "humidity": 99,
-    "windKph": 8.1,
+    "windKph": 8.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T06:10:10.309+08:00",
+    "observedAt": "2026-12-13T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T06:20:08.177+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
+        "publishedAt": "2026-12-13T06:08:57.000+08:00"
+      },
       {
         "title": "特朗普签署短期拨款法案 避免美国政府停摆",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "世界羽联巡回赛总决赛：王祉怡、陈雨菲会师女单决赛",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747647.shtml",
         "publishedAt": "2026-12-13T05:57:14.000+08:00"
-      },
-      {
-        "title": "2026年泰国登革热病例累计逾4万例 年末疫情防控压力持续",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747646.shtml",
-        "publishedAt": "2026-12-13T00:39:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T06:10:04.391+08:00",
+    "fetchedAt": "2026-12-13T06:20:02.939+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T11:10:10.000+08:00"
+          "resetAt": "2026-12-13T11:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T06:10:09.191+08:00",
+      "fetchedAt": "2026-12-13T06:20:06.968+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T06:10:09.194+08:00",
+      "fetchedAt": "2026-12-13T06:20:06.971+08:00",
       "error": null
     }
   }
