@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T07:00:08.409+08:00",
+  "updatedAt": "2026-12-13T07:10:08.012+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-13T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T07:00:08.409+08:00",
+    "fetchedAt": "2026-12-13T07:10:08.013+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月13日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-13/10747652.shtml",
+        "publishedAt": "2026-12-13T07:02:12.000+08:00"
+      },
       {
         "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全球有记录在世最长寿老人卡特哈姆离世 享年117岁",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml",
         "publishedAt": "2026-12-13T05:58:08.000+08:00"
-      },
-      {
-        "title": "世界羽联巡回赛总决赛：王祉怡、陈雨菲会师女单决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747647.shtml",
-        "publishedAt": "2026-12-13T05:57:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T07:00:03.084+08:00",
+    "fetchedAt": "2026-12-13T07:10:02.771+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T12:00:08.000+08:00"
+          "resetAt": "2026-12-13T12:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T07:00:06.991+08:00",
+      "fetchedAt": "2026-12-13T07:10:06.642+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T07:00:06.994+08:00",
+      "fetchedAt": "2026-12-13T07:10:06.645+08:00",
       "error": null
     }
   }
