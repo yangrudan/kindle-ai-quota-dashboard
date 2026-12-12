@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:10:08.214+08:00",
+  "updatedAt": "2026-12-12T20:20:15.366+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@
     "windKph": 12.5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T20:10:08.214+08:00",
+    "observedAt": "2026-12-12T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T20:20:15.366+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全球媒体聚焦 | 美媒：中国加入世贸组织 美国是受益方",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747559.shtml",
+        "publishedAt": "2026-12-12T20:10:54.000+08:00"
+      },
+      {
+        "title": "全球洞察│世行前副行长：“六张网”建设支持中国经济释放潜能、增强韧性",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747558.shtml",
+        "publishedAt": "2026-12-12T20:07:42.000+08:00"
+      },
       {
         "title": "中韩餐饮业者共探饮食风味创新",
         "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747530.shtml",
@@ -33,19 +43,9 @@
         "title": "一线调研丨自主育种+跨境畅通 解锁云花产业升级密码",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747552.shtml",
         "publishedAt": "2026-12-12T20:02:17.000+08:00"
-      },
-      {
-        "title": "14名中国公民受塞尔维亚军工厂爆炸波及留院治疗",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-12/10747551.shtml",
-        "publishedAt": "2026-12-12T19:58:15.000+08:00"
-      },
-      {
-        "title": "湾区速评丨三艘船里的外贸新答案",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml",
-        "publishedAt": "2026-12-12T19:56:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T20:10:02.929+08:00",
+    "fetchedAt": "2026-12-12T20:20:03.220+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T01:10:08.000+08:00"
+          "resetAt": "2026-12-13T01:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T20:10:07.329+08:00",
+      "fetchedAt": "2026-12-12T20:20:07.365+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T20:10:07.333+08:00",
+      "fetchedAt": "2026-12-12T20:20:07.368+08:00",
       "error": null
     }
   }
