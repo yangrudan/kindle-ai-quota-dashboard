@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T13:50:09.273+08:00",
+  "updatedAt": "2026-12-12T14:00:07.797+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.9,
-    "feelsLikeC": 11,
-    "humidity": 77,
-    "windKph": 2.9,
+    "tempC": 12.1,
+    "feelsLikeC": 11.2,
+    "humidity": 78,
+    "windKph": 2.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-12T13:50:09.273+08:00",
+    "observedAt": "2026-12-12T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-12T14:00:07.797+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "濮存昕领衔《建筑大师》首演二十周年纪念版登陆天津大剧院",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747360.shtml",
+        "publishedAt": "2026-12-12T13:50:45.000+08:00"
+      },
+      {
+        "title": "临床试验乱象背后：谁来为受试者的安全“兜底”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747394.shtml",
+        "publishedAt": "2026-12-12T13:46:01.000+08:00"
+      },
       {
         "title": "“算启万象·科创未来”人工智能赋能高质量发展论坛在京举行",
         "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747387.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "武汉科研团队发现植物新种粉花石莲",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747386.shtml",
         "publishedAt": "2026-12-12T13:31:58.000+08:00"
-      },
-      {
-        "title": "CBA常规赛第12轮：广州队“绝杀”青岛队 终结四连败",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747383.shtml",
-        "publishedAt": "2026-12-12T13:31:20.000+08:00"
-      },
-      {
-        "title": "全新视角诠释家国情怀 电视剧《不见英雄花不开》正式开机",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747384.shtml",
-        "publishedAt": "2026-12-12T13:31:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T13:50:03.527+08:00",
+    "fetchedAt": "2026-12-12T14:00:02.914+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-12T18:50:09.000+08:00"
+          "usedPct": 4,
+          "resetAt": "2026-12-12T18:56:25.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2026-12-19T13:50:09.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T13:50:08.104+08:00",
+      "fetchedAt": "2026-12-12T14:00:06.750+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T13:50:08.107+08:00",
+      "fetchedAt": "2026-12-12T14:00:06.753+08:00",
       "error": null
     }
   }
