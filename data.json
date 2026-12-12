@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:30:08.166+08:00",
+  "updatedAt": "2026-12-12T12:40:08.288+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-12T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T12:30:08.166+08:00",
+    "fetchedAt": "2026-12-12T12:40:08.288+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年侗年村晚·村歌盛典暨贵州村歌冬季展示活动举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747341.shtml",
+        "publishedAt": "2026-12-12T12:25:09.000+08:00"
+      },
+      {
+        "title": "世界花样滑冰大奖赛总决赛：美国选手马里宁实现男单四连冠",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747334.shtml",
+        "publishedAt": "2026-12-12T12:24:05.000+08:00"
+      },
       {
         "title": "海南锦绣世界文化周开幕 上演非遗主题服饰大秀",
         "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747333.shtml",
@@ -33,19 +43,9 @@
         "title": "闪评｜日本安保经费拟翻倍 军事扩张野心挤压民生",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747344.shtml",
         "publishedAt": "2026-12-12T12:04:06.000+08:00"
-      },
-      {
-        "title": "日本大幅增加未来5年防卫预算",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747343.shtml",
-        "publishedAt": "2026-12-12T11:58:39.000+08:00"
-      },
-      {
-        "title": "广西培育入境消费新增长点 离境退税网点突破千家",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747338.shtml",
-        "publishedAt": "2026-12-12T11:57:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T12:30:03.094+08:00",
+    "fetchedAt": "2026-12-12T12:40:02.680+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T17:30:08.000+08:00"
+          "resetAt": "2026-12-12T17:40:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 13,
-          "resetAt": "2026-12-17T16:24:08.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-19T12:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T12:30:06.968+08:00",
+      "fetchedAt": "2026-12-12T12:40:07.210+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T12:30:06.971+08:00",
+      "fetchedAt": "2026-12-12T12:40:07.213+08:00",
       "error": null
     }
   }
