@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T21:10:08.904+08:00",
+  "updatedAt": "2026-12-12T21:20:08.677+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 11.4,
     "feelsLikeC": 10.4,
     "humidity": 96,
-    "windKph": 8.1,
+    "windKph": 8.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T21:10:08.904+08:00",
+    "observedAt": "2026-12-12T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T21:20:08.677+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "以旧换新政策着眼长期撬动消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747581.shtml",
-        "publishedAt": "2026-12-12T21:07:47.000+08:00"
+        "title": "借旅交会搭桥外国旅行商盼客源双向流动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747571.shtml",
+        "publishedAt": "2026-12-12T21:18:07.000+08:00"
       },
       {
-        "title": "近200名海内外信众福建泉州祈福共祭关帝",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747553.shtml",
-        "publishedAt": "2026-12-12T21:06:59.000+08:00"
+        "title": "首个、首艘、首次！本周我国硬核成果持续上新",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747591.shtml",
+        "publishedAt": "2026-12-12T21:13:03.000+08:00"
       },
       {
-        "title": "黑龙江伊春：游客冰天雪地中畅享冰雪乐趣",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747577.shtml",
-        "publishedAt": "2026-12-12T21:06:51.000+08:00"
+        "title": "中国脑机接口技术进入神经重症领域 多款产品在天津发布",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-12/10747569.shtml",
+        "publishedAt": "2026-12-12T21:12:57.000+08:00"
       },
       {
-        "title": "传奇攀岩者亚历克斯、艾米丽亮相上海",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747578.shtml",
-        "publishedAt": "2026-12-12T21:06:03.000+08:00"
+        "title": "2026中国应用新闻传播十大创新案例在南京发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747589.shtml",
+        "publishedAt": "2026-12-12T21:12:01.000+08:00"
       },
       {
-        "title": "第十六届中国航展：低空经济馆集中展示产业发展成果",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747580.shtml",
-        "publishedAt": "2026-12-12T21:04:19.000+08:00"
+        "title": "（国际观察）马东铁首段工程通车 将为区域经济合作打开新空间",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-12/10747557.shtml",
+        "publishedAt": "2026-12-12T21:11:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T21:10:02.904+08:00",
+    "fetchedAt": "2026-12-12T21:20:03.070+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T02:10:08.000+08:00"
+          "resetAt": "2026-12-13T02:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T21:10:08.006+08:00",
+      "fetchedAt": "2026-12-12T21:20:07.462+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T21:10:08.009+08:00",
+      "fetchedAt": "2026-12-12T21:20:07.465+08:00",
       "error": null
     }
   }
