@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T10:30:07.235+08:00",
+  "updatedAt": "2026-12-12T10:40:08.635+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-12T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-12T10:30:07.235+08:00",
+    "fetchedAt": "2026-12-12T10:40:08.635+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "18部门联合印发《家庭教育发展“十五五”规划》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747321.shtml",
-        "publishedAt": "2026-12-12T10:17:50.000+08:00"
+        "title": "日本政府强军扩武引各界担忧：“战争的脚步声正在逼近”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747329.shtml",
+        "publishedAt": "2026-12-12T10:32:19.000+08:00"
       },
       {
-        "title": "中华职业教育社“产教融合面对面”系列活动在德州举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747319.shtml",
-        "publishedAt": "2026-12-12T10:15:52.000+08:00"
+        "title": "从手织玫瑰到仿生手 外方学员感知中国助残实践",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747326.shtml",
+        "publishedAt": "2026-12-12T10:32:11.000+08:00"
       },
       {
-        "title": "宁夏银川第二届职工歌手大赛落幕 劳动者放歌新时代",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747317.shtml",
-        "publishedAt": "2026-12-12T10:15:06.000+08:00"
+        "title": "公安部公布4起涉敏感化学品典型案件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747323.shtml",
+        "publishedAt": "2026-12-12T10:31:47.000+08:00"
       },
       {
-        "title": "习近平主席为全球经济治理把脉开方",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747312.shtml",
-        "publishedAt": "2026-12-12T10:14:26.000+08:00"
+        "title": "2026年豫非经贸合作洽谈会在北京举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747325.shtml",
+        "publishedAt": "2026-12-12T10:30:22.000+08:00"
       },
       {
-        "title": "播客节目谈及影视圈里约定俗成的“条条框框”引热议，赖冠霖：我现在致力于打破这些",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747322.shtml",
-        "publishedAt": "2026-12-12T10:13:01.000+08:00"
+        "title": "湖南娄底南站一旅客衣服被车门夹住 官方通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747301.shtml",
+        "publishedAt": "2026-12-12T10:30:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T10:30:02.688+08:00",
+    "fetchedAt": "2026-12-12T10:40:03.088+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:30:07.000+08:00"
+          "resetAt": "2026-12-12T15:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T10:30:06.007+08:00",
+      "fetchedAt": "2026-12-12T10:40:07.720+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T10:30:06.010+08:00",
+      "fetchedAt": "2026-12-12T10:40:07.723+08:00",
       "error": null
     }
   }
