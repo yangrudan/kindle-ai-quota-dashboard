@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T17:10:09.222+08:00",
+  "updatedAt": "2026-12-12T17:20:09.308+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.1,
-    "feelsLikeC": 11.1,
-    "humidity": 89,
-    "windKph": 7.4,
+    "tempC": 11.9,
+    "feelsLikeC": 11,
+    "humidity": 90,
+    "windKph": 7.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-12T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T17:10:09.222+08:00",
+    "observedAt": "2026-12-12T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T17:20:09.308+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "青海西宁：百余名冰球小将同台竞技",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747469.shtml",
+        "publishedAt": "2026-12-12T17:12:32.000+08:00"
+      },
+      {
+        "title": "记者手记：在迈阿密，走进百年“中国村”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747458.shtml",
+        "publishedAt": "2026-12-12T17:11:18.000+08:00"
+      },
       {
         "title": "江西省委原常委、宣传部原部长卢小青被查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747467.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "琼州海峡渔船遇险7名渔民被困 南海救助局成功营救",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747455.shtml",
         "publishedAt": "2026-12-12T16:35:32.000+08:00"
-      },
-      {
-        "title": "“海南岛旅游护照”首发 入境游客可“一本畅游全岛”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747453.shtml",
-        "publishedAt": "2026-12-12T16:34:38.000+08:00"
-      },
-      {
-        "title": "美参议院通过临时预算案以避免联邦政府“停摆”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747432.shtml",
-        "publishedAt": "2026-12-12T16:28:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T17:10:03.444+08:00",
+    "fetchedAt": "2026-12-12T17:20:03.629+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T17:10:08.323+08:00",
+      "fetchedAt": "2026-12-12T17:20:07.694+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T17:10:08.326+08:00",
+      "fetchedAt": "2026-12-12T17:20:07.697+08:00",
       "error": null
     }
   }
