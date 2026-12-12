@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T18:20:08.326+08:00",
+  "updatedAt": "2026-12-12T18:30:08.278+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.6,
-    "feelsLikeC": 10.6,
-    "humidity": 93,
-    "windKph": 7.7,
+    "tempC": 11.5,
+    "feelsLikeC": 10.5,
+    "humidity": 94,
+    "windKph": 8.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-12T18:20:08.326+08:00",
+    "observedAt": "2026-12-12T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-12T18:30:08.278+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“回到废墟上的家”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml",
+        "publishedAt": "2026-12-12T18:25:00.000+08:00"
+      },
       {
         "title": "警方通报“国家电网招聘考试试题疑似泄题”：立案调查",
         "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747494.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026年中央经济工作会议侧记",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747459.shtml",
         "publishedAt": "2026-12-12T17:52:32.000+08:00"
-      },
-      {
-        "title": "国家电网通报“招考撞题”：已报案，将重新组织电工类招考",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747492.shtml",
-        "publishedAt": "2026-12-12T17:49:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T18:20:03.149+08:00",
+    "fetchedAt": "2026-12-12T18:30:03.072+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T18:20:07.052+08:00",
+      "fetchedAt": "2026-12-12T18:30:07.325+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T18:20:07.055+08:00",
+      "fetchedAt": "2026-12-12T18:30:07.329+08:00",
       "error": null
     }
   }
