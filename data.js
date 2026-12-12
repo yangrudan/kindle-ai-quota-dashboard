@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T10:10:14.377+08:00",
+  "updatedAt": "2026-12-12T10:20:08.548+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 8.9,
-    "feelsLikeC": 7,
+    "feelsLikeC": 7.1,
     "humidity": 80,
     "windKph": 5.2,
-    "windDir": "北风",
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-12T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T10:10:14.377+08:00",
+    "observedAt": "2026-12-12T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-12T10:20:08.548+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "公安部公布4起涉敏感化学品典型案件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747320.shtml",
+        "publishedAt": "2026-12-12T10:02:47.000+08:00"
+      },
       {
         "title": "美国威斯康星州一清真寺外发生枪击事件 致两亡一伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747311.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "未来5年逐步实现集采药“定额报销”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747313.shtml",
         "publishedAt": "2026-12-12T09:46:46.000+08:00"
-      },
-      {
-        "title": "2027年新增107种药品可由医保报销",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747310.shtml",
-        "publishedAt": "2026-12-12T09:39:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T10:10:08.406+08:00",
+    "fetchedAt": "2026-12-12T10:20:03.450+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T15:10:14.000+08:00"
+          "resetAt": "2026-12-12T15:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-17T16:24:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T10:10:13.043+08:00",
+      "fetchedAt": "2026-12-12T10:20:07.466+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T10:10:13.046+08:00",
+      "fetchedAt": "2026-12-12T10:20:07.469+08:00",
       "error": null
     }
   }
