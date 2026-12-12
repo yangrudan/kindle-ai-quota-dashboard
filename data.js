@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T21:00:08.814+08:00",
+  "updatedAt": "2026-12-12T21:10:08.904+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-12T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-12T21:00:08.814+08:00",
+    "fetchedAt": "2026-12-12T21:10:08.904+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国商务部约谈通用汽车等美国车企",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747543.shtml",
-        "publishedAt": "2026-12-12T20:55:20.000+08:00"
+        "title": "以旧换新政策着眼长期撬动消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747581.shtml",
+        "publishedAt": "2026-12-12T21:07:47.000+08:00"
       },
       {
-        "title": "甘肃“秦人第一陵园”添新“秦公礼乐器”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747539.shtml",
-        "publishedAt": "2026-12-12T20:55:08.000+08:00"
+        "title": "近200名海内外信众福建泉州祈福共祭关帝",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747553.shtml",
+        "publishedAt": "2026-12-12T21:06:59.000+08:00"
       },
       {
-        "title": "中老两军合作协调委员会第十次会议在老挝举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747540.shtml",
-        "publishedAt": "2026-12-12T20:53:12.000+08:00"
+        "title": "黑龙江伊春：游客冰天雪地中畅享冰雪乐趣",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747577.shtml",
+        "publishedAt": "2026-12-12T21:06:51.000+08:00"
       },
       {
-        "title": "侵略者笔下的战争：长春高校打捞日本民间侵华战争罪证",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-12/10747535.shtml",
-        "publishedAt": "2026-12-12T20:50:52.000+08:00"
+        "title": "传奇攀岩者亚历克斯、艾米丽亮相上海",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747578.shtml",
+        "publishedAt": "2026-12-12T21:06:03.000+08:00"
       },
       {
-        "title": "湾区XAIR大会：AI进入下半场 专家称必须坚持长期主义",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-12/10747533.shtml",
-        "publishedAt": "2026-12-12T20:50:44.000+08:00"
+        "title": "第十六届中国航展：低空经济馆集中展示产业发展成果",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-12/10747580.shtml",
+        "publishedAt": "2026-12-12T21:04:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-12T21:00:04.325+08:00",
+    "fetchedAt": "2026-12-12T21:10:02.904+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T02:00:08.000+08:00"
+          "resetAt": "2026-12-13T02:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T21:00:07.604+08:00",
+      "fetchedAt": "2026-12-12T21:10:08.006+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-12T21:00:07.607+08:00",
+      "fetchedAt": "2026-12-12T21:10:08.009+08:00",
       "error": null
     }
   }
