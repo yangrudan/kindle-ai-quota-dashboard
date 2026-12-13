@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T00:20:07.631+08:00",
+  "updatedAt": "2026-12-14T00:30:10.964+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 8.4,
-    "feelsLikeC": 5.1,
-    "humidity": 93,
-    "windKph": 17.2,
+    "feelsLikeC": 5.3,
+    "humidity": 92,
+    "windKph": 16.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T00:20:07.631+08:00",
+    "observedAt": "2026-12-14T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T00:30:10.964+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748028.shtml",
+        "publishedAt": "2026-12-14T00:18:20.000+08:00"
+      },
       {
         "title": "世界羽联巡回赛总决赛：国羽3金2银收官",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748027.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "孙颖莎夺WTT香港总决赛女单冠军 称2026年胜利收官“意义很大”",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748023.shtml",
         "publishedAt": "2026-12-13T22:39:28.000+08:00"
-      },
-      {
-        "title": "全球20台机器人挑战香港行山径 清华大学团队夺冠",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748022.shtml",
-        "publishedAt": "2026-12-13T22:38:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T00:20:03.470+08:00",
+    "fetchedAt": "2026-12-14T00:30:03.707+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T05:20:07.000+08:00"
+          "resetAt": "2026-12-14T05:30:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T00:20:06.730+08:00",
+      "fetchedAt": "2026-12-14T00:30:09.766+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T00:20:06.733+08:00",
+      "fetchedAt": "2026-12-14T00:30:09.769+08:00",
       "error": null
     }
   }
