@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T17:10:17.993+08:00",
+  "updatedAt": "2026-12-13T17:20:08.525+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11.8,
-    "feelsLikeC": 10.1,
+    "tempC": 11.7,
+    "feelsLikeC": 9.9,
     "humidity": 97,
-    "windKph": 14.4,
+    "windKph": 15.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T17:10:17.993+08:00",
+    "observedAt": "2026-12-13T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T17:20:08.525+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "回收废鹅毛自制羽绒服！医生：警惕“鹦鹉热”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747876.shtml",
+        "publishedAt": "2026-12-13T17:10:12.000+08:00"
+      },
+      {
+        "title": "以琴声铭记岁月听见历史 手绘动画《沧海琴声》上映",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747874.shtml",
+        "publishedAt": "2026-12-13T17:07:04.000+08:00"
+      },
       {
         "title": "台湾“九合一”选举花莲、云林验票结束",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747869.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "日作家：日本应正视侵略历史 承担责任",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747868.shtml",
         "publishedAt": "2026-12-13T16:24:34.000+08:00"
-      },
-      {
-        "title": "聚焦G20之约：中国务实方案回应全球南方发展关切",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747866.shtml",
-        "publishedAt": "2026-12-13T16:19:48.000+08:00"
-      },
-      {
-        "title": "联合国前副秘书长：期待G20峰会推动合作共赢 中国绿色发展理念值得借鉴",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747862.shtml",
-        "publishedAt": "2026-12-13T16:13:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T17:10:12.889+08:00",
+    "fetchedAt": "2026-12-13T17:20:02.896+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T22:10:17.000+08:00"
+          "resetAt": "2026-12-13T22:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T17:10:16.890+08:00",
+      "fetchedAt": "2026-12-13T17:20:07.436+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T17:10:16.894+08:00",
+      "fetchedAt": "2026-12-13T17:20:07.439+08:00",
       "error": null
     }
   }
