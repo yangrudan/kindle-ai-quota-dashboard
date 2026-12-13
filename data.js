@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T12:40:08.147+08:00",
+  "updatedAt": "2026-12-13T12:50:07.897+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 11.8,
-    "feelsLikeC": 10.1,
+    "tempC": 11.7,
+    "feelsLikeC": 10.2,
     "humidity": 98,
-    "windKph": 14.2,
+    "windKph": 13.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T12:40:08.147+08:00",
+    "observedAt": "2026-12-13T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T12:50:07.897+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "记者手记：从“蒲氏荔枝”到凯特芒，果香里的中美农业交流",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747751.shtml",
+        "publishedAt": "2026-12-13T12:42:20.000+08:00"
+      },
       {
         "title": "金正恩视察食品设备综合厂",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747750.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747705.shtml",
         "publishedAt": "2026-12-13T12:19:29.000+08:00"
-      },
-      {
-        "title": "龙门石窟药方洞藏着150多个千年药方",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747729.shtml",
-        "publishedAt": "2026-12-13T12:19:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T12:40:02.598+08:00",
+    "fetchedAt": "2026-12-13T12:50:02.864+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T17:40:08.000+08:00"
+          "resetAt": "2026-12-13T17:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T12:40:06.778+08:00",
+      "fetchedAt": "2026-12-13T12:50:06.553+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T12:40:06.782+08:00",
+      "fetchedAt": "2026-12-13T12:50:06.556+08:00",
       "error": null
     }
   }
