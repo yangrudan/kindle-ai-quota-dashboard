@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T10:30:09.376+08:00",
+  "updatedAt": "2026-12-13T10:40:08.912+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T10:30:09.376+08:00",
+    "fetchedAt": "2026-12-13T10:40:08.912+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“由一代代美中青年接力守护的民间友谊”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747700.shtml",
+        "publishedAt": "2026-12-13T10:27:21.000+08:00"
+      },
+      {
+        "title": "特朗普再谈梁杰财案：必须尽快修改有关美国未成年人犯罪的法律",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747698.shtml",
+        "publishedAt": "2026-12-13T10:24:22.000+08:00"
+      },
+      {
+        "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747697.shtml",
+        "publishedAt": "2026-12-13T10:23:08.000+08:00"
+      },
       {
         "title": "纳米大片流水线桌面版上线：AI接手电脑，创意直达成片",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747695.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "百余学者武汉共探“法治与中华民族共同体建设”",
         "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747694.shtml",
         "publishedAt": "2026-12-13T10:18:56.000+08:00"
-      },
-      {
-        "title": "G20峰会举行在即，美国民众期待中美加强合作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747672.shtml",
-        "publishedAt": "2026-12-13T10:12:44.000+08:00"
-      },
-      {
-        "title": "WTO原上诉机构主席：中国树立世界贸易典范",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747670.shtml",
-        "publishedAt": "2026-12-13T10:11:44.000+08:00"
-      },
-      {
-        "title": "联！联！联！“鲲鹏”翼下话联合",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747667.shtml",
-        "publishedAt": "2026-12-13T10:11:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T10:30:04.309+08:00",
+    "fetchedAt": "2026-12-13T10:40:03.087+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:30:09.000+08:00"
+          "resetAt": "2026-12-13T15:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T10:30:08.391+08:00",
+      "fetchedAt": "2026-12-13T10:40:07.785+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T10:30:08.394+08:00",
+      "fetchedAt": "2026-12-13T10:40:07.788+08:00",
       "error": null
     }
   }
