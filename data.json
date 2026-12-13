@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T15:20:10.326+08:00",
+  "updatedAt": "2026-12-13T15:30:08.056+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.9,
-    "feelsLikeC": 11.9,
+    "tempC": 12.7,
+    "feelsLikeC": 11.6,
     "humidity": 97,
-    "windKph": 11.8,
+    "windKph": 11.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T15:20:10.326+08:00",
+    "observedAt": "2026-12-13T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T15:30:08.056+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "各地重大工程扎实推进",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747810.shtml",
-        "publishedAt": "2026-12-13T15:08:42.000+08:00"
+        "title": "关于1937，两份独家“祭”忆",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747821.shtml",
+        "publishedAt": "2026-12-13T15:24:27.000+08:00"
       },
       {
-        "title": "王祉怡夺得世界羽联巡回赛总决赛女单冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747808.shtml",
-        "publishedAt": "2026-12-13T15:06:12.000+08:00"
+        "title": "当好“超级买家” 明年我国将适当扩大进口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747817.shtml",
+        "publishedAt": "2026-12-13T15:21:58.000+08:00"
       },
       {
-        "title": "26万亿资金流向“六张网” 你的机会在哪里？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747807.shtml",
-        "publishedAt": "2026-12-13T15:04:54.000+08:00"
+        "title": "北京西城：党建引领 靠前服务 助力经济高质量发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747816.shtml",
+        "publishedAt": "2026-12-13T15:20:54.000+08:00"
       },
       {
-        "title": "甘肃开启大众冰雪季",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747778.shtml",
-        "publishedAt": "2026-12-13T15:04:38.000+08:00"
+        "title": "在希望的田野上感受——文学的力量",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747815.shtml",
+        "publishedAt": "2026-12-13T15:17:50.000+08:00"
       },
       {
-        "title": "天冷骑乘电动车 别让棉帽“顶替”头盔",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747804.shtml",
-        "publishedAt": "2026-12-13T14:56:25.000+08:00"
+        "title": "稳就业就是稳岗位、稳收入、稳预期",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747814.shtml",
+        "publishedAt": "2026-12-13T15:15:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T15:20:04.731+08:00",
+    "fetchedAt": "2026-12-13T15:30:03.054+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T20:20:10.000+08:00"
+          "resetAt": "2026-12-13T20:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T15:20:09.138+08:00",
+      "fetchedAt": "2026-12-13T15:30:06.948+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T15:20:09.141+08:00",
+      "fetchedAt": "2026-12-13T15:30:06.951+08:00",
       "error": null
     }
   }
