@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:40:08.462+08:00",
+  "updatedAt": "2026-12-13T18:50:20.474+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-13T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T18:40:08.462+08:00",
+    "fetchedAt": "2026-12-13T18:50:20.474+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "香港律师代表参观安徽创新馆 探讨法律赋能科创产业发展",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747894.shtml",
+        "publishedAt": "2026-12-13T18:47:00.000+08:00"
+      },
+      {
+        "title": "湖北多地紧急通知可临时停课",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747917.shtml",
+        "publishedAt": "2026-12-13T18:42:41.000+08:00"
+      },
       {
         "title": "普京宣布：最新“萨尔马特”导弹已投入战斗值班",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml",
@@ -33,19 +43,9 @@
         "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747805.shtml",
         "publishedAt": "2026-12-13T17:58:57.000+08:00"
-      },
-      {
-        "title": "视频丨为世界经济增长和全球发展繁荣注入新动力——国际社会期待习近平主席出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747806.shtml",
-        "publishedAt": "2026-12-13T17:58:47.000+08:00"
-      },
-      {
-        "title": "壹视界·微视频 | “十五五”开局，中国经济稳在哪、新在哪？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747853.shtml",
-        "publishedAt": "2026-12-13T17:58:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T18:40:03.313+08:00",
+    "fetchedAt": "2026-12-13T18:50:12.686+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T23:40:08.000+08:00"
+          "resetAt": "2026-12-13T23:50:20.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T18:40:07.458+08:00",
+      "fetchedAt": "2026-12-13T18:50:19.211+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T18:40:07.462+08:00",
+      "fetchedAt": "2026-12-13T18:50:19.214+08:00",
       "error": null
     }
   }
