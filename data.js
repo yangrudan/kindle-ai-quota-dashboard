@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T10:10:08.530+08:00",
+  "updatedAt": "2026-12-13T10:20:09.230+08:00",
   "weather": {
     "ok": true,
-    "description": "阵雨",
+    "description": "雨",
     "iconKey": "rain",
     "tempC": 12.2,
-    "feelsLikeC": 11,
+    "feelsLikeC": 10.9,
     "humidity": 98,
-    "windKph": 12.5,
+    "windKph": 13,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T10:10:08.530+08:00",
+    "observedAt": "2026-12-13T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T10:20:09.230+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "WTO原上诉机构主席：中国树立世界贸易典范",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747670.shtml",
+        "publishedAt": "2026-12-13T10:11:44.000+08:00"
+      },
+      {
+        "title": "联！联！联！“鲲鹏”翼下话联合",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747667.shtml",
+        "publishedAt": "2026-12-13T10:11:16.000+08:00"
+      },
+      {
+        "title": "南京大屠杀死难者国家公祭日：升国旗、下半旗仪式举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747689.shtml",
+        "publishedAt": "2026-12-13T10:10:18.000+08:00"
+      },
+      {
+        "title": "特朗普：梁杰财家属已抵美，将于18日参加葬礼",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747686.shtml",
+        "publishedAt": "2026-12-13T10:03:15.000+08:00"
+      },
+      {
         "title": "塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml",
         "publishedAt": "2026-12-13T09:59:11.000+08:00"
-      },
-      {
-        "title": "学习新语｜共创发展繁荣的美好未来",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747661.shtml",
-        "publishedAt": "2026-12-13T09:59:07.000+08:00"
-      },
-      {
-        "title": "一见·聚焦发展，“G20时间”的中国声音",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747658.shtml",
-        "publishedAt": "2026-12-13T09:58:53.000+08:00"
-      },
-      {
-        "title": "天天学习｜国家公祭日：总书记这些话，字字千钧",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747662.shtml",
-        "publishedAt": "2026-12-13T09:58:27.000+08:00"
-      },
-      {
-        "title": "国际社会热切期待习近平主席出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747659.shtml",
-        "publishedAt": "2026-12-13T09:58:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T10:10:03.313+08:00",
+    "fetchedAt": "2026-12-13T10:20:03.318+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:10:08.000+08:00"
+          "resetAt": "2026-12-13T15:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T10:10:07.512+08:00",
+      "fetchedAt": "2026-12-13T10:20:07.924+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T10:10:07.515+08:00",
+      "fetchedAt": "2026-12-13T10:20:07.928+08:00",
       "error": null
     }
   }
