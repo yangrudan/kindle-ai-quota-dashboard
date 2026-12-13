@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T01:20:10.934+08:00",
+  "updatedAt": "2026-12-14T01:30:09.797+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.3,
-    "feelsLikeC": 5.3,
+    "tempC": 8.2,
+    "feelsLikeC": 5.2,
     "humidity": 91,
-    "windKph": 15,
+    "windKph": 15.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T01:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T01:20:10.934+08:00",
+    "observedAt": "2026-12-14T01:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T01:30:09.798+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新华图讯｜习近平抵达迈阿密",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml",
+        "publishedAt": "2026-12-14T01:16:09.000+08:00"
+      },
       {
         "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748029.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "香港举行年度赛马盛事 马王“嘉应高升”实现三连冠",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748025.shtml",
         "publishedAt": "2026-12-13T22:50:13.000+08:00"
-      },
-      {
-        "title": "菲律宾马尼拉一直升机坠毁 5人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10748024.shtml",
-        "publishedAt": "2026-12-13T22:40:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T01:20:03.533+08:00",
+    "fetchedAt": "2026-12-14T01:30:02.866+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T06:20:08.000+08:00"
+          "resetAt": "2026-12-14T06:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T01:20:07.944+08:00",
+      "fetchedAt": "2026-12-14T01:30:07.138+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T01:20:07.947+08:00",
+      "fetchedAt": "2026-12-14T01:30:07.141+08:00",
       "error": null
     }
   }
