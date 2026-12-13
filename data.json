@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T21:20:18.538+08:00",
+  "updatedAt": "2026-12-13T21:30:08.292+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 10,
+    "tempC": 9.9,
     "feelsLikeC": 6.7,
     "humidity": 93,
-    "windKph": 20.7,
+    "windKph": 19.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T21:20:18.538+08:00",
+    "observedAt": "2026-12-13T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T21:30:08.292+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "贺兰山岩画“走进”银川公交站",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747962.shtml",
-        "publishedAt": "2026-12-13T21:15:12.000+08:00"
+        "title": "2026世界羽联巡回赛总决赛：韩国组合获男双冠军",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747978.shtml",
+        "publishedAt": "2026-12-13T21:19:04.000+08:00"
       },
       {
-        "title": "让厚重文物知识融入大众日常 《2027陕博日历·巍巍大唐》新书正式发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10748007.shtml",
-        "publishedAt": "2026-12-13T21:14:10.000+08:00"
+        "title": "新疆禾木：雪村冬日引客来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747977.shtml",
+        "publishedAt": "2026-12-13T21:18:00.000+08:00"
       },
       {
-        "title": "推动经济持续向新向优向好发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747997.shtml",
-        "publishedAt": "2026-12-13T21:14:04.000+08:00"
+        "title": "新疆阿勒泰：中外选手竞逐世界野雪巡回赛三星赛场",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747976.shtml",
+        "publishedAt": "2026-12-13T21:17:00.000+08:00"
       },
       {
-        "title": "燕山脚下遇知音 中俄青年进行文化交流活动",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747959.shtml",
-        "publishedAt": "2026-12-13T21:13:52.000+08:00"
+        "title": "非洲智库：期待中国在G20发挥引领作用 推动全球公平发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748011.shtml",
+        "publishedAt": "2026-12-13T21:16:14.000+08:00"
       },
       {
-        "title": "日本学者：不反省历史就无法汲取教训",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10748010.shtml",
-        "publishedAt": "2026-12-13T21:13:01.000+08:00"
+        "title": "科技赋能出行权利 外方学员体验北京无人驾驶",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748008.shtml",
+        "publishedAt": "2026-12-13T21:15:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T21:20:12.654+08:00",
+    "fetchedAt": "2026-12-13T21:30:03.295+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T02:20:18.000+08:00"
+          "resetAt": "2026-12-14T02:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T21:20:17.489+08:00",
+      "fetchedAt": "2026-12-13T21:30:07.181+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T21:20:17.492+08:00",
+      "fetchedAt": "2026-12-13T21:30:07.184+08:00",
       "error": null
     }
   }
