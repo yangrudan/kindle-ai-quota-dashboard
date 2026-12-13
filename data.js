@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T11:50:08.429+08:00",
+  "updatedAt": "2026-12-13T12:00:10.735+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 11.9,
-    "feelsLikeC": 9.9,
+    "tempC": 11.8,
+    "feelsLikeC": 9.7,
     "humidity": 98,
-    "windKph": 17,
+    "windKph": 17.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T11:50:08.429+08:00",
+    "observedAt": "2026-12-13T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T12:00:10.735+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“蓝魔”到G20：多拉尔球场，将迎来“大场面”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml",
-        "publishedAt": "2026-12-13T11:46:23.000+08:00"
+        "title": "区域国别学热潮下 浙江如何“读懂世界”？",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747743.shtml",
+        "publishedAt": "2026-12-13T11:57:01.000+08:00"
       },
       {
-        "title": "2026—2027伊春市冰雪旅游系列活动（南岔站·金林站）启动",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747710.shtml",
-        "publishedAt": "2026-12-13T11:44:03.000+08:00"
+        "title": "降温雨雪频繁 田间作物如何科学管护？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747742.shtml",
+        "publishedAt": "2026-12-13T11:54:51.000+08:00"
       },
       {
-        "title": "从深圳APEC到迈阿密G20：一朵三角梅的“双城记”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747734.shtml",
-        "publishedAt": "2026-12-13T11:43:25.000+08:00"
+        "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747741.shtml",
+        "publishedAt": "2026-12-13T11:50:59.000+08:00"
       },
       {
-        "title": "世界花样滑冰大奖赛总决赛：德国组合获成年组双人滑冠军",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747709.shtml",
-        "publishedAt": "2026-12-13T11:42:35.000+08:00"
+        "title": "助力“三峡药库”建设 这场大会在巫山举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747739.shtml",
+        "publishedAt": "2026-12-13T11:49:05.000+08:00"
       },
       {
-        "title": "香江观澜：两条中试线启动，香港打开半导体产业链“芯”空间",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747733.shtml",
-        "publishedAt": "2026-12-13T11:42:33.000+08:00"
+        "title": "中国与亚行合作40周年庆祝招待会在菲律宾马尼拉举行",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-13/10747738.shtml",
+        "publishedAt": "2026-12-13T11:47:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T11:50:03.567+08:00",
+    "fetchedAt": "2026-12-13T12:00:04.150+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T16:50:08.000+08:00"
+          "resetAt": "2026-12-13T17:00:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T11:50:07.389+08:00",
+      "fetchedAt": "2026-12-13T12:00:09.405+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T11:50:07.392+08:00",
+      "fetchedAt": "2026-12-13T12:00:09.408+08:00",
       "error": null
     }
   }
