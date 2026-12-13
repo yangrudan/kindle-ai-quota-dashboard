@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T08:20:08.539+08:00",
+  "updatedAt": "2026-12-13T08:30:09.141+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.1,
-    "feelsLikeC": 11.7,
-    "humidity": 98,
-    "windKph": 6.6,
+    "tempC": 12,
+    "feelsLikeC": 11.5,
+    "humidity": 99,
+    "windKph": 7.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T08:20:08.539+08:00",
+    "observedAt": "2026-12-13T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T08:30:09.141+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家公祭日：只要记得，这段历史便活着",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747656.shtml",
+        "publishedAt": "2026-12-13T08:16:45.000+08:00"
+      },
       {
         "title": "不唯论文，学位评价的“指挥棒”之变",
         "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747655.shtml",
@@ -38,14 +43,9 @@
         "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
         "publishedAt": "2026-12-13T06:08:57.000+08:00"
-      },
-      {
-        "title": "特朗普签署短期拨款法案 避免美国政府停摆",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml",
-        "publishedAt": "2026-12-13T06:07:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T08:20:02.954+08:00",
+    "fetchedAt": "2026-12-13T08:30:03.323+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T13:20:08.000+08:00"
+          "resetAt": "2026-12-13T13:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T08:20:07.159+08:00",
+      "fetchedAt": "2026-12-13T08:30:08.116+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T08:20:07.162+08:00",
+      "fetchedAt": "2026-12-13T08:30:08.119+08:00",
       "error": null
     }
   }
