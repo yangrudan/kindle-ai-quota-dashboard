@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T09:20:09.217+08:00",
+  "updatedAt": "2026-12-13T09:30:09.666+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
     "tempC": 12.3,
-    "feelsLikeC": 11.6,
-    "humidity": 98,
-    "windKph": 9.2,
+    "feelsLikeC": 11.4,
+    "humidity": 99,
+    "windKph": 10.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T09:20:09.217+08:00",
+    "observedAt": "2026-12-13T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T09:30:09.666+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747673.shtml",
+        "publishedAt": "2026-12-13T09:23:23.000+08:00"
+      },
       {
         "title": "习言道｜G20峰会上，习近平曾提及这些关键词",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747654.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“侵略史想赖是赖不掉的”，十万史料铮铮铁证，不能忘、不能赖、不能歪曲！",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747664.shtml",
         "publishedAt": "2026-12-13T08:55:56.000+08:00"
-      },
-      {
-        "title": "塞尔维亚军工厂爆炸致11死1772伤，20余名中方员工受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747663.shtml",
-        "publishedAt": "2026-12-13T08:52:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T09:20:03.181+08:00",
+    "fetchedAt": "2026-12-13T09:30:04.036+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T14:20:08.000+08:00"
+          "resetAt": "2026-12-13T14:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T09:20:07.368+08:00",
+      "fetchedAt": "2026-12-13T09:30:08.655+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T09:20:07.371+08:00",
+      "fetchedAt": "2026-12-13T09:30:08.658+08:00",
       "error": null
     }
   }
