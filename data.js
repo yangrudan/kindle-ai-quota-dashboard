@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T15:50:09.347+08:00",
+  "updatedAt": "2026-12-13T16:00:08.674+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.4,
-    "feelsLikeC": 11.3,
+    "tempC": 12.3,
+    "feelsLikeC": 11,
     "humidity": 98,
-    "windKph": 12.2,
+    "windKph": 12.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T15:50:09.347+08:00",
+    "observedAt": "2026-12-13T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T16:00:08.674+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "三国人物“闯”浦东：AIGC招商微短剧海外“破圈”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747831.shtml",
+        "publishedAt": "2026-12-13T15:50:46.000+08:00"
+      },
+      {
+        "title": "光影架桥，和合共生：第八届海南岛国际电影节东南亚系列文化活动收官",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747830.shtml",
+        "publishedAt": "2026-12-13T15:49:16.000+08:00"
+      },
+      {
+        "title": "中国新疆丝绸之路音乐季上演《古乐新声III——印象》民族管弦音乐会",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747829.shtml",
+        "publishedAt": "2026-12-13T15:48:32.000+08:00"
+      },
+      {
+        "title": "封关近一年，境外旅客热“游”海南这片海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747823.shtml",
+        "publishedAt": "2026-12-13T15:46:42.000+08:00"
+      },
+      {
         "title": "沈阳“九·一八”历史博物馆公祭悼念南京大屠杀死难者",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747819.shtml",
         "publishedAt": "2026-12-13T15:45:32.000+08:00"
-      },
-      {
-        "title": "G20峰会在即，世界期待中国声音",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747669.shtml",
-        "publishedAt": "2026-12-13T15:45:22.000+08:00"
-      },
-      {
-        "title": "“洋创客”AI在中国",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747674.shtml",
-        "publishedAt": "2026-12-13T15:45:12.000+08:00"
-      },
-      {
-        "title": "让群众能就近看得上病、看得好病",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747668.shtml",
-        "publishedAt": "2026-12-13T15:45:04.000+08:00"
-      },
-      {
-        "title": "今年我国粮食再次实现高位增产 三个视角看一点四四万亿斤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747666.shtml",
-        "publishedAt": "2026-12-13T15:44:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T15:50:03.856+08:00",
+    "fetchedAt": "2026-12-13T16:00:03.009+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T20:50:09.000+08:00"
+          "resetAt": "2026-12-13T21:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T15:50:08.284+08:00",
+      "fetchedAt": "2026-12-13T16:00:07.408+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T15:50:08.287+08:00",
+      "fetchedAt": "2026-12-13T16:00:07.411+08:00",
       "error": null
     }
   }
