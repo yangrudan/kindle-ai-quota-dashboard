@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T10:20:09.230+08:00",
+  "updatedAt": "2026-12-13T10:30:09.376+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 12.2,
-    "feelsLikeC": 10.9,
+    "feelsLikeC": 10.8,
     "humidity": 98,
-    "windKph": 13,
+    "windKph": 13.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T10:20:09.230+08:00",
+    "observedAt": "2026-12-13T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T10:30:09.376+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "纳米大片流水线桌面版上线：AI接手电脑，创意直达成片",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747695.shtml",
+        "publishedAt": "2026-12-13T10:19:16.000+08:00"
+      },
+      {
+        "title": "百余学者武汉共探“法治与中华民族共同体建设”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747694.shtml",
+        "publishedAt": "2026-12-13T10:18:56.000+08:00"
+      },
+      {
+        "title": "G20峰会举行在即，美国民众期待中美加强合作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747672.shtml",
+        "publishedAt": "2026-12-13T10:12:44.000+08:00"
+      },
       {
         "title": "WTO原上诉机构主席：中国树立世界贸易典范",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747670.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "联！联！联！“鲲鹏”翼下话联合",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747667.shtml",
         "publishedAt": "2026-12-13T10:11:16.000+08:00"
-      },
-      {
-        "title": "南京大屠杀死难者国家公祭日：升国旗、下半旗仪式举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747689.shtml",
-        "publishedAt": "2026-12-13T10:10:18.000+08:00"
-      },
-      {
-        "title": "特朗普：梁杰财家属已抵美，将于18日参加葬礼",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747686.shtml",
-        "publishedAt": "2026-12-13T10:03:15.000+08:00"
-      },
-      {
-        "title": "塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml",
-        "publishedAt": "2026-12-13T09:59:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T10:20:03.318+08:00",
+    "fetchedAt": "2026-12-13T10:30:04.309+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:20:09.000+08:00"
+          "resetAt": "2026-12-13T15:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T10:20:07.924+08:00",
+      "fetchedAt": "2026-12-13T10:30:08.391+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T10:20:07.928+08:00",
+      "fetchedAt": "2026-12-13T10:30:08.394+08:00",
       "error": null
     }
   }
