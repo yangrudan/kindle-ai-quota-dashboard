@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T20:30:08.452+08:00",
+  "updatedAt": "2026-12-13T20:40:09.157+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T20:30:08.452+08:00",
+    "fetchedAt": "2026-12-13T20:40:09.157+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "西藏那曲雪景如画",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213888.shtml",
+        "publishedAt": "2026-12-13T20:30:21.000+08:00"
+      },
       {
         "title": "广州专家：糖友带状疱疹风险高出60% 饮食切忌“什么都不敢吃”",
         "url": "https://www.chinanews.com.cn/jk/2026/12-13/10747951.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "南昌新四军军部旧址陈列馆开展国家公祭日悼念活动",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747966.shtml",
         "publishedAt": "2026-12-13T20:19:18.000+08:00"
-      },
-      {
-        "title": "荆楚好味入莞邑 鄂品飘香大湾区",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747967.shtml",
-        "publishedAt": "2026-12-13T20:18:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T20:30:03.036+08:00",
+    "fetchedAt": "2026-12-13T20:40:03.415+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T01:30:08.000+08:00"
+          "resetAt": "2026-12-14T01:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T20:30:07.290+08:00",
+      "fetchedAt": "2026-12-13T20:40:07.868+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T20:30:07.293+08:00",
+      "fetchedAt": "2026-12-13T20:40:07.871+08:00",
       "error": null
     }
   }
