@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:00:06.845+08:00",
+  "updatedAt": "2026-12-13T21:10:08.523+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T21:00:06.846+08:00",
+    "fetchedAt": "2026-12-13T21:10:08.523+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "从藏书楼到育人场 青春力量守护文脉传承",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747994.shtml",
+        "publishedAt": "2026-12-13T21:00:31.000+08:00"
+      },
+      {
+        "title": "提质增效，明年乡村特色产业将迎新发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747989.shtml",
+        "publishedAt": "2026-12-13T20:55:50.000+08:00"
+      },
+      {
+        "title": "两岸音乐人聚首福州百年古厝共谱“海峡和鸣”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747987.shtml",
+        "publishedAt": "2026-12-13T20:54:42.000+08:00"
+      },
+      {
+        "title": "六道白烟寄哀思 战鹰奋飞慰忠魂",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747990.shtml",
+        "publishedAt": "2026-12-13T20:54:28.000+08:00"
+      },
+      {
         "title": "湖南桃江“爱心奶奶”助学传暖 寒门学子有希望",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747985.shtml",
         "publishedAt": "2026-12-13T20:53:00.000+08:00"
-      },
-      {
-        "title": "新增“有效”，明年财政政策取向释放新信号",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747986.shtml",
-        "publishedAt": "2026-12-13T20:46:08.000+08:00"
-      },
-      {
-        "title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747984.shtml",
-        "publishedAt": "2026-12-13T20:44:46.000+08:00"
-      },
-      {
-        "title": "聚才强“链”产研协同 浙江金华促机器人产业加速跑",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747974.shtml",
-        "publishedAt": "2026-12-13T20:41:22.000+08:00"
-      },
-      {
-        "title": "暨南大学举办深化铸牢中华民族共同体意识教育研讨会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747973.shtml",
-        "publishedAt": "2026-12-13T20:41:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T21:00:02.700+08:00",
+    "fetchedAt": "2026-12-13T21:10:03.721+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T02:00:06.000+08:00"
+          "resetAt": "2026-12-14T02:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T21:00:05.915+08:00",
+      "fetchedAt": "2026-12-13T21:10:07.356+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T21:00:05.918+08:00",
+      "fetchedAt": "2026-12-13T21:10:07.359+08:00",
       "error": null
     }
   }
