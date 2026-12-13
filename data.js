@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T11:20:09.867+08:00",
+  "updatedAt": "2026-12-13T11:30:08.318+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 12.1,
-    "feelsLikeC": 10.4,
+    "tempC": 12,
+    "feelsLikeC": 10.2,
     "humidity": 98,
-    "windKph": 14.7,
+    "windKph": 15.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T11:20:09.867+08:00",
+    "observedAt": "2026-12-13T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T11:30:08.318+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747726.shtml",
+        "publishedAt": "2026-12-13T11:23:14.000+08:00"
+      },
+      {
+        "title": "医保惠民举措叠加发力 持续减轻百姓医药负担",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747725.shtml",
+        "publishedAt": "2026-12-13T11:21:42.000+08:00"
+      },
+      {
+        "title": "宏观政策取向中首次单独强调“就业优先”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747724.shtml",
+        "publishedAt": "2026-12-13T11:18:37.000+08:00"
+      },
+      {
+        "title": "2027年金融工作定调！三个信号关系你我钱袋子",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747723.shtml",
+        "publishedAt": "2026-12-13T11:15:45.000+08:00"
+      },
+      {
         "title": "多项举措推动经济持续向新向优向好",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747722.shtml",
         "publishedAt": "2026-12-13T11:14:01.000+08:00"
-      },
-      {
-        "title": "罗伟章谈《四千里》：记住，是为了不让悲剧重演",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747720.shtml",
-        "publishedAt": "2026-12-13T11:09:15.000+08:00"
-      },
-      {
-        "title": "两岸电影交流“年终复盘”：台片引进大陆数量回升",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747719.shtml",
-        "publishedAt": "2026-12-13T11:07:29.000+08:00"
-      },
-      {
-        "title": "寻碑 守证",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747671.shtml",
-        "publishedAt": "2026-12-13T11:06:33.000+08:00"
-      },
-      {
-        "title": "从交警到职工 从老人到孩子 南京各界民众雨中驻足 为30万南京大屠杀遇难同胞默哀",
-        "url": "http://www.chinanews.com.cn/shipin/2026/12-13/news1077686.shtml",
-        "publishedAt": "2026-12-13T11:00:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T11:20:02.907+08:00",
+    "fetchedAt": "2026-12-13T11:30:03.473+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T16:20:09.000+08:00"
+          "resetAt": "2026-12-13T16:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T11:20:08.250+08:00",
+      "fetchedAt": "2026-12-13T11:30:07.398+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T11:20:08.253+08:00",
+      "fetchedAt": "2026-12-13T11:30:07.401+08:00",
       "error": null
     }
   }
