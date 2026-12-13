@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T01:40:09.117+08:00",
+  "updatedAt": "2026-12-14T01:50:17.477+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T01:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T01:40:09.117+08:00",
+    "fetchedAt": "2026-12-14T01:50:17.477+08:00",
     "error": null
   },
   "news": {
@@ -20,14 +20,14 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748033.shtml",
+        "publishedAt": "2026-12-14T01:41:11.000+08:00"
+      },
+      {
         "title": "新华图讯｜习近平抵达迈阿密",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml",
         "publishedAt": "2026-12-14T01:16:09.000+08:00"
-      },
-      {
-        "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748029.shtml",
-        "publishedAt": "2026-12-14T00:51:28.000+08:00"
       },
       {
         "title": "习近平抵达迈阿密，将出席二十国集团领导人第二十一次峰会",
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-13T22:50:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T01:40:03.313+08:00",
+    "fetchedAt": "2026-12-14T01:50:12.298+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T06:40:08.000+08:00"
+          "resetAt": "2026-12-14T06:50:17.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T01:40:07.468+08:00",
+      "fetchedAt": "2026-12-14T01:50:16.205+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T01:40:07.471+08:00",
+      "fetchedAt": "2026-12-14T01:50:16.208+08:00",
       "error": null
     }
   }
