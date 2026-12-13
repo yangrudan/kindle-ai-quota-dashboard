@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T22:50:07.634+08:00",
+  "updatedAt": "2026-12-13T23:00:08.639+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 9.2,
-    "feelsLikeC": 6,
+    "tempC": 9,
+    "feelsLikeC": 5.8,
     "humidity": 93,
     "windKph": 18.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T22:50:07.634+08:00",
+    "observedAt": "2026-12-13T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T23:00:08.639+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "香港举行年度赛马盛事 马王“嘉应高升”实现三连冠",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748025.shtml",
+        "publishedAt": "2026-12-13T22:50:13.000+08:00"
+      },
       {
         "title": "菲律宾马尼拉一直升机坠毁 5人受伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10748024.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "把群众“心头事”办成“放心事”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-13/10748006.shtml",
         "publishedAt": "2026-12-13T22:03:14.000+08:00"
-      },
-      {
-        "title": "第十六届中国航展参展装备透露出三重信号",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10748014.shtml",
-        "publishedAt": "2026-12-13T21:56:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T22:50:02.490+08:00",
+    "fetchedAt": "2026-12-13T23:00:03.112+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T03:50:07.000+08:00"
+          "resetAt": "2026-12-14T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T22:50:06.526+08:00",
+      "fetchedAt": "2026-12-13T23:00:07.522+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T22:50:06.529+08:00",
+      "fetchedAt": "2026-12-13T23:00:07.526+08:00",
       "error": null
     }
   }
