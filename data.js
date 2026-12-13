@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T10:40:08.912+08:00",
+  "updatedAt": "2026-12-13T10:50:07.753+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 12.2,
-    "feelsLikeC": 10.8,
+    "feelsLikeC": 10.7,
     "humidity": 98,
-    "windKph": 13.5,
+    "windKph": 13.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T10:40:08.912+08:00",
+    "observedAt": "2026-12-13T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T10:50:07.753+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“由一代代美中青年接力守护的民间友谊”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747700.shtml",
-        "publishedAt": "2026-12-13T10:27:21.000+08:00"
+        "title": "外媒：中央经济工作会议释放重要政策信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747712.shtml",
+        "publishedAt": "2026-12-13T10:47:16.000+08:00"
       },
       {
-        "title": "特朗普再谈梁杰财案：必须尽快修改有关美国未成年人犯罪的法律",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747698.shtml",
-        "publishedAt": "2026-12-13T10:24:22.000+08:00"
+        "title": "军费五年大增54%还要减税？高市政权藏不住的功利算计",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747706.shtml",
+        "publishedAt": "2026-12-13T10:45:12.000+08:00"
       },
       {
-        "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747697.shtml",
-        "publishedAt": "2026-12-13T10:23:08.000+08:00"
+        "title": "不断推动中美建设性战略稳定关系取得新进展（大使随笔）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747681.shtml",
+        "publishedAt": "2026-12-13T10:44:57.000+08:00"
       },
       {
-        "title": "纳米大片流水线桌面版上线：AI接手电脑，创意直达成片",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747695.shtml",
-        "publishedAt": "2026-12-13T10:19:16.000+08:00"
+        "title": "菲律宾一居民区发生大规模火灾",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747691.shtml",
+        "publishedAt": "2026-12-13T10:42:25.000+08:00"
       },
       {
-        "title": "百余学者武汉共探“法治与中华民族共同体建设”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747694.shtml",
-        "publishedAt": "2026-12-13T10:18:56.000+08:00"
+        "title": "抹不掉的侵略历史罪状，藏不住的再军事化野心",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747704.shtml",
+        "publishedAt": "2026-12-13T10:37:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T10:40:03.087+08:00",
+    "fetchedAt": "2026-12-13T10:50:02.840+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:40:08.000+08:00"
+          "resetAt": "2026-12-13T15:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T10:40:07.785+08:00",
+      "fetchedAt": "2026-12-13T10:50:06.535+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T10:40:07.788+08:00",
+      "fetchedAt": "2026-12-13T10:50:06.538+08:00",
       "error": null
     }
   }
