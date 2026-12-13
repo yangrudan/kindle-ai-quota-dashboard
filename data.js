@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T03:20:08.112+08:00",
+  "updatedAt": "2026-12-14T03:30:08.465+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.2,
-    "feelsLikeC": 3.8,
+    "tempC": 7.1,
+    "feelsLikeC": 3.7,
     "humidity": 89,
-    "windKph": 15.5,
+    "windKph": 15.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T03:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T03:20:08.112+08:00",
+    "observedAt": "2026-12-14T03:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T03:30:08.465+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新华图讯｜习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748039.shtml",
+        "publishedAt": "2026-12-14T03:22:44.000+08:00"
+      },
       {
         "title": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748033.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "世界羽联巡回赛总决赛：国羽3金2银收官",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748027.shtml",
         "publishedAt": "2026-12-13T23:25:51.000+08:00"
-      },
-      {
-        "title": "香港举行年度赛马盛事 马王“嘉应高升”实现三连冠",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748025.shtml",
-        "publishedAt": "2026-12-13T22:50:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T03:20:02.819+08:00",
+    "fetchedAt": "2026-12-14T03:30:02.905+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T08:20:08.000+08:00"
+          "resetAt": "2026-12-14T08:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T03:20:07.145+08:00",
+      "fetchedAt": "2026-12-14T03:30:07.121+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T03:20:07.149+08:00",
+      "fetchedAt": "2026-12-14T03:30:07.124+08:00",
       "error": null
     }
   }
