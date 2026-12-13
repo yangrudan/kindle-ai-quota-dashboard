@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T07:30:08.471+08:00",
+  "updatedAt": "2026-12-14T07:40:08.459+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-14T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T07:30:08.471+08:00",
+    "fetchedAt": "2026-12-14T07:40:08.459+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃白银市会宁县发生5.8级地震 中国地震局启动三级应急响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748067.shtml",
+        "publishedAt": "2026-12-14T07:33:20.000+08:00"
+      },
       {
         "title": "甘肃会宁发生5.8级地震 兰州等多地震感明显",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748065.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以军空袭加沙地带 已造成7人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748062.shtml",
         "publishedAt": "2026-12-14T07:12:02.000+08:00"
-      },
-      {
-        "title": "一碗胡辣汤里，是历史为我们留下的日常",
-        "url": "https://www.chinanews.com.cn/life/2026/12-14/10748061.shtml",
-        "publishedAt": "2026-12-14T07:11:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T07:30:02.800+08:00",
+    "fetchedAt": "2026-12-14T07:40:03.305+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T12:30:08.000+08:00"
+          "resetAt": "2026-12-14T12:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T07:30:06.659+08:00",
+      "fetchedAt": "2026-12-14T07:40:07.435+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T07:30:06.662+08:00",
+      "fetchedAt": "2026-12-14T07:40:07.438+08:00",
       "error": null
     }
   }
