@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T13:00:08.369+08:00",
+  "updatedAt": "2026-12-13T13:10:08.445+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T13:00:08.370+08:00",
+    "fetchedAt": "2026-12-13T13:10:08.445+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "推动经济持续“向新向优向好”，实干是最好的通行证",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10747737.shtml",
-        "publishedAt": "2026-12-13T12:54:35.000+08:00"
+        "title": "山海无界，爱意相通：中外新人广州南沙共赴水乡婚礼",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747758.shtml",
+        "publishedAt": "2026-12-13T13:04:41.000+08:00"
       },
       {
-        "title": "扎根人民生活 坚守艺术本心",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10747735.shtml",
-        "publishedAt": "2026-12-13T12:54:17.000+08:00"
+        "title": "2026中国国际旅游交易会海口开幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747756.shtml",
+        "publishedAt": "2026-12-13T13:01:57.000+08:00"
       },
       {
-        "title": "寰宇平：锚定合作初心 笃行多边主义",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747717.shtml",
-        "publishedAt": "2026-12-13T12:54:07.000+08:00"
+        "title": "6000余个国内外优新品种亮相广东种业博览会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747755.shtml",
+        "publishedAt": "2026-12-13T13:01:29.000+08:00"
       },
       {
-        "title": "谋篇布局明年经济工作 领会这“六个重大问题”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml",
-        "publishedAt": "2026-12-13T12:53:44.000+08:00"
+        "title": "安徽滁州打造阳明文化城市文旅IP",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747754.shtml",
+        "publishedAt": "2026-12-13T13:00:47.000+08:00"
       },
       {
-        "title": "“为世界共同繁荣注入更多正能量”——访非盟委员会前副主席姆温查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747701.shtml",
-        "publishedAt": "2026-12-13T12:53:36.000+08:00"
+        "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747752.shtml",
+        "publishedAt": "2026-12-13T13:00:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T13:00:03.226+08:00",
+    "fetchedAt": "2026-12-13T13:10:03.184+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T18:00:08.000+08:00"
+          "resetAt": "2026-12-13T18:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T13:00:07.106+08:00",
+      "fetchedAt": "2026-12-13T13:10:07.265+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T13:00:07.109+08:00",
+      "fetchedAt": "2026-12-13T13:10:07.268+08:00",
       "error": null
     }
   }
