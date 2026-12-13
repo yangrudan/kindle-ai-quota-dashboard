@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T11:30:08.318+08:00",
+  "updatedAt": "2026-12-13T11:40:08.579+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T11:30:08.318+08:00",
+    "fetchedAt": "2026-12-13T11:40:08.579+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026高校街舞联赛总决赛在成都举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747693.shtml",
+        "publishedAt": "2026-12-13T11:36:26.000+08:00"
+      },
+      {
+        "title": "着力推动经济转型发展——论学习贯彻中央经济工作会议精神",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10747731.shtml",
+        "publishedAt": "2026-12-13T11:34:16.000+08:00"
+      },
+      {
+        "title": "“河北五超”总决赛开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747690.shtml",
+        "publishedAt": "2026-12-13T11:32:44.000+08:00"
+      },
+      {
+        "title": "没有平原的贵州，为何遍地是“坝”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747728.shtml",
+        "publishedAt": "2026-12-13T11:29:48.000+08:00"
+      },
+      {
         "title": "多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747726.shtml",
         "publishedAt": "2026-12-13T11:23:14.000+08:00"
-      },
-      {
-        "title": "医保惠民举措叠加发力 持续减轻百姓医药负担",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747725.shtml",
-        "publishedAt": "2026-12-13T11:21:42.000+08:00"
-      },
-      {
-        "title": "宏观政策取向中首次单独强调“就业优先”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747724.shtml",
-        "publishedAt": "2026-12-13T11:18:37.000+08:00"
-      },
-      {
-        "title": "2027年金融工作定调！三个信号关系你我钱袋子",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747723.shtml",
-        "publishedAt": "2026-12-13T11:15:45.000+08:00"
-      },
-      {
-        "title": "多项举措推动经济持续向新向优向好",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747722.shtml",
-        "publishedAt": "2026-12-13T11:14:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T11:30:03.473+08:00",
+    "fetchedAt": "2026-12-13T11:40:03.192+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T16:30:08.000+08:00"
+          "resetAt": "2026-12-13T16:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T11:30:07.398+08:00",
+      "fetchedAt": "2026-12-13T11:40:07.330+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T11:30:07.401+08:00",
+      "fetchedAt": "2026-12-13T11:40:07.333+08:00",
       "error": null
     }
   }
