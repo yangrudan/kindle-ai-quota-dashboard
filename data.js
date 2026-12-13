@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T06:50:08.794+08:00",
+  "updatedAt": "2026-12-14T07:00:08.218+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.2,
-    "feelsLikeC": 2.5,
+    "tempC": 6.1,
+    "feelsLikeC": 2.4,
     "humidity": 91,
-    "windKph": 16.2,
+    "windKph": 16.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T06:50:08.794+08:00",
+    "observedAt": "2026-12-14T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T07:00:08.218+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "WTT香港总决赛：巴西选手雨果·卡尔德拉诺夺男单冠军",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213915.shtml",
+        "publishedAt": "2026-12-14T06:49:50.000+08:00"
+      },
+      {
+        "title": "甘肃白银市会宁县发生5.8级地震 宁夏固原集结消防救援力量",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748055.shtml",
+        "publishedAt": "2026-12-14T06:48:59.000+08:00"
+      },
+      {
+        "title": "冰雪热带火“冷装备” 国产滑雪手套订单已排至2027年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748054.shtml",
+        "publishedAt": "2026-12-14T06:46:29.000+08:00"
+      },
       {
         "title": "12月14日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748053.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748052.shtml",
         "publishedAt": "2026-12-14T06:41:01.000+08:00"
-      },
-      {
-        "title": "WTT香港总决赛：孙颖莎4比3战胜王艺迪 夺女单冠军",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213909.shtml",
-        "publishedAt": "2026-12-14T06:39:59.000+08:00"
-      },
-      {
-        "title": "中国—埃及经贸论坛在开罗举办",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-14/10748050.shtml",
-        "publishedAt": "2026-12-14T06:39:17.000+08:00"
-      },
-      {
-        "title": "以军空袭加沙地带多地造成3死多伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748049.shtml",
-        "publishedAt": "2026-12-14T06:07:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T06:50:03.288+08:00",
+    "fetchedAt": "2026-12-14T07:00:03.064+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T11:50:08.000+08:00"
+          "resetAt": "2026-12-14T12:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T06:50:07.468+08:00",
+      "fetchedAt": "2026-12-14T07:00:07.222+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T06:50:07.471+08:00",
+      "fetchedAt": "2026-12-14T07:00:07.225+08:00",
       "error": null
     }
   }
