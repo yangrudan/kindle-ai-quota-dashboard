@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T08:10:07.926+08:00",
+  "updatedAt": "2026-12-13T08:20:08.539+08:00",
   "weather": {
     "ok": true,
-    "description": "阵雨",
+    "description": "雨",
     "iconKey": "rain",
     "tempC": 12.1,
     "feelsLikeC": 11.7,
     "humidity": 98,
-    "windKph": 6,
+    "windKph": 6.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T08:10:07.926+08:00",
+    "observedAt": "2026-12-13T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T08:20:08.539+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "不唯论文，学位评价的“指挥棒”之变",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747655.shtml",
+        "publishedAt": "2026-12-13T08:13:21.000+08:00"
+      },
       {
         "title": "直播：南京大屠杀死难者国家公祭日：勿忘国殇 以史砺行",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-13/10747653.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普签署短期拨款法案 避免美国政府停摆",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747650.shtml",
         "publishedAt": "2026-12-13T06:07:03.000+08:00"
-      },
-      {
-        "title": "以色列总理任命新任驻美大使",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747649.shtml",
-        "publishedAt": "2026-12-13T05:59:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T08:10:02.893+08:00",
+    "fetchedAt": "2026-12-13T08:20:02.954+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T13:10:07.000+08:00"
+          "resetAt": "2026-12-13T13:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T08:10:06.999+08:00",
+      "fetchedAt": "2026-12-13T08:20:07.159+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T08:10:07.002+08:00",
+      "fetchedAt": "2026-12-13T08:20:07.162+08:00",
       "error": null
     }
   }
