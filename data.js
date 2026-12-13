@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T12:50:07.897+08:00",
+  "updatedAt": "2026-12-13T13:00:08.369+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 11.7,
-    "feelsLikeC": 10.2,
+    "tempC": 11.8,
+    "feelsLikeC": 10.4,
     "humidity": 98,
-    "windKph": 13.2,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T12:50:07.897+08:00",
+    "observedAt": "2026-12-13T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T13:00:08.370+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "记者手记：从“蒲氏荔枝”到凯特芒，果香里的中美农业交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747751.shtml",
-        "publishedAt": "2026-12-13T12:42:20.000+08:00"
+        "title": "推动经济持续“向新向优向好”，实干是最好的通行证",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10747737.shtml",
+        "publishedAt": "2026-12-13T12:54:35.000+08:00"
       },
       {
-        "title": "金正恩视察食品设备综合厂",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747750.shtml",
-        "publishedAt": "2026-12-13T12:27:43.000+08:00"
+        "title": "扎根人民生活 坚守艺术本心",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10747735.shtml",
+        "publishedAt": "2026-12-13T12:54:17.000+08:00"
       },
       {
-        "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747711.shtml",
-        "publishedAt": "2026-12-13T12:23:23.000+08:00"
+        "title": "寰宇平：锚定合作初心 笃行多边主义",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747717.shtml",
+        "publishedAt": "2026-12-13T12:54:07.000+08:00"
       },
       {
-        "title": "美学者：大国良性互动将为世界注入稳定性和确定性",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747699.shtml",
-        "publishedAt": "2026-12-13T12:19:45.000+08:00"
+        "title": "谋篇布局明年经济工作 领会这“六个重大问题”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747715.shtml",
+        "publishedAt": "2026-12-13T12:53:44.000+08:00"
       },
       {
-        "title": "南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747705.shtml",
-        "publishedAt": "2026-12-13T12:19:29.000+08:00"
+        "title": "“为世界共同繁荣注入更多正能量”——访非盟委员会前副主席姆温查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747701.shtml",
+        "publishedAt": "2026-12-13T12:53:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T12:50:02.864+08:00",
+    "fetchedAt": "2026-12-13T13:00:03.226+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T17:50:07.000+08:00"
+          "resetAt": "2026-12-13T18:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T12:50:06.553+08:00",
+      "fetchedAt": "2026-12-13T13:00:07.106+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T12:50:06.556+08:00",
+      "fetchedAt": "2026-12-13T13:00:07.109+08:00",
       "error": null
     }
   }
