@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T05:40:08.687+08:00",
+  "updatedAt": "2026-12-14T05:50:09.604+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.5,
-    "feelsLikeC": 3,
+    "tempC": 6.4,
+    "feelsLikeC": 2.9,
     "humidity": 91,
-    "windKph": 15.9,
+    "windKph": 15.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T05:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T05:40:08.688+08:00",
+    "observedAt": "2026-12-14T05:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T05:50:09.604+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃白银市会宁县发生5.8级地震 震源深度10千米",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748045.shtml",
+        "publishedAt": "2026-12-14T05:36:01.000+08:00"
+      },
+      {
+        "title": "法国戛纳市长利斯纳尔正式启动总统竞选活动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748044.shtml",
+        "publishedAt": "2026-12-14T05:33:57.000+08:00"
+      },
       {
         "title": "CBA一周综述：北京队遭遇首败 上海队外援变动",
         "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748043.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美国迈阿密：华侨华人欢迎习近平主席到访",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213905.shtml",
         "publishedAt": "2026-12-14T03:27:47.000+08:00"
-      },
-      {
-        "title": "新华图讯｜习近平抵达迈阿密出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748039.shtml",
-        "publishedAt": "2026-12-14T03:22:44.000+08:00"
-      },
-      {
-        "title": "新华图讯｜习近平抵达迈阿密",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748030.shtml",
-        "publishedAt": "2026-12-14T01:16:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T05:40:03.002+08:00",
+    "fetchedAt": "2026-12-14T05:50:03.515+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T10:40:08.000+08:00"
+          "resetAt": "2026-12-14T10:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T05:40:07.787+08:00",
+      "fetchedAt": "2026-12-14T05:50:08.201+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T05:40:07.790+08:00",
+      "fetchedAt": "2026-12-14T05:50:08.204+08:00",
       "error": null
     }
   }
