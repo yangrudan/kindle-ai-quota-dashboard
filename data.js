@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T23:30:07.878+08:00",
+  "updatedAt": "2026-12-13T23:40:09.745+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T23:30:07.879+08:00",
+    "fetchedAt": "2026-12-13T23:40:09.745+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界羽联巡回赛总决赛：国羽3金2银收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10748027.shtml",
+        "publishedAt": "2026-12-13T23:25:51.000+08:00"
+      },
       {
         "title": "香港举行年度赛马盛事 马王“嘉应高升”实现三连冠",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748025.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全球20台机器人挑战香港行山径 清华大学团队夺冠",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10748022.shtml",
         "publishedAt": "2026-12-13T22:38:10.000+08:00"
-      },
-      {
-        "title": "把群众“心头事”办成“放心事”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10748006.shtml",
-        "publishedAt": "2026-12-13T22:03:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T23:30:02.486+08:00",
+    "fetchedAt": "2026-12-13T23:40:03.767+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T04:30:07.000+08:00"
+          "resetAt": "2026-12-14T04:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T23:30:06.504+08:00",
+      "fetchedAt": "2026-12-13T23:40:08.732+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T23:30:06.507+08:00",
+      "fetchedAt": "2026-12-13T23:40:08.735+08:00",
       "error": null
     }
   }
