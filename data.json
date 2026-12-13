@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:00:10.735+08:00",
+  "updatedAt": "2026-12-13T12:10:08.962+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-13T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T12:00:10.735+08:00",
+    "fetchedAt": "2026-12-13T12:10:08.962+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "境外媒体探访广西“世界裤都”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747713.shtml",
+        "publishedAt": "2026-12-13T12:06:52.000+08:00"
+      },
+      {
+        "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747721.shtml",
+        "publishedAt": "2026-12-13T11:59:24.000+08:00"
+      },
       {
         "title": "区域国别学热潮下 浙江如何“读懂世界”？",
         "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747743.shtml",
@@ -33,19 +43,9 @@
         "title": "AI续写经典剧集引发热议 是否涉及侵权 边界在哪里？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747741.shtml",
         "publishedAt": "2026-12-13T11:50:59.000+08:00"
-      },
-      {
-        "title": "助力“三峡药库”建设 这场大会在巫山举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747739.shtml",
-        "publishedAt": "2026-12-13T11:49:05.000+08:00"
-      },
-      {
-        "title": "中国与亚行合作40周年庆祝招待会在菲律宾马尼拉举行",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-13/10747738.shtml",
-        "publishedAt": "2026-12-13T11:47:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T12:00:04.150+08:00",
+    "fetchedAt": "2026-12-13T12:10:03.680+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T17:00:10.000+08:00"
+          "resetAt": "2026-12-13T17:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T12:00:09.405+08:00",
+      "fetchedAt": "2026-12-13T12:10:07.938+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T12:00:09.408+08:00",
+      "fetchedAt": "2026-12-13T12:10:07.942+08:00",
       "error": null
     }
   }
