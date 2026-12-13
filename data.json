@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T11:40:08.579+08:00",
+  "updatedAt": "2026-12-13T11:50:08.429+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 12,
-    "feelsLikeC": 10.2,
+    "tempC": 11.9,
+    "feelsLikeC": 9.9,
     "humidity": 98,
-    "windKph": 15.8,
-    "windDir": "北风",
+    "windKph": 17,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T11:40:08.579+08:00",
+    "observedAt": "2026-12-13T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T11:50:08.429+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026高校街舞联赛总决赛在成都举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747693.shtml",
-        "publishedAt": "2026-12-13T11:36:26.000+08:00"
+        "title": "从“蓝魔”到G20：多拉尔球场，将迎来“大场面”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747740.shtml",
+        "publishedAt": "2026-12-13T11:46:23.000+08:00"
       },
       {
-        "title": "着力推动经济转型发展——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-13/10747731.shtml",
-        "publishedAt": "2026-12-13T11:34:16.000+08:00"
+        "title": "2026—2027伊春市冰雪旅游系列活动（南岔站·金林站）启动",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747710.shtml",
+        "publishedAt": "2026-12-13T11:44:03.000+08:00"
       },
       {
-        "title": "“河北五超”总决赛开赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747690.shtml",
-        "publishedAt": "2026-12-13T11:32:44.000+08:00"
+        "title": "从深圳APEC到迈阿密G20：一朵三角梅的“双城记”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747734.shtml",
+        "publishedAt": "2026-12-13T11:43:25.000+08:00"
       },
       {
-        "title": "没有平原的贵州，为何遍地是“坝”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747728.shtml",
-        "publishedAt": "2026-12-13T11:29:48.000+08:00"
+        "title": "世界花样滑冰大奖赛总决赛：德国组合获成年组双人滑冠军",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747709.shtml",
+        "publishedAt": "2026-12-13T11:42:35.000+08:00"
       },
       {
-        "title": "多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747726.shtml",
-        "publishedAt": "2026-12-13T11:23:14.000+08:00"
+        "title": "香江观澜：两条中试线启动，香港打开半导体产业链“芯”空间",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747733.shtml",
+        "publishedAt": "2026-12-13T11:42:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T11:40:03.192+08:00",
+    "fetchedAt": "2026-12-13T11:50:03.567+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T16:40:08.000+08:00"
+          "resetAt": "2026-12-13T16:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T11:40:07.330+08:00",
+      "fetchedAt": "2026-12-13T11:50:07.389+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T11:40:07.333+08:00",
+      "fetchedAt": "2026-12-13T11:50:07.392+08:00",
       "error": null
     }
   }
