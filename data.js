@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T10:00:18.532+08:00",
+  "updatedAt": "2026-12-13T10:10:08.530+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
-    "tempC": 12.3,
-    "feelsLikeC": 11.2,
+    "tempC": 12.2,
+    "feelsLikeC": 11,
     "humidity": 98,
-    "windKph": 11.6,
+    "windKph": 12.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-13T10:00:18.532+08:00",
+    "observedAt": "2026-12-13T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-13T10:10:08.530+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（寻味中华丨技艺）千年窑火续“新柴” 淄博琉璃潮出圈",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747680.shtml",
-        "publishedAt": "2026-12-13T09:45:52.000+08:00"
+        "title": "塞尔维亚全国哀悼三天 军工厂爆炸事故已致11死1772伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747683.shtml",
+        "publishedAt": "2026-12-13T09:59:11.000+08:00"
       },
       {
-        "title": "加号有“渠道”，考证有“套路”？陪诊市场乱象仍存",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747679.shtml",
-        "publishedAt": "2026-12-13T09:42:10.000+08:00"
+        "title": "学习新语｜共创发展繁荣的美好未来",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747661.shtml",
+        "publishedAt": "2026-12-13T09:59:07.000+08:00"
       },
       {
-        "title": "“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747678.shtml",
-        "publishedAt": "2026-12-13T09:34:58.000+08:00"
+        "title": "一见·聚焦发展，“G20时间”的中国声音",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747658.shtml",
+        "publishedAt": "2026-12-13T09:58:53.000+08:00"
       },
       {
-        "title": "中东部雨雪冰冻天气持续影响 12月中旬大部气温将处于偏低状态",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747677.shtml",
-        "publishedAt": "2026-12-13T09:31:32.000+08:00"
+        "title": "天天学习｜国家公祭日：总书记这些话，字字千钧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747662.shtml",
+        "publishedAt": "2026-12-13T09:58:27.000+08:00"
       },
       {
-        "title": "习言道｜二十国集团就宛若一座桥",
-        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-13/news1077680.shtml",
-        "publishedAt": "2026-12-13T09:28:03.000+08:00"
+        "title": "国际社会热切期待习近平主席出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747659.shtml",
+        "publishedAt": "2026-12-13T09:58:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T10:00:12.217+08:00",
+    "fetchedAt": "2026-12-13T10:10:03.313+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T15:00:18.000+08:00"
+          "resetAt": "2026-12-13T15:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-19T13:56:26.000+08:00"
+          "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T10:00:16.813+08:00",
+      "fetchedAt": "2026-12-13T10:10:07.512+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T10:00:16.816+08:00",
+      "fetchedAt": "2026-12-13T10:10:07.515+08:00",
       "error": null
     }
   }
