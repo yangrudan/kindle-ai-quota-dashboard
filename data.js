@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T20:40:09.157+08:00",
+  "updatedAt": "2026-12-13T20:50:09.058+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 10.1,
-    "feelsLikeC": 6.9,
-    "humidity": 96,
+    "feelsLikeC": 6.7,
+    "humidity": 93,
     "windKph": 21.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T20:40:09.157+08:00",
+    "observedAt": "2026-12-13T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T20:50:09.059+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "西藏那曲雪景如画",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213888.shtml",
-        "publishedAt": "2026-12-13T20:30:21.000+08:00"
+        "title": "聚才强“链”产研协同 浙江金华促机器人产业加速跑",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747974.shtml",
+        "publishedAt": "2026-12-13T20:41:22.000+08:00"
       },
       {
-        "title": "广州专家：糖友带状疱疹风险高出60% 饮食切忌“什么都不敢吃”",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-13/10747951.shtml",
-        "publishedAt": "2026-12-13T20:21:53.000+08:00"
+        "title": "暨南大学举办深化铸牢中华民族共同体意识教育研讨会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-13/10747973.shtml",
+        "publishedAt": "2026-12-13T20:41:10.000+08:00"
       },
       {
-        "title": "专家学者在渝探讨艺医融合与心理健康服务新路径",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-13/10747960.shtml",
-        "publishedAt": "2026-12-13T20:21:19.000+08:00"
+        "title": "抬头看飞机，低头淘文创成第十六届中国航展“标准动作”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747979.shtml",
+        "publishedAt": "2026-12-13T20:40:36.000+08:00"
       },
       {
-        "title": "宁夏银川：以周末经济拓宽消费空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747957.shtml",
-        "publishedAt": "2026-12-13T20:19:51.000+08:00"
+        "title": "千名青少年花式跳绳点亮哈尔滨冬日",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747972.shtml",
+        "publishedAt": "2026-12-13T20:39:58.000+08:00"
       },
       {
-        "title": "南昌新四军军部旧址陈列馆开展国家公祭日悼念活动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747966.shtml",
-        "publishedAt": "2026-12-13T20:19:18.000+08:00"
+        "title": "以笔写心传承文脉 首届青藤学术提名展亮相中国美术馆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747980.shtml",
+        "publishedAt": "2026-12-13T20:39:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T20:40:03.415+08:00",
+    "fetchedAt": "2026-12-13T20:50:03.032+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T01:40:09.000+08:00"
+          "resetAt": "2026-12-14T01:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T20:40:07.868+08:00",
+      "fetchedAt": "2026-12-13T20:50:07.936+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T20:40:07.871+08:00",
+      "fetchedAt": "2026-12-13T20:50:07.939+08:00",
       "error": null
     }
   }
