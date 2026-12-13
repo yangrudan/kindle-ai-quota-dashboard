@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T16:10:11.339+08:00",
+  "updatedAt": "2026-12-13T16:20:09.119+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 12.3,
-    "feelsLikeC": 11,
+    "tempC": 12.1,
+    "feelsLikeC": 10.8,
     "humidity": 98,
-    "windKph": 12.5,
+    "windKph": 12.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T16:10:11.339+08:00",
+    "observedAt": "2026-12-13T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T16:20:09.119+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广西首个侨乡国际传播中心揭牌成立",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-13/10747839.shtml",
+        "publishedAt": "2026-12-13T16:02:55.000+08:00"
+      },
+      {
+        "title": "世界未来学校联盟在沪成立 探索数智时代学校教育的可能未来",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747838.shtml",
+        "publishedAt": "2026-12-13T16:02:37.000+08:00"
+      },
+      {
+        "title": "陈金敦：大湾区正成为联通中国科创生态与泰国市场的关键纽带",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747840.shtml",
+        "publishedAt": "2026-12-13T16:02:17.000+08:00"
+      },
       {
         "title": "土山货不“土” 重庆苗乡在深山刨“薯”光",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747841.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "东北烈士纪念馆举行国家公祭日主题纪念活动",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747837.shtml",
         "publishedAt": "2026-12-13T16:01:29.000+08:00"
-      },
-      {
-        "title": "谢投八先生后裔藏品捐赠仪式在福建师范大学举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747842.shtml",
-        "publishedAt": "2026-12-13T16:00:43.000+08:00"
-      },
-      {
-        "title": "“问题化学习研究与推广中心”在沪成立",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-13/10747836.shtml",
-        "publishedAt": "2026-12-13T16:00:23.000+08:00"
-      },
-      {
-        "title": "重庆两江新区：从“管理”走向“治理”，一字之差带来一城之变",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747843.shtml",
-        "publishedAt": "2026-12-13T16:00:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T16:10:03.507+08:00",
+    "fetchedAt": "2026-12-13T16:20:03.204+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T21:10:11.000+08:00"
+          "resetAt": "2026-12-13T21:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T16:10:10.229+08:00",
+      "fetchedAt": "2026-12-13T16:20:07.440+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T16:10:10.232+08:00",
+      "fetchedAt": "2026-12-13T16:20:07.443+08:00",
       "error": null
     }
   }
