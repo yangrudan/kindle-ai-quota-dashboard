@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T06:40:08.375+08:00",
+  "updatedAt": "2026-12-14T06:50:08.794+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.2,
-    "feelsLikeC": 2.6,
+    "feelsLikeC": 2.5,
     "humidity": 91,
-    "windKph": 16,
+    "windKph": 16.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T06:40:08.376+08:00",
+    "observedAt": "2026-12-14T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T06:50:08.794+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "12月14日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748053.shtml",
+        "publishedAt": "2026-12-14T06:44:47.000+08:00"
+      },
+      {
+        "title": "新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748052.shtml",
+        "publishedAt": "2026-12-14T06:41:01.000+08:00"
+      },
+      {
+        "title": "WTT香港总决赛：孙颖莎4比3战胜王艺迪 夺女单冠军",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213909.shtml",
+        "publishedAt": "2026-12-14T06:39:59.000+08:00"
+      },
+      {
+        "title": "中国—埃及经贸论坛在开罗举办",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-14/10748050.shtml",
+        "publishedAt": "2026-12-14T06:39:17.000+08:00"
+      },
+      {
         "title": "以军空袭加沙地带多地造成3死多伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748049.shtml",
         "publishedAt": "2026-12-14T06:07:09.000+08:00"
-      },
-      {
-        "title": "雪中的纪念：旅德侨界与德国友人共同缅怀约翰·拉贝",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-14/10748047.shtml",
-        "publishedAt": "2026-12-14T06:00:33.000+08:00"
-      },
-      {
-        "title": "习近平抵达迈阿密，特朗普第一时间发文称“很荣幸有他到场”，随后更新帖文补充专机抵达画面",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748046.shtml",
-        "publishedAt": "2026-12-14T05:55:06.000+08:00"
-      },
-      {
-        "title": "甘肃白银市会宁县发生5.8级地震 震源深度10千米",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748045.shtml",
-        "publishedAt": "2026-12-14T05:36:01.000+08:00"
-      },
-      {
-        "title": "法国戛纳市长利斯纳尔正式启动总统竞选活动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748044.shtml",
-        "publishedAt": "2026-12-14T05:33:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T06:40:03.170+08:00",
+    "fetchedAt": "2026-12-14T06:50:03.288+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T11:40:08.000+08:00"
+          "resetAt": "2026-12-14T11:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T06:40:07.377+08:00",
+      "fetchedAt": "2026-12-14T06:50:07.468+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T06:40:07.380+08:00",
+      "fetchedAt": "2026-12-14T06:50:07.471+08:00",
       "error": null
     }
   }
