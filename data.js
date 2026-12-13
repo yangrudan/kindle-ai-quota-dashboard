@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T14:00:08.348+08:00",
+  "updatedAt": "2026-12-13T14:10:08.890+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-13T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T14:00:08.348+08:00",
+    "fetchedAt": "2026-12-13T14:10:08.890+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "三部门调拨1.5万件中央救灾物资支持豫鄂湘低温雨雪冰冻救灾救助",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747785.shtml",
+        "publishedAt": "2026-12-13T13:56:26.000+08:00"
+      },
       {
         "title": "广州西关女子合唱团建团十周年音乐会在穗举行",
         "url": "https://www.chinanews.com.cn/tp/2026/12-13/10747775.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "首届北京智力运动汇开赛 点亮全民健身新赛道",
         "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747770.shtml",
         "publishedAt": "2026-12-13T13:23:10.000+08:00"
-      },
-      {
-        "title": "迈阿密掠影",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-13/1213828.shtml",
-        "publishedAt": "2026-12-13T13:22:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T14:00:02.827+08:00",
+    "fetchedAt": "2026-12-13T14:10:03.241+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T19:00:08.000+08:00"
+          "resetAt": "2026-12-13T19:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T14:00:07.010+08:00",
+      "fetchedAt": "2026-12-13T14:10:07.595+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T14:00:07.013+08:00",
+      "fetchedAt": "2026-12-13T14:10:07.598+08:00",
       "error": null
     }
   }
