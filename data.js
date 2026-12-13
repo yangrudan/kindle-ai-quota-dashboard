@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T07:00:08.218+08:00",
+  "updatedAt": "2026-12-14T07:10:09.959+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-14T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T07:00:08.218+08:00",
+    "fetchedAt": "2026-12-14T07:10:09.959+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "旅德侨界与德国友人共同缅怀约翰·拉贝",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213917.shtml",
+        "publishedAt": "2026-12-14T06:58:35.000+08:00"
+      },
+      {
+        "title": "塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml",
+        "publishedAt": "2026-12-14T06:51:55.000+08:00"
+      },
       {
         "title": "WTT香港总决赛：巴西选手雨果·卡尔德拉诺夺男单冠军",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213915.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "冰雪热带火“冷装备” 国产滑雪手套订单已排至2027年",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748054.shtml",
         "publishedAt": "2026-12-14T06:46:29.000+08:00"
-      },
-      {
-        "title": "12月14日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748053.shtml",
-        "publishedAt": "2026-12-14T06:44:47.000+08:00"
-      },
-      {
-        "title": "新规实施后开机广告并未消失，“一键看电视”还有哪些门槛？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748052.shtml",
-        "publishedAt": "2026-12-14T06:41:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T07:00:03.064+08:00",
+    "fetchedAt": "2026-12-14T07:10:03.592+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T12:00:08.000+08:00"
+          "resetAt": "2026-12-14T12:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T07:00:07.222+08:00",
+      "fetchedAt": "2026-12-14T07:10:07.687+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T07:00:07.225+08:00",
+      "fetchedAt": "2026-12-14T07:10:07.690+08:00",
       "error": null
     }
   }
