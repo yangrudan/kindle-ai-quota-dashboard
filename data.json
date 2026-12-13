@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-13T19:10:09.930+08:00",
+  "updatedAt": "2026-12-13T19:20:07.575+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 11,
-    "feelsLikeC": 8.3,
+    "tempC": 10.8,
+    "feelsLikeC": 8,
     "humidity": 96,
-    "windKph": 19,
+    "windKph": 19.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T19:10:09.930+08:00",
+    "observedAt": "2026-12-13T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-13T19:20:07.575+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-13T17:59:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T19:10:03.680+08:00",
+    "fetchedAt": "2026-12-13T19:20:02.706+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T00:10:09.000+08:00"
+          "resetAt": "2026-12-14T00:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T19:10:08.502+08:00",
+      "fetchedAt": "2026-12-13T19:20:06.687+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T19:10:08.505+08:00",
+      "fetchedAt": "2026-12-13T19:20:06.691+08:00",
       "error": null
     }
   }
