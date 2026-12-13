@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T18:00:09.040+08:00",
+  "updatedAt": "2026-12-13T18:10:09.097+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-13T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-13T18:00:09.040+08:00",
+    "fetchedAt": "2026-12-13T18:10:09.097+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747884.shtml",
-        "publishedAt": "2026-12-13T17:55:23.000+08:00"
+        "title": "凝聚精神力量 奋进复兴征程",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747826.shtml",
+        "publishedAt": "2026-12-13T17:59:09.000+08:00"
       },
       {
-        "title": "断联环境下也能自主决策：四足机器人亮相中国航展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747898.shtml",
-        "publishedAt": "2026-12-13T17:55:17.000+08:00"
+        "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747805.shtml",
+        "publishedAt": "2026-12-13T17:58:57.000+08:00"
       },
       {
-        "title": "中国光谷着力培育技术经理人 加速科技成果转化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747899.shtml",
-        "publishedAt": "2026-12-13T17:54:53.000+08:00"
+        "title": "视频丨为世界经济增长和全球发展繁荣注入新动力——国际社会期待习近平主席出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747806.shtml",
+        "publishedAt": "2026-12-13T17:58:47.000+08:00"
       },
       {
-        "title": "深圳罗湖口岸出入境客流突破7000万人次",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-13/10747900.shtml",
-        "publishedAt": "2026-12-13T17:54:15.000+08:00"
+        "title": "壹视界·微视频 | “十五五”开局，中国经济稳在哪、新在哪？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747853.shtml",
+        "publishedAt": "2026-12-13T17:58:33.000+08:00"
       },
       {
-        "title": "云手亮相同台献艺 “赛博”演绎国粹之美",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747897.shtml",
-        "publishedAt": "2026-12-13T17:54:13.000+08:00"
+        "title": "第一观察丨从习近平主席G20时间读懂全球发展中的中国担当",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747852.shtml",
+        "publishedAt": "2026-12-13T17:58:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T18:00:03.532+08:00",
+    "fetchedAt": "2026-12-13T18:10:02.754+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T23:00:09.000+08:00"
+          "resetAt": "2026-12-13T23:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T18:00:08.014+08:00",
+      "fetchedAt": "2026-12-13T18:10:07.741+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T18:00:08.017+08:00",
+      "fetchedAt": "2026-12-13T18:10:07.744+08:00",
       "error": null
     }
   }
