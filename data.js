@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T09:40:09.527+08:00",
+  "updatedAt": "2026-12-13T09:50:07.175+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
     "tempC": 12.3,
-    "feelsLikeC": 11.4,
-    "humidity": 99,
-    "windKph": 10.3,
+    "feelsLikeC": 11.2,
+    "humidity": 98,
+    "windKph": 11.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-13T09:40:09.527+08:00",
+    "observedAt": "2026-12-13T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-13T09:50:07.175+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "加号有“渠道”，考证有“套路”？陪诊市场乱象仍存",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747679.shtml",
+        "publishedAt": "2026-12-13T09:42:10.000+08:00"
+      },
       {
         "title": "“冰淇淋小番茄”走红网络 味道如何 育种家们都做了什么",
         "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747678.shtml",
@@ -30,22 +35,17 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-13T09:31:32.000+08:00"
       },
       {
+        "title": "习言道｜二十国集团就宛若一座桥",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2026/12-13/news1077680.shtml",
+        "publishedAt": "2026-12-13T09:28:03.000+08:00"
+      },
+      {
         "title": "朝鲜官员严厉谴责日本扩军活动：冲击地区安全形势",
         "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747673.shtml",
         "publishedAt": "2026-12-13T09:23:23.000+08:00"
-      },
-      {
-        "title": "习言道｜G20峰会上，习近平曾提及这些关键词",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747654.shtml",
-        "publishedAt": "2026-12-13T09:03:02.000+08:00"
-      },
-      {
-        "title": "中东部将有大范围雨雪 贵州湖南等地有冻雨",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747657.shtml",
-        "publishedAt": "2026-12-13T08:58:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T09:40:03.851+08:00",
+    "fetchedAt": "2026-12-13T09:50:03.066+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-13T14:40:09.000+08:00"
+          "resetAt": "2026-12-13T14:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T09:40:08.200+08:00",
+      "fetchedAt": "2026-12-13T09:50:06.208+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T09:40:08.203+08:00",
+      "fetchedAt": "2026-12-13T09:50:06.211+08:00",
       "error": null
     }
   }
