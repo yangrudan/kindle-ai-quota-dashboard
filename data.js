@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T19:20:07.575+08:00",
+  "updatedAt": "2026-12-13T19:30:07.468+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 10.8,
-    "feelsLikeC": 8,
+    "tempC": 10.7,
+    "feelsLikeC": 7.8,
     "humidity": 96,
-    "windKph": 19.6,
+    "windKph": 20.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-13T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-13T19:20:07.575+08:00",
+    "observedAt": "2026-12-13T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-13T19:30:07.468+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "乳制品、糕点面包、食用盐有新标准了，选购要点→",
+        "url": "https://www.chinanews.com.cn/life/2026/12-13/10747923.shtml",
+        "publishedAt": "2026-12-13T19:24:40.000+08:00"
+      },
+      {
+        "title": "两轮低温雨雪冰冻天气接连来袭，下周开启“冰冻周”！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-13/10747922.shtml",
+        "publishedAt": "2026-12-13T19:15:07.000+08:00"
+      },
       {
         "title": "多部门会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
         "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747920.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "湖北多地紧急通知可临时停课",
         "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747917.shtml",
         "publishedAt": "2026-12-13T18:42:41.000+08:00"
-      },
-      {
-        "title": "普京宣布：最新“萨尔马特”导弹已投入战斗值班",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747908.shtml",
-        "publishedAt": "2026-12-13T18:17:16.000+08:00"
-      },
-      {
-        "title": "凝聚精神力量 奋进复兴征程",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747826.shtml",
-        "publishedAt": "2026-12-13T17:59:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-13T19:20:02.706+08:00",
+    "fetchedAt": "2026-12-13T19:30:02.986+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T00:20:07.000+08:00"
+          "resetAt": "2026-12-14T00:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T19:20:06.687+08:00",
+      "fetchedAt": "2026-12-13T19:30:06.236+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-13T19:20:06.691+08:00",
+      "fetchedAt": "2026-12-13T19:30:06.239+08:00",
       "error": null
     }
   }
