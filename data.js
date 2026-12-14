@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T11:10:09.007+08:00",
+  "updatedAt": "2026-12-14T11:20:09.407+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.8,
     "feelsLikeC": 1.5,
-    "humidity": 81,
-    "windKph": 17.8,
+    "humidity": 80,
+    "windKph": 17.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T11:10:09.007+08:00",
+    "observedAt": "2026-12-14T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T11:20:09.407+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国红十字会总会紧急向甘肃地震灾区调拨救灾物资",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748174.shtml",
-        "publishedAt": "2026-12-14T11:03:03.000+08:00"
+        "title": "甘肃会宁5.8级地震已致39人遇难",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748184.shtml",
+        "publishedAt": "2026-12-14T11:13:40.000+08:00"
       },
       {
-        "title": "直播：甘肃会宁发生5.8级地震 直击救援现场",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748173.shtml",
-        "publishedAt": "2026-12-14T11:02:49.000+08:00"
+        "title": "“炬光”教育公益奖揭晓 专家建言让更多教育创新“被看见”",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748177.shtml",
+        "publishedAt": "2026-12-14T11:13:36.000+08:00"
       },
       {
-        "title": "特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748171.shtml",
-        "publishedAt": "2026-12-14T11:02:11.000+08:00"
+        "title": "甘肃会宁5.8级地震造成宁夏西吉县两死一伤",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748172.shtml",
+        "publishedAt": "2026-12-14T11:05:41.000+08:00"
       },
       {
-        "title": "2026年第二期“参政为公、实干为民”各民主党派新成员培训班举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748166.shtml",
-        "publishedAt": "2026-12-14T10:59:17.000+08:00"
+        "title": "鱼生的“鲜”里藏着危险 发热或是肝吸虫感染预警信号",
+        "url": "https://www.chinanews.com.cn/life/2026/12-14/10748179.shtml",
+        "publishedAt": "2026-12-14T11:05:21.000+08:00"
       },
       {
-        "title": "辽宁丹东市召开民族团结进步表彰大会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748167.shtml",
-        "publishedAt": "2026-12-14T10:59:13.000+08:00"
+        "title": "俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748178.shtml",
+        "publishedAt": "2026-12-14T11:05:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T11:10:03.564+08:00",
+    "fetchedAt": "2026-12-14T11:20:03.512+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T11:10:07.869+08:00",
+      "fetchedAt": "2026-12-14T11:20:08.428+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T11:10:07.878+08:00",
+      "fetchedAt": "2026-12-14T11:20:08.435+08:00",
       "error": null
     }
   }
