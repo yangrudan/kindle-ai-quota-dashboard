@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T08:20:07.310+08:00",
+  "updatedAt": "2026-12-14T08:30:08.928+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.9,
     "feelsLikeC": 2.1,
-    "humidity": 90,
-    "windKph": 16.5,
+    "humidity": 89,
+    "windKph": 16,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T08:20:07.310+08:00",
+    "observedAt": "2026-12-14T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T08:30:08.928+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国竞技体育从“重点突破”到“全面均衡”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748078.shtml",
+        "publishedAt": "2026-12-14T08:20:46.000+08:00"
+      },
+      {
+        "title": "“挂不到号”“配不到药”窗口，让患者少跑空",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748077.shtml",
+        "publishedAt": "2026-12-14T08:17:50.000+08:00"
+      },
+      {
+        "title": "没有物业，小区公共账怎么管？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748076.shtml",
+        "publishedAt": "2026-12-14T08:15:58.000+08:00"
+      },
       {
         "title": "为什么一到冬天，就想吃点甜的？",
         "url": "https://www.chinanews.com.cn/life/2026/12-14/10748075.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "习近平会见德国总理默茨",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748070.shtml",
         "publishedAt": "2026-12-14T08:10:04.000+08:00"
-      },
-      {
-        "title": "已成功救出数名被困群众 甘肃会宁地震搜救工作全面展开",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748071.shtml",
-        "publishedAt": "2026-12-14T08:08:31.000+08:00"
-      },
-      {
-        "title": "特稿｜从APEC到G20，中国方案汇聚发展合力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748066.shtml",
-        "publishedAt": "2026-12-14T07:51:01.000+08:00"
-      },
-      {
-        "title": "从街头小吃到漂洋过海！谁悄悄占领了中国人的早餐桌？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748068.shtml",
-        "publishedAt": "2026-12-14T07:50:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T08:20:02.737+08:00",
+    "fetchedAt": "2026-12-14T08:30:03.405+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T13:20:06.000+08:00"
+          "resetAt": "2026-12-14T13:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T08:20:05.922+08:00",
+      "fetchedAt": "2026-12-14T08:30:07.633+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T08:20:05.925+08:00",
+      "fetchedAt": "2026-12-14T08:30:07.636+08:00",
       "error": null
     }
   }
