@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T10:20:09.017+08:00",
+  "updatedAt": "2026-12-14T10:30:09.613+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.8,
     "feelsLikeC": 1.5,
     "humidity": 82,
-    "windKph": 17.9,
+    "windKph": 17.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T10:20:09.018+08:00",
+    "observedAt": "2026-12-14T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T10:30:09.613+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃会宁5.8级地震已致甘肃37人遇难 宁夏2人遇难",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748128.shtml",
+        "publishedAt": "2026-12-14T10:22:15.000+08:00"
+      },
+      {
+        "title": "AI漫剧爆火：有人为圆梦卖房，有人三个月就得转型",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748126.shtml",
+        "publishedAt": "2026-12-14T10:21:31.000+08:00"
+      },
       {
         "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748117.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "深圳亚太人文交流活动启幕，中国平安发布“非遗传承综合服务计划”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748112.shtml",
         "publishedAt": "2026-12-14T10:02:36.000+08:00"
-      },
-      {
-        "title": "一提肠道病毒，只想到手足口病？脑膜炎也要警惕！",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748110.shtml",
-        "publishedAt": "2026-12-14T09:56:05.000+08:00"
-      },
-      {
-        "title": "习近平会见德国总理默茨",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748109.shtml",
-        "publishedAt": "2026-12-14T09:54:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T10:20:03.385+08:00",
+    "fetchedAt": "2026-12-14T10:30:04.332+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T10:20:07.878+08:00",
+      "fetchedAt": "2026-12-14T10:30:08.654+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T10:20:07.887+08:00",
+      "fetchedAt": "2026-12-14T10:30:08.663+08:00",
       "error": null
     }
   }
