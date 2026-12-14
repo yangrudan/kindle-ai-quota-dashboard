@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T00:30:08.836+08:00",
+  "updatedAt": "2026-12-15T00:40:07.926+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T00:30:08.836+08:00",
+    "fetchedAt": "2026-12-15T00:40:07.926+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "泰国提出经济发展新规划",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748682.shtml",
+        "publishedAt": "2026-12-15T00:28:57.000+08:00"
+      },
       {
         "title": "甘肃会宁地震震区全面恢复供电",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748683.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "甘肃会宁5.8级地震：雪夜救援进行时",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748678.shtml",
         "publishedAt": "2026-12-14T23:22:43.000+08:00"
-      },
-      {
-        "title": "二十国集团领导人第二十一次峰会在迈阿密开幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213999.shtml",
-        "publishedAt": "2026-12-14T23:10:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T00:30:03.491+08:00",
+    "fetchedAt": "2026-12-15T00:40:02.812+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T05:30:08.000+08:00"
+          "resetAt": "2026-12-15T05:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T00:30:07.683+08:00",
+      "fetchedAt": "2026-12-15T00:40:06.468+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T00:30:07.692+08:00",
+      "fetchedAt": "2026-12-15T00:40:06.477+08:00",
       "error": null
     }
   }
