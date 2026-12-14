@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:30:07.857+08:00",
+  "updatedAt": "2026-12-14T19:40:10.095+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T19:30:07.857+08:00",
+    "fetchedAt": "2026-12-14T19:40:10.095+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "李家超：把从严要求贯穿香港特区治理过程",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748503.shtml",
-        "publishedAt": "2026-12-14T19:23:54.000+08:00"
+        "title": "中国黄山迎入冬来首场降雪 多措守护迎客松",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748532.shtml",
+        "publishedAt": "2026-12-14T19:33:57.000+08:00"
       },
       {
-        "title": "识变应变求变，赢得发展主动权",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748502.shtml",
-        "publishedAt": "2026-12-14T19:18:26.000+08:00"
+        "title": "重庆四部门协同开展“冬季行动”合力严惩欠薪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748510.shtml",
+        "publishedAt": "2026-12-14T19:33:47.000+08:00"
       },
       {
-        "title": "这堂“大思政课”，让青年人讲给青年人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748501.shtml",
-        "publishedAt": "2026-12-14T19:17:14.000+08:00"
+        "title": "广东湛江前11个月进出口规模超去年全年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748514.shtml",
+        "publishedAt": "2026-12-14T19:33:05.000+08:00"
       },
       {
-        "title": "以制度刚性守护自我革命底色",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748500.shtml",
-        "publishedAt": "2026-12-14T19:15:12.000+08:00"
+        "title": "皖港澳等地律师在合肥共解企业出海“法律题”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748512.shtml",
+        "publishedAt": "2026-12-14T19:32:59.000+08:00"
       },
       {
-        "title": "从中央经济工作会议看2027年“经济转型”怎么干",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748499.shtml",
-        "publishedAt": "2026-12-14T19:13:44.000+08:00"
+        "title": "重庆对17个区县启动低温雨雪冰冻灾害四级应急响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748513.shtml",
+        "publishedAt": "2026-12-14T19:32:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T19:30:02.971+08:00",
+    "fetchedAt": "2026-12-14T19:40:04.041+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T00:30:07.000+08:00"
+          "resetAt": "2026-12-15T00:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T19:30:06.298+08:00",
+      "fetchedAt": "2026-12-14T19:40:09.008+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T19:30:06.305+08:00",
+      "fetchedAt": "2026-12-14T19:40:09.018+08:00",
       "error": null
     }
   }
