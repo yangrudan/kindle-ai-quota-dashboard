@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T13:00:12.238+08:00",
+  "updatedAt": "2026-12-14T13:10:12.194+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T13:00:12.238+08:00",
+    "fetchedAt": "2026-12-14T13:10:12.195+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中新健康丨长寿医学推动医学从“治已病”向“治未病、主动健康”转型",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748228.shtml",
+        "publishedAt": "2026-12-14T13:01:17.000+08:00"
+      },
       {
         "title": "会宁5.8级地震已致61人遇难、百余人受伤",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748230.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "东西问丨艾哈迈德·古奈姆：文明的生命力在于交流互鉴",
         "url": "https://www.chinanews.com.cn/dxw/2026/12-14/10748220.shtml",
         "publishedAt": "2026-12-14T12:41:18.000+08:00"
-      },
-      {
-        "title": "甘肃会宁发生5.8级地震 青海消防增援赶赴震中",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748224.shtml",
-        "publishedAt": "2026-12-14T12:40:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T13:00:03.800+08:00",
+    "fetchedAt": "2026-12-14T13:10:03.254+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T13:00:11.051+08:00",
+      "fetchedAt": "2026-12-14T13:10:08.431+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T13:00:11.060+08:00",
+      "fetchedAt": "2026-12-14T13:10:08.440+08:00",
       "error": null
     }
   }
