@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T16:40:08.434+08:00",
+  "updatedAt": "2026-12-14T16:50:26.039+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.5,
-    "feelsLikeC": 1.2,
-    "humidity": 73,
-    "windKph": 15.8,
+    "tempC": 5.4,
+    "feelsLikeC": 1.1,
+    "humidity": 74,
+    "windKph": 15.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T16:40:08.434+08:00",
+    "observedAt": "2026-12-14T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T16:50:26.039+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家发展改革委安排1亿元支持甘肃会宁5.8级地震灾害灾后应急恢复",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748375.shtml",
-        "publishedAt": "2026-12-14T16:32:15.000+08:00"
+        "title": "内蒙古自治区乌兰察布市：组团式帮扶赋能县域经济高质量发展",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748378.shtml",
+        "publishedAt": "2026-12-14T16:42:29.000+08:00"
       },
       {
-        "title": "市场监管总局集中纠治限制商品要素自由流动卡点堵点问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748362.shtml",
-        "publishedAt": "2026-12-14T16:17:50.000+08:00"
+        "title": "直播海报：国新办就2026年11月份国民经济运行情况举行新闻发布会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748382.shtml",
+        "publishedAt": "2026-12-14T16:41:13.000+08:00"
       },
       {
-        "title": "百年追问 青春作答——民革中央领导与长沙民革青年党员围坐话担当",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748364.shtml",
-        "publishedAt": "2026-12-14T16:14:54.000+08:00"
+        "title": "国家综合性消防救援队伍1568人持续开展甘肃会宁地震抢险救援 已营救99名被困人员",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748366.shtml",
+        "publishedAt": "2026-12-14T16:38:21.000+08:00"
       },
       {
-        "title": "好一群沙漠“胡杨”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748363.shtml",
-        "publishedAt": "2026-12-14T16:13:34.000+08:00"
+        "title": "中国足协回应“中青赛男子U13组冠军无人入选精英训练营”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748371.shtml",
+        "publishedAt": "2026-12-14T16:35:41.000+08:00"
       },
       {
-        "title": "财政部 海关总署 税务总局有关司负责人就调整消费税征收环节等有关事项答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748360.shtml",
-        "publishedAt": "2026-12-14T16:11:46.000+08:00"
+        "title": "2027年医保工作“划重点”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748376.shtml",
+        "publishedAt": "2026-12-14T16:32:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T16:40:03.291+08:00",
+    "fetchedAt": "2026-12-14T16:50:04.318+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 34,
+          "usedPct": 55,
           "resetAt": "2026-12-14T19:29:14.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 11,
+          "usedPct": 14,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T16:40:07.379+08:00",
+      "fetchedAt": "2026-12-14T16:50:24.644+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T16:40:07.388+08:00",
+      "fetchedAt": "2026-12-14T16:50:24.652+08:00",
       "error": null
     }
   }
