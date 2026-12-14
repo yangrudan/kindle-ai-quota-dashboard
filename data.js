@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T15:10:10.650+08:00",
+  "updatedAt": "2026-12-14T15:20:13.764+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6.2,
     "feelsLikeC": 1.8,
-    "humidity": 73,
+    "humidity": 72,
     "windKph": 17.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:10:10.651+08:00",
+    "observedAt": "2026-12-14T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T15:20:13.765+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（走进中国乡村）雪原骑马带火乡村“冷资源” 唤醒古村“新生机”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748305.shtml",
+        "publishedAt": "2026-12-14T15:12:43.000+08:00"
+      },
+      {
+        "title": "加拿大前总理保罗·马丁去世",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748299.shtml",
+        "publishedAt": "2026-12-14T15:10:54.000+08:00"
+      },
       {
         "title": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "皖港澳深化法律服务合作 共育涉外法律专业人才",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748287.shtml",
         "publishedAt": "2026-12-14T15:03:44.000+08:00"
-      },
-      {
-        "title": "市场监管总局曝光一批严厉打击售卖论文违法经营主体典型案例",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748314.shtml",
-        "publishedAt": "2026-12-14T15:01:34.000+08:00"
-      },
-      {
-        "title": "双江口水电站全容量投产 撬动大渡河全流域开发",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748312.shtml",
-        "publishedAt": "2026-12-14T14:59:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:10:03.511+08:00",
+    "fetchedAt": "2026-12-14T15:20:08.963+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 5,
+          "usedPct": 14,
           "resetAt": "2026-12-14T19:29:14.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 6,
+          "usedPct": 8,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:10:09.291+08:00",
+      "fetchedAt": "2026-12-14T15:20:12.640+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T15:10:09.300+08:00",
+      "fetchedAt": "2026-12-14T15:20:12.649+08:00",
       "error": null
     }
   }
