@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T02:10:08.457+08:00",
+  "updatedAt": "2026-12-15T02:20:08.594+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.9,
-    "feelsLikeC": -0.1,
-    "humidity": 71,
-    "windKph": 12,
+    "tempC": 3.8,
+    "feelsLikeC": -0.2,
+    "humidity": 72,
+    "windKph": 11.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T02:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T02:10:08.457+08:00",
+    "observedAt": "2026-12-15T02:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T02:20:08.594+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "英国投6亿英镑升级核潜艇反应堆生产设施",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748691.shtml",
+        "publishedAt": "2026-12-15T02:10:09.000+08:00"
+      },
       {
         "title": "新华图讯｜习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748690.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "直击甘肃会宁地震震中：风雪中的安置与守望",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748687.shtml",
         "publishedAt": "2026-12-15T01:12:36.000+08:00"
-      },
-      {
-        "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748686.shtml",
-        "publishedAt": "2026-12-15T00:52:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T02:10:03.292+08:00",
+    "fetchedAt": "2026-12-15T02:20:03.315+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T07:10:08.000+08:00"
+          "resetAt": "2026-12-15T07:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T02:10:07.350+08:00",
+      "fetchedAt": "2026-12-15T02:20:07.199+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T02:10:07.360+08:00",
+      "fetchedAt": "2026-12-15T02:20:07.208+08:00",
       "error": null
     }
   }
