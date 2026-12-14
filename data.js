@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T07:40:08.022+08:00",
+  "updatedAt": "2026-12-15T07:50:09.286+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.4,
-    "feelsLikeC": -0.5,
-    "humidity": 78,
-    "windKph": 11.9,
+    "feelsLikeC": -0.6,
+    "humidity": 79,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T07:40:08.023+08:00",
+    "observedAt": "2026-12-15T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T07:50:09.286+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "这种蔬菜降压降脂还增强免疫力 可惜营养丰富的部分总是被扔掉",
+        "url": "https://www.chinanews.com.cn/life/2026/12-15/10748714.shtml",
+        "publishedAt": "2026-12-15T07:43:49.000+08:00"
+      },
+      {
+        "title": "定调2027：房地产“位移”背后的新动向",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748712.shtml",
+        "publishedAt": "2026-12-15T07:42:11.000+08:00"
+      },
+      {
+        "title": "从“花钱”到“花好钱”：财政政策为何强调“有效”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748709.shtml",
+        "publishedAt": "2026-12-15T07:39:50.000+08:00"
+      },
       {
         "title": "七部门联合部署加强职业技能评价协同监管",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748706.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "“求职陪跑”骗局曝光 消费者遇纠纷可从这几方面主张违约",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748705.shtml",
         "publishedAt": "2026-12-15T07:08:47.000+08:00"
-      },
-      {
-        "title": "12月15日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-15/10748704.shtml",
-        "publishedAt": "2026-12-15T07:05:29.000+08:00"
-      },
-      {
-        "title": "特朗普：已与普京通话 俄乌同意圣诞节短暂停火",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748703.shtml",
-        "publishedAt": "2026-12-15T06:51:36.000+08:00"
-      },
-      {
-        "title": "商务部解读中方与贸发会议联合发布G20相关报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748700.shtml",
-        "publishedAt": "2026-12-15T06:49:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T07:40:02.885+08:00",
+    "fetchedAt": "2026-12-15T07:50:02.704+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T12:40:07.000+08:00"
+          "resetAt": "2026-12-15T12:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T07:40:06.693+08:00",
+      "fetchedAt": "2026-12-15T07:50:08.231+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T07:40:06.702+08:00",
+      "fetchedAt": "2026-12-15T07:50:08.236+08:00",
       "error": null
     }
   }
