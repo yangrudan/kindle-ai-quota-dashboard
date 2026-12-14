@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:00:14.045+08:00",
+  "updatedAt": "2026-12-14T15:10:10.650+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:00:14.046+08:00",
+    "fetchedAt": "2026-12-14T15:10:10.651+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "我国载人深潜取得新突破",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748313.shtml",
-        "publishedAt": "2026-12-14T14:58:06.000+08:00"
+        "title": "A股收评：小奇迹日，超3700只个股飘红，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748318.shtml",
+        "publishedAt": "2026-12-14T15:07:06.000+08:00"
       },
       {
-        "title": "产学研齐聚浙江社院 共议文化“新三样”出海",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748280.shtml",
-        "publishedAt": "2026-12-14T14:56:46.000+08:00"
+        "title": "海边 “体校” 走红海南万宁 青年解锁运动度假新风尚",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748297.shtml",
+        "publishedAt": "2026-12-14T15:04:44.000+08:00"
       },
       {
-        "title": "科斯塔、冯德莱恩发帖：很高兴同习近平主席会面，欧中保持持续对话至关重要",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748310.shtml",
-        "publishedAt": "2026-12-14T14:56:00.000+08:00"
+        "title": "皖港澳深化法律服务合作 共育涉外法律专业人才",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748287.shtml",
+        "publishedAt": "2026-12-14T15:03:44.000+08:00"
       },
       {
-        "title": "河南发布社会治理蓝皮书 聚焦省域社会治理现代化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748279.shtml",
-        "publishedAt": "2026-12-14T14:55:24.000+08:00"
+        "title": "市场监管总局曝光一批严厉打击售卖论文违法经营主体典型案例",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748314.shtml",
+        "publishedAt": "2026-12-14T15:01:34.000+08:00"
       },
       {
-        "title": "链群同构赋能乡村振兴 陕西持续壮大特色农业优势",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748278.shtml",
-        "publishedAt": "2026-12-14T14:51:17.000+08:00"
+        "title": "双江口水电站全容量投产 撬动大渡河全流域开发",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748312.shtml",
+        "publishedAt": "2026-12-14T14:59:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:00:03.501+08:00",
+    "fetchedAt": "2026-12-14T15:10:03.511+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:00:09.327+08:00",
+      "fetchedAt": "2026-12-14T15:10:09.291+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T15:00:09.334+08:00",
+      "fetchedAt": "2026-12-14T15:10:09.300+08:00",
       "error": null
     }
   }
