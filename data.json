@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:30:07.293+08:00",
+  "updatedAt": "2026-12-14T11:40:09.144+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T11:30:07.293+08:00",
+    "fetchedAt": "2026-12-14T11:40:09.144+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "惠州市第十二届“听到的美好”公益慈善活动启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748189.shtml",
-        "publishedAt": "2026-12-14T11:19:52.000+08:00"
+        "title": "12省区国省干线的203个路段因降雪采取封闭管控措施",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748205.shtml",
+        "publishedAt": "2026-12-14T11:34:17.000+08:00"
       },
       {
-        "title": "玉渊谭天丨经济时势：如何看待统筹近中远期问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748187.shtml",
-        "publishedAt": "2026-12-14T11:19:36.000+08:00"
+        "title": "七旬老人买二手房发现大面积霉变退房被拒 法院判决卖家构成违约",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-14/10748201.shtml",
+        "publishedAt": "2026-12-14T11:31:35.000+08:00"
       },
       {
-        "title": "CBA常规赛：山西92比83逆转击败青岛 暂列联盟第一",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748188.shtml",
-        "publishedAt": "2026-12-14T11:19:02.000+08:00"
+        "title": "十六花季正好 韶华奔赴新程——宁波银行北京分行成立16周年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748196.shtml",
+        "publishedAt": "2026-12-14T11:30:58.000+08:00"
       },
       {
-        "title": "宁夏多地出现降雪 最大积雪深度8厘米",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748186.shtml",
-        "publishedAt": "2026-12-14T11:18:48.000+08:00"
+        "title": "甘肃、宁夏各预拨2000万元应对抗震应急救灾",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748202.shtml",
+        "publishedAt": "2026-12-14T11:30:54.000+08:00"
       },
       {
-        "title": "速度滑冰世界杯挪威斯塔万格站：中国队共获3金1银2铜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748185.shtml",
-        "publishedAt": "2026-12-14T11:17:24.000+08:00"
+        "title": "迈阿密静待G20峰会时刻",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748120.shtml",
+        "publishedAt": "2026-12-14T11:30:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T11:30:02.633+08:00",
+    "fetchedAt": "2026-12-14T11:40:03.054+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T11:30:06.204+08:00",
+      "fetchedAt": "2026-12-14T11:40:07.620+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T11:30:06.210+08:00",
+      "fetchedAt": "2026-12-14T11:40:07.625+08:00",
       "error": null
     }
   }
