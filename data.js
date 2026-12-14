@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T20:00:08.368+08:00",
+  "updatedAt": "2026-12-14T20:10:11.555+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:00:08.368+08:00",
+    "fetchedAt": "2026-12-14T20:10:11.555+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广西苍梧：松花菜喜丰收 特色产业助农增收",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748538.shtml",
-        "publishedAt": "2026-12-14T19:43:59.000+08:00"
+        "title": "贷款“明白纸”、工业“标准地” 山西晋中为民营企业降本减负",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748552.shtml",
+        "publishedAt": "2026-12-14T20:06:23.000+08:00"
       },
       {
-        "title": "11月末中国社会融资规模存量超470万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748535.shtml",
-        "publishedAt": "2026-12-14T19:43:13.000+08:00"
+        "title": "四川：14项引领性改革激活发展内生动力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748551.shtml",
+        "publishedAt": "2026-12-14T20:06:19.000+08:00"
       },
       {
-        "title": "宁夏公安快速投入抗震救灾工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748543.shtml",
-        "publishedAt": "2026-12-14T19:43:09.000+08:00"
+        "title": "一封感谢信背后的警医守护：天津警方斩断医院倒号黑链条",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748559.shtml",
+        "publishedAt": "2026-12-14T20:06:11.000+08:00"
       },
       {
-        "title": "建智慧系统组“数据战队” 吉林多举措提升环境执法质效",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748541.shtml",
-        "publishedAt": "2026-12-14T19:43:09.000+08:00"
+        "title": "四川航空集团有限责任公司原副总经理徐云接受纪律审查和监察调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748553.shtml",
+        "publishedAt": "2026-12-14T20:05:30.000+08:00"
       },
       {
-        "title": "围绕故宫北院IP特色 北京海淀拓展文商旅体融合延伸场景",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748540.shtml",
-        "publishedAt": "2026-12-14T19:43:07.000+08:00"
+        "title": "青海五年投入936亿元完善公路水路交通运输",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748554.shtml",
+        "publishedAt": "2026-12-14T20:05:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:00:02.581+08:00",
+    "fetchedAt": "2026-12-14T20:10:05.971+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T01:00:08.000+08:00"
+          "resetAt": "2026-12-15T01:10:11.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:00:07.415+08:00",
+      "fetchedAt": "2026-12-14T20:10:10.198+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T20:00:07.418+08:00",
+      "fetchedAt": "2026-12-14T20:10:10.208+08:00",
       "error": null
     }
   }
