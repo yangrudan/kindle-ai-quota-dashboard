@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T17:10:08.667+08:00",
+  "updatedAt": "2026-12-14T17:20:11.263+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.3,
+    "tempC": 5.2,
     "feelsLikeC": 1,
     "humidity": 74,
-    "windKph": 15.4,
+    "windKph": 15.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T17:10:08.667+08:00",
+    "observedAt": "2026-12-14T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T17:20:11.263+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从一辆单车到城市能源网络，科曼与哈啰共话绿色出行下一程",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748395.shtml",
-        "publishedAt": "2026-12-14T17:03:39.000+08:00"
+        "title": "中国地震局：甘肃会宁5.8级地震为一次逆冲型破裂 余震衰减基本正常",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748403.shtml",
+        "publishedAt": "2026-12-14T17:12:41.000+08:00"
       },
       {
-        "title": "“抖inCity·沸腾重庆”落地山城，抖音生活服务联动百家火锅店带动到店消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748394.shtml",
-        "publishedAt": "2026-12-14T17:02:37.000+08:00"
+        "title": "甘肃白银市会宁县发生5.8级地震｜多方力量已奔赴灾区开展抢险救援",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748352.shtml",
+        "publishedAt": "2026-12-14T17:12:13.000+08:00"
       },
       {
-        "title": "宁夏固原启动地震灾害四级应急响应 救援力量急赴西吉震区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748392.shtml",
-        "publishedAt": "2026-12-14T17:01:55.000+08:00"
+        "title": "2026年度山东省五大考古新发现揭晓 岗上遗址发现大型成规模祭祀区",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748408.shtml",
+        "publishedAt": "2026-12-14T17:10:39.000+08:00"
       },
       {
-        "title": "向“新”而行，推动高质量发展行稳致远",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748393.shtml",
-        "publishedAt": "2026-12-14T17:01:45.000+08:00"
+        "title": "湖北出现低温雨雪冰冻天气 发布文旅行业风险提示",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748400.shtml",
+        "publishedAt": "2026-12-14T17:09:23.000+08:00"
       },
       {
-        "title": "从养老到享老，银发经济越来越潮",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748369.shtml",
-        "publishedAt": "2026-12-14T17:00:48.000+08:00"
+        "title": "“岚”字当选日本2026年度汉字",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748407.shtml",
+        "publishedAt": "2026-12-14T17:09:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T17:10:02.727+08:00",
+    "fetchedAt": "2026-12-14T17:20:03.579+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-19T13:56:25.000+08:00"
+          "resetAt": "2026-12-19T13:56:26.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T17:10:07.438+08:00",
+      "fetchedAt": "2026-12-14T17:20:09.987+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T17:10:07.441+08:00",
+      "fetchedAt": "2026-12-14T17:20:09.997+08:00",
       "error": null
     }
   }
