@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T12:10:09.158+08:00",
+  "updatedAt": "2026-12-14T12:20:08.540+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.9,
-    "feelsLikeC": 1.6,
+    "tempC": 6,
+    "feelsLikeC": 1.7,
     "humidity": 79,
-    "windKph": 17.8,
+    "windKph": 17.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T12:10:09.158+08:00",
+    "observedAt": "2026-12-14T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T12:20:08.540+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "甘肃会宁发生5.8级地震 震区江河水情平稳",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748216.shtml",
+        "publishedAt": "2026-12-14T12:09:27.000+08:00"
+      },
+      {
+        "title": "甘肃会宁5.8级地震 消防救援队伍已救出12人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748214.shtml",
+        "publishedAt": "2026-12-14T12:06:10.000+08:00"
+      },
+      {
+        "title": "视频丨把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748168.shtml",
+        "publishedAt": "2026-12-14T11:57:54.000+08:00"
+      },
+      {
         "title": "老挝国家主席：老中铁路开启老挝历史新篇章",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748212.shtml",
         "publishedAt": "2026-12-14T11:57:38.000+08:00"
       },
       {
-        "title": "世界变局中，看见中国经济的确定性力量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748195.shtml",
-        "publishedAt": "2026-12-14T11:54:04.000+08:00"
-      },
-      {
-        "title": "“中国味道”美食文化体验活动在韩国首尔举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748191.shtml",
-        "publishedAt": "2026-12-14T11:50:34.000+08:00"
-      },
-      {
-        "title": "“读书不如当主播”？别让流量幻象遮蔽未成年人求学本心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml",
-        "publishedAt": "2026-12-14T11:47:17.000+08:00"
-      },
-      {
-        "title": "经济日报评论员：把内需潜力变为发展势能——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748210.shtml",
-        "publishedAt": "2026-12-14T11:44:23.000+08:00"
+        "title": "夯实崇廉拒腐思想根基",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748200.shtml",
+        "publishedAt": "2026-12-14T11:56:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T12:10:03.488+08:00",
+    "fetchedAt": "2026-12-14T12:20:03.228+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T12:10:07.819+08:00",
+      "fetchedAt": "2026-12-14T12:20:06.949+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T12:10:07.824+08:00",
+      "fetchedAt": "2026-12-14T12:20:06.958+08:00",
       "error": null
     }
   }
