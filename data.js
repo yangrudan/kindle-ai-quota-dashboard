@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T12:30:11.893+08:00",
+  "updatedAt": "2026-12-14T12:40:09.746+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T12:30:11.893+08:00",
+    "fetchedAt": "2026-12-14T12:40:09.746+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广州校园里的“世界课堂”：先认识自己，才能走向世界",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-14/10748221.shtml",
+        "publishedAt": "2026-12-14T12:36:28.000+08:00"
+      },
+      {
+        "title": "巴西“中华文化大乐园”结营 242名华裔青少年展成果",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-14/10748218.shtml",
+        "publishedAt": "2026-12-14T12:28:52.000+08:00"
+      },
       {
         "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748219.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "甘肃会宁5.8级地震 消防救援队伍已救出12人",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748214.shtml",
         "publishedAt": "2026-12-14T12:06:10.000+08:00"
-      },
-      {
-        "title": "视频丨把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748168.shtml",
-        "publishedAt": "2026-12-14T11:57:54.000+08:00"
-      },
-      {
-        "title": "老挝国家主席：老中铁路开启老挝历史新篇章",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748212.shtml",
-        "publishedAt": "2026-12-14T11:57:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T12:30:03.286+08:00",
+    "fetchedAt": "2026-12-14T12:40:03.261+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T12:30:10.593+08:00",
+      "fetchedAt": "2026-12-14T12:40:08.469+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T12:30:10.601+08:00",
+      "fetchedAt": "2026-12-14T12:40:08.478+08:00",
       "error": null
     }
   }
