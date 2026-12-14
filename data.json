@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:30:08.433+08:00",
+  "updatedAt": "2026-12-14T17:40:09.390+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T17:30:08.433+08:00",
+    "fetchedAt": "2026-12-14T17:40:09.390+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（乡村行·看振兴）养好羊种好薯 内蒙古“土特产”释放富民活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748420.shtml",
-        "publishedAt": "2026-12-14T17:25:18.000+08:00"
+        "title": "会宁5.8级地震已造成62人遇难",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748427.shtml",
+        "publishedAt": "2026-12-14T17:32:58.000+08:00"
       },
       {
-        "title": "山西晋中出台20条措施促进民营经济高质量发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748413.shtml",
-        "publishedAt": "2026-12-14T17:25:04.000+08:00"
+        "title": "上海“人造太阳”刷新世界纪录 核聚变工程化验证再进一步",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748415.shtml",
+        "publishedAt": "2026-12-14T17:27:40.000+08:00"
       },
       {
-        "title": "从“学讲研传”到“人机共创”：江苏扬州探索AI时代青少年美德教育新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748419.shtml",
-        "publishedAt": "2026-12-14T17:24:02.000+08:00"
+        "title": "（乡村行·看振兴）浙江云和：一片箬叶兴畲乡 村企合作促共富",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748414.shtml",
+        "publishedAt": "2026-12-14T17:27:34.000+08:00"
       },
       {
-        "title": "塞尔维亚军工厂爆炸事故遇难人数增至14人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748367.shtml",
-        "publishedAt": "2026-12-14T17:23:18.000+08:00"
+        "title": "品牌“破圈”服务“下地” 浙江玉环助农跑出共富加速度",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748416.shtml",
+        "publishedAt": "2026-12-14T17:27:12.000+08:00"
       },
       {
-        "title": "感受人与人的温度 艺术项目“暖手一分钟”启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748421.shtml",
-        "publishedAt": "2026-12-14T17:23:02.000+08:00"
+        "title": "福建漳州长泰“村气排”落幕 四个组别冠军均归福建",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748417.shtml",
+        "publishedAt": "2026-12-14T17:26:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T17:30:02.827+08:00",
+    "fetchedAt": "2026-12-14T17:40:03.288+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T17:30:07.202+08:00",
+      "fetchedAt": "2026-12-14T17:40:08.085+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T17:30:07.211+08:00",
+      "fetchedAt": "2026-12-14T17:40:08.093+08:00",
       "error": null
     }
   }
