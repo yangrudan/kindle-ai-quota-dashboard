@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T17:40:09.390+08:00",
+  "updatedAt": "2026-12-14T17:50:08.571+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.2,
     "feelsLikeC": 1.1,
-    "humidity": 75,
-    "windKph": 14.5,
+    "humidity": 74,
+    "windKph": 14.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T17:40:09.390+08:00",
+    "observedAt": "2026-12-14T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T17:50:08.572+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
+        "publishedAt": "2026-12-14T17:44:55.000+08:00"
+      },
+      {
+        "title": "中国国家综合性消防救援队伍在会宁5.8级地震中营救99名被困人员",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748426.shtml",
+        "publishedAt": "2026-12-14T17:39:55.000+08:00"
+      },
+      {
+        "title": "经纬线·习近平主席在G20讲述的中国故事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748372.shtml",
+        "publishedAt": "2026-12-14T17:39:29.000+08:00"
+      },
+      {
+        "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml",
+        "publishedAt": "2026-12-14T17:34:46.000+08:00"
+      },
+      {
         "title": "会宁5.8级地震已造成62人遇难",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748427.shtml",
         "publishedAt": "2026-12-14T17:32:58.000+08:00"
-      },
-      {
-        "title": "上海“人造太阳”刷新世界纪录 核聚变工程化验证再进一步",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748415.shtml",
-        "publishedAt": "2026-12-14T17:27:40.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）浙江云和：一片箬叶兴畲乡 村企合作促共富",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748414.shtml",
-        "publishedAt": "2026-12-14T17:27:34.000+08:00"
-      },
-      {
-        "title": "品牌“破圈”服务“下地” 浙江玉环助农跑出共富加速度",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748416.shtml",
-        "publishedAt": "2026-12-14T17:27:12.000+08:00"
-      },
-      {
-        "title": "福建漳州长泰“村气排”落幕 四个组别冠军均归福建",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748417.shtml",
-        "publishedAt": "2026-12-14T17:26:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T17:40:03.288+08:00",
+    "fetchedAt": "2026-12-14T17:50:02.525+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T17:40:08.085+08:00",
+      "fetchedAt": "2026-12-14T17:50:07.187+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T17:40:08.093+08:00",
+      "fetchedAt": "2026-12-14T17:50:07.195+08:00",
       "error": null
     }
   }
