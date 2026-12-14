@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T06:40:07.878+08:00",
+  "updatedAt": "2026-12-15T06:50:07.890+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 10.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T06:40:07.878+08:00",
+    "observedAt": "2026-12-15T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T06:50:07.891+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平会见法国总统马克龙",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748702.shtml",
+        "publishedAt": "2026-12-15T06:45:50.000+08:00"
+      },
       {
         "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748701.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "法国勒科尔尼政府一天内挺过议会四项不信任动议",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748697.shtml",
         "publishedAt": "2026-12-15T05:00:24.000+08:00"
-      },
-      {
-        "title": "尼泊尔西部一客车坠落致5死32伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748693.shtml",
-        "publishedAt": "2026-12-15T02:40:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T06:40:02.902+08:00",
+    "fetchedAt": "2026-12-15T06:50:02.867+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T11:40:07.000+08:00"
+          "resetAt": "2026-12-15T11:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T06:40:06.614+08:00",
+      "fetchedAt": "2026-12-15T06:50:06.795+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T06:40:06.621+08:00",
+      "fetchedAt": "2026-12-15T06:50:06.800+08:00",
       "error": null
     }
   }
