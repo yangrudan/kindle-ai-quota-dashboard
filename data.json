@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:30:10.159+08:00",
+  "updatedAt": "2026-12-14T21:40:08.784+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T21:30:10.159+08:00",
+    "fetchedAt": "2026-12-14T21:40:08.785+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第五届中国设计大展及公共艺术专题展将在浙江杭州举办",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748630.shtml",
-        "publishedAt": "2026-12-14T21:24:31.000+08:00"
+        "title": "甘肃会宁5.8级地震属浅源逆冲型 仍可能有4至5级地震",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748622.shtml",
+        "publishedAt": "2026-12-14T21:31:57.000+08:00"
       },
       {
-        "title": "外籍人士走进义乌感受治理活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748632.shtml",
-        "publishedAt": "2026-12-14T21:24:29.000+08:00"
+        "title": "中国证监会：进一步健全用好稳市机制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748640.shtml",
+        "publishedAt": "2026-12-14T21:31:37.000+08:00"
       },
       {
-        "title": "从收费岗亭到复合窗口 浙江台州高速服务提质增效",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748633.shtml",
-        "publishedAt": "2026-12-14T21:24:27.000+08:00"
+        "title": "新疆科研团队取得重度盐碱地造林新突破",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748642.shtml",
+        "publishedAt": "2026-12-14T21:30:15.000+08:00"
       },
       {
-        "title": "第二十二届中华青少年生命教育论坛在京举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748635.shtml",
-        "publishedAt": "2026-12-14T21:24:25.000+08:00"
+        "title": "中国商务部回应美对量子、半导体领域相关物项实施出口管制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748641.shtml",
+        "publishedAt": "2026-12-14T21:29:57.000+08:00"
       },
       {
-        "title": "中国足协：国家队运动员选拔机制成熟有效",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748613.shtml",
-        "publishedAt": "2026-12-14T21:24:25.000+08:00"
+        "title": "时政微周刊丨总书记的一周（12月7日—12月13日）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748581.shtml",
+        "publishedAt": "2026-12-14T21:25:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T21:30:02.867+08:00",
+    "fetchedAt": "2026-12-14T21:40:03.422+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T02:30:10.000+08:00"
+          "resetAt": "2026-12-15T02:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T21:30:08.840+08:00",
+      "fetchedAt": "2026-12-14T21:40:07.356+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T21:30:08.843+08:00",
+      "fetchedAt": "2026-12-14T21:40:07.364+08:00",
       "error": null
     }
   }
