@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T15:40:08.826+08:00",
+  "updatedAt": "2026-12-14T15:50:09.230+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.9,
-    "feelsLikeC": 1.5,
+    "tempC": 5.8,
+    "feelsLikeC": 1.4,
     "humidity": 72,
-    "windKph": 16.8,
+    "windKph": 16.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:40:08.826+08:00",
+    "observedAt": "2026-12-14T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T15:50:09.230+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "塞尔维亚军工厂发生爆炸 中方：有一些中企人员在事故中受伤，目前正在医治",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748329.shtml",
-        "publishedAt": "2026-12-14T15:35:32.000+08:00"
+        "title": "中方：愿同马方以东海岸铁路启动运营为契机，进一步发挥互补优势",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748335.shtml",
+        "publishedAt": "2026-12-14T15:46:14.000+08:00"
       },
       {
-        "title": "皖港澳三地律师协会签署常态化合作框架协议",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748303.shtml",
-        "publishedAt": "2026-12-14T15:28:05.000+08:00"
+        "title": "以色列新外长称以巴关系非“零和博弈” 哈马斯指其“掩盖罪行”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748304.shtml",
+        "publishedAt": "2026-12-14T15:46:06.000+08:00"
       },
       {
-        "title": "郑州市气象、城管部门：“郑州下雪走不成路”系不实信息",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748315.shtml",
-        "publishedAt": "2026-12-14T15:26:51.000+08:00"
+        "title": "中方：一贯反对针对古巴的武力威胁和制裁封锁",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748334.shtml",
+        "publishedAt": "2026-12-14T15:45:54.000+08:00"
       },
       {
-        "title": "国家卫生健康委：今年国家对重点人群接种流感疫苗出台一系列免费和支持性政策",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748325.shtml",
-        "publishedAt": "2026-12-14T15:26:37.000+08:00"
+        "title": "中方：一贯反对北约翻炒所谓“中国威胁”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748333.shtml",
+        "publishedAt": "2026-12-14T15:45:16.000+08:00"
       },
       {
-        "title": "外交部：中方一贯反对北约翻炒所谓“中国威胁”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748324.shtml",
-        "publishedAt": "2026-12-14T15:25:37.000+08:00"
+        "title": "今年前11个月进口增速高于出口 外交部：中国已成为“超级买家”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748330.shtml",
+        "publishedAt": "2026-12-14T15:35:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:40:03.439+08:00",
+    "fetchedAt": "2026-12-14T15:50:02.716+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 21,
+          "usedPct": 22,
           "resetAt": "2026-12-14T19:29:14.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:40:07.644+08:00",
+      "fetchedAt": "2026-12-14T15:50:07.902+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T15:40:07.652+08:00",
+      "fetchedAt": "2026-12-14T15:50:07.908+08:00",
       "error": null
     }
   }
