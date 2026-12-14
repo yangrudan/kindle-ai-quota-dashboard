@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T13:40:09.666+08:00",
+  "updatedAt": "2026-12-14T13:50:09.180+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6,
+    "tempC": 6.1,
     "feelsLikeC": 1.7,
     "humidity": 76,
-    "windKph": 17.3,
+    "windKph": 17.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T13:40:09.667+08:00",
+    "observedAt": "2026-12-14T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T13:50:09.180+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“中国式现代化与坦桑尼亚农村发展”主题讲座举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748250.shtml",
+        "publishedAt": "2026-12-14T13:43:34.000+08:00"
+      },
+      {
+        "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748233.shtml",
+        "publishedAt": "2026-12-14T13:42:28.000+08:00"
+      },
+      {
+        "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748227.shtml",
+        "publishedAt": "2026-12-14T13:37:55.000+08:00"
+      },
       {
         "title": "宁夏银川：赛事引流聚人气 体商融合激活力",
         "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748252.shtml",
@@ -28,24 +43,9 @@
         "title": "“家门口”品文化、赛场边享活力：四川提升民众文体获得感",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748249.shtml",
         "publishedAt": "2026-12-14T13:30:01.000+08:00"
-      },
-      {
-        "title": "1570公里奔赴海港 银川“客车化”货物班列助化工产品出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748247.shtml",
-        "publishedAt": "2026-12-14T13:29:25.000+08:00"
-      },
-      {
-        "title": "上海警方严打非法“代理维权”犯罪 抓获130余名犯罪嫌疑人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748243.shtml",
-        "publishedAt": "2026-12-14T13:28:45.000+08:00"
-      },
-      {
-        "title": "江苏淮安：雨中水上森林美景入画来",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213947.shtml",
-        "publishedAt": "2026-12-14T13:27:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T13:40:03.032+08:00",
+    "fetchedAt": "2026-12-14T13:50:03.758+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T13:40:08.418+08:00",
+      "fetchedAt": "2026-12-14T13:50:07.851+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T13:40:08.427+08:00",
+      "fetchedAt": "2026-12-14T13:50:07.860+08:00",
       "error": null
     }
   }
