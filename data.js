@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T09:30:11.060+08:00",
+  "updatedAt": "2026-12-14T09:40:09.120+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-14T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T09:30:11.060+08:00",
+    "fetchedAt": "2026-12-14T09:40:09.120+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中东部将有大范围雨雪 贵州湖南等地有冻雨",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748083.shtml",
-        "publishedAt": "2026-12-14T09:17:59.000+08:00"
+        "title": "报酬难保障、岗位不对口，职校实习为啥这么多烦心事？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748101.shtml",
+        "publishedAt": "2026-12-14T09:35:14.000+08:00"
       },
       {
-        "title": "在二手平台卖闲置物品，要缴纳个税吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748093.shtml",
-        "publishedAt": "2026-12-14T09:17:07.000+08:00"
+        "title": "九三学社吉林财经大学委员会召开2026年度总结大会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748095.shtml",
+        "publishedAt": "2026-12-14T09:34:10.000+08:00"
       },
       {
-        "title": "甘肃5.8级地震已造成66人受伤 医疗救治全面展开",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748091.shtml",
-        "publishedAt": "2026-12-14T09:12:59.000+08:00"
+        "title": "“羽”动争锋，“旗”向未来 红旗HS6 PHEV杯·李永波羽毛球公开赛火热开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748100.shtml",
+        "publishedAt": "2026-12-14T09:33:46.000+08:00"
       },
       {
-        "title": "甘肃白银市会宁县发生5.8级地震 两部门派出工作组赶赴震区指导抗震救灾工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748090.shtml",
-        "publishedAt": "2026-12-14T09:10:11.000+08:00"
+        "title": "IDC：前三季度追觅扫地机欧洲出货量、销售额双第一",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748098.shtml",
+        "publishedAt": "2026-12-14T09:32:26.000+08:00"
       },
       {
-        "title": "甘肃会宁5.8级地震造成宁夏西吉县两死一伤",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748087.shtml",
-        "publishedAt": "2026-12-14T09:02:20.000+08:00"
+        "title": "A股周一开盘：3900只个股飘红，三大指数集体高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748099.shtml",
+        "publishedAt": "2026-12-14T09:30:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T09:30:04.183+08:00",
+    "fetchedAt": "2026-12-14T09:40:03.457+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T09:30:09.530+08:00",
+      "fetchedAt": "2026-12-14T09:40:08.088+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T09:30:09.535+08:00",
+      "fetchedAt": "2026-12-14T09:40:08.093+08:00",
       "error": null
     }
   }
