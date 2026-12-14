@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:00:09.280+08:00",
+  "updatedAt": "2026-12-14T11:10:09.007+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T11:00:09.281+08:00",
+    "fetchedAt": "2026-12-14T11:10:09.007+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "旅游列车“开”进旅交会，国铁集团集中展示铁旅融合成果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748163.shtml",
-        "publishedAt": "2026-12-14T10:53:44.000+08:00"
+        "title": "中国红十字会总会紧急向甘肃地震灾区调拨救灾物资",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748174.shtml",
+        "publishedAt": "2026-12-14T11:03:03.000+08:00"
       },
       {
-        "title": "第十五届中国行政改革论坛在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748160.shtml",
-        "publishedAt": "2026-12-14T10:53:34.000+08:00"
+        "title": "直播：甘肃会宁发生5.8级地震 直击救援现场",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748173.shtml",
+        "publishedAt": "2026-12-14T11:02:49.000+08:00"
       },
       {
-        "title": "中国黄金储备站上新台阶",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748158.shtml",
-        "publishedAt": "2026-12-14T10:51:54.000+08:00"
+        "title": "特朗普计划与艾森科特会面，内塔尼亚胡号召游行示威，称“我们才刚刚开始”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748171.shtml",
+        "publishedAt": "2026-12-14T11:02:11.000+08:00"
       },
       {
-        "title": "中消协等三家机构：警惕企业制造“甲醛焦虑”诱导消费",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748145.shtml",
-        "publishedAt": "2026-12-14T10:49:16.000+08:00"
+        "title": "2026年第二期“参政为公、实干为民”各民主党派新成员培训班举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748166.shtml",
+        "publishedAt": "2026-12-14T10:59:17.000+08:00"
       },
       {
-        "title": "全球逾5000名“小勇士”齐聚深圳“以赛会友”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748141.shtml",
-        "publishedAt": "2026-12-14T10:46:04.000+08:00"
+        "title": "辽宁丹东市召开民族团结进步表彰大会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748167.shtml",
+        "publishedAt": "2026-12-14T10:59:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T11:00:03.153+08:00",
+    "fetchedAt": "2026-12-14T11:10:03.564+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 10,
+          "usedPct": 16,
           "resetAt": "2026-12-14T14:14:45.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 2,
+          "usedPct": 3,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T11:00:07.988+08:00",
+      "fetchedAt": "2026-12-14T11:10:07.869+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T11:00:07.995+08:00",
+      "fetchedAt": "2026-12-14T11:10:07.878+08:00",
       "error": null
     }
   }
