@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T22:40:08.799+08:00",
+  "updatedAt": "2026-12-14T22:50:09.125+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 4.4,
-    "feelsLikeC": 0.9,
+    "feelsLikeC": 0.8,
     "humidity": 74,
-    "windKph": 9.7,
+    "windKph": 9.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T22:40:08.799+08:00",
+    "observedAt": "2026-12-14T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T22:50:09.126+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "抵达迈阿密首日，习近平这两场会见意涵深远",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748665.shtml",
+        "publishedAt": "2026-12-14T22:35:53.000+08:00"
+      },
       {
         "title": "以中国之稳 应世界之变",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748593.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml",
         "publishedAt": "2026-12-14T22:28:38.000+08:00"
-      },
-      {
-        "title": "1.3万件中央救灾物资运抵甘肃、宁夏地震灾区",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748670.shtml",
-        "publishedAt": "2026-12-14T22:25:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T22:40:02.916+08:00",
+    "fetchedAt": "2026-12-14T22:50:03.560+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T03:40:08.000+08:00"
+          "resetAt": "2026-12-15T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T22:40:07.404+08:00",
+      "fetchedAt": "2026-12-14T22:50:07.994+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T22:40:07.409+08:00",
+      "fetchedAt": "2026-12-14T22:50:08.003+08:00",
       "error": null
     }
   }
