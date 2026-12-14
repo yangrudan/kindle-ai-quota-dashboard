@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T14:00:09.960+08:00",
+  "updatedAt": "2026-12-14T14:10:09.627+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T14:00:09.960+08:00",
+    "fetchedAt": "2026-12-14T14:10:09.627+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“中国式现代化与坦桑尼亚农村发展”主题讲座举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748250.shtml",
-        "publishedAt": "2026-12-14T13:43:34.000+08:00"
+        "title": "整治职业技能评价“包过”“代考”等乱象 国家出手了",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748268.shtml",
+        "publishedAt": "2026-12-14T14:05:09.000+08:00"
       },
       {
-        "title": "两部门紧急拨付1.4亿元支持甘肃、宁夏做好地震应急抢险救灾工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748233.shtml",
-        "publishedAt": "2026-12-14T13:42:28.000+08:00"
+        "title": "前11个月广西外贸同比增长8.5%",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-14/10748266.shtml",
+        "publishedAt": "2026-12-14T14:03:51.000+08:00"
       },
       {
-        "title": "不断提升新时代全民国防教育的科学化、制度化、规范化水平——中央宣传部、中央军委国防动员部负责人就《新时代",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748237.shtml",
-        "publishedAt": "2026-12-14T13:39:25.000+08:00"
+        "title": "国家发展改革委紧急安排1亿元中央预算内投资支持甘肃会宁5.8级地震灾害灾后应急恢复",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748260.shtml",
+        "publishedAt": "2026-12-14T14:02:37.000+08:00"
       },
       {
-        "title": "中共中央宣传部、中央军委国防动员部印发《新时代全民国防教育大纲》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748229.shtml",
-        "publishedAt": "2026-12-14T13:38:41.000+08:00"
+        "title": "不是流感！这种病毒来势汹汹，普遍易感！",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748265.shtml",
+        "publishedAt": "2026-12-14T13:57:22.000+08:00"
       },
       {
-        "title": "习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748227.shtml",
-        "publishedAt": "2026-12-14T13:37:55.000+08:00"
+        "title": "【新思想引领新征程】笃行多边主义 建设共同发展的公正世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748245.shtml",
+        "publishedAt": "2026-12-14T13:54:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T14:00:02.886+08:00",
+    "fetchedAt": "2026-12-14T14:10:03.551+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 17,
+          "usedPct": 26,
           "resetAt": "2026-12-14T14:14:45.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 4,
+          "usedPct": 5,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T14:00:08.603+08:00",
+      "fetchedAt": "2026-12-14T14:10:07.980+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T14:00:08.610+08:00",
+      "fetchedAt": "2026-12-14T14:10:07.985+08:00",
       "error": null
     }
   }
