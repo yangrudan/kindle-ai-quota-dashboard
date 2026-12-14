@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T06:30:08.909+08:00",
+  "updatedAt": "2026-12-15T06:40:07.878+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T06:30:08.909+08:00",
+    "fetchedAt": "2026-12-15T06:40:07.878+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普：已于13日同普京通话 愿看到俄乌永久停火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748701.shtml",
+        "publishedAt": "2026-12-15T06:27:25.000+08:00"
+      },
       {
         "title": "中国与贸发会议联合发布报告回顾展望G20贸易投资",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748699.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "尼泊尔西部一客车坠落致5死32伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748693.shtml",
         "publishedAt": "2026-12-15T02:40:04.000+08:00"
-      },
-      {
-        "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214000.shtml",
-        "publishedAt": "2026-12-15T02:18:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T06:30:03.507+08:00",
+    "fetchedAt": "2026-12-15T06:40:02.902+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T11:30:08.000+08:00"
+          "resetAt": "2026-12-15T11:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T06:30:07.660+08:00",
+      "fetchedAt": "2026-12-15T06:40:06.614+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T06:30:07.664+08:00",
+      "fetchedAt": "2026-12-15T06:40:06.621+08:00",
       "error": null
     }
   }
