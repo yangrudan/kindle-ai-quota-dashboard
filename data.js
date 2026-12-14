@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T12:20:08.540+08:00",
+  "updatedAt": "2026-12-14T12:30:11.893+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6,
     "feelsLikeC": 1.7,
-    "humidity": 79,
-    "windKph": 17.5,
+    "humidity": 78,
+    "windKph": 17.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T12:20:08.540+08:00",
+    "observedAt": "2026-12-14T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T12:30:11.893+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国务院抗震救灾指挥部、应急管理部将国家地震灾害应急响应提升至二级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748219.shtml",
+        "publishedAt": "2026-12-14T12:18:09.000+08:00"
+      },
       {
         "title": "甘肃会宁发生5.8级地震 震区江河水情平稳",
         "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748216.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "老挝国家主席：老中铁路开启老挝历史新篇章",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748212.shtml",
         "publishedAt": "2026-12-14T11:57:38.000+08:00"
-      },
-      {
-        "title": "夯实崇廉拒腐思想根基",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748200.shtml",
-        "publishedAt": "2026-12-14T11:56:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T12:20:03.228+08:00",
+    "fetchedAt": "2026-12-14T12:30:03.286+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T12:20:06.949+08:00",
+      "fetchedAt": "2026-12-14T12:30:10.593+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T12:20:06.958+08:00",
+      "fetchedAt": "2026-12-14T12:30:10.601+08:00",
       "error": null
     }
   }
