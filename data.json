@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:30:10.813+08:00",
+  "updatedAt": "2026-12-14T13:40:09.666+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T13:30:10.813+08:00",
+    "fetchedAt": "2026-12-14T13:40:09.667+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "加拿大前总理保罗·马丁去世，享年88岁，加总理卡尼发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748251.shtml",
-        "publishedAt": "2026-12-14T13:24:41.000+08:00"
+        "title": "宁夏银川：赛事引流聚人气 体商融合激活力",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748252.shtml",
+        "publishedAt": "2026-12-14T13:30:05.000+08:00"
       },
       {
-        "title": "理响中国·党校微讲堂（第四季） | 第三讲：城市更新到底“更”什么？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748207.shtml",
-        "publishedAt": "2026-12-14T13:13:12.000+08:00"
+        "title": "“家门口”品文化、赛场边享活力：四川提升民众文体获得感",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748249.shtml",
+        "publishedAt": "2026-12-14T13:30:01.000+08:00"
       },
       {
-        "title": "数览中国脉动丨“潮”起县域 激活消费新蓝海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748203.shtml",
-        "publishedAt": "2026-12-14T13:12:04.000+08:00"
+        "title": "1570公里奔赴海港 银川“客车化”货物班列助化工产品出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748247.shtml",
+        "publishedAt": "2026-12-14T13:29:25.000+08:00"
       },
       {
-        "title": "中国商务部将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748234.shtml",
-        "publishedAt": "2026-12-14T13:10:14.000+08:00"
+        "title": "上海警方严打非法“代理维权”犯罪 抓获130余名犯罪嫌疑人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748243.shtml",
+        "publishedAt": "2026-12-14T13:28:45.000+08:00"
       },
       {
-        "title": "湖北随州市新的社会阶层人士联谊会第二届第一次会员大会召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748231.shtml",
-        "publishedAt": "2026-12-14T13:10:14.000+08:00"
+        "title": "江苏淮安：雨中水上森林美景入画来",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213947.shtml",
+        "publishedAt": "2026-12-14T13:27:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T13:30:03.542+08:00",
+    "fetchedAt": "2026-12-14T13:40:03.032+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T13:30:09.517+08:00",
+      "fetchedAt": "2026-12-14T13:40:08.418+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T13:30:09.522+08:00",
+      "fetchedAt": "2026-12-14T13:40:08.427+08:00",
       "error": null
     }
   }
