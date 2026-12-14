@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T20:50:08.424+08:00",
+  "updatedAt": "2026-12-14T21:00:09.309+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 4.9,
     "feelsLikeC": 1.3,
     "humidity": 73,
-    "windKph": 11.1,
+    "windKph": 10.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:50:08.424+08:00",
+    "observedAt": "2026-12-14T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T21:00:09.309+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "企业出海呼唤“法律先行” 皖港澳深化涉外法律服务合作",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748595.shtml",
-        "publishedAt": "2026-12-14T20:47:19.000+08:00"
+        "title": "直播：双子座流星雨迎来极大 快来许愿！",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748618.shtml",
+        "publishedAt": "2026-12-14T20:57:39.000+08:00"
       },
       {
-        "title": "北京海淀加强颠覆性技术培育 打造世界领先的基础研究高地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748597.shtml",
-        "publishedAt": "2026-12-14T20:47:09.000+08:00"
+        "title": "因网而聚的百亿元级家具产业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748616.shtml",
+        "publishedAt": "2026-12-14T20:57:39.000+08:00"
       },
       {
-        "title": "浙江持续“湿冷模式” 多地迎今冬第一场雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748594.shtml",
-        "publishedAt": "2026-12-14T20:47:07.000+08:00"
+        "title": "所谓“‘东突厥斯坦’独立国家”是纯粹虚构的“伪史”丨真相",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748586.shtml",
+        "publishedAt": "2026-12-14T20:57:17.000+08:00"
       },
       {
-        "title": "拾光纪·“继续做完善全球治理、推动历史进步的力量”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748569.shtml",
-        "publishedAt": "2026-12-14T20:46:27.000+08:00"
+        "title": "收到地震预警信息后怎么做？这四个动作需牢记",
+        "url": "https://www.chinanews.com.cn/life/2026/12-14/10748614.shtml",
+        "publishedAt": "2026-12-14T20:54:43.000+08:00"
       },
       {
-        "title": "中国出口万亿级城市添新成员",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-14/10748596.shtml",
-        "publishedAt": "2026-12-14T20:45:35.000+08:00"
+        "title": "2026年第三季度香港本地居民总收入同比上升10.2%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748576.shtml",
+        "publishedAt": "2026-12-14T20:52:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:50:03.113+08:00",
+    "fetchedAt": "2026-12-14T21:00:03.353+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T01:50:08.000+08:00"
+          "resetAt": "2026-12-15T02:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:50:07.147+08:00",
+      "fetchedAt": "2026-12-14T21:00:08.003+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T20:50:07.156+08:00",
+      "fetchedAt": "2026-12-14T21:00:08.008+08:00",
       "error": null
     }
   }
