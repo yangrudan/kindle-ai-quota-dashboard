@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T19:10:09.301+08:00",
+  "updatedAt": "2026-12-14T19:20:10.309+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5,
     "feelsLikeC": 1.3,
     "humidity": 75,
-    "windKph": 11.9,
+    "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T19:10:09.301+08:00",
+    "observedAt": "2026-12-14T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T19:20:10.309+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "《中国城市人工智能创新发展指数》首次在沪发布：北京、上海、杭州位居前三",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748488.shtml",
-        "publishedAt": "2026-12-14T18:54:39.000+08:00"
+        "title": "从中央经济工作会议看2027年“经济转型”怎么干",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748499.shtml",
+        "publishedAt": "2026-12-14T19:13:44.000+08:00"
       },
       {
-        "title": "从一座公园到一顿热饭，浦东花木街道把民族团结“嵌”进城市日常",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748489.shtml",
-        "publishedAt": "2026-12-14T18:54:33.000+08:00"
+        "title": "统战赋能 江西万安果业链上绘就共富图景",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748487.shtml",
+        "publishedAt": "2026-12-14T19:09:05.000+08:00"
       },
       {
-        "title": "直播：甘肃会宁5.8级地震新闻发布会",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-14/10748495.shtml",
-        "publishedAt": "2026-12-14T18:50:46.000+08:00"
+        "title": "云南师宗：绿水青山间走出生态富民团结路",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748486.shtml",
+        "publishedAt": "2026-12-14T19:08:21.000+08:00"
       },
       {
-        "title": "11月中国快递发展指数同比提升0.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748491.shtml",
-        "publishedAt": "2026-12-14T18:50:16.000+08:00"
+        "title": "泉州鲤城打造“世遗旅居首选地”的侨联实践",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748485.shtml",
+        "publishedAt": "2026-12-14T19:07:35.000+08:00"
       },
       {
-        "title": "家访搬进社区 沈阳探索家校社协同共育新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748477.shtml",
-        "publishedAt": "2026-12-14T18:48:50.000+08:00"
+        "title": "中国成功发射卫星互联网低轨31组卫星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748480.shtml",
+        "publishedAt": "2026-12-14T19:06:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T19:10:03.607+08:00",
+    "fetchedAt": "2026-12-14T19:20:03.133+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T19:10:07.998+08:00",
+      "fetchedAt": "2026-12-14T19:20:09.297+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T19:10:08.004+08:00",
+      "fetchedAt": "2026-12-14T19:20:09.303+08:00",
       "error": null
     }
   }
