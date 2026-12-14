@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T23:00:08.685+08:00",
+  "updatedAt": "2026-12-14T23:10:09.394+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T23:00:08.685+08:00",
+    "fetchedAt": "2026-12-14T23:10:09.394+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美媒：多国领导人陆续抵达G20峰会主会场",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748676.shtml",
+        "publishedAt": "2026-12-14T23:08:02.000+08:00"
+      },
+      {
+        "title": "G20迈阿密峰会国际媒体中心：媒体记者开展工作",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-14/1213996.shtml",
+        "publishedAt": "2026-12-14T23:06:24.000+08:00"
+      },
       {
         "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "抵达迈阿密首日，习近平这两场会见意涵深远",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748665.shtml",
         "publishedAt": "2026-12-14T22:35:53.000+08:00"
-      },
-      {
-        "title": "以中国之稳 应世界之变",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748593.shtml",
-        "publishedAt": "2026-12-14T22:32:18.000+08:00"
-      },
-      {
-        "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
-        "publishedAt": "2026-12-14T22:31:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T23:00:02.859+08:00",
+    "fetchedAt": "2026-12-14T23:10:03.494+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T04:00:08.000+08:00"
+          "resetAt": "2026-12-15T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T23:00:07.350+08:00",
+      "fetchedAt": "2026-12-14T23:10:08.140+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T23:00:07.353+08:00",
+      "fetchedAt": "2026-12-14T23:10:08.146+08:00",
       "error": null
     }
   }
