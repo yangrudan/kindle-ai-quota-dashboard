@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:30:07.972+08:00",
+  "updatedAt": "2026-12-14T22:40:08.799+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T22:30:07.972+08:00",
+    "fetchedAt": "2026-12-14T22:40:08.799+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "CBA常规赛：江苏肯帝亚队不敌浙江稠州金租队",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748663.shtml",
-        "publishedAt": "2026-12-14T22:21:06.000+08:00"
+        "title": "以中国之稳 应世界之变",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748593.shtml",
+        "publishedAt": "2026-12-14T22:32:18.000+08:00"
       },
       {
-        "title": "于立军，已任中央统战部副部长，全国工商联党组书记（正部长级）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
-        "publishedAt": "2026-12-14T22:13:47.000+08:00"
+        "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
+        "publishedAt": "2026-12-14T22:31:38.000+08:00"
       },
       {
-        "title": "联合国人口基金吁为青年提供更大决策参与空间",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748660.shtml",
-        "publishedAt": "2026-12-14T22:13:21.000+08:00"
+        "title": "推动共同发展、完善全球治理的中国担当",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748601.shtml",
+        "publishedAt": "2026-12-14T22:30:46.000+08:00"
       },
       {
-        "title": "2026年边疆民族地区建设铸牢中华民族共同体意识示范区论坛在南宁举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748658.shtml",
-        "publishedAt": "2026-12-14T22:12:39.000+08:00"
+        "title": "全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml",
+        "publishedAt": "2026-12-14T22:28:38.000+08:00"
       },
       {
-        "title": "孙颖莎在港谈输赢：想成为顶尖运动员要经得起失败",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748662.shtml",
-        "publishedAt": "2026-12-14T22:02:37.000+08:00"
+        "title": "1.3万件中央救灾物资运抵甘肃、宁夏地震灾区",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748670.shtml",
+        "publishedAt": "2026-12-14T22:25:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T22:30:02.956+08:00",
+    "fetchedAt": "2026-12-14T22:40:02.916+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T03:30:07.000+08:00"
+          "resetAt": "2026-12-15T03:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T22:30:06.958+08:00",
+      "fetchedAt": "2026-12-14T22:40:07.404+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T22:30:06.963+08:00",
+      "fetchedAt": "2026-12-14T22:40:07.409+08:00",
       "error": null
     }
   }
