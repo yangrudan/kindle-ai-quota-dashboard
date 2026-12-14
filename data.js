@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T18:00:10.153+08:00",
+  "updatedAt": "2026-12-14T18:10:09.631+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T18:00:10.153+08:00",
+    "fetchedAt": "2026-12-14T18:10:09.631+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广西“县超”延续群众足球底色 球员 “为家乡而战”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748443.shtml",
-        "publishedAt": "2026-12-14T17:55:29.000+08:00"
+        "title": "稳中求进，夯实经济高质量发展坚实根基",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748446.shtml",
+        "publishedAt": "2026-12-14T18:03:34.000+08:00"
       },
       {
-        "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748434.shtml",
-        "publishedAt": "2026-12-14T17:52:51.000+08:00"
+        "title": "中国科学家在二氧化碳合成液化石油气领域获重大突破",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748439.shtml",
+        "publishedAt": "2026-12-14T18:03:08.000+08:00"
       },
       {
-        "title": "网传“铁路畅行积分12月31日统一清零”不实（2026·12·14）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748437.shtml",
-        "publishedAt": "2026-12-14T17:49:39.000+08:00"
+        "title": "“清水北上”六集纪录片《南水北调》上线仪式在京举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748432.shtml",
+        "publishedAt": "2026-12-14T18:00:54.000+08:00"
       },
       {
-        "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
-        "publishedAt": "2026-12-14T17:44:55.000+08:00"
+        "title": "降本提速拓新径 沈阳家具产品 “跨境电商 + 中欧班列” 直发俄罗斯",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748440.shtml",
+        "publishedAt": "2026-12-14T17:59:28.000+08:00"
       },
       {
-        "title": "中国国家综合性消防救援队伍在会宁5.8级地震中营救99名被困人员",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748426.shtml",
-        "publishedAt": "2026-12-14T17:39:55.000+08:00"
+        "title": "（乡村行·看振兴）重庆一片山换了四代“橘”：日子越种越“甜”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748445.shtml",
+        "publishedAt": "2026-12-14T17:59:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T18:00:04.639+08:00",
+    "fetchedAt": "2026-12-14T18:10:03.856+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T18:00:08.944+08:00",
+      "fetchedAt": "2026-12-14T18:10:08.413+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T18:00:08.949+08:00",
+      "fetchedAt": "2026-12-14T18:10:08.417+08:00",
       "error": null
     }
   }
