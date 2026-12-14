@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T18:20:08.122+08:00",
+  "updatedAt": "2026-12-14T18:30:09.287+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.1,
     "feelsLikeC": 1.2,
     "humidity": 75,
-    "windKph": 13.1,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T18:20:08.123+08:00",
+    "observedAt": "2026-12-14T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T18:30:09.288+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国建设银行广东省分行副行长麦文盛接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748447.shtml",
-        "publishedAt": "2026-12-14T18:12:52.000+08:00"
+        "title": "世界航商大会母校杯帆船赛香港扬帆 43支船队角逐",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748458.shtml",
+        "publishedAt": "2026-12-14T18:27:35.000+08:00"
       },
       {
-        "title": "【有理有句】“荒石包”上长出一座“花木城”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748448.shtml",
-        "publishedAt": "2026-12-14T18:08:22.000+08:00"
+        "title": "日本民众集会 呼吁反省侵略历史",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748476.shtml",
+        "publishedAt": "2026-12-14T18:27:03.000+08:00"
       },
       {
-        "title": "稳中求进，夯实经济高质量发展坚实根基",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748446.shtml",
-        "publishedAt": "2026-12-14T18:03:34.000+08:00"
+        "title": "皖港澳法律服务合作交流会开幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748457.shtml",
+        "publishedAt": "2026-12-14T18:26:43.000+08:00"
       },
       {
-        "title": "中国科学家在二氧化碳合成液化石油气领域获重大突破",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748439.shtml",
-        "publishedAt": "2026-12-14T18:03:08.000+08:00"
+        "title": "四川宜攀高速卡哈洛金沙江大桥荷载试验完成",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748451.shtml",
+        "publishedAt": "2026-12-14T18:25:05.000+08:00"
       },
       {
-        "title": "“清水北上”六集纪录片《南水北调》上线仪式在京举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748432.shtml",
-        "publishedAt": "2026-12-14T18:00:54.000+08:00"
+        "title": "意大利前总理普罗迪：中欧要在对话中寻找合作之道",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748467.shtml",
+        "publishedAt": "2026-12-14T18:24:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T18:20:02.843+08:00",
+    "fetchedAt": "2026-12-14T18:30:03.443+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T18:20:07.059+08:00",
+      "fetchedAt": "2026-12-14T18:30:07.947+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T18:20:07.064+08:00",
+      "fetchedAt": "2026-12-14T18:30:07.951+08:00",
       "error": null
     }
   }
