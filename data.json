@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T10:40:08.048+08:00",
+  "updatedAt": "2026-12-14T10:50:09.445+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.8,
     "feelsLikeC": 1.5,
-    "humidity": 82,
+    "humidity": 81,
     "windKph": 17.8,
-    "windDir": "西北风",
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T10:40:08.048+08:00",
+    "observedAt": "2026-12-14T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T10:50:09.445+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第十六届中国航展闭幕 签约总额约2980亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748125.shtml",
-        "publishedAt": "2026-12-14T10:37:42.000+08:00"
+        "title": "中消协等三家机构：警惕企业制造“甲醛焦虑”诱导消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748145.shtml",
+        "publishedAt": "2026-12-14T10:49:16.000+08:00"
       },
       {
-        "title": "从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748122.shtml",
-        "publishedAt": "2026-12-14T10:36:54.000+08:00"
+        "title": "全球逾5000名“小勇士”齐聚深圳“以赛会友”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748141.shtml",
+        "publishedAt": "2026-12-14T10:46:04.000+08:00"
       },
       {
-        "title": "暴雪黄色预警：湖北西藏云南等地局部地区有大暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748147.shtml",
-        "publishedAt": "2026-12-14T10:36:26.000+08:00"
+        "title": "逾200名粤港澳高中排球运动员齐聚广州“以球会友”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748140.shtml",
+        "publishedAt": "2026-12-14T10:45:36.000+08:00"
       },
       {
-        "title": "河南南阳：铁路职工除雪打冰保畅通",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748131.shtml",
-        "publishedAt": "2026-12-14T10:36:12.000+08:00"
+        "title": "晋冀高速交警接力护送3000余辆车“出太行”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748132.shtml",
+        "publishedAt": "2026-12-14T10:45:14.000+08:00"
       },
       {
-        "title": "核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748118.shtml",
-        "publishedAt": "2026-12-14T10:35:11.000+08:00"
+        "title": "大庆油田自主研发活性水增注技术 累计为低渗油层增注51万立方米",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748139.shtml",
+        "publishedAt": "2026-12-14T10:43:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T10:40:02.876+08:00",
+    "fetchedAt": "2026-12-14T10:50:03.210+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 8,
+          "usedPct": 10,
           "resetAt": "2026-12-14T14:14:45.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T10:40:06.776+08:00",
+      "fetchedAt": "2026-12-14T10:50:08.133+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T10:40:06.779+08:00",
+      "fetchedAt": "2026-12-14T10:50:08.144+08:00",
       "error": null
     }
   }
