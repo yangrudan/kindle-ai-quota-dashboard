@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T20:30:09.047+08:00",
+  "updatedAt": "2026-12-14T20:40:09.207+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:30:09.047+08:00",
+    "fetchedAt": "2026-12-14T20:40:09.208+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今年以来北京人形机器人出货量全国第一",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748571.shtml",
+        "publishedAt": "2026-12-14T20:33:36.000+08:00"
+      },
+      {
+        "title": "全球首艘智能型LPG船完成海试 搭载中船七〇四所三大智能系统",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748570.shtml",
+        "publishedAt": "2026-12-14T20:30:04.000+08:00"
+      },
       {
         "title": "日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748568.shtml",
@@ -33,19 +43,9 @@
         "title": "首届青年壁画作品展览在渝开幕",
         "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748558.shtml",
         "publishedAt": "2026-12-14T20:08:37.000+08:00"
-      },
-      {
-        "title": "贷款“明白纸”、工业“标准地” 山西晋中为民营企业降本减负",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748552.shtml",
-        "publishedAt": "2026-12-14T20:06:23.000+08:00"
-      },
-      {
-        "title": "四川：14项引领性改革激活发展内生动力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748551.shtml",
-        "publishedAt": "2026-12-14T20:06:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:30:03.076+08:00",
+    "fetchedAt": "2026-12-14T20:40:03.059+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T01:30:08.000+08:00"
+          "resetAt": "2026-12-15T01:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:30:07.715+08:00",
+      "fetchedAt": "2026-12-14T20:40:07.927+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T20:30:07.722+08:00",
+      "fetchedAt": "2026-12-14T20:40:07.932+08:00",
       "error": null
     }
   }
