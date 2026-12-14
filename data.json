@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:30:09.613+08:00",
+  "updatedAt": "2026-12-14T10:40:08.048+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-14T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T10:30:09.613+08:00",
+    "fetchedAt": "2026-12-14T10:40:08.048+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "甘肃会宁5.8级地震已致甘肃37人遇难 宁夏2人遇难",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748128.shtml",
-        "publishedAt": "2026-12-14T10:22:15.000+08:00"
+        "title": "第十六届中国航展闭幕 签约总额约2980亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748125.shtml",
+        "publishedAt": "2026-12-14T10:37:42.000+08:00"
       },
       {
-        "title": "AI漫剧爆火：有人为圆梦卖房，有人三个月就得转型",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748126.shtml",
-        "publishedAt": "2026-12-14T10:21:31.000+08:00"
+        "title": "从百克到百公斤——法国民众与大熊猫双胞胎的五年情缘",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748122.shtml",
+        "publishedAt": "2026-12-14T10:36:54.000+08:00"
       },
       {
-        "title": "商务部：将德国辛德豪瑟材料有限公司移出出口管制管控名单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748117.shtml",
-        "publishedAt": "2026-12-14T10:09:00.000+08:00"
+        "title": "暴雪黄色预警：湖北西藏云南等地局部地区有大暴雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748147.shtml",
+        "publishedAt": "2026-12-14T10:36:26.000+08:00"
       },
       {
-        "title": "习近平对甘肃白银市会宁县5.8级地震作出重要指示",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748114.shtml",
-        "publishedAt": "2026-12-14T10:07:20.000+08:00"
+        "title": "河南南阳：铁路职工除雪打冰保畅通",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748131.shtml",
+        "publishedAt": "2026-12-14T10:36:12.000+08:00"
       },
       {
-        "title": "深圳亚太人文交流活动启幕，中国平安发布“非遗传承综合服务计划”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748112.shtml",
-        "publishedAt": "2026-12-14T10:02:36.000+08:00"
+        "title": "核动力潜艇 高超音速导弹：日本军事扩张野心昭然若揭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748118.shtml",
+        "publishedAt": "2026-12-14T10:35:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T10:30:04.332+08:00",
+    "fetchedAt": "2026-12-14T10:40:02.876+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 7,
+          "usedPct": 8,
           "resetAt": "2026-12-14T14:14:45.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T10:30:08.654+08:00",
+      "fetchedAt": "2026-12-14T10:40:06.776+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T10:30:08.663+08:00",
+      "fetchedAt": "2026-12-14T10:40:06.779+08:00",
       "error": null
     }
   }
