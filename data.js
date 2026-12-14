@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T02:00:08.344+08:00",
+  "updatedAt": "2026-12-15T02:10:08.457+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T02:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T02:00:08.344+08:00",
+    "fetchedAt": "2026-12-15T02:10:08.457+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新华图讯｜习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748690.shtml",
+        "publishedAt": "2026-12-15T01:54:24.000+08:00"
+      },
       {
         "title": "CBA常规赛第13轮：北控队客场“绝杀”广州队 豪取四连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-15/10748689.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748686.shtml",
         "publishedAt": "2026-12-15T00:52:32.000+08:00"
-      },
-      {
-        "title": "新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748684.shtml",
-        "publishedAt": "2026-12-15T00:34:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T02:00:03.060+08:00",
+    "fetchedAt": "2026-12-15T02:10:03.292+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T07:00:08.000+08:00"
+          "resetAt": "2026-12-15T07:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T02:00:06.947+08:00",
+      "fetchedAt": "2026-12-15T02:10:07.350+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T02:00:06.956+08:00",
+      "fetchedAt": "2026-12-15T02:10:07.360+08:00",
       "error": null
     }
   }
