@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T22:20:09.090+08:00",
+  "updatedAt": "2026-12-14T22:30:07.972+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 4.4,
     "feelsLikeC": 0.9,
     "humidity": 74,
-    "windKph": 9.5,
+    "windKph": 9.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-14T22:20:09.090+08:00",
+    "observedAt": "2026-12-14T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-14T22:30:07.972+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CBA常规赛：江苏肯帝亚队不敌浙江稠州金租队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748663.shtml",
+        "publishedAt": "2026-12-14T22:21:06.000+08:00"
+      },
       {
         "title": "于立军，已任中央统战部副部长，全国工商联党组书记（正部长级）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748664.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "孙颖莎在港谈输赢：想成为顶尖运动员要经得起失败",
         "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748662.shtml",
         "publishedAt": "2026-12-14T22:02:37.000+08:00"
-      },
-      {
-        "title": "菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml",
-        "publishedAt": "2026-12-14T21:59:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T22:20:03.622+08:00",
+    "fetchedAt": "2026-12-14T22:30:02.956+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T03:20:09.000+08:00"
+          "resetAt": "2026-12-15T03:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T22:20:07.924+08:00",
+      "fetchedAt": "2026-12-14T22:30:06.958+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T22:20:07.927+08:00",
+      "fetchedAt": "2026-12-14T22:30:06.963+08:00",
       "error": null
     }
   }
