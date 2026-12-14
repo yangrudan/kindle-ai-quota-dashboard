@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T18:40:08.423+08:00",
+  "updatedAt": "2026-12-14T18:50:09.515+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.1,
+    "tempC": 5,
     "feelsLikeC": 1.2,
     "humidity": 75,
-    "windKph": 12.6,
+    "windKph": 12.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T18:40:08.423+08:00",
+    "observedAt": "2026-12-14T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T18:50:09.515+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆多举措做好“水文章”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748462.shtml",
-        "publishedAt": "2026-12-14T18:37:46.000+08:00"
+        "title": "老屋焕新引客来 湖南长沙县北山打造近郊微度假样板",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748475.shtml",
+        "publishedAt": "2026-12-14T18:48:00.000+08:00"
       },
       {
-        "title": "毛里求斯汉学家：体育为桥 续写毛中民间友谊",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748461.shtml",
-        "publishedAt": "2026-12-14T18:35:58.000+08:00"
+        "title": "高标准农田“旧账清零” 湖南城步苗乡沃土惠村民",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748474.shtml",
+        "publishedAt": "2026-12-14T18:47:00.000+08:00"
       },
       {
-        "title": "河北涉县：雪落王金庄 石堰梯田景如画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748465.shtml",
-        "publishedAt": "2026-12-14T18:33:45.000+08:00"
+        "title": "云南米线既“过桥”又“出海” 前11个月速食过桥米线出口逾88吨",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-14/10748473.shtml",
+        "publishedAt": "2026-12-14T18:46:14.000+08:00"
       },
       {
-        "title": "阿根廷学者：乡村旅游为外国游客了解中国打开新窗口",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748482.shtml",
-        "publishedAt": "2026-12-14T18:30:17.000+08:00"
+        "title": "山西晋中提升民营经济服务质效 支持专精特新企业发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748472.shtml",
+        "publishedAt": "2026-12-14T18:45:06.000+08:00"
       },
       {
-        "title": "视频｜美国经济学家：中国取得的成就前所未有",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748481.shtml",
-        "publishedAt": "2026-12-14T18:30:07.000+08:00"
+        "title": "2026青葱青年影展（庐山）将启 展映片单公布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-14/10748471.shtml",
+        "publishedAt": "2026-12-14T18:45:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T18:40:03.019+08:00",
+    "fetchedAt": "2026-12-14T18:50:03.901+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T18:40:07.481+08:00",
+      "fetchedAt": "2026-12-14T18:50:08.326+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T18:40:07.486+08:00",
+      "fetchedAt": "2026-12-14T18:50:08.331+08:00",
       "error": null
     }
   }
