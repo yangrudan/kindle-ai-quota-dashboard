@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T15:50:09.230+08:00",
+  "updatedAt": "2026-12-14T16:00:28.345+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.8,
-    "feelsLikeC": 1.4,
-    "humidity": 72,
-    "windKph": 16.4,
+    "tempC": 5.7,
+    "feelsLikeC": 1.3,
+    "humidity": 73,
+    "windKph": 16.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T15:50:09.230+08:00",
+    "observedAt": "2026-12-14T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T16:00:28.345+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中疾控：今年国家对重点人群接种流感疫苗出台一系列免费和支持性政策",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-14/10748332.shtml",
+        "publishedAt": "2026-12-14T15:52:05.000+08:00"
+      },
+      {
+        "title": "新疆阿克苏阿瓦提刀郎库佳：一锅烟火熬出民族团结同心味",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748326.shtml",
+        "publishedAt": "2026-12-14T15:48:24.000+08:00"
+      },
+      {
+        "title": "中国地震台网发布针对会宁5.8级地震最新分析",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748337.shtml",
+        "publishedAt": "2026-12-14T15:47:14.000+08:00"
+      },
       {
         "title": "中方：愿同马方以东海岸铁路启动运营为契机，进一步发挥互补优势",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748335.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "以色列新外长称以巴关系非“零和博弈” 哈马斯指其“掩盖罪行”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748304.shtml",
         "publishedAt": "2026-12-14T15:46:06.000+08:00"
-      },
-      {
-        "title": "中方：一贯反对针对古巴的武力威胁和制裁封锁",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748334.shtml",
-        "publishedAt": "2026-12-14T15:45:54.000+08:00"
-      },
-      {
-        "title": "中方：一贯反对北约翻炒所谓“中国威胁”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748333.shtml",
-        "publishedAt": "2026-12-14T15:45:16.000+08:00"
-      },
-      {
-        "title": "今年前11个月进口增速高于出口 外交部：中国已成为“超级买家”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748330.shtml",
-        "publishedAt": "2026-12-14T15:35:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T15:50:02.716+08:00",
+    "fetchedAt": "2026-12-14T16:00:03.250+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T15:50:07.902+08:00",
+      "fetchedAt": "2026-12-14T16:00:26.976+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T15:50:07.908+08:00",
+      "fetchedAt": "2026-12-14T16:00:26.987+08:00",
       "error": null
     }
   }
