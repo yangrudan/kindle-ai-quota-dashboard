@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T21:10:08.763+08:00",
+  "updatedAt": "2026-12-14T21:20:09.158+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 4.9,
     "feelsLikeC": 1.3,
     "humidity": 73,
-    "windKph": 10.7,
+    "windKph": 10.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T21:10:08.764+08:00",
+    "observedAt": "2026-12-14T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-14T21:20:09.158+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制事答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748620.shtml",
-        "publishedAt": "2026-12-14T21:04:58.000+08:00"
+        "title": "LEV逆转AG获V26收官战冠军 新赛季赛制公布",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748612.shtml",
+        "publishedAt": "2026-12-14T21:18:36.000+08:00"
       },
       {
-        "title": "告别打卡即走 湖南双牌孕育全域文旅业态留客",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748607.shtml",
-        "publishedAt": "2026-12-14T21:04:56.000+08:00"
+        "title": "天天学习｜承诺一千，不如落实一件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748577.shtml",
+        "publishedAt": "2026-12-14T21:16:52.000+08:00"
       },
       {
-        "title": "邓亚萍在港谈AI与体育：数据分析不能代替赛场判断",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748604.shtml",
-        "publishedAt": "2026-12-14T21:02:38.000+08:00"
+        "title": "中国央行将开展5000亿元6个月期买断式逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748621.shtml",
+        "publishedAt": "2026-12-14T21:14:26.000+08:00"
       },
       {
-        "title": "（侨乡新貌）广西侨乡容县：科技赋能 沙田柚香飘海内外",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-14/10748603.shtml",
-        "publishedAt": "2026-12-14T21:00:47.000+08:00"
+        "title": "东北第一城，又迎榜一大哥",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748608.shtml",
+        "publishedAt": "2026-12-14T21:13:56.000+08:00"
       },
       {
-        "title": "中投公司年报：对外投资过去十年累计年化净收益率为8.6%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748575.shtml",
-        "publishedAt": "2026-12-14T21:00:17.000+08:00"
+        "title": "我国北斗产业应用规模持续拓展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748627.shtml",
+        "publishedAt": "2026-12-14T21:13:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T21:10:03.232+08:00",
+    "fetchedAt": "2026-12-14T21:20:02.963+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T02:10:08.000+08:00"
+          "resetAt": "2026-12-15T02:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-19T13:56:26.000+08:00"
+          "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T21:10:07.252+08:00",
+      "fetchedAt": "2026-12-14T21:20:07.658+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T21:10:07.257+08:00",
+      "fetchedAt": "2026-12-14T21:20:07.663+08:00",
       "error": null
     }
   }
