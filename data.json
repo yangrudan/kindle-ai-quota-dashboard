@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T00:50:07.994+08:00",
+  "updatedAt": "2026-12-15T01:00:08.922+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.2,
-    "feelsLikeC": 0.5,
+    "tempC": 4.1,
+    "feelsLikeC": 0.4,
     "humidity": 72,
-    "windKph": 10.1,
+    "windKph": 10.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T00:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T00:50:07.994+08:00",
+    "observedAt": "2026-12-15T01:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T01:00:08.922+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平在二十国集团领导人迈阿密峰会第一阶段会议关于“增长和去监管”议题的讲话（全文）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748686.shtml",
+        "publishedAt": "2026-12-15T00:52:32.000+08:00"
+      },
+      {
+        "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748685.shtml",
+        "publishedAt": "2026-12-15T00:47:02.000+08:00"
+      },
       {
         "title": "新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748684.shtml",
@@ -33,19 +43,9 @@
         "title": "甘肃会宁地震震区全面恢复供电",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748683.shtml",
         "publishedAt": "2026-12-15T00:22:37.000+08:00"
-      },
-      {
-        "title": "习近平出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748681.shtml",
-        "publishedAt": "2026-12-14T23:58:01.000+08:00"
-      },
-      {
-        "title": "中国地震局全力应急处置甘肃会宁5.8级地震 快速启动联防联建机制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748679.shtml",
-        "publishedAt": "2026-12-14T23:24:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T00:50:02.866+08:00",
+    "fetchedAt": "2026-12-15T01:00:03.148+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T05:50:07.000+08:00"
+          "resetAt": "2026-12-15T06:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T00:50:06.935+08:00",
+      "fetchedAt": "2026-12-15T01:00:07.635+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T00:50:06.939+08:00",
+      "fetchedAt": "2026-12-15T01:00:07.638+08:00",
       "error": null
     }
   }
