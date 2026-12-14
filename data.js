@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T20:40:09.207+08:00",
+  "updatedAt": "2026-12-14T20:50:08.424+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 4.9,
-    "feelsLikeC": 1.2,
-    "humidity": 74,
-    "windKph": 11.3,
+    "feelsLikeC": 1.3,
+    "humidity": 73,
+    "windKph": 11.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T20:40:09.208+08:00",
+    "observedAt": "2026-12-14T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-14T20:50:08.424+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "今年以来北京人形机器人出货量全国第一",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748571.shtml",
-        "publishedAt": "2026-12-14T20:33:36.000+08:00"
+        "title": "企业出海呼唤“法律先行” 皖港澳深化涉外法律服务合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-14/10748595.shtml",
+        "publishedAt": "2026-12-14T20:47:19.000+08:00"
       },
       {
-        "title": "全球首艘智能型LPG船完成海试 搭载中船七〇四所三大智能系统",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748570.shtml",
-        "publishedAt": "2026-12-14T20:30:04.000+08:00"
+        "title": "北京海淀加强颠覆性技术培育 打造世界领先的基础研究高地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748597.shtml",
+        "publishedAt": "2026-12-14T20:47:09.000+08:00"
       },
       {
-        "title": "日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748568.shtml",
-        "publishedAt": "2026-12-14T20:19:49.000+08:00"
+        "title": "浙江持续“湿冷模式” 多地迎今冬第一场雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748594.shtml",
+        "publishedAt": "2026-12-14T20:47:07.000+08:00"
       },
       {
-        "title": "国家卫健委迅速支持开展甘肃会宁5.8级地震医疗救治工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748562.shtml",
-        "publishedAt": "2026-12-14T20:11:23.000+08:00"
+        "title": "拾光纪·“继续做完善全球治理、推动历史进步的力量”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748569.shtml",
+        "publishedAt": "2026-12-14T20:46:27.000+08:00"
       },
       {
-        "title": "首届青年壁画作品展览在渝开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748558.shtml",
-        "publishedAt": "2026-12-14T20:08:37.000+08:00"
+        "title": "中国出口万亿级城市添新成员",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-14/10748596.shtml",
+        "publishedAt": "2026-12-14T20:45:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T20:40:03.059+08:00",
+    "fetchedAt": "2026-12-14T20:50:03.113+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T01:40:09.000+08:00"
+          "resetAt": "2026-12-15T01:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T20:40:07.927+08:00",
+      "fetchedAt": "2026-12-14T20:50:07.147+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T20:40:07.932+08:00",
+      "fetchedAt": "2026-12-14T20:50:07.156+08:00",
       "error": null
     }
   }
