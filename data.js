@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T22:50:09.125+08:00",
+  "updatedAt": "2026-12-14T23:00:08.685+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 4.4,
     "feelsLikeC": 0.8,
     "humidity": 74,
-    "windKph": 9.9,
+    "windKph": 10,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T22:50:09.126+08:00",
+    "observedAt": "2026-12-14T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T23:00:08.685+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“企业找政策”到“政策找企业” 海南亮出安商惠企“组合拳”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748673.shtml",
+        "publishedAt": "2026-12-14T22:53:46.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：辽宁本钢队战胜天津先行者队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748672.shtml",
+        "publishedAt": "2026-12-14T22:48:55.000+08:00"
+      },
       {
         "title": "抵达迈阿密首日，习近平这两场会见意涵深远",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748665.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
         "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748599.shtml",
         "publishedAt": "2026-12-14T22:31:38.000+08:00"
-      },
-      {
-        "title": "推动共同发展、完善全球治理的中国担当",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748601.shtml",
-        "publishedAt": "2026-12-14T22:30:46.000+08:00"
-      },
-      {
-        "title": "全球洞察｜美国学者：元首外交作用无可替代 期待美中合作惠及世界",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748629.shtml",
-        "publishedAt": "2026-12-14T22:28:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T22:50:03.560+08:00",
+    "fetchedAt": "2026-12-14T23:00:02.859+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T03:50:08.000+08:00"
+          "resetAt": "2026-12-15T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T22:50:07.994+08:00",
+      "fetchedAt": "2026-12-14T23:00:07.350+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T22:50:08.003+08:00",
+      "fetchedAt": "2026-12-14T23:00:07.353+08:00",
       "error": null
     }
   }
