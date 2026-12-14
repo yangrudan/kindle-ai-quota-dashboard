@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T16:50:26.039+08:00",
+  "updatedAt": "2026-12-14T17:00:10.305+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.4,
-    "feelsLikeC": 1.1,
+    "tempC": 5.3,
+    "feelsLikeC": 1,
     "humidity": 74,
-    "windKph": 15.6,
+    "windKph": 15.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-14T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-14T16:50:26.039+08:00",
+    "observedAt": "2026-12-14T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-14T17:00:10.306+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "内蒙古自治区乌兰察布市：组团式帮扶赋能县域经济高质量发展",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748378.shtml",
-        "publishedAt": "2026-12-14T16:42:29.000+08:00"
+        "title": "宁夏固原启动地震灾害四级应急响应 救援力量急赴西吉震区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748328.shtml",
+        "publishedAt": "2026-12-14T16:52:56.000+08:00"
       },
       {
-        "title": "直播海报：国新办就2026年11月份国民经济运行情况举行新闻发布会",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748382.shtml",
-        "publishedAt": "2026-12-14T16:41:13.000+08:00"
+        "title": "打造特色统战工作品牌 省委统战部“星光茶馆—同心故事社”揭牌",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748321.shtml",
+        "publishedAt": "2026-12-14T16:52:42.000+08:00"
       },
       {
-        "title": "国家综合性消防救援队伍1568人持续开展甘肃会宁地震抢险救援 已营救99名被困人员",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748366.shtml",
-        "publishedAt": "2026-12-14T16:38:21.000+08:00"
+        "title": "东方雨虹董事长李卫国的“笨功夫”——一家建筑建材企业三十一年的守真之路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748348.shtml",
+        "publishedAt": "2026-12-14T16:50:50.000+08:00"
       },
       {
-        "title": "中国足协回应“中青赛男子U13组冠军无人入选精英训练营”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748371.shtml",
-        "publishedAt": "2026-12-14T16:35:41.000+08:00"
+        "title": "习近平主席特使谌贻琴将出席泰国诗丽吉王太后葬礼",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748377.shtml",
+        "publishedAt": "2026-12-14T16:50:48.000+08:00"
       },
       {
-        "title": "2027年医保工作“划重点”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748376.shtml",
-        "publishedAt": "2026-12-14T16:32:57.000+08:00"
+        "title": "《同心月刊》第五期如约而至！",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748316.shtml",
+        "publishedAt": "2026-12-14T16:49:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T16:50:04.318+08:00",
+    "fetchedAt": "2026-12-14T17:00:03.570+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T16:50:24.644+08:00",
+      "fetchedAt": "2026-12-14T17:00:08.945+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T16:50:24.652+08:00",
+      "fetchedAt": "2026-12-14T17:00:08.952+08:00",
       "error": null
     }
   }
