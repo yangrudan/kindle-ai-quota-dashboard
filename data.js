@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T17:00:10.305+08:00",
+  "updatedAt": "2026-12-14T17:10:08.667+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-14T17:00:10.306+08:00",
+    "fetchedAt": "2026-12-14T17:10:08.667+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "从一辆单车到城市能源网络，科曼与哈啰共话绿色出行下一程",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748395.shtml",
+        "publishedAt": "2026-12-14T17:03:39.000+08:00"
+      },
+      {
+        "title": "“抖inCity·沸腾重庆”落地山城，抖音生活服务联动百家火锅店带动到店消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748394.shtml",
+        "publishedAt": "2026-12-14T17:02:37.000+08:00"
+      },
+      {
         "title": "宁夏固原启动地震灾害四级应急响应 救援力量急赴西吉震区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748328.shtml",
-        "publishedAt": "2026-12-14T16:52:56.000+08:00"
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748392.shtml",
+        "publishedAt": "2026-12-14T17:01:55.000+08:00"
       },
       {
-        "title": "打造特色统战工作品牌 省委统战部“星光茶馆—同心故事社”揭牌",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748321.shtml",
-        "publishedAt": "2026-12-14T16:52:42.000+08:00"
+        "title": "向“新”而行，推动高质量发展行稳致远",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748393.shtml",
+        "publishedAt": "2026-12-14T17:01:45.000+08:00"
       },
       {
-        "title": "东方雨虹董事长李卫国的“笨功夫”——一家建筑建材企业三十一年的守真之路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748348.shtml",
-        "publishedAt": "2026-12-14T16:50:50.000+08:00"
-      },
-      {
-        "title": "习近平主席特使谌贻琴将出席泰国诗丽吉王太后葬礼",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748377.shtml",
-        "publishedAt": "2026-12-14T16:50:48.000+08:00"
-      },
-      {
-        "title": "《同心月刊》第五期如约而至！",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748316.shtml",
-        "publishedAt": "2026-12-14T16:49:34.000+08:00"
+        "title": "从养老到享老，银发经济越来越潮",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748369.shtml",
+        "publishedAt": "2026-12-14T17:00:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T17:00:03.570+08:00",
+    "fetchedAt": "2026-12-14T17:10:02.727+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T17:00:08.945+08:00",
+      "fetchedAt": "2026-12-14T17:10:07.438+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T17:00:08.952+08:00",
+      "fetchedAt": "2026-12-14T17:10:07.441+08:00",
       "error": null
     }
   }
