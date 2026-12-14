@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-14T16:30:08.600+08:00",
+  "updatedAt": "2026-12-14T16:40:08.434+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-14T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-14T16:30:08.600+08:00",
+    "fetchedAt": "2026-12-14T16:40:08.434+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家发展改革委安排1亿元支持甘肃会宁5.8级地震灾害灾后应急恢复",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748375.shtml",
+        "publishedAt": "2026-12-14T16:32:15.000+08:00"
+      },
       {
         "title": "市场监管总局集中纠治限制商品要素自由流动卡点堵点问题",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748362.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "财政部 海关总署 税务总局有关司负责人就调整消费税征收环节等有关事项答记者问",
         "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748360.shtml",
         "publishedAt": "2026-12-14T16:11:46.000+08:00"
-      },
-      {
-        "title": "湖北宣恩赴广西凭祥开展开展跨区域民族团结对标调研",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-14/10748345.shtml",
-        "publishedAt": "2026-12-14T16:09:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-14T16:30:03.239+08:00",
+    "fetchedAt": "2026-12-14T16:40:03.291+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 31,
+          "usedPct": 34,
           "resetAt": "2026-12-14T19:29:14.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 10,
+          "usedPct": 11,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-14T16:30:07.603+08:00",
+      "fetchedAt": "2026-12-14T16:40:07.379+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-14T16:30:07.612+08:00",
+      "fetchedAt": "2026-12-14T16:40:07.388+08:00",
       "error": null
     }
   }
