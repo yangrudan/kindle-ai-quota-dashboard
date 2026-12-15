@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T08:00:08.209+08:00",
+  "updatedAt": "2026-12-15T08:10:08.976+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T08:00:08.210+08:00",
+    "fetchedAt": "2026-12-15T08:10:08.977+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "帮亲戚走个账，竟转出29亿余元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748728.shtml",
+        "publishedAt": "2026-12-15T08:03:26.000+08:00"
+      },
+      {
+        "title": "实名账号被“养熟”后高价转卖 6人因侵犯公民个人信息罪获刑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748725.shtml",
+        "publishedAt": "2026-12-15T08:01:24.000+08:00"
+      },
+      {
+        "title": "租房装修养房都能用：唤醒“沉睡”的住房公积金",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748726.shtml",
+        "publishedAt": "2026-12-15T08:00:10.000+08:00"
+      },
+      {
+        "title": "一根辙叉何以“热卖”全球？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748724.shtml",
+        "publishedAt": "2026-12-15T07:57:07.000+08:00"
+      },
+      {
         "title": "伪造公函骗用警务资源？影视人不可丢失对法治的敬畏",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748722.shtml",
         "publishedAt": "2026-12-15T07:55:15.000+08:00"
-      },
-      {
-        "title": "招投标规则“拆墙破壁”，“一把尺”激发市场活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748721.shtml",
-        "publishedAt": "2026-12-15T07:54:09.000+08:00"
-      },
-      {
-        "title": "耶路撒冷市中心一高层建筑发生火灾，恐有多人被困",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748720.shtml",
-        "publishedAt": "2026-12-15T07:53:17.000+08:00"
-      },
-      {
-        "title": "中央经济工作会议里的民生底色",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748719.shtml",
-        "publishedAt": "2026-12-15T07:52:19.000+08:00"
-      },
-      {
-        "title": "中央经济工作会议三提“人工智能” AI要真正从“技术变量”转为“经济增量”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748718.shtml",
-        "publishedAt": "2026-12-15T07:50:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T08:00:03.347+08:00",
+    "fetchedAt": "2026-12-15T08:10:03.220+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T13:00:08.000+08:00"
+          "resetAt": "2026-12-15T13:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T08:00:06.962+08:00",
+      "fetchedAt": "2026-12-15T08:10:07.959+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T08:00:06.969+08:00",
+      "fetchedAt": "2026-12-15T08:10:07.966+08:00",
       "error": null
     }
   }
