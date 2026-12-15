@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T00:30:08.023+08:00",
+  "updatedAt": "2026-12-16T00:40:08.816+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T00:30:08.023+08:00",
+    "fetchedAt": "2026-12-16T00:40:08.817+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "WCBA：山西女篮主场再胜山东队 完成赛季“双杀”稳居榜首",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749388.shtml",
+        "publishedAt": "2026-12-16T00:24:02.000+08:00"
+      },
       {
         "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
         "publishedAt": "2026-12-15T23:25:56.000+08:00"
-      },
-      {
-        "title": "香港智能建造研发中心主任李泽湘：建设北都应推“小步快跑”、先行试点",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749375.shtml",
-        "publishedAt": "2026-12-15T22:39:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T00:30:02.807+08:00",
+    "fetchedAt": "2026-12-16T00:40:03.409+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T05:30:07.000+08:00"
+          "resetAt": "2026-12-16T05:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T00:30:06.898+08:00",
+      "fetchedAt": "2026-12-16T00:40:07.495+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T00:30:06.901+08:00",
+      "fetchedAt": "2026-12-16T00:40:07.498+08:00",
       "error": null
     }
   }
