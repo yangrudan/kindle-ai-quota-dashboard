@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:10:08.670+08:00",
+  "updatedAt": "2026-12-15T14:20:19.669+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T14:10:08.670+08:00",
+    "fetchedAt": "2026-12-15T14:20:19.669+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“拉美最大露天批发市场”巴西圣保罗25街发生严重火灾",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214026.shtml",
+        "publishedAt": "2026-12-15T14:14:58.000+08:00"
+      },
+      {
+        "title": "跑完马拉松到底要休息多久再跑步，请记住这些原则",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748917.shtml",
+        "publishedAt": "2026-12-15T14:08:01.000+08:00"
+      },
       {
         "title": "4年150余起事故 票据重复露马脚 男子碰瓷骗保获刑4年",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748919.shtml",
@@ -33,19 +43,9 @@
         "title": "大厂砸了千亿为何还缺算力？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml",
         "publishedAt": "2026-12-15T13:44:20.000+08:00"
-      },
-      {
-        "title": "新建重庆至万州高速铁路进入运行试验阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748907.shtml",
-        "publishedAt": "2026-12-15T13:40:06.000+08:00"
-      },
-      {
-        "title": "（文化新纪行）山东“微短剧+文旅”风起 “剧游联动”带火县域小城",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748903.shtml",
-        "publishedAt": "2026-12-15T13:38:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T14:10:02.722+08:00",
+    "fetchedAt": "2026-12-15T14:20:13.081+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T14:10:07.424+08:00",
+      "fetchedAt": "2026-12-15T14:20:18.165+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T14:10:07.429+08:00",
+      "fetchedAt": "2026-12-15T14:20:18.172+08:00",
       "error": null
     }
   }
