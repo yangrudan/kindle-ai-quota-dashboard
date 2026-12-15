@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T07:40:07.710+08:00",
+  "updatedAt": "2026-12-16T07:50:08.782+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.2,
-    "feelsLikeC": 0.3,
+    "feelsLikeC": 0.2,
     "humidity": 94,
-    "windKph": 8,
-    "windDir": "东北风",
+    "windKph": 8.6,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T07:40:07.710+08:00",
+    "observedAt": "2026-12-16T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T07:50:08.782+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国斯诺克年轻一代 悄然改写“世界版图”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749419.shtml",
-        "publishedAt": "2026-12-16T07:28:09.000+08:00"
+        "title": "年轻职场人为啥爱上“旅游兴趣班”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749428.shtml",
+        "publishedAt": "2026-12-16T07:45:28.000+08:00"
       },
       {
-        "title": "习近平同美国总统特朗普举行会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749418.shtml",
-        "publishedAt": "2026-12-16T07:25:22.000+08:00"
+        "title": "一张AI账单，折射人工智能消费新趋势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749426.shtml",
+        "publishedAt": "2026-12-16T07:43:57.000+08:00"
       },
       {
-        "title": "心血管病预防从孩子抓起是治本之策",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749416.shtml",
-        "publishedAt": "2026-12-16T07:23:50.000+08:00"
+        "title": "习近平会见巴西总统卢拉",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214105.shtml",
+        "publishedAt": "2026-12-16T07:42:35.000+08:00"
       },
       {
-        "title": "11月社零增速小幅回升，未来能否延续？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749415.shtml",
-        "publishedAt": "2026-12-16T07:22:34.000+08:00"
+        "title": "治了几十年沙，特意“留”了13万亩沙漠 为啥？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749423.shtml",
+        "publishedAt": "2026-12-16T07:41:07.000+08:00"
       },
       {
-        "title": "田畴织“网”，菜香出山 看山地农业如何稳产增收？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749414.shtml",
-        "publishedAt": "2026-12-16T07:20:16.000+08:00"
+        "title": "冰雪“冷资源”为装备产业注入发展“热动能”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749422.shtml",
+        "publishedAt": "2026-12-16T07:38:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T07:40:03.422+08:00",
+    "fetchedAt": "2026-12-16T07:50:03.409+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T12:40:07.000+08:00"
+          "resetAt": "2026-12-16T12:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T07:40:06.610+08:00",
+      "fetchedAt": "2026-12-16T07:50:07.541+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T07:40:06.619+08:00",
+      "fetchedAt": "2026-12-16T07:50:07.549+08:00",
       "error": null
     }
   }
