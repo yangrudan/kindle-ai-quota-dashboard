@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T13:00:09.255+08:00",
+  "updatedAt": "2026-12-15T13:10:08.750+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T13:00:09.255+08:00",
+    "fetchedAt": "2026-12-15T13:10:08.750+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今年前11个月民企发债规模同比增长超三成 融资不再“一条腿走路”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748893.shtml",
+        "publishedAt": "2026-12-15T12:58:08.000+08:00"
+      },
+      {
+        "title": "女演员被猫抓成“刀疤脸”引热议 处置方法很多人第一步就错了",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748892.shtml",
+        "publishedAt": "2026-12-15T12:56:40.000+08:00"
+      },
       {
         "title": "除甲醛市场乱象丛生 消费者如何分清营销套路和健康风险？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748891.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "11月中国天然气生产增速加快 电力生产由降转增",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748886.shtml",
         "publishedAt": "2026-12-15T12:37:05.000+08:00"
-      },
-      {
-        "title": "（经济观察）封关一年，海南以侨为桥链世界",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748885.shtml",
-        "publishedAt": "2026-12-15T12:32:54.000+08:00"
-      },
-      {
-        "title": "湖北遭遇雨雪冰冻天气 大部分地区大雪到暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748881.shtml",
-        "publishedAt": "2026-12-15T12:24:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T13:00:03.476+08:00",
+    "fetchedAt": "2026-12-15T13:10:03.311+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T13:00:07.499+08:00",
+      "fetchedAt": "2026-12-15T13:10:07.674+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T13:00:07.504+08:00",
+      "fetchedAt": "2026-12-15T13:10:07.678+08:00",
       "error": null
     }
   }
