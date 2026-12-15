@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T09:20:12.138+08:00",
+  "updatedAt": "2026-12-15T09:30:08.884+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.6,
-    "feelsLikeC": -0.3,
-    "humidity": 83,
+    "tempC": 3.8,
+    "feelsLikeC": -0.2,
+    "humidity": 82,
     "windKph": 13.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T09:20:12.138+08:00",
+    "observedAt": "2026-12-15T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T09:30:08.885+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "无人机施肥、兴修水利，各地多举措保障粮油作物安全越冬",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748743.shtml",
-        "publishedAt": "2026-12-15T09:07:55.000+08:00"
+        "title": "12月15日人民币对美元中间价报6.7066 下调9个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748745.shtml",
+        "publishedAt": "2026-12-15T09:24:20.000+08:00"
       },
       {
-        "title": "孩子的疫苗能推迟吗？之前的针是不是白打了？权威解答",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748742.shtml",
-        "publishedAt": "2026-12-15T09:02:39.000+08:00"
+        "title": "本轮雨雪冰冻进入最强时段 鄂湘皖需防范暴雪冻雨灾害",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748744.shtml",
+        "publishedAt": "2026-12-15T09:22:50.000+08:00"
       },
       {
-        "title": "习近平会见法国总统马克龙",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748741.shtml",
-        "publishedAt": "2026-12-15T09:01:01.000+08:00"
+        "title": "上海虹口区委统战部赴区民族联调研",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748747.shtml",
+        "publishedAt": "2026-12-15T09:22:08.000+08:00"
       },
       {
-        "title": "新华图讯丨习近平会见英国首相伯纳姆",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748735.shtml",
-        "publishedAt": "2026-12-15T08:58:15.000+08:00"
+        "title": "中央气象台：南方地区有低温雨雪 贵州湖南等地有冻雨",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748740.shtml",
+        "publishedAt": "2026-12-15T09:21:00.000+08:00"
       },
       {
-        "title": "新华图讯丨习近平会见法国总统马克龙",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748731.shtml",
-        "publishedAt": "2026-12-15T08:55:27.000+08:00"
+        "title": "四川成都市温江区：翻山越岭送岗位 同心同行促交融",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748746.shtml",
+        "publishedAt": "2026-12-15T09:19:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T09:20:03.399+08:00",
+    "fetchedAt": "2026-12-15T09:30:03.163+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T14:20:12.000+08:00"
+          "resetAt": "2026-12-15T14:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T09:20:10.844+08:00",
+      "fetchedAt": "2026-12-15T09:30:07.833+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T09:20:10.851+08:00",
+      "fetchedAt": "2026-12-15T09:30:07.842+08:00",
       "error": null
     }
   }
