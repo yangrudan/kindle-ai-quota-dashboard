@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T10:30:08.499+08:00",
+  "updatedAt": "2026-12-15T10:40:09.090+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T10:30:08.499+08:00",
+    "fetchedAt": "2026-12-15T10:40:09.090+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家统计局：1—11月份全国固定资产投资395107亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748783.shtml",
-        "publishedAt": "2026-12-15T10:26:05.000+08:00"
+        "title": "安徽暴雪预警升级 合肥迎明显降雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748805.shtml",
+        "publishedAt": "2026-12-15T10:35:20.000+08:00"
       },
       {
-        "title": "逾千名腰旗橄榄球运动员齐聚横琴“以球会友”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-15/10748775.shtml",
-        "publishedAt": "2026-12-15T10:25:29.000+08:00"
+        "title": "国家统计局：11月份我国工业机器人产量同比增长17.2%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748802.shtml",
+        "publishedAt": "2026-12-15T10:34:12.000+08:00"
       },
       {
-        "title": "第三届全国优秀音乐剧展演开幕 15部剧目陆续上演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748773.shtml",
-        "publishedAt": "2026-12-15T10:25:17.000+08:00"
+        "title": "（寻味中华｜技艺）传承百年匠心 漳州八宝印泥受两岸民众喜爱",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748799.shtml",
+        "publishedAt": "2026-12-15T10:32:26.000+08:00"
       },
       {
-        "title": "寻觅古沧州：旧城藏铁狮，运河出沉船",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748782.shtml",
-        "publishedAt": "2026-12-15T10:23:43.000+08:00"
+        "title": "万载县：以“三个坚持”提升党外知识分子工作质效",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748792.shtml",
+        "publishedAt": "2026-12-15T10:32:10.000+08:00"
       },
       {
-        "title": "“墨玉心象——李砚书法篆刻展”在香港开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748772.shtml",
-        "publishedAt": "2026-12-15T10:23:17.000+08:00"
+        "title": "2026年度市委委托专项监督工作总结交流会举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748790.shtml",
+        "publishedAt": "2026-12-15T10:31:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T10:30:02.899+08:00",
+    "fetchedAt": "2026-12-15T10:40:03.035+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T10:30:07.199+08:00",
+      "fetchedAt": "2026-12-15T10:40:07.751+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T10:30:07.204+08:00",
+      "fetchedAt": "2026-12-15T10:40:07.761+08:00",
       "error": null
     }
   }
