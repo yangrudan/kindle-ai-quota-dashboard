@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T06:30:09.461+08:00",
+  "updatedAt": "2026-12-16T06:40:08.302+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T06:30:09.461+08:00",
+    "fetchedAt": "2026-12-16T06:40:08.303+08:00",
     "error": null
   },
   "news": {
@@ -23,6 +23,11 @@ window.DASH_DATA = {
         "title": "习近平继续出席二十国集团领导人第二十一次峰会",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214104.shtml",
         "publishedAt": "2026-12-16T06:27:20.000+08:00"
+      },
+      {
+        "title": "12月16日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10749404.shtml",
+        "publishedAt": "2026-12-16T06:26:59.000+08:00"
       },
       {
         "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
         "publishedAt": "2026-12-16T06:16:53.000+08:00"
-      },
-      {
-        "title": "习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话（全文）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749398.shtml",
-        "publishedAt": "2026-12-16T06:12:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T06:30:03.515+08:00",
+    "fetchedAt": "2026-12-16T06:40:03.187+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T11:30:09.000+08:00"
+          "resetAt": "2026-12-16T11:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T06:30:08.287+08:00",
+      "fetchedAt": "2026-12-16T06:40:07.118+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T06:30:08.295+08:00",
+      "fetchedAt": "2026-12-16T06:40:07.125+08:00",
       "error": null
     }
   }
