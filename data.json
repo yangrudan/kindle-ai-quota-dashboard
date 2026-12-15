@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:10:08.369+08:00",
+  "updatedAt": "2026-12-15T21:20:18.715+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 3.1,
     "feelsLikeC": 0,
     "humidity": 90,
-    "windKph": 8.4,
+    "windKph": 8.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T21:10:08.369+08:00",
+    "observedAt": "2026-12-15T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T21:20:18.716+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "我国加速推进人工智能赋能科学研究",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749311.shtml",
-        "publishedAt": "2026-12-15T21:03:24.000+08:00"
+        "title": "对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
+        "publishedAt": "2026-12-15T21:13:13.000+08:00"
       },
       {
-        "title": "迈向科技新时代·展望2027②",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749308.shtml",
-        "publishedAt": "2026-12-15T21:01:52.000+08:00"
+        "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
+        "publishedAt": "2026-12-15T21:10:59.000+08:00"
       },
       {
-        "title": "直击甘肃会宁地震救援现场：帐篷搭起来、牛肉面端上来",
-        "url": "http://www.chinanews.com.cn/sh/shipin/cns/2026/12-15/news1077998.shtml",
-        "publishedAt": "2026-12-15T21:00:27.000+08:00"
+        "title": "泰国批准向外国游客统一收取450泰铢入境费",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
+        "publishedAt": "2026-12-15T21:10:28.000+08:00"
       },
       {
-        "title": "警车分批转移 宁夏西吉寒夜紧急安置356名受灾群众",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749297.shtml",
-        "publishedAt": "2026-12-15T20:59:18.000+08:00"
+        "title": "韩国首尔多车连环碰撞致1死2伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml",
+        "publishedAt": "2026-12-15T21:09:48.000+08:00"
       },
       {
-        "title": "普京重温中俄美元首会晤，呼吁G20效仿深圳发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749300.shtml",
-        "publishedAt": "2026-12-15T20:58:22.000+08:00"
+        "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
+        "publishedAt": "2026-12-15T21:08:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T21:10:02.921+08:00",
+    "fetchedAt": "2026-12-15T21:20:05.692+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T02:10:08.000+08:00"
+          "resetAt": "2026-12-16T02:20:18.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T21:10:07.291+08:00",
+      "fetchedAt": "2026-12-15T21:20:17.305+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T21:10:07.297+08:00",
+      "fetchedAt": "2026-12-15T21:20:17.312+08:00",
       "error": null
     }
   }
