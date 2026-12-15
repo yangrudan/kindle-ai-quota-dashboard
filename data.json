@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T13:50:08.864+08:00",
+  "updatedAt": "2026-12-15T14:00:08.733+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.3,
-    "feelsLikeC": 0.6,
-    "humidity": 80,
+    "tempC": 4.2,
+    "feelsLikeC": 0.5,
+    "humidity": 81,
     "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T13:50:08.864+08:00",
+    "observedAt": "2026-12-15T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T14:00:08.733+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新华图讯丨习近平出席二十国集团领导人峰会欢迎晚宴",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748913.shtml",
+        "publishedAt": "2026-12-15T13:48:20.000+08:00"
+      },
       {
         "title": "大厂砸了千亿为何还缺算力？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml",
@@ -38,14 +43,9 @@
         "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
         "publishedAt": "2026-12-15T13:24:45.000+08:00"
-      },
-      {
-        "title": "《大道之行：我们的“十五五”》第四集｜一家孵化器，何以长出“产业森林”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748840.shtml",
-        "publishedAt": "2026-12-15T13:21:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T13:50:03.289+08:00",
+    "fetchedAt": "2026-12-15T14:00:02.810+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T13:50:07.725+08:00",
+      "fetchedAt": "2026-12-15T14:00:07.200+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T13:50:07.730+08:00",
+      "fetchedAt": "2026-12-15T14:00:07.210+08:00",
       "error": null
     }
   }
