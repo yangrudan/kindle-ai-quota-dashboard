@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T20:00:09.029+08:00",
+  "updatedAt": "2026-12-15T20:10:10.451+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T20:00:09.030+08:00",
+    "fetchedAt": "2026-12-15T20:10:10.451+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214086.shtml",
-        "publishedAt": "2026-12-15T19:54:08.000+08:00"
+        "title": "智能融雪装置护航武汉铁路运输安全通畅",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749263.shtml",
+        "publishedAt": "2026-12-15T20:08:55.000+08:00"
       },
       {
-        "title": "来自全国各地的31位（组）青年艺术家携62件跨媒介艺术作品亮相重庆",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749238.shtml",
-        "publishedAt": "2026-12-15T19:51:42.000+08:00"
+        "title": "鱼虾水草上太空 重庆大学太空生态实验取得新进展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749262.shtml",
+        "publishedAt": "2026-12-15T20:08:03.000+08:00"
       },
       {
-        "title": "香港金管局和国际商会在港成立“全球贸易融资中心”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749242.shtml",
-        "publishedAt": "2026-12-15T19:51:36.000+08:00"
+        "title": "天津滨海新区法院善意执行 3万余平方米历史遗留地块完成腾退交还",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749258.shtml",
+        "publishedAt": "2026-12-15T20:05:19.000+08:00"
       },
       {
-        "title": "AI“长出”新岗位 AI训练数据催生就业新赛道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749243.shtml",
-        "publishedAt": "2026-12-15T19:51:20.000+08:00"
+        "title": "北京将打造“中轴线上”文化IP 推出文旅线路和系列文化活动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749260.shtml",
+        "publishedAt": "2026-12-15T20:04:49.000+08:00"
       },
       {
-        "title": "河北加快构建雄安新区现代教育体系",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749241.shtml",
-        "publishedAt": "2026-12-15T19:50:46.000+08:00"
+        "title": "京川专家齐聚四川井研 “九乐合作”优质医疗资源下沉惠民生",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749257.shtml",
+        "publishedAt": "2026-12-15T20:04:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T20:00:02.891+08:00",
+    "fetchedAt": "2026-12-15T20:10:03.220+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T20:00:07.456+08:00",
+      "fetchedAt": "2026-12-15T20:10:09.444+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T20:00:07.464+08:00",
+      "fetchedAt": "2026-12-15T20:10:09.452+08:00",
       "error": null
     }
   }
