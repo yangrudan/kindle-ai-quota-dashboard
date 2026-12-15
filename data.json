@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T16:50:09.428+08:00",
+  "updatedAt": "2026-12-15T17:00:09.140+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.8,
+    "tempC": 3.7,
     "feelsLikeC": 0.4,
     "humidity": 84,
-    "windKph": 10.1,
+    "windKph": 9.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T16:50:09.429+08:00",
+    "observedAt": "2026-12-15T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T17:00:09.141+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长江海事局多举措应对本轮雨雪冰冻灾害天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749076.shtml",
-        "publishedAt": "2026-12-15T16:47:48.000+08:00"
+        "title": "“全国老年普法教育万里行”活动在泰安收官",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749042.shtml",
+        "publishedAt": "2026-12-15T16:58:09.000+08:00"
       },
       {
-        "title": "稳的底气，写在账本里",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749081.shtml",
-        "publishedAt": "2026-12-15T16:47:34.000+08:00"
+        "title": "四川部署自然资源领域“十五五”重点任务 耕地面积将保持在7542.57万亩以上",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749087.shtml",
+        "publishedAt": "2026-12-15T16:57:57.000+08:00"
       },
       {
-        "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749037.shtml",
-        "publishedAt": "2026-12-15T16:46:26.000+08:00"
+        "title": "2026四川电影合作伙伴大会在成都举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749085.shtml",
+        "publishedAt": "2026-12-15T16:57:51.000+08:00"
       },
       {
-        "title": "《数字囚笼》即将上演 北京人艺“50+”女演员勇闯独角戏舞台",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749064.shtml",
-        "publishedAt": "2026-12-15T16:45:04.000+08:00"
+        "title": "安徽合肥：城市落白飞檐披雪",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749089.shtml",
+        "publishedAt": "2026-12-15T16:56:47.000+08:00"
       },
       {
-        "title": "长江下游大面积降雪：沿海人船进港避风 暂停新造船出江试航",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749065.shtml",
-        "publishedAt": "2026-12-15T16:43:18.000+08:00"
+        "title": "跨越84年的共鸣 美国前飞行员追寻中美友谊的历史足迹",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749062.shtml",
+        "publishedAt": "2026-12-15T16:56:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T16:50:02.732+08:00",
+    "fetchedAt": "2026-12-15T17:00:03.421+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 24,
+          "usedPct": 25,
           "resetAt": "2026-12-15T21:07:00.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T16:50:07.914+08:00",
+      "fetchedAt": "2026-12-15T17:00:07.920+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T16:50:07.919+08:00",
+      "fetchedAt": "2026-12-15T17:00:07.925+08:00",
       "error": null
     }
   }
