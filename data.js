@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T21:30:08.504+08:00",
+  "updatedAt": "2026-12-15T21:40:08.155+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T21:30:08.504+08:00",
+    "fetchedAt": "2026-12-15T21:40:08.155+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "促进民营经济发展，中央经济工作会议释放有力信号",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml",
+        "publishedAt": "2026-12-15T21:31:36.000+08:00"
+      },
+      {
+        "title": "AI《我爱我家》“续集” 被要求下架",
+        "url": "http://www.chinanews.com.cn/cj/shipin/2026/12-15/news1078003.shtml",
+        "publishedAt": "2026-12-15T21:28:50.000+08:00"
+      },
       {
         "title": "澜湄合作知名人士圆桌会在昆明举行 共谋新“金色十年”发展",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749327.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749325.shtml",
         "publishedAt": "2026-12-15T21:25:51.000+08:00"
-      },
-      {
-        "title": "亚广联14国媒体代表访港 促进香港与亚太传媒交流合作",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749322.shtml",
-        "publishedAt": "2026-12-15T21:25:39.000+08:00"
-      },
-      {
-        "title": "专家：2027年中国—东盟经贸合作宜向“精耕”发力",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749321.shtml",
-        "publishedAt": "2026-12-15T21:25:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T21:30:02.809+08:00",
+    "fetchedAt": "2026-12-15T21:40:02.734+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T02:30:08.000+08:00"
+          "resetAt": "2026-12-16T02:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T21:30:07.278+08:00",
+      "fetchedAt": "2026-12-15T21:40:06.838+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T21:30:07.287+08:00",
+      "fetchedAt": "2026-12-15T21:40:06.843+08:00",
       "error": null
     }
   }
