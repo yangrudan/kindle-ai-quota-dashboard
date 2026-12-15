@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T15:10:08.969+08:00",
+  "updatedAt": "2026-12-15T15:20:09.430+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T15:10:08.970+08:00",
+    "observedAt": "2026-12-15T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T15:20:09.430+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "时政镜距离｜共同发展才是真发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748916.shtml",
-        "publishedAt": "2026-12-15T14:51:50.000+08:00"
+        "title": "2026四川电影合作伙伴大会举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748952.shtml",
+        "publishedAt": "2026-12-15T15:13:57.000+08:00"
       },
       {
-        "title": "12月15日“农产品批发价格200指数”比昨天上升0.89个点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748934.shtml",
-        "publishedAt": "2026-12-15T14:51:32.000+08:00"
+        "title": "A股收评：超3200只个股飘绿，沪指收跌，深指、创业板指收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748954.shtml",
+        "publishedAt": "2026-12-15T15:11:55.000+08:00"
       },
       {
-        "title": "学习·知行丨感受中国经济新动能",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748921.shtml",
-        "publishedAt": "2026-12-15T14:48:46.000+08:00"
+        "title": "二手房交易占比过半，存量活力筑基楼市信心",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748922.shtml",
+        "publishedAt": "2026-12-15T15:11:53.000+08:00"
       },
       {
-        "title": "多名中国公民因涉嫌违法携带管制品被拘留 驻马达加斯加使馆发布提醒",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-15/10748931.shtml",
-        "publishedAt": "2026-12-15T14:47:26.000+08:00"
+        "title": "前11月中国社会消费商品和服务零售总额同比增长2.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748948.shtml",
+        "publishedAt": "2026-12-15T15:11:35.000+08:00"
       },
       {
-        "title": "政府致市民的感谢信，为何越来越常见？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-15/10748910.shtml",
-        "publishedAt": "2026-12-15T14:39:49.000+08:00"
+        "title": "习近平会见英国首相伯纳姆",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748929.shtml",
+        "publishedAt": "2026-12-15T15:10:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T15:10:03.675+08:00",
+    "fetchedAt": "2026-12-15T15:20:03.069+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 7,
-          "resetAt": "2026-12-15T15:18:36.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-15T20:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 15,
-          "resetAt": "2026-12-19T13:56:25.000+08:00"
+          "resetAt": "2026-12-19T13:56:26.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T15:10:07.744+08:00",
+      "fetchedAt": "2026-12-15T15:20:08.017+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T15:10:07.750+08:00",
+      "fetchedAt": "2026-12-15T15:20:08.026+08:00",
       "error": null
     }
   }
