@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T10:50:08.365+08:00",
+  "updatedAt": "2026-12-15T11:00:09.042+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.1,
-    "feelsLikeC": 1.1,
+    "tempC": 5.2,
+    "feelsLikeC": 1.2,
     "humidity": 72,
     "windKph": 12.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T10:50:08.365+08:00",
+    "observedAt": "2026-12-15T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T11:00:09.042+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年11月份70个大中城市商品住宅销售价格变动情况",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748808.shtml",
-        "publishedAt": "2026-12-15T10:46:51.000+08:00"
+        "title": "整治“包过”“代考” 让职业技能证书回归能力本义",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-15/10748768.shtml",
+        "publishedAt": "2026-12-15T10:58:07.000+08:00"
       },
       {
-        "title": "中方代表：必须正视侵略和殖民历史 防止军国主义卷土重来",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748817.shtml",
-        "publishedAt": "2026-12-15T10:46:31.000+08:00"
+        "title": "以闪光Live重塑暗光人像，vivo S70系列正式发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748818.shtml",
+        "publishedAt": "2026-12-15T10:57:25.000+08:00"
       },
       {
-        "title": "美学者：中国发展经验对全球南方具有重要启示",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748815.shtml",
-        "publishedAt": "2026-12-15T10:43:58.000+08:00"
+        "title": "焦点访谈丨先进制造业向“融”发力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748826.shtml",
+        "publishedAt": "2026-12-15T10:56:37.000+08:00"
       },
       {
-        "title": "中国同联合国贸发会议联合发布报告回顾展望G20贸易投资",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748798.shtml",
-        "publishedAt": "2026-12-15T10:41:04.000+08:00"
+        "title": "“推动构建开放型世界经济的重要力量”——访沙特利雅得政治和战略研究中心研究员沙巴尼",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748824.shtml",
+        "publishedAt": "2026-12-15T10:52:39.000+08:00"
       },
       {
-        "title": "加拿大发布首份《国防关键矿产框架》",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748797.shtml",
-        "publishedAt": "2026-12-15T10:40:24.000+08:00"
+        "title": "哥伦比亚总统宣布与古巴和尼加拉瓜断交",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748823.shtml",
+        "publishedAt": "2026-12-15T10:51:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T10:50:03.042+08:00",
+    "fetchedAt": "2026-12-15T11:00:03.593+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T10:50:07.208+08:00",
+      "fetchedAt": "2026-12-15T11:00:07.701+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T10:50:07.216+08:00",
+      "fetchedAt": "2026-12-15T11:00:07.710+08:00",
       "error": null
     }
   }
