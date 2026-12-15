@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T17:10:09.144+08:00",
+  "updatedAt": "2026-12-15T17:20:09.058+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 3.7,
-    "feelsLikeC": 0.4,
-    "humidity": 84,
-    "windKph": 9.5,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 3.6,
+    "feelsLikeC": 0.1,
+    "humidity": 86,
+    "windKph": 10.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T17:10:09.144+08:00",
+    "observedAt": "2026-12-15T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T17:20:09.058+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "受权发布丨中华人民共和国国务院令 第853号",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749132.shtml",
+        "publishedAt": "2026-12-15T17:17:08.000+08:00"
+      },
+      {
+        "title": "理响中国·党校微讲堂（第四季） | 第四讲：如何打通全国统一大市场堵点？",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-15/10749074.shtml",
+        "publishedAt": "2026-12-15T17:15:52.000+08:00"
+      },
+      {
+        "title": "“95后”姑娘把中式审美“搓”进巧克力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748983.shtml",
+        "publishedAt": "2026-12-15T17:14:24.000+08:00"
+      },
+      {
+        "title": "李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749124.shtml",
+        "publishedAt": "2026-12-15T17:10:47.000+08:00"
+      },
+      {
         "title": "全国多地迎来降雪天气",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214058.shtml",
         "publishedAt": "2026-12-15T17:06:30.000+08:00"
-      },
-      {
-        "title": "中国儿艺端出“川”味儿童剧 讲述苏轼苏辙的小时候",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749105.shtml",
-        "publishedAt": "2026-12-15T17:05:45.000+08:00"
-      },
-      {
-        "title": "推进科技产业融合，经济发展不断上“新”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749088.shtml",
-        "publishedAt": "2026-12-15T17:05:31.000+08:00"
-      },
-      {
-        "title": "中国大陆科学家首次斩获IEEE电子器件学会最高荣誉伊贝尔斯奖",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749095.shtml",
-        "publishedAt": "2026-12-15T17:05:01.000+08:00"
-      },
-      {
-        "title": "华中最大动车检修基地风雪中护航列车安全开行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749079.shtml",
-        "publishedAt": "2026-12-15T17:04:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T17:10:03.339+08:00",
+    "fetchedAt": "2026-12-15T17:20:02.893+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 34,
+          "usedPct": 47,
           "resetAt": "2026-12-15T21:07:00.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 20,
+          "usedPct": 22,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T17:10:07.767+08:00",
+      "fetchedAt": "2026-12-15T17:20:07.682+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T17:10:07.771+08:00",
+      "fetchedAt": "2026-12-15T17:20:07.691+08:00",
       "error": null
     }
   }
