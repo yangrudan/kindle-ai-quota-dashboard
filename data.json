@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:30:09.653+08:00",
+  "updatedAt": "2026-12-16T07:40:07.710+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-16T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T07:30:09.653+08:00",
+    "fetchedAt": "2026-12-16T07:40:07.710+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国斯诺克年轻一代 悄然改写“世界版图”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749419.shtml",
+        "publishedAt": "2026-12-16T07:28:09.000+08:00"
+      },
+      {
+        "title": "习近平同美国总统特朗普举行会晤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749418.shtml",
+        "publishedAt": "2026-12-16T07:25:22.000+08:00"
+      },
       {
         "title": "心血管病预防从孩子抓起是治本之策",
         "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749416.shtml",
@@ -33,19 +43,9 @@
         "title": "田畴织“网”，菜香出山 看山地农业如何稳产增收？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749414.shtml",
         "publishedAt": "2026-12-16T07:20:16.000+08:00"
-      },
-      {
-        "title": "充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749413.shtml",
-        "publishedAt": "2026-12-16T07:16:58.000+08:00"
-      },
-      {
-        "title": "“学AI短剧”低门槛高收益？如此“致富课”靠谱吗",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749412.shtml",
-        "publishedAt": "2026-12-16T07:12:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T07:30:04.345+08:00",
+    "fetchedAt": "2026-12-16T07:40:03.422+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T12:30:09.000+08:00"
+          "resetAt": "2026-12-16T12:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T07:30:08.629+08:00",
+      "fetchedAt": "2026-12-16T07:40:06.610+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T07:30:08.637+08:00",
+      "fetchedAt": "2026-12-16T07:40:06.619+08:00",
       "error": null
     }
   }
