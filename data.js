@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T11:30:08.244+08:00",
+  "updatedAt": "2026-12-15T11:40:09.172+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T11:30:08.244+08:00",
+    "fetchedAt": "2026-12-15T11:40:09.172+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "娶亲“半夜放炮”，该放还是该禁",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748781.shtml",
-        "publishedAt": "2026-12-15T11:23:27.000+08:00"
+        "title": "恶意举报教师没有赢家",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-15/10748860.shtml",
+        "publishedAt": "2026-12-15T11:34:23.000+08:00"
       },
       {
-        "title": "“涨”潮来袭！电脑、手机、游戏机，全球大涨价！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748759.shtml",
-        "publishedAt": "2026-12-15T11:21:16.000+08:00"
+        "title": "贵州黔东经济开发区党工委原委员、管委会原副主任姚元祥被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748862.shtml",
+        "publishedAt": "2026-12-15T11:34:21.000+08:00"
       },
       {
-        "title": "2027年起消费税调整，跟你我有啥关系？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748765.shtml",
-        "publishedAt": "2026-12-15T11:19:36.000+08:00"
+        "title": "宜丰县：统战助力“小盆景”撑起“大产业”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748866.shtml",
+        "publishedAt": "2026-12-15T11:34:05.000+08:00"
       },
       {
-        "title": "疫苗也能开“处方”了！专家教你按需防护",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748856.shtml",
-        "publishedAt": "2026-12-15T11:17:36.000+08:00"
+        "title": "中央气象台继续发布暴雪黄色预警",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748857.shtml",
+        "publishedAt": "2026-12-15T11:32:47.000+08:00"
       },
       {
-        "title": "甘肃会宁震区仍可能发生余震！冬季地震避险应对指南",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748751.shtml",
-        "publishedAt": "2026-12-15T11:17:26.000+08:00"
+        "title": "（年终特稿）一张门票，读懂香港百亿盛事经济账",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10748863.shtml",
+        "publishedAt": "2026-12-15T11:32:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T11:30:03.182+08:00",
+    "fetchedAt": "2026-12-15T11:40:03.475+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T11:30:07.085+08:00",
+      "fetchedAt": "2026-12-15T11:40:07.773+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T11:30:07.095+08:00",
+      "fetchedAt": "2026-12-15T11:40:07.777+08:00",
       "error": null
     }
   }
