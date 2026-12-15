@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T19:20:07.484+08:00",
+  "updatedAt": "2026-12-15T19:30:08.357+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.5,
-    "feelsLikeC": 0.3,
+    "tempC": 3.4,
+    "feelsLikeC": 0.2,
     "humidity": 89,
-    "windKph": 9.3,
+    "windKph": 9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T19:20:07.484+08:00",
+    "observedAt": "2026-12-15T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T19:30:08.358+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京打造智能经济新形态 2030年将建成全球数字经济标杆城市",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749204.shtml",
-        "publishedAt": "2026-12-15T19:05:34.000+08:00"
+        "title": "女子中巡锦标赛将在珠海开杆 108位球员角逐年度收官战",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749219.shtml",
+        "publishedAt": "2026-12-15T19:21:31.000+08:00"
       },
       {
-        "title": "直击会宁地震灾区救援现场 爱心餐饮企业：有灾难中国人必须来 这是国人的温度",
-        "url": "http://www.chinanews.com.cn/sh/shipin/2026/12-15/news1077984.shtml",
-        "publishedAt": "2026-12-15T19:05:14.000+08:00"
+        "title": "宁波舟山港新增百万箱级铁路港站",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749223.shtml",
+        "publishedAt": "2026-12-15T19:19:55.000+08:00"
       },
       {
-        "title": "“建构中国自主的经济学知识体系”教育部重大专项成果发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749205.shtml",
-        "publishedAt": "2026-12-15T19:05:10.000+08:00"
+        "title": "外贸企业出海忙 浙江湖州深化河海联运“货”力全开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749222.shtml",
+        "publishedAt": "2026-12-15T19:19:53.000+08:00"
       },
       {
-        "title": "报告称中国算电协同示范验证与机制完善并进 专家建言守安全底线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749206.shtml",
-        "publishedAt": "2026-12-15T19:05:08.000+08:00"
+        "title": "银龄生活何以心安？浙江湖州让养老有“医”靠",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749221.shtml",
+        "publishedAt": "2026-12-15T19:19:51.000+08:00"
       },
       {
-        "title": "中墨新三国千余件玉器亮相湘博 展现世界玉文化图景",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749207.shtml",
-        "publishedAt": "2026-12-15T19:05:06.000+08:00"
+        "title": "一笼包子“闯”开美国市场",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749220.shtml",
+        "publishedAt": "2026-12-15T19:19:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T19:20:02.603+08:00",
+    "fetchedAt": "2026-12-15T19:30:03.218+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T19:20:06.203+08:00",
+      "fetchedAt": "2026-12-15T19:30:07.212+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T19:20:06.206+08:00",
+      "fetchedAt": "2026-12-15T19:30:07.217+08:00",
       "error": null
     }
   }
