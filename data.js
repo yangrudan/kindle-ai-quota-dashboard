@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T22:40:09.247+08:00",
+  "updatedAt": "2026-12-15T22:50:07.697+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 3,
     "feelsLikeC": -0.2,
-    "humidity": 89,
-    "windKph": 8.1,
+    "humidity": 88,
+    "windKph": 8.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T22:40:09.248+08:00",
+    "observedAt": "2026-12-15T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T22:50:07.698+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "香港智能建造研发中心主任李泽湘：建设北都应推“小步快跑”、先行试点",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749375.shtml",
+        "publishedAt": "2026-12-15T22:39:55.000+08:00"
+      },
+      {
+        "title": "WCBA常规赛：山西竹叶青酒胜山东赤水河酒",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749380.shtml",
+        "publishedAt": "2026-12-15T22:39:35.000+08:00"
+      },
       {
         "title": "香港跨年烟花汇演时长将延至15分钟 陈慧琳张智霖献唱",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749374.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "香港“内地企业出海专班”已协助逾370家内地企业在港设立或扩展业务",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749382.shtml",
         "publishedAt": "2026-12-15T22:35:45.000+08:00"
-      },
-      {
-        "title": "杭州公安深化高效能治理 截至11月底刑事警情同比下降4.35%",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749377.shtml",
-        "publishedAt": "2026-12-15T22:35:05.000+08:00"
-      },
-      {
-        "title": "云南德宏发现中国植物新记录物种中缅藏瓜",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749379.shtml",
-        "publishedAt": "2026-12-15T22:35:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T22:40:03.015+08:00",
+    "fetchedAt": "2026-12-15T22:50:03.276+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T03:40:08.000+08:00"
+          "resetAt": "2026-12-16T03:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T22:40:07.841+08:00",
+      "fetchedAt": "2026-12-15T22:50:06.554+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T22:40:07.850+08:00",
+      "fetchedAt": "2026-12-15T22:50:06.560+08:00",
       "error": null
     }
   }
