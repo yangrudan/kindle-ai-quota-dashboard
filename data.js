@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T19:10:07.741+08:00",
+  "updatedAt": "2026-12-15T19:20:07.484+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 3.5,
-    "feelsLikeC": 0.2,
+    "feelsLikeC": 0.3,
     "humidity": 89,
-    "windKph": 9.6,
+    "windKph": 9.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T19:10:07.742+08:00",
+    "observedAt": "2026-12-15T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T19:20:07.484+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-15T19:05:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T19:10:03.084+08:00",
+    "fetchedAt": "2026-12-15T19:20:02.603+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T19:10:06.444+08:00",
+      "fetchedAt": "2026-12-15T19:20:06.203+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T19:10:06.453+08:00",
+      "fetchedAt": "2026-12-15T19:20:06.206+08:00",
       "error": null
     }
   }
