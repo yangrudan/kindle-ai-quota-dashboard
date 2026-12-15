@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T21:20:18.715+08:00",
+  "updatedAt": "2026-12-15T21:30:08.504+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.1,
-    "feelsLikeC": 0,
+    "tempC": 3,
+    "feelsLikeC": -0.1,
     "humidity": 90,
-    "windKph": 8.2,
+    "windKph": 8.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T21:20:18.716+08:00",
+    "observedAt": "2026-12-15T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T21:30:08.504+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "对49国单方面免签延长至2028年底 世界纷纷点赞中国这份“邀请函”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749330.shtml",
-        "publishedAt": "2026-12-15T21:13:13.000+08:00"
+        "title": "澜湄合作知名人士圆桌会在昆明举行 共谋新“金色十年”发展",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749327.shtml",
+        "publishedAt": "2026-12-15T21:26:19.000+08:00"
       },
       {
-        "title": "国际观察：日本“新型军国主义”正在亮出更多吃人獠牙",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749326.shtml",
-        "publishedAt": "2026-12-15T21:10:59.000+08:00"
+        "title": "海南“岛之心脏”布局未来五大发展蓝图",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749323.shtml",
+        "publishedAt": "2026-12-15T21:26:11.000+08:00"
       },
       {
-        "title": "泰国批准向外国游客统一收取450泰铢入境费",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749301.shtml",
-        "publishedAt": "2026-12-15T21:10:28.000+08:00"
+        "title": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749325.shtml",
+        "publishedAt": "2026-12-15T21:25:51.000+08:00"
       },
       {
-        "title": "韩国首尔多车连环碰撞致1死2伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749281.shtml",
-        "publishedAt": "2026-12-15T21:09:48.000+08:00"
+        "title": "亚广联14国媒体代表访港 促进香港与亚太传媒交流合作",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749322.shtml",
+        "publishedAt": "2026-12-15T21:25:39.000+08:00"
       },
       {
-        "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
-        "publishedAt": "2026-12-15T21:08:26.000+08:00"
+        "title": "专家：2027年中国—东盟经贸合作宜向“精耕”发力",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749321.shtml",
+        "publishedAt": "2026-12-15T21:25:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T21:20:05.692+08:00",
+    "fetchedAt": "2026-12-15T21:30:02.809+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T02:20:18.000+08:00"
+          "resetAt": "2026-12-16T02:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T21:20:17.305+08:00",
+      "fetchedAt": "2026-12-15T21:30:07.278+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T21:20:17.312+08:00",
+      "fetchedAt": "2026-12-15T21:30:07.287+08:00",
       "error": null
     }
   }
