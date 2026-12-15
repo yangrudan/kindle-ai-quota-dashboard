@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T16:40:08.345+08:00",
+  "updatedAt": "2026-12-15T16:50:09.428+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3.8,
     "feelsLikeC": 0.4,
     "humidity": 84,
-    "windKph": 10.6,
+    "windKph": 10.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T16:40:08.345+08:00",
+    "observedAt": "2026-12-15T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T16:50:09.429+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "今年前11个月上海市进出口总额已超去年全年",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749035.shtml",
-        "publishedAt": "2026-12-15T16:35:32.000+08:00"
+        "title": "长江海事局多举措应对本轮雨雪冰冻灾害天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749076.shtml",
+        "publishedAt": "2026-12-15T16:47:48.000+08:00"
       },
       {
-        "title": "北京丽泽城市航站楼建设进入投运冲刺阶段",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214055.shtml",
-        "publishedAt": "2026-12-15T16:33:58.000+08:00"
+        "title": "稳的底气，写在账本里",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749081.shtml",
+        "publishedAt": "2026-12-15T16:47:34.000+08:00"
       },
       {
-        "title": "中国脑机接口科研成果加速走向临床应用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749068.shtml",
-        "publishedAt": "2026-12-15T16:30:49.000+08:00"
+        "title": "国防部：强大的祖国和人民军队才是台湾最坚实的靠山",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749037.shtml",
+        "publishedAt": "2026-12-15T16:46:26.000+08:00"
       },
       {
-        "title": "日本数千民众集会抗议 反对高市政府扩军备武危险动向",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749043.shtml",
-        "publishedAt": "2026-12-15T16:30:39.000+08:00"
+        "title": "《数字囚笼》即将上演 北京人艺“50+”女演员勇闯独角戏舞台",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749064.shtml",
+        "publishedAt": "2026-12-15T16:45:04.000+08:00"
       },
       {
-        "title": "钢花起处百花春——辽宁经济向新向优向绿发展观察",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749066.shtml",
-        "publishedAt": "2026-12-15T16:30:31.000+08:00"
+        "title": "长江下游大面积降雪：沿海人船进港避风 暂停新造船出江试航",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749065.shtml",
+        "publishedAt": "2026-12-15T16:43:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T16:40:02.828+08:00",
+    "fetchedAt": "2026-12-15T16:50:02.732+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 22,
+          "usedPct": 24,
           "resetAt": "2026-12-15T21:07:00.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 18,
+          "usedPct": 19,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T16:40:07.110+08:00",
+      "fetchedAt": "2026-12-15T16:50:07.914+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T16:40:07.117+08:00",
+      "fetchedAt": "2026-12-15T16:50:07.919+08:00",
       "error": null
     }
   }
