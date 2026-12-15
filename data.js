@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T09:00:08.931+08:00",
+  "updatedAt": "2026-12-15T09:10:10.433+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T09:00:08.931+08:00",
+    "fetchedAt": "2026-12-15T09:10:10.433+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "孩子的疫苗能推迟吗？之前的针是不是白打了？权威解答",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748742.shtml",
+        "publishedAt": "2026-12-15T09:02:39.000+08:00"
+      },
+      {
+        "title": "新华图讯丨习近平会见英国首相伯纳姆",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748735.shtml",
+        "publishedAt": "2026-12-15T08:58:15.000+08:00"
+      },
+      {
+        "title": "新华图讯丨习近平会见法国总统马克龙",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748731.shtml",
+        "publishedAt": "2026-12-15T08:55:27.000+08:00"
+      },
       {
         "title": "民企最关心的三件事，中央经济工作会议回应了",
         "url": "https://www.chinanews.com.cn/gsztc/2026/12-15/10748739.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "习近平会见英国首相伯纳姆",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748738.shtml",
         "publishedAt": "2026-12-15T08:47:26.000+08:00"
-      },
-      {
-        "title": "今天江汉江淮有大暴雪多地寒意加深 后天迎新一轮雨雪冰冻过程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748734.shtml",
-        "publishedAt": "2026-12-15T08:22:43.000+08:00"
-      },
-      {
-        "title": "巴黎公共交通纸质车票走入历史",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748732.shtml",
-        "publishedAt": "2026-12-15T08:22:29.000+08:00"
-      },
-      {
-        "title": "菲律宾北部发生火灾致6死4伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748707.shtml",
-        "publishedAt": "2026-12-15T08:21:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T09:00:02.798+08:00",
+    "fetchedAt": "2026-12-15T09:10:02.839+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T14:00:08.000+08:00"
+          "resetAt": "2026-12-15T14:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T09:00:07.361+08:00",
+      "fetchedAt": "2026-12-15T09:10:07.730+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T09:00:07.367+08:00",
+      "fetchedAt": "2026-12-15T09:10:07.738+08:00",
       "error": null
     }
   }
