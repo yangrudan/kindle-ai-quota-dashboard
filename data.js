@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T13:30:10.144+08:00",
+  "updatedAt": "2026-12-15T13:40:09.103+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T13:30:10.144+08:00",
+    "fetchedAt": "2026-12-15T13:40:09.104+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
+        "publishedAt": "2026-12-15T13:24:45.000+08:00"
+      },
+      {
+        "title": "《大道之行：我们的“十五五”》第四集｜一家孵化器，何以长出“产业森林”？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748840.shtml",
+        "publishedAt": "2026-12-15T13:21:31.000+08:00"
+      },
       {
         "title": "午后，三大指数全部翻红，科创50指数拉升涨近1%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "北京公共交通控股（集团）有限公司原副总经理高明一审获刑十一年",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748897.shtml",
         "publishedAt": "2026-12-15T13:13:51.000+08:00"
-      },
-      {
-        "title": "G20晚宴，为何选在这里？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748890.shtml",
-        "publishedAt": "2026-12-15T13:07:56.000+08:00"
-      },
-      {
-        "title": "今年前11个月民企发债规模同比增长超三成 融资不再“一条腿走路”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748893.shtml",
-        "publishedAt": "2026-12-15T12:58:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T13:30:03.616+08:00",
+    "fetchedAt": "2026-12-15T13:40:02.826+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T13:30:07.961+08:00",
+      "fetchedAt": "2026-12-15T13:40:07.660+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T13:30:07.969+08:00",
+      "fetchedAt": "2026-12-15T13:40:07.669+08:00",
       "error": null
     }
   }
