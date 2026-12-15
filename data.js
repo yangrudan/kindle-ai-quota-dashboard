@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T13:40:09.103+08:00",
+  "updatedAt": "2026-12-15T13:50:08.864+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.5,
-    "feelsLikeC": 0.8,
-    "humidity": 78,
-    "windKph": 11.5,
+    "tempC": 4.3,
+    "feelsLikeC": 0.6,
+    "humidity": 80,
+    "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T13:40:09.104+08:00",
+    "observedAt": "2026-12-15T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T13:50:08.864+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大厂砸了千亿为何还缺算力？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml",
+        "publishedAt": "2026-12-15T13:44:20.000+08:00"
+      },
+      {
+        "title": "新建重庆至万州高速铁路进入运行试验阶段",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748907.shtml",
+        "publishedAt": "2026-12-15T13:40:06.000+08:00"
+      },
+      {
+        "title": "（文化新纪行）山东“微短剧+文旅”风起 “剧游联动”带火县域小城",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748903.shtml",
+        "publishedAt": "2026-12-15T13:38:50.000+08:00"
+      },
       {
         "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
         "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "《大道之行：我们的“十五五”》第四集｜一家孵化器，何以长出“产业森林”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748840.shtml",
         "publishedAt": "2026-12-15T13:21:31.000+08:00"
-      },
-      {
-        "title": "午后，三大指数全部翻红，科创50指数拉升涨近1%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml",
-        "publishedAt": "2026-12-15T13:19:13.000+08:00"
-      },
-      {
-        "title": "演员刘奕君遭冒名购票，隐私风控不能留缺口",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748895.shtml",
-        "publishedAt": "2026-12-15T13:17:15.000+08:00"
-      },
-      {
-        "title": "北京公共交通控股（集团）有限公司原副总经理高明一审获刑十一年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748897.shtml",
-        "publishedAt": "2026-12-15T13:13:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T13:40:02.826+08:00",
+    "fetchedAt": "2026-12-15T13:50:03.289+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T13:40:07.660+08:00",
+      "fetchedAt": "2026-12-15T13:50:07.725+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T13:40:07.669+08:00",
+      "fetchedAt": "2026-12-15T13:50:07.730+08:00",
       "error": null
     }
   }
