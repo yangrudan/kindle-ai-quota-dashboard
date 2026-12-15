@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T17:20:09.058+08:00",
+  "updatedAt": "2026-12-15T17:30:12.053+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.6,
     "feelsLikeC": 0.1,
-    "humidity": 86,
-    "windKph": 10.8,
+    "humidity": 87,
+    "windKph": 11,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T17:20:09.058+08:00",
+    "observedAt": "2026-12-15T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T17:30:12.053+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "受权发布丨中华人民共和国国务院令 第853号",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749132.shtml",
-        "publishedAt": "2026-12-15T17:17:08.000+08:00"
+        "title": "海内外逾两千武者将“论剑”少林功夫发源地郑州",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749133.shtml",
+        "publishedAt": "2026-12-15T17:23:40.000+08:00"
       },
       {
-        "title": "理响中国·党校微讲堂（第四季） | 第四讲：如何打通全国统一大市场堵点？",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-15/10749074.shtml",
-        "publishedAt": "2026-12-15T17:15:52.000+08:00"
+        "title": "（粤港澳大湾区）澳门居民携宠物入境横琴实现“一签多行”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749103.shtml",
+        "publishedAt": "2026-12-15T17:23:18.000+08:00"
       },
       {
-        "title": "“95后”姑娘把中式审美“搓”进巧克力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748983.shtml",
-        "publishedAt": "2026-12-15T17:14:24.000+08:00"
+        "title": "7起烟花爆竹全链条“打非治违”典型案例公布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749083.shtml",
+        "publishedAt": "2026-12-15T17:22:18.000+08:00"
       },
       {
-        "title": "李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749124.shtml",
-        "publishedAt": "2026-12-15T17:10:47.000+08:00"
+        "title": "烧炭取暖围炉煮茶警惕“隐形杀手”",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748995.shtml",
+        "publishedAt": "2026-12-15T17:21:16.000+08:00"
       },
       {
-        "title": "全国多地迎来降雪天气",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214058.shtml",
-        "publishedAt": "2026-12-15T17:06:30.000+08:00"
+        "title": "湖北多地迎大雪 国铁武汉局多措并举保畅通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749129.shtml",
+        "publishedAt": "2026-12-15T17:21:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T17:20:02.893+08:00",
+    "fetchedAt": "2026-12-15T17:30:03.421+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 47,
+          "usedPct": 66,
           "resetAt": "2026-12-15T21:07:00.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 22,
+          "usedPct": 25,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T17:20:07.682+08:00",
+      "fetchedAt": "2026-12-15T17:30:10.008+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T17:20:07.691+08:00",
+      "fetchedAt": "2026-12-15T17:30:10.013+08:00",
       "error": null
     }
   }
