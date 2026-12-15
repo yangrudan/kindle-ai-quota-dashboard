@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T06:10:09.386+08:00",
+  "updatedAt": "2026-12-16T06:20:08.105+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.1,
-    "feelsLikeC": 0,
-    "humidity": 93,
-    "windKph": 8.8,
+    "feelsLikeC": 0.1,
+    "humidity": 94,
+    "windKph": 8.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T06:10:09.386+08:00",
+    "observedAt": "2026-12-16T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T06:20:08.105+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“无理且敌对” 古巴强烈谴责哥伦比亚宣布与古断交",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749399.shtml",
+        "publishedAt": "2026-12-16T06:08:34.000+08:00"
+      },
+      {
+        "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749397.shtml",
+        "publishedAt": "2026-12-16T06:02:44.000+08:00"
+      },
       {
         "title": "英国接棒成为二十国集团新一任轮值主席国",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749395.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "WCBA：陕西队击败浙江队 新赛季迎三连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749391.shtml",
         "publishedAt": "2026-12-16T04:46:04.000+08:00"
-      },
-      {
-        "title": "巴西前11个月农牧业产品出口达1646亿美元",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml",
-        "publishedAt": "2026-12-16T04:45:32.000+08:00"
-      },
-      {
-        "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml",
-        "publishedAt": "2026-12-16T04:44:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T06:10:03.159+08:00",
+    "fetchedAt": "2026-12-16T06:20:02.692+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T11:10:09.000+08:00"
+          "resetAt": "2026-12-16T11:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T06:10:07.394+08:00",
+      "fetchedAt": "2026-12-16T06:20:06.876+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T06:10:07.400+08:00",
+      "fetchedAt": "2026-12-16T06:20:06.881+08:00",
       "error": null
     }
   }
