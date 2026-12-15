@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T18:40:09.446+08:00",
+  "updatedAt": "2026-12-15T18:50:09.823+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.5,
-    "feelsLikeC": 0.1,
+    "feelsLikeC": 0.2,
     "humidity": 89,
-    "windKph": 10.5,
+    "windKph": 10,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T18:40:09.447+08:00",
+    "observedAt": "2026-12-15T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T18:50:09.823+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "陕西高速开展除雪保通作业 已投入除雪人员1500人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749189.shtml",
-        "publishedAt": "2026-12-15T18:35:18.000+08:00"
+        "title": "沙特推进美制F-35战机采购 或成中东第二个引进国",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749120.shtml",
+        "publishedAt": "2026-12-15T18:44:39.000+08:00"
       },
       {
-        "title": "自然资源部：一年多来中国办理矿业权登记18000余件",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749185.shtml",
-        "publishedAt": "2026-12-15T18:34:58.000+08:00"
+        "title": "在柬埔寨，中国专家为一尾虾寻找本土“口粮”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749102.shtml",
+        "publishedAt": "2026-12-15T18:43:59.000+08:00"
       },
       {
-        "title": "李仲谋获委任为香港故宫文化博物馆馆长",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749184.shtml",
-        "publishedAt": "2026-12-15T18:31:28.000+08:00"
+        "title": "马斯克纠正外界对中国的错误认知",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749191.shtml",
+        "publishedAt": "2026-12-15T18:37:52.000+08:00"
       },
       {
-        "title": "中国11月银行结售汇顺差532亿美元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749183.shtml",
-        "publishedAt": "2026-12-15T18:24:50.000+08:00"
+        "title": "打破“唯价高者得” 紧缺战略性矿产探矿权优先招标出让",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749186.shtml",
+        "publishedAt": "2026-12-15T18:37:00.000+08:00"
       },
       {
-        "title": "2026海峡两岸（厦门）种业对接活动开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749182.shtml",
-        "publishedAt": "2026-12-15T18:20:21.000+08:00"
+        "title": "约100组侨批亮相香港 追寻南洋与潮汕家书往事",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214084.shtml",
+        "publishedAt": "2026-12-15T18:36:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T18:40:03.529+08:00",
+    "fetchedAt": "2026-12-15T18:50:03.366+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T18:40:07.904+08:00",
+      "fetchedAt": "2026-12-15T18:50:07.852+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T18:40:07.911+08:00",
+      "fetchedAt": "2026-12-15T18:50:07.861+08:00",
       "error": null
     }
   }
