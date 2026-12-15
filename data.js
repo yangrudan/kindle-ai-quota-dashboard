@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T07:20:08.464+08:00",
+  "updatedAt": "2026-12-16T07:30:09.653+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3.2,
     "feelsLikeC": 0.3,
     "humidity": 94,
-    "windKph": 7.5,
+    "windKph": 8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T07:20:08.464+08:00",
+    "observedAt": "2026-12-16T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T07:30:09.653+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "心血管病预防从孩子抓起是治本之策",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749416.shtml",
+        "publishedAt": "2026-12-16T07:23:50.000+08:00"
+      },
+      {
+        "title": "11月社零增速小幅回升，未来能否延续？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749415.shtml",
+        "publishedAt": "2026-12-16T07:22:34.000+08:00"
+      },
+      {
+        "title": "田畴织“网”，菜香出山 看山地农业如何稳产增收？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749414.shtml",
+        "publishedAt": "2026-12-16T07:20:16.000+08:00"
+      },
+      {
+        "title": "充电宝乘机新规征求意见 3C认证的旧充电宝还能上飞机吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749413.shtml",
+        "publishedAt": "2026-12-16T07:16:58.000+08:00"
+      },
+      {
         "title": "“学AI短剧”低门槛高收益？如此“致富课”靠谱吗",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749412.shtml",
         "publishedAt": "2026-12-16T07:12:52.000+08:00"
-      },
-      {
-        "title": "11月国民经济成绩单公布 “新”在哪里？“优”在何处？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749411.shtml",
-        "publishedAt": "2026-12-16T07:09:32.000+08:00"
-      },
-      {
-        "title": "习近平会见巴西总统卢拉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749408.shtml",
-        "publishedAt": "2026-12-16T06:57:59.000+08:00"
-      },
-      {
-        "title": "习近平继续出席二十国集团领导人第二十一次峰会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214104.shtml",
-        "publishedAt": "2026-12-16T06:27:20.000+08:00"
-      },
-      {
-        "title": "12月16日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10749404.shtml",
-        "publishedAt": "2026-12-16T06:26:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T07:20:03.160+08:00",
+    "fetchedAt": "2026-12-16T07:30:04.345+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T12:20:08.000+08:00"
+          "resetAt": "2026-12-16T12:30:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 30,
-          "resetAt": "2026-12-19T13:56:26.000+08:00"
+          "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T07:20:07.220+08:00",
+      "fetchedAt": "2026-12-16T07:30:08.629+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T07:20:07.226+08:00",
+      "fetchedAt": "2026-12-16T07:30:08.637+08:00",
       "error": null
     }
   }
