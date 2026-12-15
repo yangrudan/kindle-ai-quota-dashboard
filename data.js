@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T16:20:08.726+08:00",
+  "updatedAt": "2026-12-15T16:30:08.685+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.9,
+    "tempC": 3.8,
     "feelsLikeC": 0.4,
     "humidity": 84,
-    "windKph": 11.3,
+    "windKph": 10.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T16:20:08.726+08:00",
+    "observedAt": "2026-12-15T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T16:30:08.686+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "巨型雪豹雕塑亮相西宁 展现城市魅力",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749029.shtml",
-        "publishedAt": "2026-12-15T16:16:34.000+08:00"
+        "title": "河南省广播电视局原党组成员、副局长曹珺被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749053.shtml",
+        "publishedAt": "2026-12-15T16:27:43.000+08:00"
       },
       {
-        "title": "从“一餐热饭”到“幸福家园”——湖南华容探索“助餐+”养老服务新模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749014.shtml",
-        "publishedAt": "2026-12-15T16:15:42.000+08:00"
+        "title": "西部战区官兵驰援会宁抗震救灾一线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749060.shtml",
+        "publishedAt": "2026-12-15T16:26:09.000+08:00"
       },
       {
-        "title": "“中国洋浦港”国际船舶登记智能体上线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749044.shtml",
-        "publishedAt": "2026-12-15T16:15:02.000+08:00"
+        "title": "中国冰雪版图，何以热气腾腾",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749059.shtml",
+        "publishedAt": "2026-12-15T16:23:07.000+08:00"
       },
       {
-        "title": "面对涉修订“安保三文件”质询 日本防卫省一问三不知",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749032.shtml",
-        "publishedAt": "2026-12-15T16:14:06.000+08:00"
+        "title": "山西启动2027年度电煤中长期合同签约 聚焦能源保供",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749033.shtml",
+        "publishedAt": "2026-12-15T16:21:55.000+08:00"
       },
       {
-        "title": "金融助力黄河入海口盐碱地结“硕果”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749010.shtml",
-        "publishedAt": "2026-12-15T16:13:58.000+08:00"
+        "title": "武汉迎来降雪天气",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749030.shtml",
+        "publishedAt": "2026-12-15T16:19:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T16:20:02.987+08:00",
+    "fetchedAt": "2026-12-15T16:30:03.387+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 18,
+          "usedPct": 22,
           "resetAt": "2026-12-15T21:07:00.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T16:20:07.092+08:00",
+      "fetchedAt": "2026-12-15T16:30:07.621+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T16:20:07.097+08:00",
+      "fetchedAt": "2026-12-15T16:30:07.631+08:00",
       "error": null
     }
   }
