@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T19:50:08.163+08:00",
+  "updatedAt": "2026-12-15T20:00:09.029+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 3.4,
-    "feelsLikeC": 0.3,
+    "feelsLikeC": 0.2,
     "humidity": 89,
-    "windKph": 8.8,
+    "windKph": 8.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T19:50:08.164+08:00",
+    "observedAt": "2026-12-15T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T20:00:09.030+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台湾垦丁野外梅花鹿逾3600只 人鹿冲突引关注",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749239.shtml",
-        "publishedAt": "2026-12-15T19:44:48.000+08:00"
+        "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214086.shtml",
+        "publishedAt": "2026-12-15T19:54:08.000+08:00"
       },
       {
-        "title": "“都江堰的治水智慧与中国传统医学”讲座在巴黎举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749214.shtml",
-        "publishedAt": "2026-12-15T19:43:46.000+08:00"
+        "title": "来自全国各地的31位（组）青年艺术家携62件跨媒介艺术作品亮相重庆",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749238.shtml",
+        "publishedAt": "2026-12-15T19:51:42.000+08:00"
       },
       {
-        "title": "旅韩双胞胎大熊猫启程回国 民众依依惜别送祝福",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749210.shtml",
-        "publishedAt": "2026-12-15T19:43:14.000+08:00"
+        "title": "香港金管局和国际商会在港成立“全球贸易融资中心”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749242.shtml",
+        "publishedAt": "2026-12-15T19:51:36.000+08:00"
       },
       {
-        "title": "构建全域协同治理体系 江西深化治理物业服务突出问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749230.shtml",
-        "publishedAt": "2026-12-15T19:43:10.000+08:00"
+        "title": "AI“长出”新岗位 AI训练数据催生就业新赛道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749243.shtml",
+        "publishedAt": "2026-12-15T19:51:20.000+08:00"
       },
       {
-        "title": "宁夏侨联引入侨界资金900余万元惠及3000余人",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-15/10749231.shtml",
-        "publishedAt": "2026-12-15T19:42:34.000+08:00"
+        "title": "河北加快构建雄安新区现代教育体系",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749241.shtml",
+        "publishedAt": "2026-12-15T19:50:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T19:50:03.100+08:00",
+    "fetchedAt": "2026-12-15T20:00:02.891+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T19:50:07.189+08:00",
+      "fetchedAt": "2026-12-15T20:00:07.456+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T19:50:07.194+08:00",
+      "fetchedAt": "2026-12-15T20:00:07.464+08:00",
       "error": null
     }
   }
