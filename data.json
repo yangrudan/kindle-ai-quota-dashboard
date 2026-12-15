@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T15:50:08.663+08:00",
+  "updatedAt": "2026-12-15T16:00:10.593+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 4,
     "feelsLikeC": 0.4,
-    "humidity": 83,
-    "windKph": 11.9,
+    "humidity": 84,
+    "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T15:50:08.663+08:00",
+    "observedAt": "2026-12-15T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T16:00:10.593+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "斯诺克苏格兰公开赛：吴宜泽决胜局过关 中国军团首日五人晋级",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-15/10748953.shtml",
-        "publishedAt": "2026-12-15T15:45:53.000+08:00"
+        "title": "金砖赛场夺冠记：泰国鲁班工坊学生把程序“跑”进真实设备",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-15/10748986.shtml",
+        "publishedAt": "2026-12-15T15:56:21.000+08:00"
       },
       {
-        "title": "河北唐山巧打“共享”牌：人才共享、技术共振、设备共用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748977.shtml",
-        "publishedAt": "2026-12-15T15:45:51.000+08:00"
+        "title": "暖炉、帐篷、棉被连夜运抵谢家岔村 群众安置有保障",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749007.shtml",
+        "publishedAt": "2026-12-15T15:56:17.000+08:00"
       },
       {
-        "title": "“十五五”时期北京将创新数智化场景 打造全域智能之城",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748951.shtml",
-        "publishedAt": "2026-12-15T15:44:03.000+08:00"
+        "title": "茶园披“银纱” 重庆秀山解锁山乡冬日秘境",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10748994.shtml",
+        "publishedAt": "2026-12-15T15:56:17.000+08:00"
       },
       {
-        "title": "空港邮路同发力 上海海关织密外来物种非法入境防护网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748980.shtml",
-        "publishedAt": "2026-12-15T15:43:27.000+08:00"
+        "title": "“红灯停表”将成行业标准，但更值得推广的是治理思路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748975.shtml",
+        "publishedAt": "2026-12-15T15:53:53.000+08:00"
       },
       {
-        "title": "世行前副行长：中国为全球能源安全作出切实贡献",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748984.shtml",
-        "publishedAt": "2026-12-15T15:43:23.000+08:00"
+        "title": "冬季登山，莫忘安全细节",
+        "url": "https://www.chinanews.com.cn/life/2026/12-15/10748944.shtml",
+        "publishedAt": "2026-12-15T15:52:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T15:50:02.827+08:00",
+    "fetchedAt": "2026-12-15T16:00:03.627+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T20:50:08.000+08:00"
+          "resetAt": "2026-12-15T21:00:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T15:50:07.671+08:00",
+      "fetchedAt": "2026-12-15T16:00:09.183+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T15:50:07.680+08:00",
+      "fetchedAt": "2026-12-15T16:00:09.192+08:00",
       "error": null
     }
   }
