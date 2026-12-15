@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T10:10:08.868+08:00",
+  "updatedAt": "2026-12-15T10:20:09.250+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 4.5,
-    "feelsLikeC": 0.6,
-    "humidity": 76,
-    "windKph": 12.6,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 4.7,
+    "feelsLikeC": 0.8,
+    "humidity": 75,
+    "windKph": 12.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T10:10:08.868+08:00",
+    "observedAt": "2026-12-15T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T10:20:09.250+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家统计局：11月份规模以上工业增加值增长4.6%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748778.shtml",
+        "publishedAt": "2026-12-15T10:08:23.000+08:00"
+      },
+      {
+        "title": "11月份我国工业机器人产量同比增长17.2%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748780.shtml",
+        "publishedAt": "2026-12-15T10:07:08.000+08:00"
+      },
       {
         "title": "11月我国经济运行总体平稳、向新向优态势明显",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748776.shtml",
@@ -33,19 +43,9 @@
         "title": "习近平会见法国总统马克龙",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214014.shtml",
         "publishedAt": "2026-12-15T09:58:32.000+08:00"
-      },
-      {
-        "title": "经典作品遭AI擅用，版权保护要跟上技术脚步",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748758.shtml",
-        "publishedAt": "2026-12-15T09:57:06.000+08:00"
-      },
-      {
-        "title": "习近平会见英国首相伯纳姆",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214012.shtml",
-        "publishedAt": "2026-12-15T09:53:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T10:10:03.509+08:00",
+    "fetchedAt": "2026-12-15T10:20:03.147+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T15:10:08.000+08:00"
+          "resetAt": "2026-12-15T15:18:36.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T10:10:07.825+08:00",
+      "fetchedAt": "2026-12-15T10:20:08.087+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T10:10:07.828+08:00",
+      "fetchedAt": "2026-12-15T10:20:08.090+08:00",
       "error": null
     }
   }
