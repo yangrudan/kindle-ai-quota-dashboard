@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T21:40:08.155+08:00",
+  "updatedAt": "2026-12-15T21:50:07.639+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3,
     "feelsLikeC": -0.1,
     "humidity": 90,
-    "windKph": 8.1,
+    "windKph": 7.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T21:40:08.155+08:00",
+    "observedAt": "2026-12-15T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T21:50:07.640+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中新网评：羽绒降价羽绒服却越卖越贵，合理吗？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749339.shtml",
+        "publishedAt": "2026-12-15T21:41:16.000+08:00"
+      },
+      {
+        "title": "G20与多极化浪潮下的全球治理——巴西学者解读G20迈阿密峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749317.shtml",
+        "publishedAt": "2026-12-15T21:31:52.000+08:00"
+      },
       {
         "title": "促进民营经济发展，中央经济工作会议释放有力信号",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "澜湄合作知名人士圆桌会在昆明举行 共谋新“金色十年”发展",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749327.shtml",
         "publishedAt": "2026-12-15T21:26:19.000+08:00"
-      },
-      {
-        "title": "海南“岛之心脏”布局未来五大发展蓝图",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749323.shtml",
-        "publishedAt": "2026-12-15T21:26:11.000+08:00"
-      },
-      {
-        "title": "未 “冰” 绸缪 广东仁新高速开展抗低温冰冻实战演练",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749325.shtml",
-        "publishedAt": "2026-12-15T21:25:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T21:40:02.734+08:00",
+    "fetchedAt": "2026-12-15T21:50:03.281+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T02:40:08.000+08:00"
+          "resetAt": "2026-12-16T02:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T21:40:06.838+08:00",
+      "fetchedAt": "2026-12-15T21:50:06.594+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T21:40:06.843+08:00",
+      "fetchedAt": "2026-12-15T21:50:06.601+08:00",
       "error": null
     }
   }
