@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T17:00:09.140+08:00",
+  "updatedAt": "2026-12-15T17:10:09.144+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T17:00:09.141+08:00",
+    "fetchedAt": "2026-12-15T17:10:09.144+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“全国老年普法教育万里行”活动在泰安收官",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749042.shtml",
-        "publishedAt": "2026-12-15T16:58:09.000+08:00"
+        "title": "全国多地迎来降雪天气",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214058.shtml",
+        "publishedAt": "2026-12-15T17:06:30.000+08:00"
       },
       {
-        "title": "四川部署自然资源领域“十五五”重点任务 耕地面积将保持在7542.57万亩以上",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749087.shtml",
-        "publishedAt": "2026-12-15T16:57:57.000+08:00"
+        "title": "中国儿艺端出“川”味儿童剧 讲述苏轼苏辙的小时候",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749105.shtml",
+        "publishedAt": "2026-12-15T17:05:45.000+08:00"
       },
       {
-        "title": "2026四川电影合作伙伴大会在成都举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749085.shtml",
-        "publishedAt": "2026-12-15T16:57:51.000+08:00"
+        "title": "推进科技产业融合，经济发展不断上“新”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749088.shtml",
+        "publishedAt": "2026-12-15T17:05:31.000+08:00"
       },
       {
-        "title": "安徽合肥：城市落白飞檐披雪",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749089.shtml",
-        "publishedAt": "2026-12-15T16:56:47.000+08:00"
+        "title": "中国大陆科学家首次斩获IEEE电子器件学会最高荣誉伊贝尔斯奖",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749095.shtml",
+        "publishedAt": "2026-12-15T17:05:01.000+08:00"
       },
       {
-        "title": "跨越84年的共鸣 美国前飞行员追寻中美友谊的历史足迹",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749062.shtml",
-        "publishedAt": "2026-12-15T16:56:25.000+08:00"
+        "title": "华中最大动车检修基地风雪中护航列车安全开行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749079.shtml",
+        "publishedAt": "2026-12-15T17:04:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T17:00:03.421+08:00",
+    "fetchedAt": "2026-12-15T17:10:03.339+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 25,
+          "usedPct": 34,
           "resetAt": "2026-12-15T21:07:00.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 19,
+          "usedPct": 20,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T17:00:07.920+08:00",
+      "fetchedAt": "2026-12-15T17:10:07.767+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T17:00:07.925+08:00",
+      "fetchedAt": "2026-12-15T17:10:07.771+08:00",
       "error": null
     }
   }
