@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T11:50:09.141+08:00",
+  "updatedAt": "2026-12-15T12:00:09.718+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.1,
     "feelsLikeC": 1.4,
     "humidity": 71,
-    "windKph": 11.4,
+    "windKph": 11,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T11:50:09.141+08:00",
+    "observedAt": "2026-12-15T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T12:00:09.718+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "双子座流星雨划破天际 闪耀夜空",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214021.shtml",
+        "publishedAt": "2026-12-15T11:53:09.000+08:00"
+      },
+      {
+        "title": "山西洪洞：一个县级安委办的实体化运行观察",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748875.shtml",
+        "publishedAt": "2026-12-15T11:52:04.000+08:00"
+      },
+      {
+        "title": "海南：贷款投建现代设施农业单户最高贴息200万元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748872.shtml",
+        "publishedAt": "2026-12-15T11:50:48.000+08:00"
+      },
+      {
+        "title": "珠江委部署超强厄尔尼诺防范应对工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748871.shtml",
+        "publishedAt": "2026-12-15T11:46:04.000+08:00"
+      },
+      {
         "title": "如何科学接种强化免疫疫苗？不同人群接种方案不一样",
         "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748874.shtml",
         "publishedAt": "2026-12-15T11:43:52.000+08:00"
-      },
-      {
-        "title": "在“稳”与“进”中看中国经济韧性潜力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748873.shtml",
-        "publishedAt": "2026-12-15T11:40:42.000+08:00"
-      },
-      {
-        "title": "明年1月1日起实施 小汽车等五个品目消费税征收环节调整在即",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748870.shtml",
-        "publishedAt": "2026-12-15T11:38:57.000+08:00"
-      },
-      {
-        "title": "A股午评：超3900只个股下跌，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748869.shtml",
-        "publishedAt": "2026-12-15T11:36:37.000+08:00"
-      },
-      {
-        "title": "万载县：统战聚力促发展 乡村振兴蹚新路",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748865.shtml",
-        "publishedAt": "2026-12-15T11:35:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T11:50:03.533+08:00",
+    "fetchedAt": "2026-12-15T12:00:03.064+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T11:50:08.067+08:00",
+      "fetchedAt": "2026-12-15T12:00:08.510+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T11:50:08.076+08:00",
+      "fetchedAt": "2026-12-15T12:00:08.516+08:00",
       "error": null
     }
   }
