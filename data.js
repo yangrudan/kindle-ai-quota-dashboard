@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T07:00:09.065+08:00",
+  "updatedAt": "2026-12-16T07:10:08.173+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-16T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T07:00:09.065+08:00",
+    "fetchedAt": "2026-12-16T07:10:08.173+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平会见巴西总统卢拉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749408.shtml",
+        "publishedAt": "2026-12-16T06:57:59.000+08:00"
+      },
       {
         "title": "习近平继续出席二十国集团领导人第二十一次峰会",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214104.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "胎压勿乱调、油门别狠踩、智驾快关掉 雪天开车指南请收好",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749401.shtml",
         "publishedAt": "2026-12-16T06:19:23.000+08:00"
-      },
-      {
-        "title": "习近平在二十国集团领导人迈阿密峰会第三阶段会议关于“创新”议题的讲话（全文）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749400.shtml",
-        "publishedAt": "2026-12-16T06:16:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T07:00:02.791+08:00",
+    "fetchedAt": "2026-12-16T07:10:02.869+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T12:00:08.000+08:00"
+          "resetAt": "2026-12-16T12:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T07:00:07.087+08:00",
+      "fetchedAt": "2026-12-16T07:10:07.101+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T07:00:07.092+08:00",
+      "fetchedAt": "2026-12-16T07:10:07.106+08:00",
       "error": null
     }
   }
