@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T15:20:09.430+08:00",
+  "updatedAt": "2026-12-15T15:30:11.273+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.1,
+    "tempC": 4,
     "feelsLikeC": 0.4,
     "humidity": 83,
     "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T15:20:09.430+08:00",
+    "observedAt": "2026-12-15T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T15:30:11.273+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026四川电影合作伙伴大会举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748952.shtml",
-        "publishedAt": "2026-12-15T15:13:57.000+08:00"
+        "title": "11月中国工业机器人产量同比增长17.2%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748943.shtml",
+        "publishedAt": "2026-12-15T15:23:38.000+08:00"
       },
       {
-        "title": "A股收评：超3200只个股飘绿，沪指收跌，深指、创业板指收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748954.shtml",
-        "publishedAt": "2026-12-15T15:11:55.000+08:00"
+        "title": "攀登8000米高峰遭遇雪崩 中国女子相机记录奇迹生还全程",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748914.shtml",
+        "publishedAt": "2026-12-15T15:22:06.000+08:00"
       },
       {
-        "title": "二手房交易占比过半，存量活力筑基楼市信心",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748922.shtml",
-        "publishedAt": "2026-12-15T15:11:53.000+08:00"
+        "title": "中国国家统计局：人工智能对经济的赋能作用逐步显现",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748942.shtml",
+        "publishedAt": "2026-12-15T15:21:17.000+08:00"
       },
       {
-        "title": "前11月中国社会消费商品和服务零售总额同比增长2.5%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748948.shtml",
-        "publishedAt": "2026-12-15T15:11:35.000+08:00"
+        "title": "深圳龙华机场项目全面开工 计划2027年底投入使用",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10748911.shtml",
+        "publishedAt": "2026-12-15T15:20:55.000+08:00"
       },
       {
-        "title": "习近平会见英国首相伯纳姆",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748929.shtml",
-        "publishedAt": "2026-12-15T15:10:45.000+08:00"
+        "title": "外交部：大熊猫幼崽按时回国，是中韩双方依据合作协议作出的正常安排",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748960.shtml",
+        "publishedAt": "2026-12-15T15:19:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T15:20:03.069+08:00",
+    "fetchedAt": "2026-12-15T15:30:03.329+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T20:20:09.000+08:00"
+          "resetAt": "2026-12-15T20:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:26.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T15:20:08.017+08:00",
+      "fetchedAt": "2026-12-15T15:30:06.675+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T15:20:08.026+08:00",
+      "fetchedAt": "2026-12-15T15:30:06.684+08:00",
       "error": null
     }
   }
