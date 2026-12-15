@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T19:30:08.357+08:00",
+  "updatedAt": "2026-12-15T19:40:08.402+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T19:30:08.358+08:00",
+    "fetchedAt": "2026-12-15T19:40:08.402+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“海牛Ⅲ号”全海深海底取芯钻机系统海试成功 最大作业水深7742.5米刷新世界纪录",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749229.shtml",
+        "publishedAt": "2026-12-15T19:37:15.000+08:00"
+      },
+      {
+        "title": "新疆兵团“三北”工程累计完成超702万亩",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749228.shtml",
+        "publishedAt": "2026-12-15T19:36:55.000+08:00"
+      },
       {
         "title": "女子中巡锦标赛将在珠海开杆 108位球员角逐年度收官战",
         "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749219.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "外贸企业出海忙 浙江湖州深化河海联运“货”力全开",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749222.shtml",
         "publishedAt": "2026-12-15T19:19:53.000+08:00"
-      },
-      {
-        "title": "银龄生活何以心安？浙江湖州让养老有“医”靠",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749221.shtml",
-        "publishedAt": "2026-12-15T19:19:51.000+08:00"
-      },
-      {
-        "title": "一笼包子“闯”开美国市场",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749220.shtml",
-        "publishedAt": "2026-12-15T19:19:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T19:30:03.218+08:00",
+    "fetchedAt": "2026-12-15T19:40:03.697+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T19:30:07.212+08:00",
+      "fetchedAt": "2026-12-15T19:40:06.977+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T19:30:07.217+08:00",
+      "fetchedAt": "2026-12-15T19:40:06.985+08:00",
       "error": null
     }
   }
