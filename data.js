@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T19:40:08.402+08:00",
+  "updatedAt": "2026-12-15T19:50:08.163+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 3.4,
-    "feelsLikeC": 0.2,
+    "feelsLikeC": 0.3,
     "humidity": 89,
-    "windKph": 9,
+    "windKph": 8.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T19:40:08.402+08:00",
+    "observedAt": "2026-12-15T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T19:50:08.164+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“海牛Ⅲ号”全海深海底取芯钻机系统海试成功 最大作业水深7742.5米刷新世界纪录",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749229.shtml",
-        "publishedAt": "2026-12-15T19:37:15.000+08:00"
+        "title": "台湾垦丁野外梅花鹿逾3600只 人鹿冲突引关注",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749239.shtml",
+        "publishedAt": "2026-12-15T19:44:48.000+08:00"
       },
       {
-        "title": "新疆兵团“三北”工程累计完成超702万亩",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749228.shtml",
-        "publishedAt": "2026-12-15T19:36:55.000+08:00"
+        "title": "“都江堰的治水智慧与中国传统医学”讲座在巴黎举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749214.shtml",
+        "publishedAt": "2026-12-15T19:43:46.000+08:00"
       },
       {
-        "title": "女子中巡锦标赛将在珠海开杆 108位球员角逐年度收官战",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749219.shtml",
-        "publishedAt": "2026-12-15T19:21:31.000+08:00"
+        "title": "旅韩双胞胎大熊猫启程回国 民众依依惜别送祝福",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749210.shtml",
+        "publishedAt": "2026-12-15T19:43:14.000+08:00"
       },
       {
-        "title": "宁波舟山港新增百万箱级铁路港站",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749223.shtml",
-        "publishedAt": "2026-12-15T19:19:55.000+08:00"
+        "title": "构建全域协同治理体系 江西深化治理物业服务突出问题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749230.shtml",
+        "publishedAt": "2026-12-15T19:43:10.000+08:00"
       },
       {
-        "title": "外贸企业出海忙 浙江湖州深化河海联运“货”力全开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749222.shtml",
-        "publishedAt": "2026-12-15T19:19:53.000+08:00"
+        "title": "宁夏侨联引入侨界资金900余万元惠及3000余人",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-15/10749231.shtml",
+        "publishedAt": "2026-12-15T19:42:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T19:40:03.697+08:00",
+    "fetchedAt": "2026-12-15T19:50:03.100+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T19:40:06.977+08:00",
+      "fetchedAt": "2026-12-15T19:50:07.189+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T19:40:06.985+08:00",
+      "fetchedAt": "2026-12-15T19:50:07.194+08:00",
       "error": null
     }
   }
