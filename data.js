@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T11:10:09.398+08:00",
+  "updatedAt": "2026-12-15T11:20:09.233+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.2,
-    "feelsLikeC": 1.2,
-    "humidity": 72,
-    "windKph": 12.8,
+    "feelsLikeC": 1.3,
+    "humidity": 71,
+    "windKph": 12.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T11:10:09.398+08:00",
+    "observedAt": "2026-12-15T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-15T11:20:09.233+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "把加强党性修养作为终身课题",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-15/10748842.shtml",
-        "publishedAt": "2026-12-15T11:08:06.000+08:00"
+        "title": "2027年起消费税调整，跟你我有啥关系？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748765.shtml",
+        "publishedAt": "2026-12-15T11:19:36.000+08:00"
       },
       {
-        "title": "推动经济转型发展谋当前利长远——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748841.shtml",
-        "publishedAt": "2026-12-15T11:07:56.000+08:00"
+        "title": "疫苗也能开“处方”了！专家教你按需防护",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748856.shtml",
+        "publishedAt": "2026-12-15T11:17:36.000+08:00"
       },
       {
-        "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748838.shtml",
-        "publishedAt": "2026-12-15T11:07:08.000+08:00"
+        "title": "甘肃会宁震区仍可能发生余震！冬季地震避险应对指南",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748751.shtml",
+        "publishedAt": "2026-12-15T11:17:26.000+08:00"
       },
       {
-        "title": "三个维度读懂明年经济工作“施工图”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748836.shtml",
-        "publishedAt": "2026-12-15T11:06:18.000+08:00"
+        "title": "1600名粤港澳青少年“舞”动佛山",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10748846.shtml",
+        "publishedAt": "2026-12-15T11:15:14.000+08:00"
       },
       {
-        "title": "各地打好供电服务“组合拳” 迎“寒”而上保障群众用电可靠",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748833.shtml",
-        "publishedAt": "2026-12-15T11:02:43.000+08:00"
+        "title": "旅韩双胞胎大熊猫今日启程回国 爱宝乐园举行欢送仪式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748855.shtml",
+        "publishedAt": "2026-12-15T11:15:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T11:10:03.418+08:00",
+    "fetchedAt": "2026-12-15T11:20:02.979+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
+          "usedPct": 2,
           "resetAt": "2026-12-15T15:18:36.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T11:10:08.161+08:00",
+      "fetchedAt": "2026-12-15T11:20:07.717+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T11:10:08.166+08:00",
+      "fetchedAt": "2026-12-15T11:20:07.726+08:00",
       "error": null
     }
   }
