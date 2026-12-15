@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T17:50:09.776+08:00",
+  "updatedAt": "2026-12-15T18:00:11.748+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.6,
-    "feelsLikeC": 0.1,
-    "humidity": 88,
+    "tempC": 3.5,
+    "feelsLikeC": 0,
+    "humidity": 89,
     "windKph": 11.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T17:50:09.776+08:00",
+    "observedAt": "2026-12-15T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T18:00:11.748+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冰冻、暴雪持续 交通运输部调度重点地区做好动态管控",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749115.shtml",
-        "publishedAt": "2026-12-15T17:44:17.000+08:00"
+        "title": "云南：“新阶层·建设力” 何以在边疆基层回响（一）",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10749151.shtml",
+        "publishedAt": "2026-12-15T17:55:02.000+08:00"
       },
       {
-        "title": "厦门边检总站今年查验出入境人员909万人次 提前19天超去年总量",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749123.shtml",
-        "publishedAt": "2026-12-15T17:43:13.000+08:00"
+        "title": "西安迎来降雪天气",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749159.shtml",
+        "publishedAt": "2026-12-15T17:54:02.000+08:00"
       },
       {
-        "title": "“新视界”中国流媒体电视平台在川发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749122.shtml",
-        "publishedAt": "2026-12-15T17:40:55.000+08:00"
+        "title": "重庆外贸进出口总值首次突破9000亿元",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749143.shtml",
+        "publishedAt": "2026-12-15T17:53:48.000+08:00"
       },
       {
-        "title": "江西临川：统战牵线引乡友返乡 特色种养铺就振兴路",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749114.shtml",
-        "publishedAt": "2026-12-15T17:40:51.000+08:00"
+        "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749140.shtml",
+        "publishedAt": "2026-12-15T17:53:22.000+08:00"
       },
       {
-        "title": "新专辑“空降”后，王菲《是名》光影音乐艺术展即将启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749117.shtml",
-        "publishedAt": "2026-12-15T17:39:23.000+08:00"
+        "title": "大兴安岭塔河县：从“一顿热饭”到“一份安心” 做实老年助餐服务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749145.shtml",
+        "publishedAt": "2026-12-15T17:52:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T17:50:03.395+08:00",
+    "fetchedAt": "2026-12-15T18:00:03.515+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T17:50:07.798+08:00",
+      "fetchedAt": "2026-12-15T18:00:08.242+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T17:50:07.803+08:00",
+      "fetchedAt": "2026-12-15T18:00:08.250+08:00",
       "error": null
     }
   }
