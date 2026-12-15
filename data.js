@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T14:00:08.733+08:00",
+  "updatedAt": "2026-12-15T14:10:08.670+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T14:00:08.733+08:00",
+    "fetchedAt": "2026-12-15T14:10:08.670+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "4年150余起事故 票据重复露马脚 男子碰瓷骗保获刑4年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748919.shtml",
+        "publishedAt": "2026-12-15T14:03:01.000+08:00"
+      },
       {
         "title": "新华图讯丨习近平出席二十国集团领导人峰会欢迎晚宴",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748913.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "（文化新纪行）山东“微短剧+文旅”风起 “剧游联动”带火县域小城",
         "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748903.shtml",
         "publishedAt": "2026-12-15T13:38:50.000+08:00"
-      },
-      {
-        "title": "古特雷斯发表告别演说：全球冲突不断增多，怀着沉重心情离任",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748898.shtml",
-        "publishedAt": "2026-12-15T13:24:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T14:00:02.810+08:00",
+    "fetchedAt": "2026-12-15T14:10:02.722+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T14:00:07.200+08:00",
+      "fetchedAt": "2026-12-15T14:10:07.424+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T14:00:07.210+08:00",
+      "fetchedAt": "2026-12-15T14:10:07.429+08:00",
       "error": null
     }
   }
