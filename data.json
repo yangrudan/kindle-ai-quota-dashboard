@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T09:50:14.513+08:00",
+  "updatedAt": "2026-12-15T10:00:09.130+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.3,
-    "feelsLikeC": 0.4,
-    "humidity": 77,
-    "windKph": 12.7,
+    "tempC": 4.5,
+    "feelsLikeC": 0.6,
+    "humidity": 76,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T09:50:14.514+08:00",
+    "observedAt": "2026-12-15T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T10:00:09.131+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全球首艘风帆动力甲醇双燃料32.5万吨矿砂船交付",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748760.shtml",
-        "publishedAt": "2026-12-15T09:42:15.000+08:00"
+        "title": "习近平会见英国首相伯纳姆",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214012.shtml",
+        "publishedAt": "2026-12-15T09:53:50.000+08:00"
       },
       {
-        "title": "平安产险升级“董平安”：守护履职安全，护航A股上市公司高质量发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748749.shtml",
-        "publishedAt": "2026-12-15T09:41:23.000+08:00"
+        "title": "市委统战部、市工商联举办天津市民营经济代表人士暨青年企业家培育赋能培训班",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748763.shtml",
+        "publishedAt": "2026-12-15T09:52:42.000+08:00"
       },
       {
-        "title": "武汉市教育局：全市停课一天",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748750.shtml",
-        "publishedAt": "2026-12-15T09:40:17.000+08:00"
+        "title": "闽企在行动 紧急驰援甘肃会宁地震灾区",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748753.shtml",
+        "publishedAt": "2026-12-15T09:50:18.000+08:00"
       },
       {
-        "title": "12月15日央行开展1815亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748748.shtml",
-        "publishedAt": "2026-12-15T09:39:37.000+08:00"
+        "title": "1164天后，内塔尼亚胡最怕的事还是来了",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748764.shtml",
+        "publishedAt": "2026-12-15T09:48:53.000+08:00"
       },
       {
-        "title": "事关买车、买首饰 消费税新政落地带来哪些变化？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748757.shtml",
-        "publishedAt": "2026-12-15T09:39:07.000+08:00"
+        "title": "壹视界·微视频｜习主席G20峰会讲话高频词中的“中国智慧”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748737.shtml",
+        "publishedAt": "2026-12-15T09:46:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T09:50:05.360+08:00",
+    "fetchedAt": "2026-12-15T10:00:03.248+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T14:50:14.000+08:00"
+          "resetAt": "2026-12-15T15:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T09:50:13.395+08:00",
+      "fetchedAt": "2026-12-15T10:00:07.842+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T09:50:13.404+08:00",
+      "fetchedAt": "2026-12-15T10:00:07.845+08:00",
       "error": null
     }
   }
