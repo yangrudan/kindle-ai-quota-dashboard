@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T04:50:08.336+08:00",
+  "updatedAt": "2026-12-16T05:00:09.126+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 3.4,
     "feelsLikeC": 0.2,
-    "humidity": 87,
-    "windKph": 8.4,
-    "windDir": "北风",
+    "humidity": 88,
+    "windKph": 8.9,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T04:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T04:50:08.336+08:00",
+    "observedAt": "2026-12-16T05:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T05:00:09.126+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "WCBA：陕西队击败浙江队 新赛季迎三连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749391.shtml",
+        "publishedAt": "2026-12-16T04:46:04.000+08:00"
+      },
+      {
+        "title": "巴西前11个月农牧业产品出口达1646亿美元",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749393.shtml",
+        "publishedAt": "2026-12-16T04:45:32.000+08:00"
+      },
+      {
+        "title": "尼泊尔本财年前4个月对华出口额同比增逾两倍",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749392.shtml",
+        "publishedAt": "2026-12-16T04:44:02.000+08:00"
+      },
       {
         "title": "WCBA：山西女篮主场再胜山东队 完成赛季“双杀”稳居榜首",
         "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749388.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
         "publishedAt": "2026-12-16T00:04:50.000+08:00"
-      },
-      {
-        "title": "泰国加快推进汽车减排 应对PM2.5污染",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749386.shtml",
-        "publishedAt": "2026-12-15T23:42:37.000+08:00"
-      },
-      {
-        "title": "我国将深入实施“三北”工程集中攻坚行动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749385.shtml",
-        "publishedAt": "2026-12-15T23:38:21.000+08:00"
-      },
-      {
-        "title": "女子与两任丈夫、未成年儿子组团制毒，香港捣破罕见家庭式制毒工场",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749384.shtml",
-        "publishedAt": "2026-12-15T23:25:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T04:50:02.851+08:00",
+    "fetchedAt": "2026-12-16T05:00:03.079+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T09:50:08.000+08:00"
+          "resetAt": "2026-12-16T10:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T04:50:06.727+08:00",
+      "fetchedAt": "2026-12-16T05:00:07.753+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T04:50:06.734+08:00",
+      "fetchedAt": "2026-12-16T05:00:07.758+08:00",
       "error": null
     }
   }
