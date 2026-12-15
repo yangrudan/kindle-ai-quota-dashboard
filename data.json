@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T12:20:09.966+08:00",
+  "updatedAt": "2026-12-15T12:30:08.962+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5,
     "feelsLikeC": 1.3,
-    "humidity": 71,
+    "humidity": 72,
     "windKph": 11,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T12:20:09.966+08:00",
+    "observedAt": "2026-12-15T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T12:30:08.962+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "湖北遭遇雨雪冰冻天气 大部分地区大雪到暴雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748881.shtml",
+        "publishedAt": "2026-12-15T12:24:04.000+08:00"
+      },
+      {
+        "title": "东西问丨唐克：一份华盛顿州参议院决议文背后的中美百年航空交流往事",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-15/10748882.shtml",
+        "publishedAt": "2026-12-15T12:22:50.000+08:00"
+      },
       {
         "title": "从软件开发到AI研发 银行科技岗迭代",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748879.shtml",
@@ -33,19 +43,9 @@
         "title": "山西洪洞：一个县级安委办的实体化运行观察",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748875.shtml",
         "publishedAt": "2026-12-15T11:52:04.000+08:00"
-      },
-      {
-        "title": "海南：贷款投建现代设施农业单户最高贴息200万元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748872.shtml",
-        "publishedAt": "2026-12-15T11:50:48.000+08:00"
-      },
-      {
-        "title": "珠江委部署超强厄尔尼诺防范应对工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748871.shtml",
-        "publishedAt": "2026-12-15T11:46:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T12:20:03.753+08:00",
+    "fetchedAt": "2026-12-15T12:30:02.961+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T12:20:08.699+08:00",
+      "fetchedAt": "2026-12-15T12:30:07.383+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T12:20:08.706+08:00",
+      "fetchedAt": "2026-12-15T12:30:07.390+08:00",
       "error": null
     }
   }
