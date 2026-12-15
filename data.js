@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T14:40:08.462+08:00",
+  "updatedAt": "2026-12-15T14:50:11.709+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T14:40:08.462+08:00",
+    "observedAt": "2026-12-15T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T14:50:11.710+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多名中国公民因涉嫌违法携带管制品被拘留 驻马达加斯加使馆发布提醒",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-15/10748931.shtml",
+        "publishedAt": "2026-12-15T14:47:26.000+08:00"
+      },
+      {
+        "title": "政府致市民的感谢信，为何越来越常见？",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-15/10748910.shtml",
+        "publishedAt": "2026-12-15T14:39:49.000+08:00"
+      },
       {
         "title": "爸妈每天一把药 真的吃对了吗？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748909.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国历史名园“管家”聚首苏州 共话世界文化遗产“活态传承”",
         "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748926.shtml",
         "publishedAt": "2026-12-15T14:34:03.000+08:00"
-      },
-      {
-        "title": "中餐申遗成功 你家餐桌“及格”吗？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748859.shtml",
-        "publishedAt": "2026-12-15T14:32:51.000+08:00"
-      },
-      {
-        "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214031.shtml",
-        "publishedAt": "2026-12-15T14:32:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T14:40:03.137+08:00",
+    "fetchedAt": "2026-12-15T14:50:02.993+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T14:40:07.032+08:00",
+      "fetchedAt": "2026-12-15T14:50:09.867+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T14:40:07.041+08:00",
+      "fetchedAt": "2026-12-15T14:50:09.875+08:00",
       "error": null
     }
   }
