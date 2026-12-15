@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:30:08.685+08:00",
+  "updatedAt": "2026-12-15T16:40:08.345+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T16:30:08.686+08:00",
+    "fetchedAt": "2026-12-15T16:40:08.345+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南省广播电视局原党组成员、副局长曹珺被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749053.shtml",
-        "publishedAt": "2026-12-15T16:27:43.000+08:00"
+        "title": "今年前11个月上海市进出口总额已超去年全年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749035.shtml",
+        "publishedAt": "2026-12-15T16:35:32.000+08:00"
       },
       {
-        "title": "西部战区官兵驰援会宁抗震救灾一线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749060.shtml",
-        "publishedAt": "2026-12-15T16:26:09.000+08:00"
+        "title": "北京丽泽城市航站楼建设进入投运冲刺阶段",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214055.shtml",
+        "publishedAt": "2026-12-15T16:33:58.000+08:00"
       },
       {
-        "title": "中国冰雪版图，何以热气腾腾",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749059.shtml",
-        "publishedAt": "2026-12-15T16:23:07.000+08:00"
+        "title": "中国脑机接口科研成果加速走向临床应用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749068.shtml",
+        "publishedAt": "2026-12-15T16:30:49.000+08:00"
       },
       {
-        "title": "山西启动2027年度电煤中长期合同签约 聚焦能源保供",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749033.shtml",
-        "publishedAt": "2026-12-15T16:21:55.000+08:00"
+        "title": "日本数千民众集会抗议 反对高市政府扩军备武危险动向",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10749043.shtml",
+        "publishedAt": "2026-12-15T16:30:39.000+08:00"
       },
       {
-        "title": "武汉迎来降雪天气",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749030.shtml",
-        "publishedAt": "2026-12-15T16:19:07.000+08:00"
+        "title": "钢花起处百花春——辽宁经济向新向优向绿发展观察",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749066.shtml",
+        "publishedAt": "2026-12-15T16:30:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T16:30:03.387+08:00",
+    "fetchedAt": "2026-12-15T16:40:02.828+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T16:30:07.621+08:00",
+      "fetchedAt": "2026-12-15T16:40:07.110+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T16:30:07.631+08:00",
+      "fetchedAt": "2026-12-15T16:40:07.117+08:00",
       "error": null
     }
   }
