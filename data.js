@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T10:40:09.090+08:00",
+  "updatedAt": "2026-12-15T10:50:08.365+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.9,
-    "feelsLikeC": 1,
-    "humidity": 74,
-    "windKph": 12.7,
+    "tempC": 5.1,
+    "feelsLikeC": 1.1,
+    "humidity": 72,
+    "windKph": 12.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T10:40:09.090+08:00",
+    "observedAt": "2026-12-15T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-15T10:50:08.365+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安徽暴雪预警升级 合肥迎明显降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748805.shtml",
-        "publishedAt": "2026-12-15T10:35:20.000+08:00"
+        "title": "2026年11月份70个大中城市商品住宅销售价格变动情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748808.shtml",
+        "publishedAt": "2026-12-15T10:46:51.000+08:00"
       },
       {
-        "title": "国家统计局：11月份我国工业机器人产量同比增长17.2%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748802.shtml",
-        "publishedAt": "2026-12-15T10:34:12.000+08:00"
+        "title": "中方代表：必须正视侵略和殖民历史 防止军国主义卷土重来",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748817.shtml",
+        "publishedAt": "2026-12-15T10:46:31.000+08:00"
       },
       {
-        "title": "（寻味中华｜技艺）传承百年匠心 漳州八宝印泥受两岸民众喜爱",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748799.shtml",
-        "publishedAt": "2026-12-15T10:32:26.000+08:00"
+        "title": "美学者：中国发展经验对全球南方具有重要启示",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748815.shtml",
+        "publishedAt": "2026-12-15T10:43:58.000+08:00"
       },
       {
-        "title": "万载县：以“三个坚持”提升党外知识分子工作质效",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748792.shtml",
-        "publishedAt": "2026-12-15T10:32:10.000+08:00"
+        "title": "中国同联合国贸发会议联合发布报告回顾展望G20贸易投资",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748798.shtml",
+        "publishedAt": "2026-12-15T10:41:04.000+08:00"
       },
       {
-        "title": "2026年度市委委托专项监督工作总结交流会举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748790.shtml",
-        "publishedAt": "2026-12-15T10:31:04.000+08:00"
+        "title": "加拿大发布首份《国防关键矿产框架》",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-15/10748797.shtml",
+        "publishedAt": "2026-12-15T10:40:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T10:40:03.035+08:00",
+    "fetchedAt": "2026-12-15T10:50:03.042+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T10:40:07.751+08:00",
+      "fetchedAt": "2026-12-15T10:50:07.208+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T10:40:07.761+08:00",
+      "fetchedAt": "2026-12-15T10:50:07.216+08:00",
       "error": null
     }
   }
