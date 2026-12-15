@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T07:10:08.173+08:00",
+  "updatedAt": "2026-12-16T07:20:08.464+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.2,
-    "feelsLikeC": 0.4,
+    "feelsLikeC": 0.3,
     "humidity": 94,
-    "windKph": 7.2,
+    "windKph": 7.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T07:10:08.173+08:00",
+    "observedAt": "2026-12-16T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T07:20:08.464+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“学AI短剧”低门槛高收益？如此“致富课”靠谱吗",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749412.shtml",
+        "publishedAt": "2026-12-16T07:12:52.000+08:00"
+      },
+      {
+        "title": "11月国民经济成绩单公布 “新”在哪里？“优”在何处？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749411.shtml",
+        "publishedAt": "2026-12-16T07:09:32.000+08:00"
+      },
       {
         "title": "习近平会见巴西总统卢拉",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749408.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "12月16日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10749404.shtml",
         "publishedAt": "2026-12-16T06:26:59.000+08:00"
-      },
-      {
-        "title": "中方代表“全球治理之友小组”就人工智能发展提三点建议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749396.shtml",
-        "publishedAt": "2026-12-16T06:20:49.000+08:00"
-      },
-      {
-        "title": "胎压勿乱调、油门别狠踩、智驾快关掉 雪天开车指南请收好",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749401.shtml",
-        "publishedAt": "2026-12-16T06:19:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T07:10:02.869+08:00",
+    "fetchedAt": "2026-12-16T07:20:03.160+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T12:10:07.000+08:00"
+          "resetAt": "2026-12-16T12:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 30,
-          "resetAt": "2026-12-19T13:56:25.000+08:00"
+          "resetAt": "2026-12-19T13:56:26.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T07:10:07.101+08:00",
+      "fetchedAt": "2026-12-16T07:20:07.220+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T07:10:07.106+08:00",
+      "fetchedAt": "2026-12-16T07:20:07.226+08:00",
       "error": null
     }
   }
