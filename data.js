@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T09:30:08.884+08:00",
+  "updatedAt": "2026-12-15T09:40:14.001+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.8,
-    "feelsLikeC": -0.2,
-    "humidity": 82,
-    "windKph": 13.5,
+    "tempC": 4.2,
+    "feelsLikeC": 0.3,
+    "humidity": 77,
+    "windKph": 13.1,
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T09:30:08.885+08:00",
+    "fetchedAt": "2026-12-15T09:40:14.001+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家统计局：11月份一线城市商品住宅销售价格同比由降转涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748752.shtml",
+        "publishedAt": "2026-12-15T09:30:54.000+08:00"
+      },
       {
         "title": "12月15日人民币对美元中间价报6.7066 下调9个基点",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748745.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中央气象台：南方地区有低温雨雪 贵州湖南等地有冻雨",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748740.shtml",
         "publishedAt": "2026-12-15T09:21:00.000+08:00"
-      },
-      {
-        "title": "四川成都市温江区：翻山越岭送岗位 同心同行促交融",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748746.shtml",
-        "publishedAt": "2026-12-15T09:19:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T09:30:03.163+08:00",
+    "fetchedAt": "2026-12-15T09:40:03.270+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-15T14:30:08.000+08:00"
+          "resetAt": "2026-12-15T14:40:13.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T09:30:07.833+08:00",
+      "fetchedAt": "2026-12-15T09:40:11.408+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T09:30:07.842+08:00",
+      "fetchedAt": "2026-12-15T09:40:11.415+08:00",
       "error": null
     }
   }
