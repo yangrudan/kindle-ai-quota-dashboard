@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:00:11.748+08:00",
+  "updatedAt": "2026-12-15T18:10:09.938+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-15T18:00:11.748+08:00",
+    "fetchedAt": "2026-12-15T18:10:09.938+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "云南：“新阶层·建设力” 何以在边疆基层回响（一）",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10749151.shtml",
-        "publishedAt": "2026-12-15T17:55:02.000+08:00"
+        "title": "宁夏举行消费品召回应急演练 以演促练护民生",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749157.shtml",
+        "publishedAt": "2026-12-15T17:59:10.000+08:00"
       },
       {
-        "title": "西安迎来降雪天气",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749159.shtml",
-        "publishedAt": "2026-12-15T17:54:02.000+08:00"
+        "title": "宜春市非公有制经济组织基层党建暨统战联络员培训班在靖安县圆满举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10749156.shtml",
+        "publishedAt": "2026-12-15T17:57:48.000+08:00"
       },
       {
-        "title": "重庆外贸进出口总值首次突破9000亿元",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749143.shtml",
-        "publishedAt": "2026-12-15T17:53:48.000+08:00"
+        "title": "学者：全球化格局加速重构 中国发展迎来新战略机遇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749155.shtml",
+        "publishedAt": "2026-12-15T17:57:12.000+08:00"
       },
       {
-        "title": "民主党派、无党派人士“四新”、“三好”评选表彰大会在京召开 王沪宁出席并讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749140.shtml",
-        "publishedAt": "2026-12-15T17:53:22.000+08:00"
+        "title": "青岛男篮发布公告：刘维伟因身体原因辞去球队主教练职务",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-15/10749161.shtml",
+        "publishedAt": "2026-12-15T17:56:02.000+08:00"
       },
       {
-        "title": "大兴安岭塔河县：从“一顿热饭”到“一份安心” 做实老年助餐服务",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749145.shtml",
-        "publishedAt": "2026-12-15T17:52:48.000+08:00"
+        "title": "全国首部涉案财物集中管理法规将在厦门施行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749154.shtml",
+        "publishedAt": "2026-12-15T17:55:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T18:00:03.515+08:00",
+    "fetchedAt": "2026-12-15T18:10:03.132+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T18:00:08.242+08:00",
+      "fetchedAt": "2026-12-15T18:10:07.787+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T18:00:08.250+08:00",
+      "fetchedAt": "2026-12-15T18:10:07.796+08:00",
       "error": null
     }
   }
