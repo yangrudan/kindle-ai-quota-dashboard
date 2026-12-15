@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T18:30:08.068+08:00",
+  "updatedAt": "2026-12-15T18:40:09.446+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T18:30:08.068+08:00",
+    "fetchedAt": "2026-12-15T18:40:09.447+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "陕西高速开展除雪保通作业 已投入除雪人员1500人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749189.shtml",
+        "publishedAt": "2026-12-15T18:35:18.000+08:00"
+      },
+      {
+        "title": "自然资源部：一年多来中国办理矿业权登记18000余件",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749185.shtml",
+        "publishedAt": "2026-12-15T18:34:58.000+08:00"
+      },
+      {
+        "title": "李仲谋获委任为香港故宫文化博物馆馆长",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749184.shtml",
+        "publishedAt": "2026-12-15T18:31:28.000+08:00"
+      },
       {
         "title": "中国11月银行结售汇顺差532亿美元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749183.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2026海峡两岸（厦门）种业对接活动开幕",
         "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749182.shtml",
         "publishedAt": "2026-12-15T18:20:21.000+08:00"
-      },
-      {
-        "title": "中国—东盟三项新能源汽车联合研究成果发布",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749172.shtml",
-        "publishedAt": "2026-12-15T18:20:11.000+08:00"
-      },
-      {
-        "title": "跟着赛事去旅游 郑州6条精品路线冀展“文武双全”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749173.shtml",
-        "publishedAt": "2026-12-15T18:18:49.000+08:00"
-      },
-      {
-        "title": "守护民族语言根脉 赫哲语学习成果展示交流活动在饶河举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749174.shtml",
-        "publishedAt": "2026-12-15T18:18:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T18:30:03.326+08:00",
+    "fetchedAt": "2026-12-15T18:40:03.529+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T18:30:07.021+08:00",
+      "fetchedAt": "2026-12-15T18:40:07.904+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T18:30:07.028+08:00",
+      "fetchedAt": "2026-12-15T18:40:07.911+08:00",
       "error": null
     }
   }
