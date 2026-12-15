@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-15T20:50:08.608+08:00",
+  "updatedAt": "2026-12-15T21:00:10.793+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.2,
-    "feelsLikeC": 0.1,
+    "tempC": 3.1,
+    "feelsLikeC": 0,
     "humidity": 90,
-    "windKph": 8.5,
+    "windKph": 8.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T20:50:08.609+08:00",
+    "observedAt": "2026-12-15T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T21:00:10.793+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "帐篷搭好火炉生起 地震受灾群众安置工作有序推进",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749273.shtml",
-        "publishedAt": "2026-12-15T20:44:37.000+08:00"
+        "title": "台防务部门“教召”改“一年一召” 被质疑扰民且不公",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749275.shtml",
+        "publishedAt": "2026-12-15T20:55:32.000+08:00"
       },
       {
-        "title": "牢记嘱托，勇担使命 为推进中国式现代化凝心聚力——第一届民主党派、无党派人士“四新”、“三好”评选表彰活",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749269.shtml",
-        "publishedAt": "2026-12-15T20:43:29.000+08:00"
+        "title": "今冬中国用电负荷首创冬季新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749276.shtml",
+        "publishedAt": "2026-12-15T20:55:22.000+08:00"
       },
       {
-        "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749271.shtml",
-        "publishedAt": "2026-12-15T20:40:07.000+08:00"
+        "title": "陕西高速开展除雪保畅作业",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749288.shtml",
+        "publishedAt": "2026-12-15T20:55:20.000+08:00"
       },
       {
-        "title": "（近观中国）为世界经济谋增长，习近平这12个字意味深长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749264.shtml",
-        "publishedAt": "2026-12-15T20:34:35.000+08:00"
+        "title": "面向“十五五” 浙江如何建设教育强省？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749277.shtml",
+        "publishedAt": "2026-12-15T20:55:06.000+08:00"
       },
       {
-        "title": "受权发布丨关于表彰第一届民主党派、无党派人士“四新”、“三好”先进集体、先进个人、履职尽责优秀成果的决定",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749267.shtml",
-        "publishedAt": "2026-12-15T20:32:22.000+08:00"
+        "title": "国内癌症防控等领域专家学者共探粤西癌症早筛体系建设",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10749283.shtml",
+        "publishedAt": "2026-12-15T20:54:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T20:50:02.889+08:00",
+    "fetchedAt": "2026-12-15T21:00:04.678+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T20:50:06.871+08:00",
+      "fetchedAt": "2026-12-15T21:00:09.391+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T20:50:06.878+08:00",
+      "fetchedAt": "2026-12-15T21:00:09.398+08:00",
       "error": null
     }
   }
