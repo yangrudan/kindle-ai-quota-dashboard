@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:30:08.962+08:00",
+  "updatedAt": "2026-12-15T12:40:08.671+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T12:30:08.962+08:00",
+    "fetchedAt": "2026-12-15T12:40:08.671+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "11月中国天然气生产增速加快 电力生产由降转增",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748886.shtml",
+        "publishedAt": "2026-12-15T12:37:05.000+08:00"
+      },
+      {
+        "title": "（经济观察）封关一年，海南以侨为桥链世界",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748885.shtml",
+        "publishedAt": "2026-12-15T12:32:54.000+08:00"
+      },
       {
         "title": "湖北遭遇雨雪冰冻天气 大部分地区大雪到暴雪",
         "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748881.shtml",
@@ -33,19 +43,9 @@
         "title": "从软件开发到AI研发 银行科技岗迭代",
         "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748879.shtml",
         "publishedAt": "2026-12-15T12:11:53.000+08:00"
-      },
-      {
-        "title": "双子座流星雨划破天际 闪耀夜空",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214021.shtml",
-        "publishedAt": "2026-12-15T11:53:09.000+08:00"
-      },
-      {
-        "title": "山西洪洞：一个县级安委办的实体化运行观察",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748875.shtml",
-        "publishedAt": "2026-12-15T11:52:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T12:30:02.961+08:00",
+    "fetchedAt": "2026-12-15T12:40:03.107+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T12:30:07.383+08:00",
+      "fetchedAt": "2026-12-15T12:40:07.411+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T12:30:07.390+08:00",
+      "fetchedAt": "2026-12-15T12:40:07.414+08:00",
       "error": null
     }
   }
