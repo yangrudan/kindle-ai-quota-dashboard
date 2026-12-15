@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T18:20:08.998+08:00",
+  "updatedAt": "2026-12-15T18:30:08.068+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3.5,
     "feelsLikeC": 0.1,
     "humidity": 89,
-    "windKph": 10.9,
+    "windKph": 10.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-15T18:20:08.998+08:00",
+    "observedAt": "2026-12-15T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-15T18:30:08.068+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台胞张为棣跨越海峡寻根",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749164.shtml",
-        "publishedAt": "2026-12-15T18:12:57.000+08:00"
+        "title": "中国11月银行结售汇顺差532亿美元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749183.shtml",
+        "publishedAt": "2026-12-15T18:24:50.000+08:00"
       },
       {
-        "title": "达明安·赫斯特在华首个大型展览开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749171.shtml",
-        "publishedAt": "2026-12-15T18:12:07.000+08:00"
+        "title": "2026海峡两岸（厦门）种业对接活动开幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749182.shtml",
+        "publishedAt": "2026-12-15T18:20:21.000+08:00"
       },
       {
-        "title": "“一颗种子的旅行·谁在说”儿童主题特展在银川开展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-15/10749169.shtml",
-        "publishedAt": "2026-12-15T18:10:01.000+08:00"
+        "title": "中国—东盟三项新能源汽车联合研究成果发布",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749172.shtml",
+        "publishedAt": "2026-12-15T18:20:11.000+08:00"
       },
       {
-        "title": "这里是家乡 | “把两边装在一起，刚刚好”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-15/10749165.shtml",
-        "publishedAt": "2026-12-15T18:09:09.000+08:00"
+        "title": "跟着赛事去旅游 郑州6条精品路线冀展“文武双全”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749173.shtml",
+        "publishedAt": "2026-12-15T18:18:49.000+08:00"
       },
       {
-        "title": "AI装备与无人机助力湖北“智防”冰雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749166.shtml",
-        "publishedAt": "2026-12-15T18:08:35.000+08:00"
+        "title": "守护民族语言根脉 赫哲语学习成果展示交流活动在饶河举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749174.shtml",
+        "publishedAt": "2026-12-15T18:18:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T18:20:02.798+08:00",
+    "fetchedAt": "2026-12-15T18:30:03.326+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T18:20:06.961+08:00",
+      "fetchedAt": "2026-12-15T18:30:07.021+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T18:20:06.970+08:00",
+      "fetchedAt": "2026-12-15T18:30:07.028+08:00",
       "error": null
     }
   }
