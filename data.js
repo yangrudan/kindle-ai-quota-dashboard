@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T14:30:09.333+08:00",
+  "updatedAt": "2026-12-15T14:40:08.462+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-15T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-15T14:30:09.333+08:00",
+    "fetchedAt": "2026-12-15T14:40:08.462+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“拉美最大露天批发市场”巴西圣保罗25街发生严重火灾",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214026.shtml",
-        "publishedAt": "2026-12-15T14:14:58.000+08:00"
+        "title": "爸妈每天一把药 真的吃对了吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748909.shtml",
+        "publishedAt": "2026-12-15T14:37:17.000+08:00"
       },
       {
-        "title": "跑完马拉松到底要休息多久再跑步，请记住这些原则",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748917.shtml",
-        "publishedAt": "2026-12-15T14:08:01.000+08:00"
+        "title": "互联网“汉字听写挑战”走红，你今天“提笔忘字”了吗",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748906.shtml",
+        "publishedAt": "2026-12-15T14:35:21.000+08:00"
       },
       {
-        "title": "4年150余起事故 票据重复露马脚 男子碰瓷骗保获刑4年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748919.shtml",
-        "publishedAt": "2026-12-15T14:03:01.000+08:00"
+        "title": "中国历史名园“管家”聚首苏州 共话世界文化遗产“活态传承”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10748926.shtml",
+        "publishedAt": "2026-12-15T14:34:03.000+08:00"
       },
       {
-        "title": "新华图讯丨习近平出席二十国集团领导人峰会欢迎晚宴",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748913.shtml",
-        "publishedAt": "2026-12-15T13:48:20.000+08:00"
+        "title": "中餐申遗成功 你家餐桌“及格”吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-15/10748859.shtml",
+        "publishedAt": "2026-12-15T14:32:51.000+08:00"
       },
       {
-        "title": "大厂砸了千亿为何还缺算力？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748908.shtml",
-        "publishedAt": "2026-12-15T13:44:20.000+08:00"
+        "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-15/1214031.shtml",
+        "publishedAt": "2026-12-15T14:32:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T14:30:03.415+08:00",
+    "fetchedAt": "2026-12-15T14:40:03.137+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 7,
-          "resetAt": "2026-12-15T15:18:37.000+08:00"
+          "resetAt": "2026-12-15T15:18:36.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 15,
-          "resetAt": "2026-12-19T13:56:26.000+08:00"
+          "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T14:30:08.030+08:00",
+      "fetchedAt": "2026-12-15T14:40:07.032+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T14:30:08.039+08:00",
+      "fetchedAt": "2026-12-15T14:40:07.041+08:00",
       "error": null
     }
   }
