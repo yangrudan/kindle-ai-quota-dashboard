@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-15T21:50:07.639+08:00",
+  "updatedAt": "2026-12-15T22:00:09.414+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3,
+    "tempC": 2.9,
     "feelsLikeC": -0.1,
     "humidity": 90,
     "windKph": 7.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-15T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-15T21:50:07.640+08:00",
+    "observedAt": "2026-12-15T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-15T22:00:09.414+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中新网评：羽绒降价羽绒服却越卖越贵，合理吗？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749339.shtml",
-        "publishedAt": "2026-12-15T21:41:16.000+08:00"
+        "title": "东盟侨商组团行走海南寻找发展机遇",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749347.shtml",
+        "publishedAt": "2026-12-15T21:55:41.000+08:00"
       },
       {
-        "title": "G20与多极化浪潮下的全球治理——巴西学者解读G20迈阿密峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749317.shtml",
-        "publishedAt": "2026-12-15T21:31:52.000+08:00"
+        "title": "岑浩辉：把严的要求落实到澳门公务人员管理中",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749346.shtml",
+        "publishedAt": "2026-12-15T21:54:17.000+08:00"
       },
       {
-        "title": "促进民营经济发展，中央经济工作会议释放有力信号",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10749272.shtml",
-        "publishedAt": "2026-12-15T21:31:36.000+08:00"
+        "title": "中国记协发布关于主流媒体优质IP培养十项举措",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10749343.shtml",
+        "publishedAt": "2026-12-15T21:52:55.000+08:00"
       },
       {
-        "title": "AI《我爱我家》“续集” 被要求下架",
-        "url": "http://www.chinanews.com.cn/cj/shipin/2026/12-15/news1078003.shtml",
-        "publishedAt": "2026-12-15T21:28:50.000+08:00"
+        "title": "探访2026中国新媒体技术展：“智能拍摄机器人”吸睛",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-15/10749342.shtml",
+        "publishedAt": "2026-12-15T21:51:39.000+08:00"
       },
       {
-        "title": "澜湄合作知名人士圆桌会在昆明举行 共谋新“金色十年”发展",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-15/10749327.shtml",
-        "publishedAt": "2026-12-15T21:26:19.000+08:00"
+        "title": "学习贯彻党的二十届五中全会精神中央宣讲团在香港宣讲",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-15/10749331.shtml",
+        "publishedAt": "2026-12-15T21:48:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-15T21:50:03.281+08:00",
+    "fetchedAt": "2026-12-15T22:00:03.652+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T02:50:07.000+08:00"
+          "resetAt": "2026-12-16T03:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-15T21:50:06.594+08:00",
+      "fetchedAt": "2026-12-15T22:00:08.037+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-15T21:50:06.601+08:00",
+      "fetchedAt": "2026-12-15T22:00:08.042+08:00",
       "error": null
     }
   }
