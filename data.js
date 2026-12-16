@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T23:50:08.812+08:00",
+  "updatedAt": "2026-12-17T00:00:10.180+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 2.7,
-    "feelsLikeC": -0.3,
-    "humidity": 84,
-    "windKph": 6.2,
+    "tempC": 2.6,
+    "feelsLikeC": -0.4,
+    "humidity": 85,
+    "windKph": 6.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T23:50:08.812+08:00",
+    "observedAt": "2026-12-17T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T00:00:10.180+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "AI如何成为媒体进化动能？这场论坛输出可复制实践路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750058.shtml",
+        "publishedAt": "2026-12-16T23:53:48.000+08:00"
+      },
       {
         "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750059.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
         "publishedAt": "2026-12-16T22:17:51.000+08:00"
-      },
-      {
-        "title": "（近观中国）中美关系“大年”，两国元首四次会晤创造历史",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml",
-        "publishedAt": "2026-12-16T22:12:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T23:50:03.704+08:00",
+    "fetchedAt": "2026-12-17T00:00:02.858+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T04:50:08.000+08:00"
+          "resetAt": "2026-12-17T05:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T23:50:07.600+08:00",
+      "fetchedAt": "2026-12-17T00:00:08.178+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T23:50:07.607+08:00",
+      "fetchedAt": "2026-12-17T00:00:08.185+08:00",
       "error": null
     }
   }
