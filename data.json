@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T21:40:07.071+08:00",
+  "updatedAt": "2026-12-16T21:50:09.210+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.3,
-    "feelsLikeC": 0.2,
-    "humidity": 79,
+    "tempC": 3.2,
+    "feelsLikeC": 0.1,
+    "humidity": 80,
     "windKph": 6.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T21:40:07.071+08:00",
+    "observedAt": "2026-12-16T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T21:50:09.210+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750017.shtml",
-        "publishedAt": "2026-12-16T21:29:12.000+08:00"
+        "title": "2026年广州国际美食节连开七天吃遍全球",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750027.shtml",
+        "publishedAt": "2026-12-16T21:39:49.000+08:00"
       },
       {
-        "title": "上海海港足球俱乐部举行2026赛季总结会 穆斯卡特宣布新赛季将继续执教",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10750015.shtml",
-        "publishedAt": "2026-12-16T21:29:12.000+08:00"
+        "title": "11月中国企业信用水平总体平稳",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750008.shtml",
+        "publishedAt": "2026-12-16T21:38:07.000+08:00"
       },
       {
-        "title": "“骨筋肉并重”传承工作室挂牌 推动岭南骨伤经验传承",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750018.shtml",
-        "publishedAt": "2026-12-16T21:29:10.000+08:00"
+        "title": "广西举办生物制造大会 探索产业出海东盟新路径",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-16/10750002.shtml",
+        "publishedAt": "2026-12-16T21:38:01.000+08:00"
       },
       {
-        "title": "“巨匠之书——20世纪名家版画集特展”在杭州启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750021.shtml",
-        "publishedAt": "2026-12-16T21:29:06.000+08:00"
+        "title": "G20与会多国领导人呼吁以合作破除发展障碍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750032.shtml",
+        "publishedAt": "2026-12-16T21:37:15.000+08:00"
       },
       {
-        "title": "广州入境游持续升温 中医药康养项目受热捧",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750019.shtml",
-        "publishedAt": "2026-12-16T21:29:06.000+08:00"
+        "title": "香港酒店业经营指标向好 专家建议抓紧两大机遇",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750009.shtml",
+        "publishedAt": "2026-12-16T21:36:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T21:40:02.687+08:00",
+    "fetchedAt": "2026-12-16T21:50:03.162+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T02:40:06.000+08:00"
+          "resetAt": "2026-12-17T02:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T21:40:05.790+08:00",
+      "fetchedAt": "2026-12-16T21:50:07.749+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T21:40:05.796+08:00",
+      "fetchedAt": "2026-12-16T21:50:07.756+08:00",
       "error": null
     }
   }
