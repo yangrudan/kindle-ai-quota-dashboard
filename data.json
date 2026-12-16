@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T09:50:07.304+08:00",
+  "updatedAt": "2026-12-16T10:00:09.006+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.4,
-    "feelsLikeC": 0.7,
+    "feelsLikeC": 0.8,
     "humidity": 96,
-    "windKph": 7.1,
+    "windKph": 6.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T09:50:07.304+08:00",
+    "observedAt": "2026-12-16T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T10:00:09.006+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“雪龙2”号与“雪龙”号南极冰区汇合 协同卸货保障内陆科考",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749458.shtml",
-        "publishedAt": "2026-12-16T09:36:26.000+08:00"
+        "title": "驰援甘肃会宁，拼多多首批防寒安置物资已紧急发往灾区",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749460.shtml",
+        "publishedAt": "2026-12-16T09:55:31.000+08:00"
       },
       {
-        "title": "12月16日央行开展535亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749451.shtml",
-        "publishedAt": "2026-12-16T09:36:26.000+08:00"
+        "title": "【这个城市有点潮】湖南岳阳：冬日洞庭湖，迎来“追鸟”季",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214107.shtml",
+        "publishedAt": "2026-12-16T09:54:56.000+08:00"
       },
       {
-        "title": "12月16日人民币对美元中间价报6.7061 上调5个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749448.shtml",
-        "publishedAt": "2026-12-16T09:34:33.000+08:00"
+        "title": "日本在野党痛批高市：“肆意扩军，是一条亡国之路”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749474.shtml",
+        "publishedAt": "2026-12-16T09:54:45.000+08:00"
       },
       {
-        "title": "A股开盘：超4400只个股飘绿，三大指数集体低开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749455.shtml",
-        "publishedAt": "2026-12-16T09:31:55.000+08:00"
+        "title": "从V12到智能科技，奔驰如何延续旗舰车型的豪华价值",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749453.shtml",
+        "publishedAt": "2026-12-16T09:54:15.000+08:00"
       },
       {
-        "title": "拾金不昧不是“免费跑腿”",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749449.shtml",
-        "publishedAt": "2026-12-16T09:31:07.000+08:00"
+        "title": "这个南美国家，一口气和两国断交",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749472.shtml",
+        "publishedAt": "2026-12-16T09:54:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T09:50:02.620+08:00",
+    "fetchedAt": "2026-12-16T10:00:03.028+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 36,
+          "usedPct": 41,
           "resetAt": "2026-12-16T14:19:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 36,
+          "usedPct": 37,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T09:50:06.124+08:00",
+      "fetchedAt": "2026-12-16T10:00:07.925+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T09:50:06.133+08:00",
+      "fetchedAt": "2026-12-16T10:00:07.931+08:00",
       "error": null
     }
   }
