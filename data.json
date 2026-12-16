@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:30:11.796+08:00",
+  "updatedAt": "2026-12-16T18:40:08.597+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T18:30:11.796+08:00",
+    "fetchedAt": "2026-12-16T18:40:08.597+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "四川乐山机场正式通航",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749869.shtml",
+        "publishedAt": "2026-12-16T18:25:56.000+08:00"
+      },
       {
         "title": "四川持续筑牢长江黄河上游生态屏障 美丽河湖建设将超100个",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749881.shtml",
@@ -30,7 +35,7 @@
         "publishedAt": "2026-12-16T18:20:18.000+08:00"
       },
       {
-        "title": "10款取消备案、15款被约谈、26款被通报，这些APP涉诈情况突出！",
+        "title": "工信部公布涉诈情况突出APP名单，10款取消备案、15款被约谈、26款被通报",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
         "publishedAt": "2026-12-16T18:12:25.000+08:00"
       },
@@ -38,14 +43,9 @@
         "title": "中国生物制造产业总规模突破1.25万亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749877.shtml",
         "publishedAt": "2026-12-16T18:09:05.000+08:00"
-      },
-      {
-        "title": "充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749878.shtml",
-        "publishedAt": "2026-12-16T18:06:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T18:30:02.652+08:00",
+    "fetchedAt": "2026-12-16T18:40:03.373+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 85,
-          "resetAt": "2026-12-16T19:21:05.000+08:00"
+          "resetAt": "2026-12-16T19:21:06.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T18:30:07.448+08:00",
+      "fetchedAt": "2026-12-16T18:40:07.444+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T18:30:07.457+08:00",
+      "fetchedAt": "2026-12-16T18:40:07.451+08:00",
       "error": null
     }
   }
