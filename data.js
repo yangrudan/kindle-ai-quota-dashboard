@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T10:00:09.006+08:00",
+  "updatedAt": "2026-12-16T10:10:10.776+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T10:00:09.006+08:00",
+    "fetchedAt": "2026-12-16T10:10:10.776+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "驰援甘肃会宁，拼多多首批防寒安置物资已紧急发往灾区",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749460.shtml",
-        "publishedAt": "2026-12-16T09:55:31.000+08:00"
+        "title": "（年终特稿）一块芯片，带动香港经济跑出新速度",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749479.shtml",
+        "publishedAt": "2026-12-16T10:04:19.000+08:00"
       },
       {
-        "title": "【这个城市有点潮】湖南岳阳：冬日洞庭湖，迎来“追鸟”季",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214107.shtml",
-        "publishedAt": "2026-12-16T09:54:56.000+08:00"
+        "title": "乘机要求拟升级 只有3C认证的充电宝还能带上飞机吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749471.shtml",
+        "publishedAt": "2026-12-16T10:04:07.000+08:00"
       },
       {
-        "title": "日本在野党痛批高市：“肆意扩军，是一条亡国之路”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749474.shtml",
-        "publishedAt": "2026-12-16T09:54:45.000+08:00"
+        "title": "济南市以“四维工作法”破题探索基层专项民主监督新路径",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749464.shtml",
+        "publishedAt": "2026-12-16T10:03:01.000+08:00"
       },
       {
-        "title": "从V12到智能科技，奔驰如何延续旗舰车型的豪华价值",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749453.shtml",
-        "publishedAt": "2026-12-16T09:54:15.000+08:00"
+        "title": "德州中华职教社推动全民阅读走深走实：文润匠心 书香满城",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749459.shtml",
+        "publishedAt": "2026-12-16T10:01:37.000+08:00"
       },
       {
-        "title": "这个南美国家，一口气和两国断交",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749472.shtml",
-        "publishedAt": "2026-12-16T09:54:00.000+08:00"
+        "title": "求职者收到录用通知后辞掉高薪工作却被新公司撤回录用并拉黑 法院判了",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749466.shtml",
+        "publishedAt": "2026-12-16T10:01:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T10:00:03.028+08:00",
+    "fetchedAt": "2026-12-16T10:10:02.885+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 41,
+          "usedPct": 47,
           "resetAt": "2026-12-16T14:19:05.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T10:00:07.925+08:00",
+      "fetchedAt": "2026-12-16T10:10:07.416+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T10:00:07.931+08:00",
+      "fetchedAt": "2026-12-16T10:10:07.421+08:00",
       "error": null
     }
   }
