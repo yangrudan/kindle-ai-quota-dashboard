@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T06:10:12.153+08:00",
+  "updatedAt": "2026-12-17T06:20:08.453+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 0.9,
     "feelsLikeC": -2.4,
-    "humidity": 91,
-    "windKph": 7.2,
+    "humidity": 90,
+    "windKph": 7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T06:10:12.153+08:00",
+    "observedAt": "2026-12-17T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T06:20:08.453+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“反弹道导弹联盟”会议在巴黎举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml",
+        "publishedAt": "2026-12-17T06:17:31.000+08:00"
+      },
+      {
+        "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+        "publishedAt": "2026-12-17T06:16:25.000+08:00"
+      },
+      {
+        "title": "俄乌两天交换2004名被俘军人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml",
+        "publishedAt": "2026-12-17T06:14:21.000+08:00"
+      },
+      {
+        "title": "三大政策性银行 集体发声",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
+        "publishedAt": "2026-12-17T06:10:43.000+08:00"
+      },
+      {
         "title": "国际足联维持2030年世界杯48支参赛队规模",
         "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750069.shtml",
         "publishedAt": "2026-12-17T00:54:38.000+08:00"
-      },
-      {
-        "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
-        "publishedAt": "2026-12-17T00:30:28.000+08:00"
-      },
-      {
-        "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml",
-        "publishedAt": "2026-12-17T00:29:44.000+08:00"
-      },
-      {
-        "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml",
-        "publishedAt": "2026-12-17T00:27:26.000+08:00"
-      },
-      {
-        "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml",
-        "publishedAt": "2026-12-17T00:22:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T06:10:02.822+08:00",
+    "fetchedAt": "2026-12-17T06:20:03.097+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T11:10:08.000+08:00"
+          "resetAt": "2026-12-17T11:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T06:10:07.012+08:00",
+      "fetchedAt": "2026-12-17T06:20:07.145+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T06:10:07.019+08:00",
+      "fetchedAt": "2026-12-17T06:20:07.154+08:00",
       "error": null
     }
   }
