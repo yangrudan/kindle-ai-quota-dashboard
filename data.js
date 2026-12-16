@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T23:00:09.739+08:00",
+  "updatedAt": "2026-12-16T23:10:08.579+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T23:00:09.739+08:00",
+    "fetchedAt": "2026-12-16T23:10:08.579+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "麦家：文学和新闻本是一体同源",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750057.shtml",
+        "publishedAt": "2026-12-16T23:01:35.000+08:00"
+      },
       {
         "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750022.shtml",
         "publishedAt": "2026-12-16T22:07:20.000+08:00"
-      },
-      {
-        "title": "纪录片《同心而行｜侠骨与长路》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750033.shtml",
-        "publishedAt": "2026-12-16T22:06:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T23:00:03.545+08:00",
+    "fetchedAt": "2026-12-16T23:10:03.186+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T04:00:09.000+08:00"
+          "resetAt": "2026-12-17T04:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T23:00:08.324+08:00",
+      "fetchedAt": "2026-12-16T23:10:07.537+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T23:00:08.331+08:00",
+      "fetchedAt": "2026-12-16T23:10:07.543+08:00",
       "error": null
     }
   }
