@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T18:10:12.136+08:00",
+  "updatedAt": "2026-12-16T18:20:09.121+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.7,
-    "feelsLikeC": 1.6,
+    "tempC": 4.6,
+    "feelsLikeC": 1.4,
     "humidity": 77,
-    "windKph": 7.7,
+    "windKph": 7.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T18:10:12.136+08:00",
+    "observedAt": "2026-12-16T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T18:20:09.121+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "10款取消备案、15款被约谈、26款被通报，这些APP涉诈情况突出！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749887.shtml",
+        "publishedAt": "2026-12-16T18:12:25.000+08:00"
+      },
+      {
+        "title": "中国生物制造产业总规模突破1.25万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749877.shtml",
+        "publishedAt": "2026-12-16T18:09:05.000+08:00"
+      },
+      {
+        "title": "充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749878.shtml",
+        "publishedAt": "2026-12-16T18:06:39.000+08:00"
+      },
+      {
+        "title": "韩国11月就业人数增幅创5个月来新低",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749856.shtml",
+        "publishedAt": "2026-12-16T18:05:41.000+08:00"
+      },
+      {
         "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749875.shtml",
         "publishedAt": "2026-12-16T18:01:57.000+08:00"
-      },
-      {
-        "title": "合肥雪后寒意浓 动物御寒各有“招”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749874.shtml",
-        "publishedAt": "2026-12-16T18:00:57.000+08:00"
-      },
-      {
-        "title": "台湾退休教师区桂芝痛批“去中国化”课纲：让岛内学生分不清刘邦和刘备",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749840.shtml",
-        "publishedAt": "2026-12-16T17:48:22.000+08:00"
-      },
-      {
-        "title": "辽宁铁岭立足区位优势打造区港直通模式",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749859.shtml",
-        "publishedAt": "2026-12-16T17:48:14.000+08:00"
-      },
-      {
-        "title": "消费税调整不是涨价，不必闻税色变",
-        "url": "http://www.chinanews.com.cn/cj/shipin/2026/12-16/news1078106.shtml",
-        "publishedAt": "2026-12-16T17:47:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T18:10:02.995+08:00",
+    "fetchedAt": "2026-12-16T18:20:03.319+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T18:10:08.651+08:00",
+      "fetchedAt": "2026-12-16T18:20:08.088+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T18:10:08.656+08:00",
+      "fetchedAt": "2026-12-16T18:20:08.093+08:00",
       "error": null
     }
   }
