@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:30:08.872+08:00",
+  "updatedAt": "2026-12-16T16:40:14.952+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T16:30:08.872+08:00",
+    "fetchedAt": "2026-12-16T16:40:14.952+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "印度矿难已致18人遇难 约40人仍被困井下",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml",
+        "publishedAt": "2026-12-16T16:30:04.000+08:00"
+      },
+      {
+        "title": "小木薯变身“同心薯”归侨少数民族聚居村结出致富果",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749762.shtml",
+        "publishedAt": "2026-12-16T16:29:32.000+08:00"
+      },
+      {
+        "title": "（台海观澜）厦门同安：种业连通两岸 良种“有来有往”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749755.shtml",
+        "publishedAt": "2026-12-16T16:29:14.000+08:00"
+      },
+      {
+        "title": "长光卫星9星下线：新型卫星具备AI算法在轨更新能力",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749756.shtml",
+        "publishedAt": "2026-12-16T16:29:04.000+08:00"
+      },
+      {
         "title": "长春大冬会倒计时30天：志愿者誓师出征",
         "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749781.shtml",
         "publishedAt": "2026-12-16T16:25:46.000+08:00"
-      },
-      {
-        "title": "云南：“新阶层·建设力” 何以在边疆基层回响（二）",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749751.shtml",
-        "publishedAt": "2026-12-16T16:23:40.000+08:00"
-      },
-      {
-        "title": "浙江省“乡村旅游看浙江”主题活动在丽水莲都举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749749.shtml",
-        "publishedAt": "2026-12-16T16:23:12.000+08:00"
-      },
-      {
-        "title": "（走进中国乡村）贵州织金：小南瓜“链”上国际大市场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749750.shtml",
-        "publishedAt": "2026-12-16T16:22:58.000+08:00"
-      },
-      {
-        "title": "台盟十一届五中全会在京召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749748.shtml",
-        "publishedAt": "2026-12-16T16:21:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T16:30:03.096+08:00",
+    "fetchedAt": "2026-12-16T16:40:03.312+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T16:30:07.853+08:00",
+      "fetchedAt": "2026-12-16T16:40:13.860+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T16:30:07.863+08:00",
+      "fetchedAt": "2026-12-16T16:40:13.870+08:00",
       "error": null
     }
   }
