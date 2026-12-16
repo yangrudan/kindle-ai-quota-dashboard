@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T08:40:08.954+08:00",
+  "updatedAt": "2026-12-16T08:50:08.310+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3.2,
     "feelsLikeC": 0.1,
     "humidity": 96,
-    "windKph": 9,
+    "windKph": 9.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T08:40:08.954+08:00",
+    "observedAt": "2026-12-16T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T08:50:08.310+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749440.shtml",
+        "publishedAt": "2026-12-16T08:43:47.000+08:00"
+      },
       {
         "title": "17至19日黄河以南还有雨雪冰冻天气 全国大部地区气温偏低",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749437.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "这门生意，让中国城市集体“上头”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749429.shtml",
         "publishedAt": "2026-12-16T08:02:38.000+08:00"
-      },
-      {
-        "title": "习言道｜人工智能不能成为“富国和富人的游戏”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749417.shtml",
-        "publishedAt": "2026-12-16T08:02:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T08:40:03.543+08:00",
+    "fetchedAt": "2026-12-16T08:50:02.525+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T13:40:08.000+08:00"
+          "resetAt": "2026-12-16T13:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T08:40:07.898+08:00",
+      "fetchedAt": "2026-12-16T08:50:06.882+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T08:40:07.907+08:00",
+      "fetchedAt": "2026-12-16T08:50:06.889+08:00",
       "error": null
     }
   }
