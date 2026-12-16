@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T16:40:14.952+08:00",
+  "updatedAt": "2026-12-16T16:50:19.439+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.3,
-    "feelsLikeC": 2.1,
+    "tempC": 5.2,
+    "feelsLikeC": 1.9,
     "humidity": 74,
-    "windKph": 8.3,
+    "windKph": 8.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T16:40:14.952+08:00",
+    "observedAt": "2026-12-16T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T16:50:19.439+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "印度矿难已致18人遇难 约40人仍被困井下",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749775.shtml",
-        "publishedAt": "2026-12-16T16:30:04.000+08:00"
+        "title": "1-10月福建啤酒进口劲增超2成",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-16/10749771.shtml",
+        "publishedAt": "2026-12-16T16:40:45.000+08:00"
       },
       {
-        "title": "小木薯变身“同心薯”归侨少数民族聚居村结出致富果",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749762.shtml",
-        "publishedAt": "2026-12-16T16:29:32.000+08:00"
+        "title": "四川乐山机场正式通航 首架航班平稳落地",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749776.shtml",
+        "publishedAt": "2026-12-16T16:39:16.000+08:00"
       },
       {
-        "title": "（台海观澜）厦门同安：种业连通两岸 良种“有来有往”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749755.shtml",
-        "publishedAt": "2026-12-16T16:29:14.000+08:00"
+        "title": "清华两岸论坛——“共议两岸未来”交流研讨活动在北京举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749774.shtml",
+        "publishedAt": "2026-12-16T16:38:16.000+08:00"
       },
       {
-        "title": "长光卫星9星下线：新型卫星具备AI算法在轨更新能力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749756.shtml",
-        "publishedAt": "2026-12-16T16:29:04.000+08:00"
+        "title": "取暖医疗餐饮保障到位 记者探访会宁震中安置点",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749772.shtml",
+        "publishedAt": "2026-12-16T16:37:44.000+08:00"
       },
       {
-        "title": "长春大冬会倒计时30天：志愿者誓师出征",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749781.shtml",
-        "publishedAt": "2026-12-16T16:25:46.000+08:00"
+        "title": "国台办：欢迎更多台湾文艺界人士参与中华文艺事业",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749765.shtml",
+        "publishedAt": "2026-12-16T16:37:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T16:40:03.312+08:00",
+    "fetchedAt": "2026-12-16T16:50:04.596+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 85,
-          "resetAt": "2026-12-16T19:21:05.000+08:00"
+          "resetAt": "2026-12-16T19:21:06.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T16:40:13.860+08:00",
+      "fetchedAt": "2026-12-16T16:50:15.604+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T16:40:13.870+08:00",
+      "fetchedAt": "2026-12-16T16:50:15.611+08:00",
       "error": null
     }
   }
