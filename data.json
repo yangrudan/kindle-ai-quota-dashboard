@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T16:50:19.439+08:00",
+  "updatedAt": "2026-12-16T17:00:12.048+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.2,
-    "feelsLikeC": 1.9,
-    "humidity": 74,
-    "windKph": 8.7,
+    "tempC": 5,
+    "feelsLikeC": 1.7,
+    "humidity": 75,
+    "windKph": 8.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T16:50:19.439+08:00",
+    "observedAt": "2026-12-16T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T17:00:12.048+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "1-10月福建啤酒进口劲增超2成",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-16/10749771.shtml",
-        "publishedAt": "2026-12-16T16:40:45.000+08:00"
+        "title": "国家药监局批准1类创新药上市",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749810.shtml",
+        "publishedAt": "2026-12-16T16:58:11.000+08:00"
       },
       {
-        "title": "四川乐山机场正式通航 首架航班平稳落地",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749776.shtml",
-        "publishedAt": "2026-12-16T16:39:16.000+08:00"
+        "title": "香江观澜：驻港公司和初创企业数量齐升 香港彰显营商与创新活力",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749805.shtml",
+        "publishedAt": "2026-12-16T16:56:39.000+08:00"
       },
       {
-        "title": "清华两岸论坛——“共议两岸未来”交流研讨活动在北京举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749774.shtml",
-        "publishedAt": "2026-12-16T16:38:16.000+08:00"
+        "title": "应急管理部公布一批“厂中厂”“园中园”严格执法典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749803.shtml",
+        "publishedAt": "2026-12-16T16:56:33.000+08:00"
       },
       {
-        "title": "取暖医疗餐饮保障到位 记者探访会宁震中安置点",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749772.shtml",
-        "publishedAt": "2026-12-16T16:37:44.000+08:00"
+        "title": "中西部农村“快递进村”问题，国家邮政局有回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749811.shtml",
+        "publishedAt": "2026-12-16T16:56:17.000+08:00"
       },
       {
-        "title": "国台办：欢迎更多台湾文艺界人士参与中华文艺事业",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749765.shtml",
-        "publishedAt": "2026-12-16T16:37:08.000+08:00"
+        "title": "中国红十字会总会向甘肃地震灾区追加调拨救灾物资 派出救援队伍",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749801.shtml",
+        "publishedAt": "2026-12-16T16:55:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T16:50:04.596+08:00",
+    "fetchedAt": "2026-12-16T17:00:04.126+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T16:50:15.604+08:00",
+      "fetchedAt": "2026-12-16T17:00:09.874+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T16:50:15.611+08:00",
+      "fetchedAt": "2026-12-16T17:00:09.880+08:00",
       "error": null
     }
   }
