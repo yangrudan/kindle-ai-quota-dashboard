@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T10:10:10.776+08:00",
+  "updatedAt": "2026-12-16T10:20:08.431+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.4,
-    "feelsLikeC": 0.8,
-    "humidity": 96,
-    "windKph": 6.5,
+    "tempC": 3.5,
+    "feelsLikeC": 0.9,
+    "humidity": 95,
+    "windKph": 6.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T10:10:10.776+08:00",
+    "observedAt": "2026-12-16T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T10:20:08.431+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "会宁5.8级地震抗震救灾工作有序推进",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749482.shtml",
+        "publishedAt": "2026-12-16T10:09:15.000+08:00"
+      },
       {
         "title": "（年终特稿）一块芯片，带动香港经济跑出新速度",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749479.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "德州中华职教社推动全民阅读走深走实：文润匠心 书香满城",
         "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749459.shtml",
         "publishedAt": "2026-12-16T10:01:37.000+08:00"
-      },
-      {
-        "title": "求职者收到录用通知后辞掉高薪工作却被新公司撤回录用并拉黑 法院判了",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749466.shtml",
-        "publishedAt": "2026-12-16T10:01:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T10:10:02.885+08:00",
+    "fetchedAt": "2026-12-16T10:20:02.711+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 47,
+          "usedPct": 49,
           "resetAt": "2026-12-16T14:19:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 37,
+          "usedPct": 38,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T10:10:07.416+08:00",
+      "fetchedAt": "2026-12-16T10:20:07.472+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T10:10:07.421+08:00",
+      "fetchedAt": "2026-12-16T10:20:07.481+08:00",
       "error": null
     }
   }
