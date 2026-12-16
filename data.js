@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T12:40:09.172+08:00",
+  "updatedAt": "2026-12-16T12:50:08.974+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.2,
-    "feelsLikeC": 2,
-    "humidity": 77,
-    "windKph": 8.7,
+    "tempC": 5.3,
+    "feelsLikeC": 2.2,
+    "humidity": 76,
+    "windKph": 8.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T12:40:09.173+08:00",
+    "observedAt": "2026-12-16T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T12:50:08.974+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多拉尔宣言（摘译）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749572.shtml",
+        "publishedAt": "2026-12-16T12:41:02.000+08:00"
+      },
       {
         "title": "A股午评：大反转，三大指数集体收涨，超2200只个股飘红",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749571.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "甘肃会宁5.8级地震应急指挥部：暂缓接收捐赠物资工作",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749569.shtml",
         "publishedAt": "2026-12-16T12:11:42.000+08:00"
-      },
-      {
-        "title": "江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml",
-        "publishedAt": "2026-12-16T12:02:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T12:40:02.963+08:00",
+    "fetchedAt": "2026-12-16T12:50:03.130+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T12:40:08.024+08:00",
+      "fetchedAt": "2026-12-16T12:50:07.666+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T12:40:08.029+08:00",
+      "fetchedAt": "2026-12-16T12:50:07.671+08:00",
       "error": null
     }
   }
