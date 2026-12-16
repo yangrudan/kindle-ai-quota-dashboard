@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T06:20:08.453+08:00",
+  "updatedAt": "2026-12-17T06:30:08.507+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 0.9,
-    "feelsLikeC": -2.4,
+    "feelsLikeC": -2.3,
     "humidity": 90,
-    "windKph": 7,
+    "windKph": 6.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T06:20:08.453+08:00",
+    "observedAt": "2026-12-17T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T06:30:08.507+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "塞尔维亚军工厂大火已被扑灭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml",
+        "publishedAt": "2026-12-17T06:21:02.000+08:00"
+      },
       {
         "title": "“反弹道导弹联盟”会议在巴黎举行",
         "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml",
@@ -38,14 +43,9 @@
         "title": "三大政策性银行 集体发声",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
         "publishedAt": "2026-12-17T06:10:43.000+08:00"
-      },
-      {
-        "title": "国际足联维持2030年世界杯48支参赛队规模",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750069.shtml",
-        "publishedAt": "2026-12-17T00:54:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T06:20:03.097+08:00",
+    "fetchedAt": "2026-12-17T06:30:03.242+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T11:20:08.000+08:00"
+          "resetAt": "2026-12-17T11:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T06:20:07.145+08:00",
+      "fetchedAt": "2026-12-17T06:30:07.366+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T06:20:07.154+08:00",
+      "fetchedAt": "2026-12-17T06:30:07.371+08:00",
       "error": null
     }
   }
