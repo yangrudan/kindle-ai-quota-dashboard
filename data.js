@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T11:00:08.746+08:00",
+  "updatedAt": "2026-12-16T11:10:09.949+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T11:00:08.746+08:00",
+    "fetchedAt": "2026-12-16T11:10:09.949+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办“点赞”南非标注“中国台湾”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749536.shtml",
-        "publishedAt": "2026-12-16T10:56:00.000+08:00"
+        "title": "印度东部煤矿爆炸已致7人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749533.shtml",
+        "publishedAt": "2026-12-16T11:03:36.000+08:00"
       },
       {
-        "title": "共享平台“假退款”涉嫌违法违规",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749522.shtml",
-        "publishedAt": "2026-12-16T10:55:58.000+08:00"
+        "title": "吉林省委常委、统战部部长邱江被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749537.shtml",
+        "publishedAt": "2026-12-16T11:02:54.000+08:00"
       },
       {
-        "title": "“未来建立在信任、互补与共同利益之上”——访法国丝路商学院院长阿祖莱",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749534.shtml",
-        "publishedAt": "2026-12-16T10:54:58.000+08:00"
+        "title": "新思想引领新征程·南疆新貌丨破局启新势 南疆日日新",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749465.shtml",
+        "publishedAt": "2026-12-16T11:02:34.000+08:00"
       },
       {
-        "title": "在迈阿密，感受中国分量（记者手记）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749475.shtml",
-        "publishedAt": "2026-12-16T10:52:44.000+08:00"
+        "title": "12月15日，《国宝时刻（第二季）》精彩启幕！",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749521.shtml",
+        "publishedAt": "2026-12-16T11:02:10.000+08:00"
       },
       {
-        "title": "经济全球化仍是时代大势",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-16/10749530.shtml",
-        "publishedAt": "2026-12-16T10:52:36.000+08:00"
+        "title": "哥伦比亚学者：中国提出的倡议有助于凝聚国际共识",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749525.shtml",
+        "publishedAt": "2026-12-16T11:01:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T11:00:02.973+08:00",
+    "fetchedAt": "2026-12-16T11:10:02.719+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 49,
+          "usedPct": 63,
           "resetAt": "2026-12-16T14:19:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 38,
+          "usedPct": 40,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T11:00:07.691+08:00",
+      "fetchedAt": "2026-12-16T11:10:08.716+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T11:00:07.700+08:00",
+      "fetchedAt": "2026-12-16T11:10:08.725+08:00",
       "error": null
     }
   }
