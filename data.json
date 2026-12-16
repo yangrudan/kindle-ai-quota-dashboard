@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:00:08.007+08:00",
+  "updatedAt": "2026-12-16T12:10:08.947+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T12:00:08.007+08:00",
+    "fetchedAt": "2026-12-16T12:10:08.947+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江西抚州交通事故致6死 警方通报：排除酒驾毒驾嫌疑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749564.shtml",
+        "publishedAt": "2026-12-16T12:02:27.000+08:00"
+      },
       {
         "title": "从中华优秀传统文化中汲取养分涵养党性",
         "url": "https://www.chinanews.com.cn/ll/2026/12-16/10749551.shtml",
@@ -38,14 +43,9 @@
         "title": "江西发布首批“产业+国别”法律风险防范指南",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749561.shtml",
         "publishedAt": "2026-12-16T11:46:47.000+08:00"
-      },
-      {
-        "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749559.shtml",
-        "publishedAt": "2026-12-16T11:46:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T12:00:02.802+08:00",
+    "fetchedAt": "2026-12-16T12:10:03.262+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T12:00:06.948+08:00",
+      "fetchedAt": "2026-12-16T12:10:07.615+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T12:00:06.956+08:00",
+      "fetchedAt": "2026-12-16T12:10:07.624+08:00",
       "error": null
     }
   }
