@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T07:00:08.303+08:00",
+  "updatedAt": "2026-12-17T07:10:09.079+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T07:00:08.303+08:00",
+    "fetchedAt": "2026-12-17T07:10:09.080+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
+        "publishedAt": "2026-12-17T06:55:43.000+08:00"
+      },
       {
         "title": "塞尔维亚军工厂大火已被扑灭",
         "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "俄乌两天交换2004名被俘军人",
         "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml",
         "publishedAt": "2026-12-17T06:14:21.000+08:00"
-      },
-      {
-        "title": "三大政策性银行 集体发声",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
-        "publishedAt": "2026-12-17T06:10:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T07:00:03.075+08:00",
+    "fetchedAt": "2026-12-17T07:10:03.540+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T12:00:08.000+08:00"
+          "resetAt": "2026-12-17T12:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T07:00:06.388+08:00",
+      "fetchedAt": "2026-12-17T07:10:07.574+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T07:00:06.391+08:00",
+      "fetchedAt": "2026-12-17T07:10:07.582+08:00",
       "error": null
     }
   }
