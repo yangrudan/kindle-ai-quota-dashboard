@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T20:20:09.671+08:00",
+  "updatedAt": "2026-12-16T20:30:08.244+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.1,
-    "feelsLikeC": 1.3,
+    "tempC": 3.5,
+    "feelsLikeC": 0.5,
     "humidity": 78,
-    "windKph": 4.8,
+    "windKph": 6.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T20:20:09.672+08:00",
+    "observedAt": "2026-12-16T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T20:30:08.245+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "巴西青田慈善总会向巴幼儿园捐赠",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-16/10749970.shtml",
+        "publishedAt": "2026-12-16T20:23:39.000+08:00"
+      },
+      {
+        "title": "青海构建两级联动示范体系 探索高原城市更新路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749969.shtml",
+        "publishedAt": "2026-12-16T20:22:46.000+08:00"
+      },
+      {
+        "title": "上海戏剧学院原创融合音乐剧《我是我的颜色》开启校园公演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749968.shtml",
+        "publishedAt": "2026-12-16T20:21:54.000+08:00"
+      },
+      {
+        "title": "青海“十五五”全面推进城市更新 打造高原宜居韧性城市",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749967.shtml",
+        "publishedAt": "2026-12-16T20:21:04.000+08:00"
+      },
+      {
         "title": "天津蓟州：全链条守护越冬候鸟家园",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749966.shtml",
         "publishedAt": "2026-12-16T20:18:44.000+08:00"
-      },
-      {
-        "title": "重庆璧山集中签约13项场景合作项目 覆盖具身智能等领域",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749964.shtml",
-        "publishedAt": "2026-12-16T20:18:08.000+08:00"
-      },
-      {
-        "title": "晋陕蒙新五家煤炭交易机构深化区域协作 助力全国统一大市场建设",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749963.shtml",
-        "publishedAt": "2026-12-16T20:17:22.000+08:00"
-      },
-      {
-        "title": "“万水千山遇知音” 中乌艺术交流展在重庆开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749962.shtml",
-        "publishedAt": "2026-12-16T20:16:10.000+08:00"
-      },
-      {
-        "title": "桂林资源雾凇引客约8000人 柳州受结冰影响多路段交通管制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749961.shtml",
-        "publishedAt": "2026-12-16T20:14:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T20:20:03.901+08:00",
+    "fetchedAt": "2026-12-16T20:30:03.170+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T01:20:09.000+08:00"
+          "resetAt": "2026-12-17T01:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T20:20:08.498+08:00",
+      "fetchedAt": "2026-12-16T20:30:06.902+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T20:20:08.505+08:00",
+      "fetchedAt": "2026-12-16T20:30:06.905+08:00",
       "error": null
     }
   }
