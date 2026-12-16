@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T13:20:09.015+08:00",
+  "updatedAt": "2026-12-16T13:30:07.995+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.6,
     "feelsLikeC": 2.5,
-    "humidity": 74,
+    "humidity": 73,
     "windKph": 7.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T13:20:09.015+08:00",
+    "observedAt": "2026-12-16T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T13:30:07.995+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "辽宁抚顺市召开各民主党派市委会、无党派人士民主监督工作座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749616.shtml",
+        "publishedAt": "2026-12-16T13:25:54.000+08:00"
+      },
+      {
+        "title": "国台办推荐台胞来大陆体验冰雪活动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749611.shtml",
+        "publishedAt": "2026-12-16T13:17:53.000+08:00"
+      },
       {
         "title": "国台办回应郑丽文涉“九合一”选举谈话",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749610.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749602.shtml",
         "publishedAt": "2026-12-16T13:12:15.000+08:00"
-      },
-      {
-        "title": "我国设置国家高原病医学中心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749594.shtml",
-        "publishedAt": "2026-12-16T13:05:07.000+08:00"
-      },
-      {
-        "title": "吉林省委常委、统战部部长邱江任上被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749583.shtml",
-        "publishedAt": "2026-12-16T13:01:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T13:20:03.309+08:00",
+    "fetchedAt": "2026-12-16T13:30:02.804+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T13:20:07.904+08:00",
+      "fetchedAt": "2026-12-16T13:30:06.685+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T13:20:07.914+08:00",
+      "fetchedAt": "2026-12-16T13:30:06.689+08:00",
       "error": null
     }
   }
