@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:30:08.866+08:00",
+  "updatedAt": "2026-12-16T21:40:07.071+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T21:30:08.866+08:00",
+    "fetchedAt": "2026-12-16T21:40:07.071+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“澜湄民心相通——中柬音乐交流专场”活动在金边举行",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214201.shtml",
-        "publishedAt": "2026-12-16T21:22:25.000+08:00"
+        "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750017.shtml",
+        "publishedAt": "2026-12-16T21:29:12.000+08:00"
       },
       {
-        "title": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml",
-        "publishedAt": "2026-12-16T21:14:29.000+08:00"
+        "title": "上海海港足球俱乐部举行2026赛季总结会 穆斯卡特宣布新赛季将继续执教",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10750015.shtml",
+        "publishedAt": "2026-12-16T21:29:12.000+08:00"
       },
       {
-        "title": "广西残特奥会“折翼天使”同场竞技",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749990.shtml",
-        "publishedAt": "2026-12-16T21:12:09.000+08:00"
+        "title": "“骨筋肉并重”传承工作室挂牌 推动岭南骨伤经验传承",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750018.shtml",
+        "publishedAt": "2026-12-16T21:29:10.000+08:00"
       },
       {
-        "title": "青海日月山雪景如画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749981.shtml",
-        "publishedAt": "2026-12-16T21:11:47.000+08:00"
+        "title": "“巨匠之书——20世纪名家版画集特展”在杭州启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10750021.shtml",
+        "publishedAt": "2026-12-16T21:29:06.000+08:00"
       },
       {
-        "title": "冬日郑州现“金光穿洞”景观",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749980.shtml",
-        "publishedAt": "2026-12-16T21:11:27.000+08:00"
+        "title": "广州入境游持续升温 中医药康养项目受热捧",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750019.shtml",
+        "publishedAt": "2026-12-16T21:29:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T21:30:03.261+08:00",
+    "fetchedAt": "2026-12-16T21:40:02.687+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T02:30:08.000+08:00"
+          "resetAt": "2026-12-17T02:40:06.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T21:30:07.501+08:00",
+      "fetchedAt": "2026-12-16T21:40:05.790+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T21:30:07.506+08:00",
+      "fetchedAt": "2026-12-16T21:40:05.796+08:00",
       "error": null
     }
   }
