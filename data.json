@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T19:40:09.758+08:00",
+  "updatedAt": "2026-12-16T19:50:08.463+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 4.2,
-    "feelsLikeC": 1.2,
+    "feelsLikeC": 1.4,
     "humidity": 78,
-    "windKph": 6.4,
+    "windKph": 5.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T19:40:09.758+08:00",
+    "observedAt": "2026-12-16T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T19:50:08.464+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "平陆运河桥梁拆建技术摘得茅以升交通运输科学技术奖一等奖",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749923.shtml",
-        "publishedAt": "2026-12-16T19:35:48.000+08:00"
+        "title": "四川部署医疗保障“十五五”重点任务 将推动长期护理保险覆盖全部统筹区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749943.shtml",
+        "publishedAt": "2026-12-16T19:42:26.000+08:00"
       },
       {
-        "title": "昆明至新加坡航线客流持续升温 东航加密至每日4班",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749926.shtml",
-        "publishedAt": "2026-12-16T19:35:40.000+08:00"
+        "title": "社科青年重走长征路 | 跨越时空的会师",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749937.shtml",
+        "publishedAt": "2026-12-16T19:41:56.000+08:00"
       },
       {
-        "title": "疆电送川渝±800千伏塔里木换流站四通一平暨配套750千伏工程开工",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749925.shtml",
-        "publishedAt": "2026-12-16T19:35:40.000+08:00"
+        "title": "寒潮影响广东 粤北瑶乡迎今冬首场雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749915.shtml",
+        "publishedAt": "2026-12-16T19:41:28.000+08:00"
       },
       {
-        "title": "四川眉山为李政烈士举行安葬仪式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749927.shtml",
-        "publishedAt": "2026-12-16T19:34:36.000+08:00"
+        "title": "平陆运河“桥头堡”西津水利枢纽二线船闸通航四年过货量超亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749884.shtml",
+        "publishedAt": "2026-12-16T19:40:42.000+08:00"
       },
       {
-        "title": "全国首个市（州）级水权交易服务分中心在云南大理授牌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749928.shtml",
-        "publishedAt": "2026-12-16T19:34:34.000+08:00"
+        "title": "香港公布首批非遗代表作名录项目传承人 21人和15个群体入选",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749916.shtml",
+        "publishedAt": "2026-12-16T19:39:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T19:40:03.466+08:00",
+    "fetchedAt": "2026-12-16T19:50:02.800+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T00:40:09.000+08:00"
+          "resetAt": "2026-12-17T00:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T19:40:07.838+08:00",
+      "fetchedAt": "2026-12-16T19:50:06.800+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T19:40:07.847+08:00",
+      "fetchedAt": "2026-12-16T19:50:06.807+08:00",
       "error": null
     }
   }
