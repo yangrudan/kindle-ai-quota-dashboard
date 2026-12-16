@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T08:00:09.361+08:00",
+  "updatedAt": "2026-12-16T08:10:08.743+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T08:00:09.361+08:00",
+    "fetchedAt": "2026-12-16T08:10:08.743+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "习近平同美国总统特朗普举行会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749424.shtml",
-        "publishedAt": "2026-12-16T07:46:26.000+08:00"
+        "title": "车企第二增长曲线如何顺利达成？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749430.shtml",
+        "publishedAt": "2026-12-16T08:05:35.000+08:00"
       },
       {
-        "title": "年轻职场人为啥爱上“旅游兴趣班”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749428.shtml",
-        "publishedAt": "2026-12-16T07:45:28.000+08:00"
+        "title": "这门生意，让中国城市集体“上头”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749429.shtml",
+        "publishedAt": "2026-12-16T08:02:38.000+08:00"
       },
       {
-        "title": "一张AI账单，折射人工智能消费新趋势",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749426.shtml",
-        "publishedAt": "2026-12-16T07:43:57.000+08:00"
+        "title": "南非11月通胀率升至5.4% 创近三年新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749405.shtml",
+        "publishedAt": "2026-12-16T08:00:16.000+08:00"
+      },
+      {
+        "title": "欧盟在西非萨赫勒地区发起安全与防务倡议",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749402.shtml",
+        "publishedAt": "2026-12-16T07:59:26.000+08:00"
       },
       {
         "title": "习近平会见巴西总统卢拉",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-16/1214105.shtml",
-        "publishedAt": "2026-12-16T07:42:35.000+08:00"
-      },
-      {
-        "title": "治了几十年沙，特意“留”了13万亩沙漠 为啥？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749423.shtml",
-        "publishedAt": "2026-12-16T07:41:07.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749427.shtml",
+        "publishedAt": "2026-12-16T07:51:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T08:00:03.599+08:00",
+    "fetchedAt": "2026-12-16T08:10:03.420+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T13:00:09.000+08:00"
+          "resetAt": "2026-12-16T13:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T08:00:08.406+08:00",
+      "fetchedAt": "2026-12-16T08:10:07.442+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T08:00:08.414+08:00",
+      "fetchedAt": "2026-12-16T08:10:07.450+08:00",
       "error": null
     }
   }
