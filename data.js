@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T09:10:08.461+08:00",
+  "updatedAt": "2026-12-16T09:20:08.497+08:00",
   "weather": {
     "ok": true,
-    "description": "阵雨",
+    "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.2,
-    "feelsLikeC": 0.1,
+    "tempC": 3.3,
+    "feelsLikeC": 0.4,
     "humidity": 96,
-    "windKph": 9.3,
+    "windKph": 8.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T09:10:08.461+08:00",
+    "observedAt": "2026-12-16T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T09:20:08.497+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "长江沿线雨雪暂歇 17日起新一轮雨雪冰冻天气将影响南方地区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749443.shtml",
+        "publishedAt": "2026-12-16T09:12:58.000+08:00"
+      },
+      {
+        "title": "大闸蟹市场“崩盘”？真相来了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749445.shtml",
+        "publishedAt": "2026-12-16T09:07:58.000+08:00"
+      },
+      {
+        "title": "消费税征收环节调整释放消费潜能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749442.shtml",
+        "publishedAt": "2026-12-16T09:03:58.000+08:00"
+      },
       {
         "title": "习近平：持续加强全球能源合作 共创清洁美丽的世界",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749432.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749431.shtml",
         "publishedAt": "2026-12-16T08:57:43.000+08:00"
-      },
-      {
-        "title": "新华图讯丨习近平同美国总统特朗普举行会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749441.shtml",
-        "publishedAt": "2026-12-16T08:54:19.000+08:00"
-      },
-      {
-        "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749440.shtml",
-        "publishedAt": "2026-12-16T08:43:47.000+08:00"
-      },
-      {
-        "title": "17至19日黄河以南还有雨雪冰冻天气 全国大部地区气温偏低",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749437.shtml",
-        "publishedAt": "2026-12-16T08:33:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T09:10:02.934+08:00",
+    "fetchedAt": "2026-12-16T09:20:03.223+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-16T14:10:08.000+08:00"
+          "usedPct": 11,
+          "resetAt": "2026-12-16T14:19:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 30,
+          "usedPct": 32,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T09:10:07.130+08:00",
+      "fetchedAt": "2026-12-16T09:20:07.518+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T09:10:07.139+08:00",
+      "fetchedAt": "2026-12-16T09:20:07.521+08:00",
       "error": null
     }
   }
