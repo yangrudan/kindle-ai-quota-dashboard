@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T18:00:11.012+08:00",
+  "updatedAt": "2026-12-16T18:10:12.136+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 4.7,
-    "feelsLikeC": 1.5,
+    "feelsLikeC": 1.6,
     "humidity": 77,
     "windKph": 7.7,
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T18:00:11.012+08:00",
+    "fetchedAt": "2026-12-16T18:10:12.136+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749875.shtml",
+        "publishedAt": "2026-12-16T18:01:57.000+08:00"
+      },
+      {
+        "title": "合肥雪后寒意浓 动物御寒各有“招”",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749874.shtml",
+        "publishedAt": "2026-12-16T18:00:57.000+08:00"
+      },
       {
         "title": "台湾退休教师区桂芝痛批“去中国化”课纲：让岛内学生分不清刘邦和刘备",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749840.shtml",
@@ -33,19 +43,9 @@
         "title": "消费税调整不是涨价，不必闻税色变",
         "url": "http://www.chinanews.com.cn/cj/shipin/2026/12-16/news1078106.shtml",
         "publishedAt": "2026-12-16T17:47:28.000+08:00"
-      },
-      {
-        "title": "湖南新田红皮萝卜带动农户增收 种出乡村振兴好光景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749865.shtml",
-        "publishedAt": "2026-12-16T17:47:04.000+08:00"
-      },
-      {
-        "title": "冬夏不间断 吉林多校打造常态化冰雪课堂",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749861.shtml",
-        "publishedAt": "2026-12-16T17:47:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T18:00:03.331+08:00",
+    "fetchedAt": "2026-12-16T18:10:02.995+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 85,
-          "resetAt": "2026-12-16T19:21:06.000+08:00"
+          "resetAt": "2026-12-16T19:21:05.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T18:00:08.532+08:00",
+      "fetchedAt": "2026-12-16T18:10:08.651+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T18:00:08.537+08:00",
+      "fetchedAt": "2026-12-16T18:10:08.656+08:00",
       "error": null
     }
   }
