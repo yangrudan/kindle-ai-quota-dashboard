@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:00:07.912+08:00",
+  "updatedAt": "2026-12-16T09:10:08.461+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T09:00:07.912+08:00",
+    "fetchedAt": "2026-12-16T09:10:08.461+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习近平：持续加强全球能源合作 共创清洁美丽的世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749432.shtml",
+        "publishedAt": "2026-12-16T09:00:16.000+08:00"
+      },
+      {
+        "title": "习近平出席二十国集团领导人峰会欢迎晚宴",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749431.shtml",
+        "publishedAt": "2026-12-16T08:57:43.000+08:00"
+      },
+      {
+        "title": "新华图讯丨习近平同美国总统特朗普举行会晤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749441.shtml",
+        "publishedAt": "2026-12-16T08:54:19.000+08:00"
+      },
       {
         "title": "超4000万部手机定位信息泄露 这个权限建议用完即关",
         "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749440.shtml",
@@ -28,24 +43,9 @@
         "title": "17至19日黄河以南还有雨雪冰冻天气 全国大部地区气温偏低",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749437.shtml",
         "publishedAt": "2026-12-16T08:33:24.000+08:00"
-      },
-      {
-        "title": "粤港澳“湾区社保通”网点 已服务港澳居民超百万人次",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749435.shtml",
-        "publishedAt": "2026-12-16T08:20:11.000+08:00"
-      },
-      {
-        "title": "车企第二增长曲线如何顺利达成？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749430.shtml",
-        "publishedAt": "2026-12-16T08:05:35.000+08:00"
-      },
-      {
-        "title": "这门生意，让中国城市集体“上头”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749429.shtml",
-        "publishedAt": "2026-12-16T08:02:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T09:00:02.823+08:00",
+    "fetchedAt": "2026-12-16T09:10:02.934+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T14:00:07.000+08:00"
+          "resetAt": "2026-12-16T14:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T09:00:06.920+08:00",
+      "fetchedAt": "2026-12-16T09:10:07.130+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T09:00:06.928+08:00",
+      "fetchedAt": "2026-12-16T09:10:07.139+08:00",
       "error": null
     }
   }
