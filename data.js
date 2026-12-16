@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T14:20:07.568+08:00",
+  "updatedAt": "2026-12-16T14:30:08.695+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.7,
-    "feelsLikeC": 2.7,
-    "humidity": 72,
-    "windKph": 7,
+    "tempC": 5.8,
+    "feelsLikeC": 2.9,
+    "humidity": 71,
+    "windKph": 6.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T14:20:07.568+08:00",
+    "observedAt": "2026-12-16T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T14:30:08.696+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "很多人偏爱的这一口，严重可致颅内病变！别大意→",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749647.shtml",
-        "publishedAt": "2026-12-16T14:15:31.000+08:00"
+        "title": "建行，发布两项科技金融方案！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749644.shtml",
+        "publishedAt": "2026-12-16T14:28:51.000+08:00"
       },
       {
-        "title": "近镜头｜习近平主席把脉全球经济“肌体”健康",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749606.shtml",
-        "publishedAt": "2026-12-16T14:13:54.000+08:00"
+        "title": "业内探讨推动消费纠纷处置从被动接诉转向前置化解",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749643.shtml",
+        "publishedAt": "2026-12-16T14:26:23.000+08:00"
       },
       {
-        "title": "骑电动车切勿心存侥幸！闯红灯、逆行等出事故可能担全责",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749642.shtml",
-        "publishedAt": "2026-12-16T14:13:30.000+08:00"
+        "title": "收到“车辆召回”短信别急着点！警方拆解新型诈骗套路",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749653.shtml",
+        "publishedAt": "2026-12-16T14:22:53.000+08:00"
       },
       {
-        "title": "带娃玩雪前，先看看这份健康提示",
-        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749640.shtml",
-        "publishedAt": "2026-12-16T14:13:28.000+08:00"
+        "title": "“祖传秘方”祛斑霜 汞超标竟达四千倍",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749655.shtml",
+        "publishedAt": "2026-12-16T14:21:09.000+08:00"
       },
       {
-        "title": "用蓝色碗吃饭，真能减肥吗？专家：不靠谱",
-        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749638.shtml",
-        "publishedAt": "2026-12-16T14:12:58.000+08:00"
+        "title": "雪天路面易打滑 医生提醒：这三类人群非必要不外出",
+        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749645.shtml",
+        "publishedAt": "2026-12-16T14:19:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T14:20:02.790+08:00",
+    "fetchedAt": "2026-12-16T14:30:03.256+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-16T19:20:07.000+08:00"
+          "usedPct": 19,
+          "resetAt": "2026-12-16T19:21:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 46,
+          "usedPct": 49,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T14:20:06.551+08:00",
+      "fetchedAt": "2026-12-16T14:30:07.657+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T14:20:06.569+08:00",
+      "fetchedAt": "2026-12-16T14:30:07.664+08:00",
       "error": null
     }
   }
