@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T19:30:10.192+08:00",
+  "updatedAt": "2026-12-16T19:40:09.758+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T19:30:10.193+08:00",
+    "fetchedAt": "2026-12-16T19:40:09.758+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "多部门向甘肃调拨1000套救灾板房",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749914.shtml",
-        "publishedAt": "2026-12-16T19:04:02.000+08:00"
+        "title": "平陆运河桥梁拆建技术摘得茅以升交通运输科学技术奖一等奖",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749923.shtml",
+        "publishedAt": "2026-12-16T19:35:48.000+08:00"
       },
       {
-        "title": "河南新乡：大棚西红柿喜丰收 特色产业助振兴",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749872.shtml",
-        "publishedAt": "2026-12-16T18:58:22.000+08:00"
+        "title": "昆明至新加坡航线客流持续升温 东航加密至每日4班",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749926.shtml",
+        "publishedAt": "2026-12-16T19:35:40.000+08:00"
       },
       {
-        "title": "华中货运枢纽融雪除冰保物资转运通畅",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749871.shtml",
-        "publishedAt": "2026-12-16T18:54:16.000+08:00"
+        "title": "疆电送川渝±800千伏塔里木换流站四通一平暨配套750千伏工程开工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749925.shtml",
+        "publishedAt": "2026-12-16T19:35:40.000+08:00"
       },
       {
-        "title": "上海多家民营企业驰援甘肃会宁抗震救灾",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749886.shtml",
-        "publishedAt": "2026-12-16T18:50:48.000+08:00"
+        "title": "四川眉山为李政烈士举行安葬仪式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749927.shtml",
+        "publishedAt": "2026-12-16T19:34:36.000+08:00"
       },
       {
-        "title": "2025年至2030年 贵州每年3亿元支持搬迁社区维修维护",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749888.shtml",
-        "publishedAt": "2026-12-16T18:50:44.000+08:00"
+        "title": "全国首个市（州）级水权交易服务分中心在云南大理授牌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749928.shtml",
+        "publishedAt": "2026-12-16T19:34:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T19:30:03.232+08:00",
+    "fetchedAt": "2026-12-16T19:40:03.466+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T00:30:10.000+08:00"
+          "resetAt": "2026-12-17T00:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T19:30:08.832+08:00",
+      "fetchedAt": "2026-12-16T19:40:07.838+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T19:30:08.840+08:00",
+      "fetchedAt": "2026-12-16T19:40:07.847+08:00",
       "error": null
     }
   }
