@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T21:10:08.412+08:00",
+  "updatedAt": "2026-12-16T21:20:11.375+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.4,
     "feelsLikeC": 0.3,
-    "humidity": 78,
+    "humidity": 79,
     "windKph": 6.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T21:10:08.412+08:00",
+    "observedAt": "2026-12-16T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T21:20:11.375+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新盟员培训三年不结业 浙江民盟探盟员“出才出彩”新路",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749989.shtml",
-        "publishedAt": "2026-12-16T21:04:21.000+08:00"
+        "title": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml",
+        "publishedAt": "2026-12-16T21:14:29.000+08:00"
       },
       {
-        "title": "12月16日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-16/10750001.shtml",
-        "publishedAt": "2026-12-16T21:02:47.000+08:00"
+        "title": "广西残特奥会“折翼天使”同场竞技",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749990.shtml",
+        "publishedAt": "2026-12-16T21:12:09.000+08:00"
       },
       {
-        "title": "西北网络辟谣联盟在西安启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749986.shtml",
-        "publishedAt": "2026-12-16T21:02:09.000+08:00"
+        "title": "青海日月山雪景如画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749981.shtml",
+        "publishedAt": "2026-12-16T21:11:47.000+08:00"
       },
       {
-        "title": "湖南自然资源资产组合配置项目已成交40个 金额超115亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749985.shtml",
-        "publishedAt": "2026-12-16T21:00:47.000+08:00"
+        "title": "冬日郑州现“金光穿洞”景观",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749980.shtml",
+        "publishedAt": "2026-12-16T21:11:27.000+08:00"
       },
       {
-        "title": "北京城市副中心将开发大运河水上礼宾路线 打造首都国际交往重要门户",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749984.shtml",
-        "publishedAt": "2026-12-16T20:59:10.000+08:00"
+        "title": "杭州钱江世纪城的“平安守护”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749995.shtml",
+        "publishedAt": "2026-12-16T21:09:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T21:10:03.092+08:00",
+    "fetchedAt": "2026-12-16T21:20:03.373+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T02:10:08.000+08:00"
+          "resetAt": "2026-12-17T02:20:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T21:10:07.479+08:00",
+      "fetchedAt": "2026-12-16T21:20:09.819+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T21:10:07.484+08:00",
+      "fetchedAt": "2026-12-16T21:20:09.829+08:00",
       "error": null
     }
   }
