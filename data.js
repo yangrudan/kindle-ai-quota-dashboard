@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T09:40:06.752+08:00",
+  "updatedAt": "2026-12-16T09:50:07.304+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 3.4,
-    "feelsLikeC": 0.5,
+    "feelsLikeC": 0.7,
     "humidity": 96,
-    "windKph": 8.3,
+    "windKph": 7.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T09:40:06.752+08:00",
+    "observedAt": "2026-12-16T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T09:50:07.304+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“雪龙2”号与“雪龙”号南极冰区汇合 协同卸货保障内陆科考",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749458.shtml",
+        "publishedAt": "2026-12-16T09:36:26.000+08:00"
+      },
+      {
+        "title": "12月16日央行开展535亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749451.shtml",
+        "publishedAt": "2026-12-16T09:36:26.000+08:00"
+      },
       {
         "title": "12月16日人民币对美元中间价报6.7061 上调5个基点",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749448.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "拾金不昧不是“免费跑腿”",
         "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749449.shtml",
         "publishedAt": "2026-12-16T09:31:07.000+08:00"
-      },
-      {
-        "title": "世界赛车运动期待更多中国力量",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749452.shtml",
-        "publishedAt": "2026-12-16T09:27:51.000+08:00"
-      },
-      {
-        "title": "雪季开板，先弄清雪道“交通规则”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749447.shtml",
-        "publishedAt": "2026-12-16T09:24:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T09:40:02.807+08:00",
+    "fetchedAt": "2026-12-16T09:50:02.620+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T09:40:05.735+08:00",
+      "fetchedAt": "2026-12-16T09:50:06.124+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T09:40:05.739+08:00",
+      "fetchedAt": "2026-12-16T09:50:06.133+08:00",
       "error": null
     }
   }
