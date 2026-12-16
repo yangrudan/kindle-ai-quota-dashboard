@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T20:50:08.145+08:00",
+  "updatedAt": "2026-12-16T21:00:14.030+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.5,
-    "feelsLikeC": 0.4,
+    "tempC": 3.4,
+    "feelsLikeC": 0.3,
     "humidity": 78,
-    "windKph": 6.4,
+    "windKph": 6.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T20:50:08.145+08:00",
+    "observedAt": "2026-12-16T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T21:00:14.030+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国煤炭主产区五机构上线跨区域交易商互认",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749971.shtml",
-        "publishedAt": "2026-12-16T20:38:17.000+08:00"
+        "title": "北京密云将加大密云水库保护力度 筑牢首都东北部生态屏障",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749975.shtml",
+        "publishedAt": "2026-12-16T20:54:18.000+08:00"
       },
       {
-        "title": "巴西青田慈善总会向巴幼儿园捐赠",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-16/10749970.shtml",
-        "publishedAt": "2026-12-16T20:23:39.000+08:00"
+        "title": "北海航海保障中心加快“四网一平台”建设 渤海海域5G信号覆盖率超80%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749982.shtml",
+        "publishedAt": "2026-12-16T20:53:08.000+08:00"
       },
       {
-        "title": "青海构建两级联动示范体系 探索高原城市更新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749969.shtml",
-        "publishedAt": "2026-12-16T20:22:46.000+08:00"
+        "title": "港金所公布多项发展计划 拟建500吨黄金仓库",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749974.shtml",
+        "publishedAt": "2026-12-16T20:53:02.000+08:00"
       },
       {
-        "title": "上海戏剧学院原创融合音乐剧《我是我的颜色》开启校园公演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749968.shtml",
-        "publishedAt": "2026-12-16T20:21:54.000+08:00"
+        "title": "湖南东安武术搭台拓文旅 文体融合激活县域消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749979.shtml",
+        "publishedAt": "2026-12-16T20:52:14.000+08:00"
       },
       {
-        "title": "青海“十五五”全面推进城市更新 打造高原宜居韧性城市",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749967.shtml",
-        "publishedAt": "2026-12-16T20:21:04.000+08:00"
+        "title": "冰雪美景“加热”冬季旅游 黑龙江加快建设文旅强省",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749973.shtml",
+        "publishedAt": "2026-12-16T20:51:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T20:50:02.967+08:00",
+    "fetchedAt": "2026-12-16T21:00:04.237+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T01:50:07.000+08:00"
+          "resetAt": "2026-12-17T02:00:13.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T20:50:06.473+08:00",
+      "fetchedAt": "2026-12-16T21:00:13.034+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T20:50:06.478+08:00",
+      "fetchedAt": "2026-12-16T21:00:13.040+08:00",
       "error": null
     }
   }
