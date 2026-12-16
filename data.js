@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T13:50:09.029+08:00",
+  "updatedAt": "2026-12-16T14:00:11.228+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.6,
-    "feelsLikeC": 2.5,
-    "humidity": 73,
-    "windKph": 7.6,
+    "tempC": 5.7,
+    "feelsLikeC": 2.6,
+    "humidity": 72,
+    "windKph": 7.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T13:50:09.029+08:00",
+    "observedAt": "2026-12-16T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T14:00:11.228+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从寻亲到寻根：张宝艳推动公益寻亲走向多元",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749627.shtml",
-        "publishedAt": "2026-12-16T13:46:09.000+08:00"
+        "title": "海上一箭双星 力箭一号运载火箭首次实施低倾角轨道发射",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749634.shtml",
+        "publishedAt": "2026-12-16T13:53:19.000+08:00"
       },
       {
-        "title": "一部纪录片，何以将昆仑文化带回大众视野",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749625.shtml",
-        "publishedAt": "2026-12-16T13:45:57.000+08:00"
+        "title": "京剧《江州行》首演在即 “湖广填四川”迁徙史诗被搬上舞台",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749632.shtml",
+        "publishedAt": "2026-12-16T13:52:13.000+08:00"
       },
       {
-        "title": "海南自贸港政策赋能水产种苗企业“向种图强”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749622.shtml",
-        "publishedAt": "2026-12-16T13:44:19.000+08:00"
+        "title": "无声世界面点飘香 江苏宿迁以技能帮扶促听障群体高质量就业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749630.shtml",
+        "publishedAt": "2026-12-16T13:51:03.000+08:00"
       },
       {
-        "title": "男子谎称“吃坏肚子”敲诈9家餐饮店被上海警方抓获",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749623.shtml",
-        "publishedAt": "2026-12-16T13:44:15.000+08:00"
+        "title": "第十五届海峡两岸电视艺术节昆明落幕 发布“光影同行”共创计划",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-16/10749629.shtml",
+        "publishedAt": "2026-12-16T13:50:59.000+08:00"
       },
       {
-        "title": "“万家民企进海南”行动见实效 两千余家民企落子自贸港",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749621.shtml",
-        "publishedAt": "2026-12-16T13:42:51.000+08:00"
+        "title": "字节跳动CEO：视频生成Token消耗占比仅1.4%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749628.shtml",
+        "publishedAt": "2026-12-16T13:49:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T13:50:03.494+08:00",
+    "fetchedAt": "2026-12-16T14:00:03.148+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T13:50:07.813+08:00",
+      "fetchedAt": "2026-12-16T14:00:06.944+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T13:50:07.823+08:00",
+      "fetchedAt": "2026-12-16T14:00:06.951+08:00",
       "error": null
     }
   }
