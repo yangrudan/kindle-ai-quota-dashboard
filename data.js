@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T19:50:08.463+08:00",
+  "updatedAt": "2026-12-16T20:00:08.303+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.2,
+    "tempC": 4.1,
     "feelsLikeC": 1.4,
     "humidity": 78,
-    "windKph": 5.1,
+    "windKph": 4.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T19:50:08.464+08:00",
+    "observedAt": "2026-12-16T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T20:00:08.303+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "四川部署医疗保障“十五五”重点任务 将推动长期护理保险覆盖全部统筹区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749943.shtml",
-        "publishedAt": "2026-12-16T19:42:26.000+08:00"
+        "title": "“山路松风——马锋辉中国画作品展”开幕式在穗举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749956.shtml",
+        "publishedAt": "2026-12-16T19:58:23.000+08:00"
       },
       {
-        "title": "社科青年重走长征路 | 跨越时空的会师",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749937.shtml",
-        "publishedAt": "2026-12-16T19:41:56.000+08:00"
+        "title": "马术、高尔夫、现代五项等或被逐出奥运会 奥运项目改革未来已来",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749959.shtml",
+        "publishedAt": "2026-12-16T19:56:29.000+08:00"
       },
       {
-        "title": "寒潮影响广东 粤北瑶乡迎今冬首场雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749915.shtml",
-        "publishedAt": "2026-12-16T19:41:28.000+08:00"
+        "title": "天津发布人力资源“服务贷”综合金融服务方案 破解轻资产融资难题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749955.shtml",
+        "publishedAt": "2026-12-16T19:50:33.000+08:00"
       },
       {
-        "title": "平陆运河“桥头堡”西津水利枢纽二线船闸通航四年过货量超亿吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749884.shtml",
-        "publishedAt": "2026-12-16T19:40:42.000+08:00"
+        "title": "“北京普惠银龄意外险”发布 补齐老年群体意外保障短板",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749954.shtml",
+        "publishedAt": "2026-12-16T19:49:25.000+08:00"
       },
       {
-        "title": "香港公布首批非遗代表作名录项目传承人 21人和15个群体入选",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749916.shtml",
-        "publishedAt": "2026-12-16T19:39:48.000+08:00"
+        "title": "浙江省医疗人才“组团式”援疆助力受援地医院高质量发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749953.shtml",
+        "publishedAt": "2026-12-16T19:48:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T19:50:02.800+08:00",
+    "fetchedAt": "2026-12-16T20:00:03.585+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T00:50:08.000+08:00"
+          "resetAt": "2026-12-17T01:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T19:50:06.800+08:00",
+      "fetchedAt": "2026-12-16T20:00:07.056+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T19:50:06.807+08:00",
+      "fetchedAt": "2026-12-16T20:00:07.063+08:00",
       "error": null
     }
   }
