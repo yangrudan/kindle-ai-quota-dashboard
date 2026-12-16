@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T10:20:08.431+08:00",
+  "updatedAt": "2026-12-16T10:30:08.560+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.5,
+    "tempC": 3.6,
     "feelsLikeC": 0.9,
-    "humidity": 95,
-    "windKph": 6.6,
+    "humidity": 94,
+    "windKph": 6.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-16T10:20:08.431+08:00",
+    "observedAt": "2026-12-16T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-16T10:30:08.560+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "会宁5.8级地震抗震救灾工作有序推进",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749482.shtml",
-        "publishedAt": "2026-12-16T10:09:15.000+08:00"
+        "title": "赖清德叫嚣强化防务力量 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749502.shtml",
+        "publishedAt": "2026-12-16T10:25:32.000+08:00"
       },
       {
-        "title": "（年终特稿）一块芯片，带动香港经济跑出新速度",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10749479.shtml",
-        "publishedAt": "2026-12-16T10:04:19.000+08:00"
+        "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749499.shtml",
+        "publishedAt": "2026-12-16T10:25:14.000+08:00"
       },
       {
-        "title": "乘机要求拟升级 只有3C认证的充电宝还能带上飞机吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749471.shtml",
-        "publishedAt": "2026-12-16T10:04:07.000+08:00"
+        "title": "走进民企看发展丨东壁科技数据创始人吴登生：利用AI把知识转化成生产力，带来巨大创业空间",
+        "url": "http://www.chinanews.com.cn/shipin/2026/12-16/news1078030.shtml",
+        "publishedAt": "2026-12-16T10:23:08.000+08:00"
       },
       {
-        "title": "济南市以“四维工作法”破题探索基层专项民主监督新路径",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749464.shtml",
-        "publishedAt": "2026-12-16T10:03:01.000+08:00"
+        "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml",
+        "publishedAt": "2026-12-16T10:21:12.000+08:00"
       },
       {
-        "title": "德州中华职教社推动全民阅读走深走实：文润匠心 书香满城",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749459.shtml",
-        "publishedAt": "2026-12-16T10:01:37.000+08:00"
+        "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749496.shtml",
+        "publishedAt": "2026-12-16T10:20:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T10:20:02.711+08:00",
+    "fetchedAt": "2026-12-16T10:30:03.247+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T10:20:07.472+08:00",
+      "fetchedAt": "2026-12-16T10:30:07.370+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T10:20:07.481+08:00",
+      "fetchedAt": "2026-12-16T10:30:07.373+08:00",
       "error": null
     }
   }
