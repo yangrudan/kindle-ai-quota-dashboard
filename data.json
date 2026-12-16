@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:00:10.730+08:00",
+  "updatedAt": "2026-12-16T16:10:08.682+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T16:00:10.730+08:00",
+    "fetchedAt": "2026-12-16T16:10:08.682+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "万亿新台阶之后 创新温州如何走好“华山一条路”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749729.shtml",
-        "publishedAt": "2026-12-16T15:55:48.000+08:00"
+        "title": "第三届全国青少年三大球运动会开幕式将于19日在渝举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-16/10749742.shtml",
+        "publishedAt": "2026-12-16T16:05:55.000+08:00"
       },
       {
-        "title": "中方：愿与各方一道为促进世界经济增长和完善全球治理作出积极贡献",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749752.shtml",
-        "publishedAt": "2026-12-16T15:51:42.000+08:00"
+        "title": "2026中国新媒体大会在浙江杭州开幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749766.shtml",
+        "publishedAt": "2026-12-16T16:05:43.000+08:00"
       },
       {
-        "title": "“最美手艺人”，一场传统与现代相遇的匠心盛宴",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749726.shtml",
-        "publishedAt": "2026-12-16T15:49:20.000+08:00"
+        "title": "国家发展改革委资源节约和环境保护司环保处处长、一级调研员程慧强被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749718.shtml",
+        "publishedAt": "2026-12-16T16:05:25.000+08:00"
       },
       {
-        "title": "特朗普表示美方不支持台湾地区领导人的想法和举动 外交部回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749723.shtml",
-        "publishedAt": "2026-12-16T15:48:10.000+08:00"
+        "title": "中国移动通信集团河南有限公司原资深经理（副总经理级）殷勇杰被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749711.shtml",
+        "publishedAt": "2026-12-16T16:04:25.000+08:00"
       },
       {
-        "title": "外交部：中美双方应共同落实好两国元首达成的重要共识",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749737.shtml",
-        "publishedAt": "2026-12-16T15:44:31.000+08:00"
+        "title": "湖北通山：幸福食堂风雪无阻守护留守老人三餐",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749741.shtml",
+        "publishedAt": "2026-12-16T16:04:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T16:00:04.507+08:00",
+    "fetchedAt": "2026-12-16T16:10:02.904+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 43,
-          "resetAt": "2026-12-16T19:21:05.000+08:00"
+          "usedPct": 70,
+          "resetAt": "2026-12-16T19:21:06.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 53,
+          "usedPct": 57,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T16:00:09.331+08:00",
+      "fetchedAt": "2026-12-16T16:10:07.432+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T16:00:09.336+08:00",
+      "fetchedAt": "2026-12-16T16:10:07.440+08:00",
       "error": null
     }
   }
