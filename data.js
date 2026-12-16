@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T11:50:08.684+08:00",
+  "updatedAt": "2026-12-16T12:00:08.007+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.6,
-    "feelsLikeC": 1.4,
-    "humidity": 82,
-    "windKph": 9.2,
+    "tempC": 4.8,
+    "feelsLikeC": 1.5,
+    "humidity": 80,
+    "windKph": 9.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T11:50:08.684+08:00",
+    "observedAt": "2026-12-16T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T12:00:08.007+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从中华优秀传统文化中汲取养分涵养党性",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-16/10749551.shtml",
+        "publishedAt": "2026-12-16T11:51:31.000+08:00"
+      },
       {
         "title": "国保单位“花钱打点”即可私游，四方都要被问责",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749560.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "哈尔滨机场开通两条哈尔滨—泰国曼谷航线",
         "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749559.shtml",
         "publishedAt": "2026-12-16T11:46:05.000+08:00"
-      },
-      {
-        "title": "台湾科技文旅交流团访湘 探寻科技赋能民生实践",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749558.shtml",
-        "publishedAt": "2026-12-16T11:43:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T11:50:02.740+08:00",
+    "fetchedAt": "2026-12-16T12:00:02.802+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T11:50:07.393+08:00",
+      "fetchedAt": "2026-12-16T12:00:06.948+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T11:50:07.397+08:00",
+      "fetchedAt": "2026-12-16T12:00:06.956+08:00",
       "error": null
     }
   }
