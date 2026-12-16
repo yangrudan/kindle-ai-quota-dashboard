@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T21:50:09.210+08:00",
+  "updatedAt": "2026-12-16T22:00:11.721+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3.2,
     "feelsLikeC": 0.1,
     "humidity": 80,
-    "windKph": 6.5,
+    "windKph": 6.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-16T21:50:09.210+08:00",
+    "observedAt": "2026-12-16T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-16T22:00:11.721+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年广州国际美食节连开七天吃遍全球",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10750027.shtml",
-        "publishedAt": "2026-12-16T21:39:49.000+08:00"
+        "title": "青海湟源：赶制丹噶尔皮绣羊元素作品迎羊年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750016.shtml",
+        "publishedAt": "2026-12-16T21:54:21.000+08:00"
       },
       {
-        "title": "11月中国企业信用水平总体平稳",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750008.shtml",
-        "publishedAt": "2026-12-16T21:38:07.000+08:00"
+        "title": "胡塞武装称也门一营地遭袭致13人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml",
+        "publishedAt": "2026-12-16T21:54:05.000+08:00"
       },
       {
-        "title": "广西举办生物制造大会 探索产业出海东盟新路径",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-16/10750002.shtml",
-        "publishedAt": "2026-12-16T21:38:01.000+08:00"
+        "title": "外籍人士在浙江邂逅东方文化 感受中国非遗之美",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750050.shtml",
+        "publishedAt": "2026-12-16T21:53:59.000+08:00"
       },
       {
-        "title": "G20与会多国领导人呼吁以合作破除发展障碍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750032.shtml",
-        "publishedAt": "2026-12-16T21:37:15.000+08:00"
+        "title": "呼和浩特市迎降雪 寒潮、道路结冰预警齐发",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750014.shtml",
+        "publishedAt": "2026-12-16T21:53:43.000+08:00"
       },
       {
-        "title": "香港酒店业经营指标向好 专家建议抓紧两大机遇",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750009.shtml",
-        "publishedAt": "2026-12-16T21:36:38.000+08:00"
+        "title": "浙江杭州：中国机器人“圈粉”外国人",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750011.shtml",
+        "publishedAt": "2026-12-16T21:53:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T21:50:03.162+08:00",
+    "fetchedAt": "2026-12-16T22:00:03.142+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T02:50:09.000+08:00"
+          "resetAt": "2026-12-17T03:00:11.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 59,
-          "resetAt": "2026-12-19T13:56:25.000+08:00"
+          "resetAt": "2026-12-19T13:56:26.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T21:50:07.749+08:00",
+      "fetchedAt": "2026-12-16T22:00:07.802+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T21:50:07.756+08:00",
+      "fetchedAt": "2026-12-16T22:00:07.809+08:00",
       "error": null
     }
   }
