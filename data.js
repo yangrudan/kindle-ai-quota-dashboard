@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T11:30:08.056+08:00",
+  "updatedAt": "2026-12-16T11:40:07.523+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T11:30:08.056+08:00",
+    "fetchedAt": "2026-12-16T11:40:07.524+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第三届国联投资人大会金融科技专题会议成功举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749535.shtml",
-        "publishedAt": "2026-12-16T11:28:22.000+08:00"
+        "title": "湖南南县推行“智慧监管” 把服务评价权交给老人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749550.shtml",
+        "publishedAt": "2026-12-16T11:39:20.000+08:00"
       },
       {
-        "title": "跨越山海续写“熊猫情缘”——一位美国兽医与大熊猫的二十五年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749555.shtml",
-        "publishedAt": "2026-12-16T11:27:15.000+08:00"
+        "title": "天津成立制造业中试服务联盟 促进平台间资源互通共享",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749547.shtml",
+        "publishedAt": "2026-12-16T11:38:32.000+08:00"
       },
       {
-        "title": "对“雪中表演”要关心更要尊重",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749504.shtml",
-        "publishedAt": "2026-12-16T11:26:53.000+08:00"
+        "title": "长江江苏段实施临时交通管制措施",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749546.shtml",
+        "publishedAt": "2026-12-16T11:37:50.000+08:00"
       },
       {
-        "title": "我国生物制造产业总规模突破1.25万亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749554.shtml",
-        "publishedAt": "2026-12-16T11:25:57.000+08:00"
+        "title": "员工带走一份饭菜的事，何必羞辱式处罚示众",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749548.shtml",
+        "publishedAt": "2026-12-16T11:36:42.000+08:00"
       },
       {
-        "title": "黄河以南大范围雨雪冰冻来袭 文化和旅游部紧急提示",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749553.shtml",
-        "publishedAt": "2026-12-16T11:25:07.000+08:00"
+        "title": "2026生活用纸产业高质量发展大会在河北保定召开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749545.shtml",
+        "publishedAt": "2026-12-16T11:35:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T11:30:02.616+08:00",
+    "fetchedAt": "2026-12-16T11:40:02.614+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 89,
+          "usedPct": 100,
           "resetAt": "2026-12-16T14:19:05.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 44,
+          "usedPct": 46,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T11:30:06.315+08:00",
+      "fetchedAt": "2026-12-16T11:40:06.444+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T11:30:06.324+08:00",
+      "fetchedAt": "2026-12-16T11:40:06.453+08:00",
       "error": null
     }
   }
