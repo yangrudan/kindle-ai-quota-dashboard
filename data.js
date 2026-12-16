@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T19:00:12.961+08:00",
+  "updatedAt": "2026-12-16T19:10:08.324+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T19:00:12.961+08:00",
+    "fetchedAt": "2026-12-16T19:10:08.324+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多部门向甘肃调拨1000套救灾板房",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749914.shtml",
+        "publishedAt": "2026-12-16T19:04:02.000+08:00"
+      },
+      {
+        "title": "河南新乡：大棚西红柿喜丰收 特色产业助振兴",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749872.shtml",
+        "publishedAt": "2026-12-16T18:58:22.000+08:00"
+      },
       {
         "title": "华中货运枢纽融雪除冰保物资转运通畅",
         "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749871.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2025年至2030年 贵州每年3亿元支持搬迁社区维修维护",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749888.shtml",
         "publishedAt": "2026-12-16T18:50:44.000+08:00"
-      },
-      {
-        "title": "北京延庆将加快推进八达岭长城大景区建设",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749889.shtml",
-        "publishedAt": "2026-12-16T18:50:42.000+08:00"
-      },
-      {
-        "title": "北京延庆加快拓展入境游市场 将培育一批国际化文旅体验新场景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749890.shtml",
-        "publishedAt": "2026-12-16T18:50:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T19:00:03.676+08:00",
+    "fetchedAt": "2026-12-16T19:10:02.788+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 85,
-          "resetAt": "2026-12-16T19:21:06.000+08:00"
+          "resetAt": "2026-12-16T19:21:05.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T19:00:08.821+08:00",
+      "fetchedAt": "2026-12-16T19:10:07.137+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T19:00:08.830+08:00",
+      "fetchedAt": "2026-12-16T19:10:07.145+08:00",
       "error": null
     }
   }
