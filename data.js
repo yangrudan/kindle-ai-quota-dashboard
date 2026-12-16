@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T22:10:09.798+08:00",
+  "updatedAt": "2026-12-16T22:20:07.733+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 3.2,
+    "tempC": 3.1,
     "feelsLikeC": 0.1,
     "humidity": 80,
-    "windKph": 6.3,
+    "windKph": 6.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-16T22:10:09.799+08:00",
+    "observedAt": "2026-12-16T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-16T22:20:07.733+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南洋浦国际集装箱枢纽港扩建工程一阶段交工",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750020.shtml",
-        "publishedAt": "2026-12-16T21:56:26.000+08:00"
+        "title": "（近观中国）中美关系“大年”，两国元首四次会晤创造历史",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml",
+        "publishedAt": "2026-12-16T22:12:14.000+08:00"
       },
       {
-        "title": "青海湟源：赶制丹噶尔皮绣羊元素作品迎羊年",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750016.shtml",
-        "publishedAt": "2026-12-16T21:54:21.000+08:00"
+        "title": "G20迈阿密时间，习近平三次讲话里的“共同关注”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750046.shtml",
+        "publishedAt": "2026-12-16T22:09:08.000+08:00"
       },
       {
-        "title": "胡塞武装称也门一营地遭袭致13人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml",
-        "publishedAt": "2026-12-16T21:54:05.000+08:00"
+        "title": "学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-16/10750022.shtml",
+        "publishedAt": "2026-12-16T22:07:20.000+08:00"
       },
       {
-        "title": "外籍人士在浙江邂逅东方文化 感受中国非遗之美",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750050.shtml",
-        "publishedAt": "2026-12-16T21:53:59.000+08:00"
+        "title": "纪录片《同心而行｜侠骨与长路》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750033.shtml",
+        "publishedAt": "2026-12-16T22:06:00.000+08:00"
       },
       {
-        "title": "呼和浩特市迎降雪 寒潮、道路结冰预警齐发",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10750014.shtml",
-        "publishedAt": "2026-12-16T21:53:43.000+08:00"
+        "title": "解读中央经济工作会议：新动能“新”在哪",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750028.shtml",
+        "publishedAt": "2026-12-16T22:05:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T22:10:02.935+08:00",
+    "fetchedAt": "2026-12-16T22:20:02.857+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T03:10:09.000+08:00"
+          "resetAt": "2026-12-17T03:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T22:10:08.597+08:00",
+      "fetchedAt": "2026-12-16T22:20:06.201+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T22:10:08.602+08:00",
+      "fetchedAt": "2026-12-16T22:20:06.206+08:00",
       "error": null
     }
   }
