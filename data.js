@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-16T14:30:08.695+08:00",
+  "updatedAt": "2026-12-16T14:40:08.695+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T14:30:08.696+08:00",
+    "fetchedAt": "2026-12-16T14:40:08.695+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "台陆委会称没有“台独”问题 国台办：误导国际社会的伎俩",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749651.shtml",
+        "publishedAt": "2026-12-16T14:33:32.000+08:00"
+      },
+      {
+        "title": "直播海报：走进《冰雪奇缘》、打卡中外地标……冰雪大世界给你“整”个世界",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749667.shtml",
+        "publishedAt": "2026-12-16T14:32:30.000+08:00"
+      },
+      {
+        "title": "今年1-11月中国职工医保费收入同比增长6.9%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749650.shtml",
+        "publishedAt": "2026-12-16T14:31:56.000+08:00"
+      },
       {
         "title": "建行，发布两项科技金融方案！",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749644.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "业内探讨推动消费纠纷处置从被动接诉转向前置化解",
         "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749643.shtml",
         "publishedAt": "2026-12-16T14:26:23.000+08:00"
-      },
-      {
-        "title": "收到“车辆召回”短信别急着点！警方拆解新型诈骗套路",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749653.shtml",
-        "publishedAt": "2026-12-16T14:22:53.000+08:00"
-      },
-      {
-        "title": "“祖传秘方”祛斑霜 汞超标竟达四千倍",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749655.shtml",
-        "publishedAt": "2026-12-16T14:21:09.000+08:00"
-      },
-      {
-        "title": "雪天路面易打滑 医生提醒：这三类人群非必要不外出",
-        "url": "https://www.chinanews.com.cn/life/2026/12-16/10749645.shtml",
-        "publishedAt": "2026-12-16T14:19:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T14:30:03.256+08:00",
+    "fetchedAt": "2026-12-16T14:40:03.019+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T14:30:07.657+08:00",
+      "fetchedAt": "2026-12-16T14:40:07.601+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T14:30:07.664+08:00",
+      "fetchedAt": "2026-12-16T14:40:07.604+08:00",
       "error": null
     }
   }
