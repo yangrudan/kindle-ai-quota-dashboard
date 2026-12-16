@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:30:08.560+08:00",
+  "updatedAt": "2026-12-16T10:40:09.688+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-16T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T10:30:08.560+08:00",
+    "fetchedAt": "2026-12-16T10:40:09.688+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "赖清德叫嚣强化防务力量 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749502.shtml",
-        "publishedAt": "2026-12-16T10:25:32.000+08:00"
+        "title": "扶梯上搀扶失衡邻居，落下十级伤残 法院认定：系见义勇为",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-16/10749478.shtml",
+        "publishedAt": "2026-12-16T10:37:37.000+08:00"
       },
       {
-        "title": "中央经济工作会议举行引发台湾各界高度关注 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749499.shtml",
-        "publishedAt": "2026-12-16T10:25:14.000+08:00"
+        "title": "国台办：“台独”胆敢铤而走险 必遭迎头痛击",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749509.shtml",
+        "publishedAt": "2026-12-16T10:36:37.000+08:00"
       },
       {
-        "title": "走进民企看发展丨东壁科技数据创始人吴登生：利用AI把知识转化成生产力，带来巨大创业空间",
-        "url": "http://www.chinanews.com.cn/shipin/2026/12-16/news1078030.shtml",
-        "publishedAt": "2026-12-16T10:23:08.000+08:00"
+        "title": "国台办回应台陆委会涉两岸关系言论：有关说法偷换概念、混淆是非、自欺欺人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749511.shtml",
+        "publishedAt": "2026-12-16T10:35:05.000+08:00"
       },
       {
-        "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml",
-        "publishedAt": "2026-12-16T10:21:12.000+08:00"
+        "title": "中经评论：不只“各自成网”，还要“六网协同”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749510.shtml",
+        "publishedAt": "2026-12-16T10:34:29.000+08:00"
       },
       {
         "title": "国台办谈厦门翔安机场将投入运营：增进金门民众利益福祉的好事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749496.shtml",
-        "publishedAt": "2026-12-16T10:20:26.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749503.shtml",
+        "publishedAt": "2026-12-16T10:30:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T10:30:03.247+08:00",
+    "fetchedAt": "2026-12-16T10:40:03.475+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T10:30:07.370+08:00",
+      "fetchedAt": "2026-12-16T10:40:08.664+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T10:30:07.373+08:00",
+      "fetchedAt": "2026-12-16T10:40:08.671+08:00",
       "error": null
     }
   }
