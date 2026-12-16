@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T14:40:08.695+08:00",
+  "updatedAt": "2026-12-16T14:50:11.021+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.8,
-    "feelsLikeC": 2.9,
-    "humidity": 71,
-    "windKph": 6.2,
+    "tempC": 5.9,
+    "feelsLikeC": 3,
+    "humidity": 70,
+    "windKph": 5.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-16T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-16T14:40:08.695+08:00",
+    "observedAt": "2026-12-16T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-16T14:50:11.021+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台陆委会称没有“台独”问题 国台办：误导国际社会的伎俩",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749651.shtml",
-        "publishedAt": "2026-12-16T14:33:32.000+08:00"
+        "title": "天山为证情相融 丝路携手筑同心",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-16/10749671.shtml",
+        "publishedAt": "2026-12-16T14:42:18.000+08:00"
       },
       {
-        "title": "直播海报：走进《冰雪奇缘》、打卡中外地标……冰雪大世界给你“整”个世界",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749667.shtml",
-        "publishedAt": "2026-12-16T14:32:30.000+08:00"
+        "title": "一年半推出三项新规，被“拦下来”的充电宝该去哪儿？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-16/10749670.shtml",
+        "publishedAt": "2026-12-16T14:41:46.000+08:00"
       },
       {
-        "title": "今年1-11月中国职工医保费收入同比增长6.9%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749650.shtml",
-        "publishedAt": "2026-12-16T14:31:56.000+08:00"
+        "title": "上海举行第十届进博会远程宣介 海外侨胞云端相约共享机遇",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-16/10749657.shtml",
+        "publishedAt": "2026-12-16T14:40:28.000+08:00"
       },
       {
-        "title": "建行，发布两项科技金融方案！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749644.shtml",
-        "publishedAt": "2026-12-16T14:28:51.000+08:00"
+        "title": "（经济观察）封关一年，越来越多外国人深度游海南",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749652.shtml",
+        "publishedAt": "2026-12-16T14:37:40.000+08:00"
       },
       {
-        "title": "业内探讨推动消费纠纷处置从被动接诉转向前置化解",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749643.shtml",
-        "publishedAt": "2026-12-16T14:26:23.000+08:00"
+        "title": "雪落南京扮靓古城",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-16/10749659.shtml",
+        "publishedAt": "2026-12-16T14:35:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-16T14:40:03.019+08:00",
+    "fetchedAt": "2026-12-16T14:50:02.965+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T14:40:07.601+08:00",
+      "fetchedAt": "2026-12-16T14:50:09.997+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-16T14:40:07.604+08:00",
+      "fetchedAt": "2026-12-16T14:50:10.002+08:00",
       "error": null
     }
   }
