@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T07:40:09.496+08:00",
+  "updatedAt": "2026-12-17T07:50:07.839+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1,
-    "feelsLikeC": -2.2,
+    "tempC": 1.1,
+    "feelsLikeC": -2.1,
     "humidity": 87,
     "windKph": 6.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T07:40:09.496+08:00",
+    "observedAt": "2026-12-17T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T07:50:07.839+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月17日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-17/10750077.shtml",
-        "publishedAt": "2026-12-17T07:09:34.000+08:00"
+        "title": "陪诊代办发生纠纷，侵权责任如何承担？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750082.shtml",
+        "publishedAt": "2026-12-17T07:46:38.000+08:00"
       },
       {
-        "title": "雨雪冰冻来袭 这些风险需警惕！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750076.shtml",
-        "publishedAt": "2026-12-17T07:06:18.000+08:00"
+        "title": "2026年，超八成受访者尝试过“零基础大胆开局”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750081.shtml",
+        "publishedAt": "2026-12-17T07:44:38.000+08:00"
       },
       {
-        "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
-        "publishedAt": "2026-12-17T06:55:43.000+08:00"
+        "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750080.shtml",
+        "publishedAt": "2026-12-17T07:42:20.000+08:00"
       },
       {
-        "title": "塞尔维亚军工厂大火已被扑灭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml",
-        "publishedAt": "2026-12-17T06:21:02.000+08:00"
+        "title": "“雪龙兄弟”协同开展卸货作业 南极考察为什么总会提及卸货？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750079.shtml",
+        "publishedAt": "2026-12-17T07:42:02.000+08:00"
       },
       {
-        "title": "“反弹道导弹联盟”会议在巴黎举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml",
-        "publishedAt": "2026-12-17T06:17:31.000+08:00"
+        "title": "尼泊尔：8月泥石流灾害遇难人数已超4000人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750078.shtml",
+        "publishedAt": "2026-12-17T07:36:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T07:40:03.624+08:00",
+    "fetchedAt": "2026-12-17T07:50:02.523+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T12:40:08.000+08:00"
+          "resetAt": "2026-12-17T12:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T07:40:07.799+08:00",
+      "fetchedAt": "2026-12-17T07:50:06.677+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T07:40:07.807+08:00",
+      "fetchedAt": "2026-12-17T07:50:06.682+08:00",
       "error": null
     }
   }
