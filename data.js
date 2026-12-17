@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T12:40:09.771+08:00",
+  "updatedAt": "2026-12-17T12:50:10.791+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.8,
-    "feelsLikeC": 4.2,
+    "tempC": 6.9,
+    "feelsLikeC": 4.4,
     "humidity": 63,
-    "windKph": 3.4,
+    "windKph": 2.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T12:40:09.771+08:00",
+    "observedAt": "2026-12-17T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T12:50:10.791+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "福建莆田湄洲妈祖起驾赴泰国巡安",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750227.shtml",
+        "publishedAt": "2026-12-17T12:44:32.000+08:00"
+      },
+      {
+        "title": "（年终特稿）一份招股书，打开香港千亿募资新局",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750220.shtml",
+        "publishedAt": "2026-12-17T12:42:28.000+08:00"
+      },
+      {
+        "title": "中国最高检发布未成年人保护公益诉讼案例 涉督促整治违规医美",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750218.shtml",
+        "publishedAt": "2026-12-17T12:39:48.000+08:00"
+      },
       {
         "title": "全国耕地灌溉面积已超11亿亩",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750224.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "冰雪空中通道再启 迎接入境游客",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750223.shtml",
         "publishedAt": "2026-12-17T12:25:27.000+08:00"
-      },
-      {
-        "title": "1—11月份全国铁路完成旅客发送量44.97亿人 同比增长5.1%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750201.shtml",
-        "publishedAt": "2026-12-17T12:21:53.000+08:00"
-      },
-      {
-        "title": "参数之外，生活痛点才是出题人：中国空调以自主创新书写“美的”新篇",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750212.shtml",
-        "publishedAt": "2026-12-17T12:01:54.000+08:00"
-      },
-      {
-        "title": "张雪再谈自主研发，机车与空调有何共通之处",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750211.shtml",
-        "publishedAt": "2026-12-17T12:00:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T12:40:02.900+08:00",
+    "fetchedAt": "2026-12-17T12:50:02.869+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T12:40:07.190+08:00",
+      "fetchedAt": "2026-12-17T12:50:07.861+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T12:40:07.193+08:00",
+      "fetchedAt": "2026-12-17T12:50:07.869+08:00",
       "error": null
     }
   }
