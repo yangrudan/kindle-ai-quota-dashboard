@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T17:20:15.772+08:00",
+  "updatedAt": "2026-12-17T17:30:13.020+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.9,
-    "feelsLikeC": 4,
+    "tempC": 5.7,
+    "feelsLikeC": 3.8,
     "humidity": 77,
-    "windKph": 0.5,
+    "windKph": 0.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T17:20:15.773+08:00",
+    "observedAt": "2026-12-17T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T17:30:13.020+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "封关一年，海南连通世界的步伐明显加快",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750459.shtml",
-        "publishedAt": "2026-12-17T17:16:47.000+08:00"
+        "title": "商务部：中国是可以帮助欧洲解决问题的同路人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750479.shtml",
+        "publishedAt": "2026-12-17T17:22:55.000+08:00"
       },
       {
-        "title": "【好评中国·华章日新】科技消费领域满意度领跑，消费向“质”而行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750421.shtml",
-        "publishedAt": "2026-12-17T17:14:49.000+08:00"
+        "title": "圣彼得堡爱乐乐团将亮相第31届北京新年音乐会",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750462.shtml",
+        "publishedAt": "2026-12-17T17:22:37.000+08:00"
       },
       {
-        "title": "开局之年“三农”探新丨从温室到实验室，智能育种提速种业振兴",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750430.shtml",
-        "publishedAt": "2026-12-17T17:13:13.000+08:00"
+        "title": "寒潮来袭 湖南江永全力保供粤港澳 “菜篮子”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750463.shtml",
+        "publishedAt": "2026-12-17T17:22:35.000+08:00"
       },
       {
-        "title": "中国矿井里的AI翻译官",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750457.shtml",
-        "publishedAt": "2026-12-17T17:09:51.000+08:00"
+        "title": "菲律宾副总统莎拉被弹劾",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750485.shtml",
+        "publishedAt": "2026-12-17T17:21:43.000+08:00"
       },
       {
-        "title": "一堂思政课，贯通大中小学",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750451.shtml",
-        "publishedAt": "2026-12-17T17:08:22.000+08:00"
+        "title": "一缕早茶香 一席龙虾宴——江苏扬州、淮安同步立法促进淮扬菜传承发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750464.shtml",
+        "publishedAt": "2026-12-17T17:20:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T17:20:04.025+08:00",
+    "fetchedAt": "2026-12-17T17:30:03.383+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T17:20:14.456+08:00",
+      "fetchedAt": "2026-12-17T17:30:09.667+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T17:20:14.461+08:00",
+      "fetchedAt": "2026-12-17T17:30:09.676+08:00",
       "error": null
     }
   }
