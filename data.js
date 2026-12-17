@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T17:00:10.396+08:00",
+  "updatedAt": "2026-12-17T17:10:14.634+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-17T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T17:00:10.396+08:00",
+    "fetchedAt": "2026-12-17T17:10:14.634+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "甘肃会宁震区“一顶帐篷”连通万家邮路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750411.shtml",
-        "publishedAt": "2026-12-17T16:56:30.000+08:00"
+        "title": "冰雪微笑曲线｜倒计时牌下的长春期待",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750449.shtml",
+        "publishedAt": "2026-12-17T17:05:44.000+08:00"
       },
       {
-        "title": "探访河北滦州智慧共享中药房",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750436.shtml",
-        "publishedAt": "2026-12-17T16:56:14.000+08:00"
+        "title": "广西纵深推进强边固防 建设更高水平平安广西",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750438.shtml",
+        "publishedAt": "2026-12-17T17:05:30.000+08:00"
       },
       {
-        "title": "第十四届全国相声小品优秀节目展演在京开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750410.shtml",
-        "publishedAt": "2026-12-17T16:55:28.000+08:00"
+        "title": "甘肃陇南深山桶装天麻 林下生金",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750437.shtml",
+        "publishedAt": "2026-12-17T17:04:32.000+08:00"
       },
       {
-        "title": "立足百年变局推进高水平对外开放——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750441.shtml",
-        "publishedAt": "2026-12-17T16:55:18.000+08:00"
+        "title": "为生育养育减负 多地打出政策“组合拳”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750447.shtml",
+        "publishedAt": "2026-12-17T17:04:16.000+08:00"
       },
       {
-        "title": "江苏泗洪：“检·爱”撑起残疾人司法保护伞",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750409.shtml",
-        "publishedAt": "2026-12-17T16:54:52.000+08:00"
+        "title": "广东多举措防御强冷空气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750435.shtml",
+        "publishedAt": "2026-12-17T17:03:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T17:00:03.584+08:00",
+    "fetchedAt": "2026-12-17T17:10:08.743+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T17:00:08.352+08:00",
+      "fetchedAt": "2026-12-17T17:10:13.668+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T17:00:08.358+08:00",
+      "fetchedAt": "2026-12-17T17:10:13.671+08:00",
       "error": null
     }
   }
