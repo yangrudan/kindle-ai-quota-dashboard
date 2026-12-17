@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T09:20:09.031+08:00",
+  "updatedAt": "2026-12-17T09:30:08.374+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.7,
-    "feelsLikeC": -0.7,
-    "humidity": 78,
-    "windKph": 7.5,
+    "tempC": 3,
+    "feelsLikeC": -0.2,
+    "humidity": 77,
+    "windKph": 6.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T09:20:09.031+08:00",
+    "observedAt": "2026-12-17T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T09:30:08.375+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "医保钱包2.0跨省就医购药功能上线18天 惠及17.71万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750104.shtml",
+        "publishedAt": "2026-12-17T09:14:45.000+08:00"
+      },
+      {
+        "title": "低温预警继续生效 17日夜间起黄河以南雨雪再度增强",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750100.shtml",
+        "publishedAt": "2026-12-17T09:11:55.000+08:00"
+      },
       {
         "title": "牙没刷好，竟然会助推癌细胞转移？看完立马想去刷牙！",
         "url": "https://www.chinanews.com.cn/life/2026/12-17/10750102.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国—埃塞俄比亚经贸论坛在亚的斯亚贝巴举办",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750086.shtml",
         "publishedAt": "2026-12-17T08:54:14.000+08:00"
-      },
-      {
-        "title": "法国总统马克龙与乌克兰总统泽连斯基举行会谈",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214204.shtml",
-        "publishedAt": "2026-12-17T08:38:38.000+08:00"
-      },
-      {
-        "title": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750094.shtml",
-        "publishedAt": "2026-12-17T08:19:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T09:20:03.050+08:00",
+    "fetchedAt": "2026-12-17T09:30:02.745+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T14:20:08.000+08:00"
+          "resetAt": "2026-12-17T14:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T09:20:07.687+08:00",
+      "fetchedAt": "2026-12-17T09:30:07.245+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T09:20:07.696+08:00",
+      "fetchedAt": "2026-12-17T09:30:07.252+08:00",
       "error": null
     }
   }
