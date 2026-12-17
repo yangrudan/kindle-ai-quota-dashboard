@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T21:40:08.465+08:00",
+  "updatedAt": "2026-12-17T21:50:11.709+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.4,
+    "tempC": 2.3,
     "feelsLikeC": -0.5,
     "humidity": 81,
-    "windKph": 5.1,
+    "windKph": 4.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T21:40:08.465+08:00",
+    "observedAt": "2026-12-17T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T21:50:11.709+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“数”说丰收！一组“三农”成绩单请查收",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750676.shtml",
-        "publishedAt": "2026-12-17T21:37:57.000+08:00"
+        "title": "粤港澳三地警方同台竞技 大湾区警察运动会在穗举办",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750692.shtml",
+        "publishedAt": "2026-12-17T21:47:24.000+08:00"
       },
       {
-        "title": "山西祁县力争2030年主要景区接待游客量达400万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750663.shtml",
-        "publishedAt": "2026-12-17T21:36:31.000+08:00"
+        "title": "侨乡优质食材优选供应 “台山味”香飘东莞",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-17/10750693.shtml",
+        "publishedAt": "2026-12-17T21:47:22.000+08:00"
       },
       {
-        "title": "香港和哈萨克斯坦将延长互免签证逗留期限至最长30日",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750664.shtml",
-        "publishedAt": "2026-12-17T21:36:29.000+08:00"
+        "title": "延吉口岸今年出入境客流突破80万人次 创历史新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750696.shtml",
+        "publishedAt": "2026-12-17T21:47:20.000+08:00"
       },
       {
-        "title": "霍启刚当选港协暨奥委会新任会长",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750665.shtml",
-        "publishedAt": "2026-12-17T21:36:27.000+08:00"
+        "title": "广西武宣：内陆县“依江向海”走出特色发展路",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750698.shtml",
+        "publishedAt": "2026-12-17T21:47:18.000+08:00"
       },
       {
-        "title": "从绿色转型到AI治理，在沪外企ESG有何新意？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750666.shtml",
-        "publishedAt": "2026-12-17T21:36:23.000+08:00"
+        "title": "一稻万年：一座馆如何装下“远古中华第一村”？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750680.shtml",
+        "publishedAt": "2026-12-17T21:46:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T21:40:02.782+08:00",
+    "fetchedAt": "2026-12-17T21:50:03.397+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T02:40:08.000+08:00"
+          "resetAt": "2026-12-18T02:50:11.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T21:40:07.382+08:00",
+      "fetchedAt": "2026-12-17T21:50:10.524+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T21:40:07.386+08:00",
+      "fetchedAt": "2026-12-17T21:50:10.532+08:00",
       "error": null
     }
   }
