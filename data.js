@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T12:20:08.112+08:00",
+  "updatedAt": "2026-12-17T12:30:09.300+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.6,
-    "feelsLikeC": 4,
+    "tempC": 6.8,
+    "feelsLikeC": 4.2,
     "humidity": 63,
-    "windKph": 3.8,
+    "windKph": 3.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T12:20:08.112+08:00",
+    "observedAt": "2026-12-17T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T12:30:09.300+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "1—11月份全国铁路完成旅客发送量44.97亿人 同比增长5.1%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750201.shtml",
+        "publishedAt": "2026-12-17T12:21:53.000+08:00"
+      },
       {
         "title": "参数之外，生活痛点才是出题人：中国空调以自主创新书写“美的”新篇",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750212.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750198.shtml",
         "publishedAt": "2026-12-17T11:35:55.000+08:00"
-      },
-      {
-        "title": "【央视快评】坚持不懈用党的创新理论铸魂育人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750185.shtml",
-        "publishedAt": "2026-12-17T11:33:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T12:20:02.791+08:00",
+    "fetchedAt": "2026-12-17T12:30:03.216+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T12:20:07.040+08:00",
+      "fetchedAt": "2026-12-17T12:30:08.257+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T12:20:07.049+08:00",
+      "fetchedAt": "2026-12-17T12:30:08.266+08:00",
       "error": null
     }
   }
