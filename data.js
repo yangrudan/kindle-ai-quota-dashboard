@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T09:30:08.374+08:00",
+  "updatedAt": "2026-12-17T09:40:04.558+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T09:30:08.375+08:00",
+    "fetchedAt": "2026-12-17T09:40:04.558+08:00",
     "error": null
   },
   "news": {
@@ -61,7 +61,7 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-11-18T12:51:49.135+08:00",
-      "error": "云端查询失败：Copilot 数据中没有 premium_interactions",
+      "error": "云端查询失败：Get \"https://api.github.com/copilot_internal/user\": tls: failed to verify certificate: x509: certificate is not valid for any names, but wanted to match api.github.com\n",
       "stale": true
     },
     "codex": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T14:30:08.000+08:00"
+          "resetAt": "2026-12-17T14:40:04.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T09:30:07.245+08:00",
+      "fetchedAt": "2026-12-17T09:40:03.122+08:00",
       "error": null
     },
     "mimo": {
@@ -99,7 +99,9 @@ window.DASH_DATA = {
       "currency": "CNY",
       "detail": "余额 ¥5.46",
       "fetchedAt": "2026-12-17T09:30:07.252+08:00",
-      "error": null
+      "error": "fetch failed",
+      "stale": true,
+      "lastAttemptAt": "2026-12-17T09:40:03.126+08:00"
     }
   }
 };
