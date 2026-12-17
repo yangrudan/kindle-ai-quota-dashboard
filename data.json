@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:30:09.239+08:00",
+  "updatedAt": "2026-12-17T19:40:08.338+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T19:30:09.239+08:00",
+    "fetchedAt": "2026-12-17T19:40:08.338+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "天津2027年推进城市更新“六大工程” 计划改造300余个老旧小区",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750542.shtml",
-        "publishedAt": "2026-12-17T19:18:38.000+08:00"
+        "title": "山东荣成：巧手“钩”出羊年新商机",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750554.shtml",
+        "publishedAt": "2026-12-17T19:36:03.000+08:00"
       },
       {
-        "title": "从四川大巴山到浙江东海边：达州青年的“出海记”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750543.shtml",
-        "publishedAt": "2026-12-17T19:17:50.000+08:00"
+        "title": "120件农牧民摄影作品亮相青海美术馆",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750545.shtml",
+        "publishedAt": "2026-12-17T19:35:23.000+08:00"
       },
       {
-        "title": "新建郑州南站工程建设取得关键进展 钢桁梁精准跨越繁忙干线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750544.shtml",
-        "publishedAt": "2026-12-17T19:17:42.000+08:00"
+        "title": "湖南张家界：冰雪雾凇云海绘就冬日美景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750540.shtml",
+        "publishedAt": "2026-12-17T19:35:07.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）废弃粮站获新生 浙江庆元技能团“点亮”山乡治理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750546.shtml",
-        "publishedAt": "2026-12-17T19:17:40.000+08:00"
+        "title": "霍启刚接替霍震霆出任港协暨奥委会会长",
+        "url": "http://www.chinanews.com.cn/ga/shipin/2026/12-17/news1078261.shtml",
+        "publishedAt": "2026-12-17T19:34:27.000+08:00"
       },
       {
-        "title": "山东华侨下南洋历史陈列展开展",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-17/10750549.shtml",
-        "publishedAt": "2026-12-17T19:17:16.000+08:00"
+        "title": "全国铁路今年发送旅游旅客14.4亿人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750558.shtml",
+        "publishedAt": "2026-12-17T19:27:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T19:30:03.376+08:00",
+    "fetchedAt": "2026-12-17T19:40:03.273+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T19:30:08.121+08:00",
+      "fetchedAt": "2026-12-17T19:40:07.260+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T19:30:08.130+08:00",
+      "fetchedAt": "2026-12-17T19:40:07.268+08:00",
       "error": null
     }
   }
