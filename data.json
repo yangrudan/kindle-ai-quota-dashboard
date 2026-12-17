@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:00:11.121+08:00",
+  "updatedAt": "2026-12-17T12:10:09.346+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T12:00:11.121+08:00",
+    "fetchedAt": "2026-12-17T12:10:09.346+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "参数之外，生活痛点才是出题人：中国空调以自主创新书写“美的”新篇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750212.shtml",
+        "publishedAt": "2026-12-17T12:01:54.000+08:00"
+      },
+      {
+        "title": "张雪再谈自主研发，机车与空调有何共通之处",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750211.shtml",
+        "publishedAt": "2026-12-17T12:00:52.000+08:00"
+      },
+      {
+        "title": "长春大冬会将至 “流动的小名片”诚意满满迎宾客",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750210.shtml",
+        "publishedAt": "2026-12-17T11:55:00.000+08:00"
+      },
+      {
+        "title": "时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750198.shtml",
+        "publishedAt": "2026-12-17T11:35:55.000+08:00"
+      },
+      {
         "title": "【央视快评】坚持不懈用党的创新理论铸魂育人",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750185.shtml",
         "publishedAt": "2026-12-17T11:33:10.000+08:00"
-      },
-      {
-        "title": "商务部公布36个绿色消费试点单位名单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750197.shtml",
-        "publishedAt": "2026-12-17T11:28:56.000+08:00"
-      },
-      {
-        "title": "巴西坎皮纳斯举行多项活动庆祝与中国福州缔结友城30周年",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214256.shtml",
-        "publishedAt": "2026-12-17T11:27:53.000+08:00"
-      },
-      {
-        "title": "乌蒙山城的“医”路跨越",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750202.shtml",
-        "publishedAt": "2026-12-17T11:27:46.000+08:00"
-      },
-      {
-        "title": "今年以来十余款海外新准入农食新品在上海口岸首次入境",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750195.shtml",
-        "publishedAt": "2026-12-17T11:26:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T12:00:04.847+08:00",
+    "fetchedAt": "2026-12-17T12:10:03.450+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T12:00:09.369+08:00",
+      "fetchedAt": "2026-12-17T12:10:08.220+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T12:00:09.376+08:00",
+      "fetchedAt": "2026-12-17T12:10:08.225+08:00",
       "error": null
     }
   }
