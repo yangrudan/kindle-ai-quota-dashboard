@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T16:30:19.462+08:00",
+  "updatedAt": "2026-12-17T16:40:16.882+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-17T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T16:30:19.462+08:00",
+    "fetchedAt": "2026-12-17T16:40:16.883+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "问界新M7上市，以长期主义诠释“安全是最大的豪华”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750378.shtml",
+        "publishedAt": "2026-12-17T16:33:27.000+08:00"
+      },
+      {
+        "title": "甘肃会宁震区见闻：一餐一宿里的民生关切",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750397.shtml",
+        "publishedAt": "2026-12-17T16:31:28.000+08:00"
+      },
+      {
+        "title": "AI时代创作者何为？赵露思黄颖湘孟川等分享创作经验",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750376.shtml",
+        "publishedAt": "2026-12-17T16:29:30.000+08:00"
+      },
       {
         "title": "会宁震区再遇持续性降雪 公路沿线最低气温将降至零下19℃",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750374.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "WCBA常规赛：广东队胜武汉队 迎来三连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750372.shtml",
         "publishedAt": "2026-12-17T16:20:28.000+08:00"
-      },
-      {
-        "title": "2026游戏公益盛典在上海举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750370.shtml",
-        "publishedAt": "2026-12-17T16:19:16.000+08:00"
-      },
-      {
-        "title": "130位香港学生赴北京、西安体验历史文化与艺术科技",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750368.shtml",
-        "publishedAt": "2026-12-17T16:17:22.000+08:00"
-      },
-      {
-        "title": "欧缔兰CEO：中国“十五五”规划为可持续与循环型企业指明方向",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750385.shtml",
-        "publishedAt": "2026-12-17T16:16:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T16:30:03.046+08:00",
+    "fetchedAt": "2026-12-17T16:40:03.010+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T16:30:18.093+08:00",
+      "fetchedAt": "2026-12-17T16:40:14.756+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T16:30:18.096+08:00",
+      "fetchedAt": "2026-12-17T16:40:14.764+08:00",
       "error": null
     }
   }
