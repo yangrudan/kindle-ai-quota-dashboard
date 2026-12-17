@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T18:30:09.801+08:00",
+  "updatedAt": "2026-12-17T18:40:09.347+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T18:30:09.802+08:00",
+    "fetchedAt": "2026-12-17T18:40:09.348+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "网传“甘肃定西发生5.8级地震”不实（2026·12·17）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750523.shtml",
+        "publishedAt": "2026-12-17T18:28:07.000+08:00"
+      },
       {
         "title": "美、祥、善！总台羊年春晚吉祥物发布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750454.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "聚焦学科建设、人才培养与社会服务 第二届高校书法教育论坛举办",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750518.shtml",
         "publishedAt": "2026-12-17T18:18:00.000+08:00"
-      },
-      {
-        "title": "鄂尔多斯东胜羊绒在北京举行推介活动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750520.shtml",
-        "publishedAt": "2026-12-17T18:17:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T18:30:03.535+08:00",
+    "fetchedAt": "2026-12-17T18:40:03.062+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:30:08.767+08:00",
+      "fetchedAt": "2026-12-17T18:40:07.862+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T18:30:08.773+08:00",
+      "fetchedAt": "2026-12-17T18:40:07.868+08:00",
       "error": null
     }
   }
