@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T20:00:09.337+08:00",
+  "updatedAt": "2026-12-17T20:10:08.855+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T20:00:09.338+08:00",
+    "fetchedAt": "2026-12-17T20:10:08.856+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750565.shtml",
+        "publishedAt": "2026-12-17T20:04:00.000+08:00"
+      },
       {
         "title": "“甲亢哥”二刷重庆，这次他弓下腰、肩扛纤绳、喊起川江号子……",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750564.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "湖南张家界：冰雪雾凇云海绘就冬日美景",
         "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750540.shtml",
         "publishedAt": "2026-12-17T19:35:07.000+08:00"
-      },
-      {
-        "title": "霍启刚接替霍震霆出任港协暨奥委会会长",
-        "url": "http://www.chinanews.com.cn/ga/shipin/2026/12-17/news1078261.shtml",
-        "publishedAt": "2026-12-17T19:34:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T20:00:03.216+08:00",
+    "fetchedAt": "2026-12-17T20:10:02.659+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T01:00:09.000+08:00"
+          "resetAt": "2026-12-18T01:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T20:00:08.209+08:00",
+      "fetchedAt": "2026-12-17T20:10:06.742+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T20:00:08.216+08:00",
+      "fetchedAt": "2026-12-17T20:10:06.751+08:00",
       "error": null
     }
   }
