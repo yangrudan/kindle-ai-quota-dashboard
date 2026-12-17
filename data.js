@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T15:30:10.652+08:00",
+  "updatedAt": "2026-12-17T15:40:12.267+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-17T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T15:30:10.652+08:00",
+    "fetchedAt": "2026-12-17T15:40:12.267+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "Z世代创客探访重庆古今之美：川江号子寻文脉 潮舞之中见活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750342.shtml",
-        "publishedAt": "2026-12-17T15:25:19.000+08:00"
+        "title": "中国—中亚外长第七次会晤将启动第三届中国—中亚峰会筹备工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750354.shtml",
+        "publishedAt": "2026-12-17T15:33:05.000+08:00"
       },
       {
-        "title": "美参议院通过法案拟禁中国汽车输美直至2042年 中方回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750344.shtml",
-        "publishedAt": "2026-12-17T15:24:11.000+08:00"
+        "title": "一块块拼布打开援疆新天地",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750352.shtml",
+        "publishedAt": "2026-12-17T15:30:49.000+08:00"
       },
       {
-        "title": "韩国6名高考作弊考生被禁考十年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750317.shtml",
-        "publishedAt": "2026-12-17T15:19:45.000+08:00"
+        "title": "外交部：敦促日方停止在台湾问题上挑衅越线",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750351.shtml",
+        "publishedAt": "2026-12-17T15:30:19.000+08:00"
       },
       {
-        "title": "A股收评：超2600只个股飘绿，沪指收跌，创业板指收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750339.shtml",
-        "publishedAt": "2026-12-17T15:19:19.000+08:00"
+        "title": "百场宣讲 讲透团结法理",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750350.shtml",
+        "publishedAt": "2026-12-17T15:29:37.000+08:00"
       },
       {
-        "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750338.shtml",
-        "publishedAt": "2026-12-17T15:18:59.000+08:00"
+        "title": "阴山雪域同根脉 手足同心共繁荣",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750349.shtml",
+        "publishedAt": "2026-12-17T15:28:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T15:30:03.073+08:00",
+    "fetchedAt": "2026-12-17T15:40:02.835+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T15:30:09.418+08:00",
+      "fetchedAt": "2026-12-17T15:40:10.807+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T15:30:09.427+08:00",
+      "fetchedAt": "2026-12-17T15:40:10.812+08:00",
       "error": null
     }
   }
