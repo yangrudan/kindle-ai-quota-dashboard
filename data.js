@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T10:50:09.744+08:00",
+  "updatedAt": "2026-12-17T11:00:11.920+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.5,
-    "feelsLikeC": 1.7,
-    "humidity": 70,
-    "windKph": 4.1,
+    "tempC": 4.9,
+    "feelsLikeC": 2.1,
+    "humidity": 69,
+    "windKph": 4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T10:50:09.745+08:00",
+    "observedAt": "2026-12-17T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T11:00:11.920+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "南方多地冻雨来袭：如何形成、危害多大？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750151.shtml",
-        "publishedAt": "2026-12-17T10:42:42.000+08:00"
+        "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml",
+        "publishedAt": "2026-12-17T10:55:10.000+08:00"
       },
       {
-        "title": "视频丨争分夺秒抢救被困群众 武警官兵奋战在柳家岔村的24小时",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750138.shtml",
-        "publishedAt": "2026-12-17T10:40:46.000+08:00"
+        "title": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml",
+        "publishedAt": "2026-12-17T10:52:34.000+08:00"
       },
       {
-        "title": "唱响家国同心的和声",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-17/10750121.shtml",
-        "publishedAt": "2026-12-17T10:38:50.000+08:00"
+        "title": "新思想引领新征程·南疆新貌 |“五环”聚力织就南疆发展新格局",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750163.shtml",
+        "publishedAt": "2026-12-17T10:52:14.000+08:00"
       },
       {
-        "title": "湖南省生态环境厅原党组副书记、副厅长黄宇被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750148.shtml",
-        "publishedAt": "2026-12-17T10:37:33.000+08:00"
+        "title": "封关一年，海南热度持续攀升",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml",
+        "publishedAt": "2026-12-17T10:49:42.000+08:00"
       },
       {
-        "title": "用中华优秀传统文化涵养党性",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-17/10750129.shtml",
-        "publishedAt": "2026-12-17T10:36:21.000+08:00"
+        "title": "视频丨学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750152.shtml",
+        "publishedAt": "2026-12-17T10:49:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T10:50:02.863+08:00",
+    "fetchedAt": "2026-12-17T11:00:03.298+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 24,
           "resetAt": "2026-12-17T14:40:49.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 59,
+          "usedPct": 63,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T10:50:08.316+08:00",
+      "fetchedAt": "2026-12-17T11:00:09.885+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T10:50:08.326+08:00",
+      "fetchedAt": "2026-12-17T11:00:09.888+08:00",
       "error": null
     }
   }
