@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T13:50:11.208+08:00",
+  "updatedAt": "2026-12-17T14:00:08.856+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.5,
-    "feelsLikeC": 5.2,
-    "humidity": 63,
+    "tempC": 7.6,
+    "feelsLikeC": 5.4,
+    "humidity": 62,
     "windKph": 1.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T13:50:11.209+08:00",
+    "observedAt": "2026-12-17T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T14:00:08.856+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml",
+        "publishedAt": "2026-12-17T13:48:54.000+08:00"
+      },
+      {
+        "title": "地震后，路断了、信号没了，救援队怎么知道先去哪儿？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750253.shtml",
+        "publishedAt": "2026-12-17T13:48:32.000+08:00"
+      },
+      {
         "title": "日本民众广岛集会抗议 要求政府坚持“无核三原则”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750248.shtml",
         "publishedAt": "2026-12-17T13:44:13.000+08:00"
       },
       {
+        "title": "壹视界·心相知 | 榫卯相扣跨山海",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750186.shtml",
+        "publishedAt": "2026-12-17T13:42:51.000+08:00"
+      },
+      {
         "title": "海南已启动761个城市更新项目 总投资5200亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750246.shtml",
         "publishedAt": "2026-12-17T13:42:29.000+08:00"
-      },
-      {
-        "title": "平陆运河货运量稳步攀升 总货运量突破450万吨",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750245.shtml",
-        "publishedAt": "2026-12-17T13:40:35.000+08:00"
-      },
-      {
-        "title": "APEC深圳时刻 中国银行全链条金融服务赋能亚太合作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750243.shtml",
-        "publishedAt": "2026-12-17T13:37:27.000+08:00"
-      },
-      {
-        "title": "中国国际商会会员系列活动—国别沙龙· 马来西亚专场经贸交流会",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750241.shtml",
-        "publishedAt": "2026-12-17T13:32:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T13:50:03.044+08:00",
+    "fetchedAt": "2026-12-17T14:00:03.080+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 37,
+          "usedPct": 39,
           "resetAt": "2026-12-17T14:40:49.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T13:50:10.129+08:00",
+      "fetchedAt": "2026-12-17T14:00:07.925+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T13:50:10.138+08:00",
+      "fetchedAt": "2026-12-17T14:00:07.929+08:00",
       "error": null
     }
   }
