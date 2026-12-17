@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T15:20:09.989+08:00",
+  "updatedAt": "2026-12-17T15:30:10.652+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.3,
     "feelsLikeC": 5,
     "humidity": 66,
-    "windKph": 2.6,
+    "windKph": 2.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T15:20:09.989+08:00",
+    "observedAt": "2026-12-17T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T15:30:10.652+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "印尼东努省、巴厘省教育工作者代表团访问语合中心",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750268.shtml",
-        "publishedAt": "2026-12-17T15:18:13.000+08:00"
+        "title": "Z世代创客探访重庆古今之美：川江号子寻文脉 潮舞之中见活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750342.shtml",
+        "publishedAt": "2026-12-17T15:25:19.000+08:00"
       },
       {
-        "title": "韩国两大航空公司正式合并",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750265.shtml",
-        "publishedAt": "2026-12-17T15:13:34.000+08:00"
+        "title": "美参议院通过法案拟禁中国汽车输美直至2042年 中方回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750344.shtml",
+        "publishedAt": "2026-12-17T15:24:11.000+08:00"
       },
       {
-        "title": "中国和平发展基金会柬埔寨绿色可持续发展工程项目启动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750257.shtml",
-        "publishedAt": "2026-12-17T15:13:06.000+08:00"
+        "title": "韩国6名高考作弊考生被禁考十年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750317.shtml",
+        "publishedAt": "2026-12-17T15:19:45.000+08:00"
       },
       {
-        "title": "王毅将主持召开中国—中亚外长第七次会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750337.shtml",
-        "publishedAt": "2026-12-17T15:12:54.000+08:00"
+        "title": "A股收评：超2600只个股飘绿，沪指收跌，创业板指收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750339.shtml",
+        "publishedAt": "2026-12-17T15:19:19.000+08:00"
       },
       {
-        "title": "报告预测：法国经济年末有望回升 明年上半年仍低迷",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750219.shtml",
-        "publishedAt": "2026-12-17T15:12:36.000+08:00"
+        "title": "中国电信内蒙古分公司原副总经理萨音高瓦接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750338.shtml",
+        "publishedAt": "2026-12-17T15:18:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T15:20:03.577+08:00",
+    "fetchedAt": "2026-12-17T15:30:03.073+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T15:20:08.748+08:00",
+      "fetchedAt": "2026-12-17T15:30:09.418+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T15:20:08.755+08:00",
+      "fetchedAt": "2026-12-17T15:30:09.427+08:00",
       "error": null
     }
   }
