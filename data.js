@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T07:10:09.072+08:00",
+  "updatedAt": "2026-12-18T07:20:08.231+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
+    "description": "阵雨",
     "iconKey": "rain",
     "tempC": 3.9,
-    "feelsLikeC": 0.8,
-    "humidity": 94,
-    "windKph": 10.1,
+    "feelsLikeC": 0.9,
+    "humidity": 95,
+    "windKph": 9.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T07:10:09.073+08:00",
+    "observedAt": "2026-12-18T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T07:20:08.232+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月18日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-18/10750747.shtml",
+        "publishedAt": "2026-12-18T07:05:52.000+08:00"
+      },
       {
         "title": "普京宣布：俄控制乌军多个重要防御枢纽",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750736.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "欧盟对俄罗斯发起第22轮制裁",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
         "publishedAt": "2026-12-18T00:03:34.000+08:00"
-      },
-      {
-        "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
-        "publishedAt": "2026-12-17T23:47:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T07:10:03.412+08:00",
+    "fetchedAt": "2026-12-18T07:20:02.891+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T12:10:09.000+08:00"
+          "resetAt": "2026-12-18T12:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T07:10:07.980+08:00",
+      "fetchedAt": "2026-12-18T07:20:07.059+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T07:10:07.985+08:00",
+      "fetchedAt": "2026-12-18T07:20:07.069+08:00",
       "error": null
     }
   }
