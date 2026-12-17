@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T12:50:10.791+08:00",
+  "updatedAt": "2026-12-17T13:00:09.352+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.9,
-    "feelsLikeC": 4.4,
+    "tempC": 7,
+    "feelsLikeC": 4.5,
     "humidity": 63,
-    "windKph": 2.9,
+    "windKph": 2.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T12:50:10.791+08:00",
+    "observedAt": "2026-12-17T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T13:00:09.352+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国国家太空领域“两个中心”挂牌运行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750213.shtml",
+        "publishedAt": "2026-12-17T12:49:05.000+08:00"
+      },
       {
         "title": "福建莆田湄洲妈祖起驾赴泰国巡安",
         "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750227.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全国耕地灌溉面积已超11亿亩",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750224.shtml",
         "publishedAt": "2026-12-17T12:27:23.000+08:00"
-      },
-      {
-        "title": "冰雪空中通道再启 迎接入境游客",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750223.shtml",
-        "publishedAt": "2026-12-17T12:25:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T12:50:02.869+08:00",
+    "fetchedAt": "2026-12-17T13:00:02.666+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T12:50:07.861+08:00",
+      "fetchedAt": "2026-12-17T13:00:08.292+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T12:50:07.869+08:00",
+      "fetchedAt": "2026-12-17T13:00:08.300+08:00",
       "error": null
     }
   }
