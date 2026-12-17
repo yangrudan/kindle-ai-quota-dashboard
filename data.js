@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T16:50:09.510+08:00",
+  "updatedAt": "2026-12-17T17:00:10.396+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.3,
-    "feelsLikeC": 4.4,
-    "humidity": 74,
-    "windKph": 0.9,
-    "windDir": "东风",
+    "tempC": 6.1,
+    "feelsLikeC": 4.2,
+    "humidity": 76,
+    "windKph": 0.6,
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T16:50:09.510+08:00",
+    "observedAt": "2026-12-17T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T17:00:10.396+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国新能源汽车出海下半场：要从整车出海走向体系出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750399.shtml",
-        "publishedAt": "2026-12-17T16:44:19.000+08:00"
+        "title": "甘肃会宁震区“一顶帐篷”连通万家邮路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750411.shtml",
+        "publishedAt": "2026-12-17T16:56:30.000+08:00"
       },
       {
-        "title": "江西人社“十五五”规划：兜牢民生底线 促进高质量充分就业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750398.shtml",
-        "publishedAt": "2026-12-17T16:44:15.000+08:00"
+        "title": "探访河北滦州智慧共享中药房",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750436.shtml",
+        "publishedAt": "2026-12-17T16:56:14.000+08:00"
       },
       {
-        "title": "“幽灵药店”卖“回流药” 上海警方揭开跨省倒药链条",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750386.shtml",
-        "publishedAt": "2026-12-17T16:42:17.000+08:00"
+        "title": "第十四届全国相声小品优秀节目展演在京开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750410.shtml",
+        "publishedAt": "2026-12-17T16:55:28.000+08:00"
       },
       {
-        "title": "88人基层组织的履职答卷：从AI鉴参到人参出海",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750387.shtml",
-        "publishedAt": "2026-12-17T16:40:19.000+08:00"
+        "title": "立足百年变局推进高水平对外开放——论学习贯彻中央经济工作会议精神",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750441.shtml",
+        "publishedAt": "2026-12-17T16:55:18.000+08:00"
       },
       {
-        "title": "从“向新向优向好”读懂中国经济前行方向",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750347.shtml",
-        "publishedAt": "2026-12-17T16:39:45.000+08:00"
+        "title": "江苏泗洪：“检·爱”撑起残疾人司法保护伞",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750409.shtml",
+        "publishedAt": "2026-12-17T16:54:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T16:50:03.090+08:00",
+    "fetchedAt": "2026-12-17T17:00:03.584+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T16:50:08.220+08:00",
+      "fetchedAt": "2026-12-17T17:00:08.352+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T16:50:08.229+08:00",
+      "fetchedAt": "2026-12-17T17:00:08.358+08:00",
       "error": null
     }
   }
