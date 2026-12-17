@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T20:40:09.886+08:00",
+  "updatedAt": "2026-12-17T20:50:08.442+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.1,
-    "feelsLikeC": -0.1,
+    "tempC": 2.9,
+    "feelsLikeC": -0.3,
     "humidity": 81,
-    "windKph": 7.2,
+    "windKph": 6.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T20:40:09.887+08:00",
+    "observedAt": "2026-12-17T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T20:50:08.443+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "侨资侨企能否长久扎根？业界建言司法护航",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-17/10750571.shtml",
-        "publishedAt": "2026-12-17T20:30:13.000+08:00"
+        "title": "星际航行学院成立近一年：国科大交出了怎样的答卷？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750615.shtml",
+        "publishedAt": "2026-12-17T20:45:54.000+08:00"
       },
       {
-        "title": "戴在身上、吃进嘴里 1591件创意作品决出“最西城”三件宝",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750569.shtml",
-        "publishedAt": "2026-12-17T20:29:19.000+08:00"
+        "title": "香港国际机场11月客运量同比上升3.2%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750620.shtml",
+        "publishedAt": "2026-12-17T20:45:06.000+08:00"
       },
       {
-        "title": "纪念国医大师任继学诞辰百年 仝小林院士寄语中医药创新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750597.shtml",
-        "publishedAt": "2026-12-17T20:29:15.000+08:00"
+        "title": "平潭“一线”“二线”联动释放开放红利 企业踊跃增资扩产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750622.shtml",
+        "publishedAt": "2026-12-17T20:43:50.000+08:00"
       },
       {
-        "title": "江西南昌锚定活力坐标 激荡向新势能",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750599.shtml",
-        "publishedAt": "2026-12-17T20:28:55.000+08:00"
+        "title": "“中国主题乐园第一县”河南中牟冀把“一日游”变“过夜游”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750635.shtml",
+        "publishedAt": "2026-12-17T20:43:20.000+08:00"
       },
       {
-        "title": "甘肃前11个月对欧盟进出口总值达25.8亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750601.shtml",
-        "publishedAt": "2026-12-17T20:28:43.000+08:00"
+        "title": "香港共享基金会在东帝汶的公益项目取得良好成效",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750636.shtml",
+        "publishedAt": "2026-12-17T20:42:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T20:40:03.295+08:00",
+    "fetchedAt": "2026-12-17T20:50:02.880+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T01:40:09.000+08:00"
+          "resetAt": "2026-12-18T01:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T20:40:08.742+08:00",
+      "fetchedAt": "2026-12-17T20:50:07.381+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T20:40:08.747+08:00",
+      "fetchedAt": "2026-12-17T20:50:07.384+08:00",
       "error": null
     }
   }
