@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T16:20:08.920+08:00",
+  "updatedAt": "2026-12-17T16:30:19.462+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.9,
-    "feelsLikeC": 4.7,
-    "humidity": 68,
-    "windKph": 2.2,
+    "tempC": 6.6,
+    "feelsLikeC": 4.5,
+    "humidity": 71,
+    "windKph": 1.6,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-17T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T16:20:08.920+08:00",
+    "observedAt": "2026-12-17T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T16:30:19.462+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "天津签发北方首张“无目的地海上游”出入境通行证",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750367.shtml",
-        "publishedAt": "2026-12-17T16:15:44.000+08:00"
+        "title": "会宁震区再遇持续性降雪 公路沿线最低气温将降至零下19℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750374.shtml",
+        "publishedAt": "2026-12-17T16:21:42.000+08:00"
       },
       {
-        "title": "日本执政联盟就“安保三文件”修订草案达成一致",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750375.shtml",
-        "publishedAt": "2026-12-17T16:14:54.000+08:00"
+        "title": "WCBA常规赛：广东队胜武汉队 迎来三连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750372.shtml",
+        "publishedAt": "2026-12-17T16:20:28.000+08:00"
       },
       {
-        "title": "“知行中国”泰国青年研学行在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750346.shtml",
-        "publishedAt": "2026-12-17T16:14:54.000+08:00"
+        "title": "2026游戏公益盛典在上海举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750370.shtml",
+        "publishedAt": "2026-12-17T16:19:16.000+08:00"
       },
       {
-        "title": "古特雷斯赞赏中国支持联合国和助力全球能源转型",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750353.shtml",
-        "publishedAt": "2026-12-17T16:12:52.000+08:00"
+        "title": "130位香港学生赴北京、西安体验历史文化与艺术科技",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750368.shtml",
+        "publishedAt": "2026-12-17T16:17:22.000+08:00"
       },
       {
-        "title": "商务部：希望欧方提供公平、透明、开放、可预期的营商环境",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750382.shtml",
-        "publishedAt": "2026-12-17T16:10:43.000+08:00"
+        "title": "欧缔兰CEO：中国“十五五”规划为可持续与循环型企业指明方向",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750385.shtml",
+        "publishedAt": "2026-12-17T16:16:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T16:20:03.384+08:00",
+    "fetchedAt": "2026-12-17T16:30:03.046+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 10,
+          "usedPct": 11,
           "resetAt": "2026-12-17T19:48:59.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T16:20:07.820+08:00",
+      "fetchedAt": "2026-12-17T16:30:18.093+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T16:20:07.828+08:00",
+      "fetchedAt": "2026-12-17T16:30:18.096+08:00",
       "error": null
     }
   }
