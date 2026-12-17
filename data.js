@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T19:40:08.338+08:00",
+  "updatedAt": "2026-12-17T19:50:09.162+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.1,
-    "feelsLikeC": 1,
+    "tempC": 3.8,
+    "feelsLikeC": 0.7,
     "humidity": 81,
-    "windKph": 8.3,
+    "windKph": 8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T19:40:08.338+08:00",
+    "observedAt": "2026-12-17T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T19:50:09.162+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“甲亢哥”二刷重庆，这次他弓下腰、肩扛纤绳、喊起川江号子……",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750564.shtml",
+        "publishedAt": "2026-12-17T19:44:05.000+08:00"
+      },
       {
         "title": "山东荣成：巧手“钩”出羊年新商机",
         "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750554.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "霍启刚接替霍震霆出任港协暨奥委会会长",
         "url": "http://www.chinanews.com.cn/ga/shipin/2026/12-17/news1078261.shtml",
         "publishedAt": "2026-12-17T19:34:27.000+08:00"
-      },
-      {
-        "title": "全国铁路今年发送旅游旅客14.4亿人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750558.shtml",
-        "publishedAt": "2026-12-17T19:27:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T19:40:03.273+08:00",
+    "fetchedAt": "2026-12-17T19:50:03.938+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 11,
-          "resetAt": "2026-12-17T19:48:59.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-18T00:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T19:40:07.260+08:00",
+      "fetchedAt": "2026-12-17T19:50:08.139+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T19:40:07.268+08:00",
+      "fetchedAt": "2026-12-17T19:50:08.144+08:00",
       "error": null
     }
   }
