@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T18:10:09.145+08:00",
+  "updatedAt": "2026-12-17T18:20:07.583+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.3,
-    "feelsLikeC": 3.3,
-    "humidity": 77,
-    "windKph": 1.1,
+    "tempC": 5.2,
+    "feelsLikeC": 2.9,
+    "humidity": 78,
+    "windKph": 2.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T18:10:09.146+08:00",
+    "observedAt": "2026-12-17T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T18:20:07.583+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "生成式人工智能时代宗教专业语料建设的思考",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750502.shtml",
-        "publishedAt": "2026-12-17T18:02:26.000+08:00"
+        "title": "（乡村行·看振兴）黑土好物“云端”出圈 讷河电商跑出县域振兴加速度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750514.shtml",
+        "publishedAt": "2026-12-17T18:14:30.000+08:00"
       },
       {
-        "title": "涉“幽灵外卖” 快手平台被罚没4.17亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750504.shtml",
-        "publishedAt": "2026-12-17T18:01:09.000+08:00"
+        "title": "“美丽经济”闯海外 湖南浏阳花木加速出海",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750513.shtml",
+        "publishedAt": "2026-12-17T18:14:28.000+08:00"
       },
       {
-        "title": "铜鼓县召开法院工作和检察院工作协商会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750501.shtml",
-        "publishedAt": "2026-12-17T17:59:11.000+08:00"
+        "title": "42岁残奥冠军吴国山广西残特奥会夺双金：期待后辈接棒",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750512.shtml",
+        "publishedAt": "2026-12-17T18:12:46.000+08:00"
       },
       {
-        "title": "“我在福建有亲人了！”——跨越50年，新加坡籍华人回到东山",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750499.shtml",
-        "publishedAt": "2026-12-17T17:58:51.000+08:00"
+        "title": "山东华侨下南洋历史陈列展开展",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-17/10750510.shtml",
+        "publishedAt": "2026-12-17T18:12:38.000+08:00"
       },
       {
-        "title": "凝“新”聚力助发展 ——吉林省新阶联会员为通化医药企业开展税务合规专题授课",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750495.shtml",
-        "publishedAt": "2026-12-17T17:57:39.000+08:00"
+        "title": "香云纱舞鲲鹏翼 广东佛山东服务区化身“丝路之舟”迎客",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750508.shtml",
+        "publishedAt": "2026-12-17T18:07:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T18:10:03.570+08:00",
+    "fetchedAt": "2026-12-17T18:20:02.708+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:10:08.018+08:00",
+      "fetchedAt": "2026-12-17T18:20:06.545+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T18:10:08.021+08:00",
+      "fetchedAt": "2026-12-17T18:20:06.549+08:00",
       "error": null
     }
   }
