@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T11:50:13.396+08:00",
+  "updatedAt": "2026-12-17T12:00:11.121+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.1,
-    "feelsLikeC": 3.4,
-    "humidity": 65,
+    "tempC": 6.4,
+    "feelsLikeC": 3.7,
+    "humidity": 64,
     "windKph": 4.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T11:50:13.396+08:00",
+    "observedAt": "2026-12-17T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T12:00:11.121+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【央视快评】坚持不懈用党的创新理论铸魂育人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750185.shtml",
+        "publishedAt": "2026-12-17T11:33:10.000+08:00"
+      },
       {
         "title": "商务部公布36个绿色消费试点单位名单",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750197.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "今年以来十余款海外新准入农食新品在上海口岸首次入境",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750195.shtml",
         "publishedAt": "2026-12-17T11:26:34.000+08:00"
-      },
-      {
-        "title": "黑客盯上AI，网络安全防线须前移",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750199.shtml",
-        "publishedAt": "2026-12-17T11:26:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T11:50:04.059+08:00",
+    "fetchedAt": "2026-12-17T12:00:04.847+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T11:50:12.272+08:00",
+      "fetchedAt": "2026-12-17T12:00:09.369+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T11:50:12.279+08:00",
+      "fetchedAt": "2026-12-17T12:00:09.376+08:00",
       "error": null
     }
   }
