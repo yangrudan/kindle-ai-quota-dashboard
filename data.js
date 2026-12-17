@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T13:30:11.653+08:00",
+  "updatedAt": "2026-12-17T13:40:11.101+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T13:30:11.653+08:00",
+    "fetchedAt": "2026-12-17T13:40:11.101+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国国际商会会员系列活动—国别沙龙· 马来西亚专场经贸交流会",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750241.shtml",
+        "publishedAt": "2026-12-17T13:32:53.000+08:00"
+      },
+      {
+        "title": "伊朗称4艘油轮在霍尔木兹海峡爆炸 宣布海峡通行管控进入“新阶段”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml",
+        "publishedAt": "2026-12-17T13:32:17.000+08:00"
+      },
+      {
+        "title": "涠洲油田新区产能建设项目正式开工建造",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750236.shtml",
+        "publishedAt": "2026-12-17T13:32:01.000+08:00"
+      },
       {
         "title": "工银兴农通，奔向好日子",
         "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750237.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "延安设立“港澳青少年爱国主义教育基地”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750235.shtml",
         "publishedAt": "2026-12-17T13:17:20.000+08:00"
-      },
-      {
-        "title": "（近观中国）支持创新，习近平强调避免马太效应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750228.shtml",
-        "publishedAt": "2026-12-17T13:11:12.000+08:00"
-      },
-      {
-        "title": "中国国家太空领域“两个中心”挂牌运行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750213.shtml",
-        "publishedAt": "2026-12-17T12:49:05.000+08:00"
-      },
-      {
-        "title": "福建莆田湄洲妈祖起驾赴泰国巡安",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750227.shtml",
-        "publishedAt": "2026-12-17T12:44:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T13:30:04.263+08:00",
+    "fetchedAt": "2026-12-17T13:40:04.084+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T13:30:10.641+08:00",
+      "fetchedAt": "2026-12-17T13:40:09.094+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T13:30:10.646+08:00",
+      "fetchedAt": "2026-12-17T13:40:09.100+08:00",
       "error": null
     }
   }
