@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T21:20:09.852+08:00",
+  "updatedAt": "2026-12-17T21:30:07.651+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.6,
+    "tempC": 2.4,
     "feelsLikeC": -0.5,
     "humidity": 81,
-    "windKph": 5.8,
+    "windKph": 5.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T21:20:09.852+08:00",
+    "observedAt": "2026-12-17T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T21:30:07.651+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "欧盟对俄罗斯发起第22轮制裁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750628.shtml",
-        "publishedAt": "2026-12-17T21:15:50.000+08:00"
+        "title": "男子购买演唱会门票落入骗子圈套，损失超过66万港元",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750671.shtml",
+        "publishedAt": "2026-12-17T21:26:53.000+08:00"
       },
       {
-        "title": "菲律宾副总统莎拉遭弹劾 永久取消担任公职资格",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750625.shtml",
-        "publishedAt": "2026-12-17T21:15:10.000+08:00"
+        "title": "赛考斯以种树喻美中关系：两国元首已播下种子，现在需要浇水",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750659.shtml",
+        "publishedAt": "2026-12-17T21:24:48.000+08:00"
       },
       {
-        "title": "马来西亚单日新增386例登革热病例",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750621.shtml",
-        "publishedAt": "2026-12-17T21:14:38.000+08:00"
+        "title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750670.shtml",
+        "publishedAt": "2026-12-17T21:24:30.000+08:00"
       },
       {
-        "title": "菲律宾央行连续第五次加息 基准利率升至5.75%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml",
-        "publishedAt": "2026-12-17T21:13:34.000+08:00"
+        "title": "“十五五”高铁建设，重在联网补网强链",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750669.shtml",
+        "publishedAt": "2026-12-17T21:24:10.000+08:00"
       },
       {
-        "title": "12月17日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-17/10750658.shtml",
-        "publishedAt": "2026-12-17T21:07:40.000+08:00"
+        "title": "低空数智产业人才培养与专业建设“产教融合面对面”活动在安徽举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750662.shtml",
+        "publishedAt": "2026-12-17T21:23:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T21:20:03.237+08:00",
+    "fetchedAt": "2026-12-17T21:30:03.052+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T02:20:09.000+08:00"
+          "resetAt": "2026-12-18T02:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T21:20:08.188+08:00",
+      "fetchedAt": "2026-12-17T21:30:06.606+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T21:20:08.194+08:00",
+      "fetchedAt": "2026-12-17T21:30:06.611+08:00",
       "error": null
     }
   }
