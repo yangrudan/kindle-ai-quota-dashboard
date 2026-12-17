@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T19:00:09.146+08:00",
+  "updatedAt": "2026-12-17T19:10:09.765+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T19:00:09.146+08:00",
+    "fetchedAt": "2026-12-17T19:10:09.765+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "石泰峰在深化习近平党建思想体系化学理化研究工作座谈会上强调 以高度政治责任感深化研究阐释 不断把学习贯彻",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750530.shtml",
+        "publishedAt": "2026-12-17T18:52:14.000+08:00"
+      },
+      {
+        "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml",
+        "publishedAt": "2026-12-17T18:51:42.000+08:00"
+      },
       {
         "title": "中国学者赴马达加斯加开展“中国式现代化”主题宣讲",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750528.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "第七届广东省森林文化周收官 生态红利持续释放",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750529.shtml",
         "publishedAt": "2026-12-17T18:47:50.000+08:00"
-      },
-      {
-        "title": "一根跳绳两代人，世界冠军吕艳飞带沈阳少年刷新吉尼斯世界纪录",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750526.shtml",
-        "publishedAt": "2026-12-17T18:46:56.000+08:00"
-      },
-      {
-        "title": "《新聊斋》：旧时鬼狐故事，今朝人间百态",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750525.shtml",
-        "publishedAt": "2026-12-17T18:46:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T19:00:03.210+08:00",
+    "fetchedAt": "2026-12-17T19:10:03.592+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T19:00:08.106+08:00",
+      "fetchedAt": "2026-12-17T19:10:08.446+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T19:00:08.112+08:00",
+      "fetchedAt": "2026-12-17T19:10:08.451+08:00",
       "error": null
     }
   }
