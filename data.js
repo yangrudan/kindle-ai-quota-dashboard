@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T23:40:10.483+08:00",
+  "updatedAt": "2026-12-17T23:50:09.800+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.6,
-    "feelsLikeC": -0.1,
-    "humidity": 80,
-    "windKph": 3.8,
+    "tempC": 2.4,
+    "feelsLikeC": -0.3,
+    "humidity": 82,
+    "windKph": 4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T23:40:10.483+08:00",
+    "observedAt": "2026-12-17T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T23:50:09.800+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东盟香港经贸中心成立 搭建区域性经贸合作平台",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750727.shtml",
+        "publishedAt": "2026-12-17T23:46:56.000+08:00"
+      },
       {
         "title": "第十三届大江论坛吁推动两岸交流、共图民族复兴",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750723.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "今年入境杭州外国人超49万人次 创历史新高",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750715.shtml",
         "publishedAt": "2026-12-17T22:03:35.000+08:00"
-      },
-      {
-        "title": "杭州2026年入境过夜游客突破200万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750718.shtml",
-        "publishedAt": "2026-12-17T22:02:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T23:40:03.887+08:00",
+    "fetchedAt": "2026-12-17T23:50:02.900+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T04:40:10.000+08:00"
+          "resetAt": "2026-12-18T04:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T23:40:09.364+08:00",
+      "fetchedAt": "2026-12-17T23:50:07.594+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T23:40:09.371+08:00",
+      "fetchedAt": "2026-12-17T23:50:07.600+08:00",
       "error": null
     }
   }
