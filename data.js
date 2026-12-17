@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T14:00:08.856+08:00",
+  "updatedAt": "2026-12-17T14:10:18.232+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-17T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T14:00:08.856+08:00",
+    "fetchedAt": "2026-12-17T14:10:18.233+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“一池算力”到千行百业 浙江打造AI创新发展高地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750250.shtml",
-        "publishedAt": "2026-12-17T13:48:54.000+08:00"
+        "title": "太湖南岸，生态优势如何“长”成发展范式？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750272.shtml",
+        "publishedAt": "2026-12-17T14:00:48.000+08:00"
       },
       {
-        "title": "地震后，路断了、信号没了，救援队怎么知道先去哪儿？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750253.shtml",
-        "publishedAt": "2026-12-17T13:48:32.000+08:00"
+        "title": "新疆兵团科技创新大会暨科技奖励大会召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750270.shtml",
+        "publishedAt": "2026-12-17T13:59:42.000+08:00"
       },
       {
-        "title": "日本民众广岛集会抗议 要求政府坚持“无核三原则”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750248.shtml",
-        "publishedAt": "2026-12-17T13:44:13.000+08:00"
+        "title": "民调显示：近七成台湾民众支持岛内政党就台湾未来走向举行辩论",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750260.shtml",
+        "publishedAt": "2026-12-17T13:58:20.000+08:00"
       },
       {
-        "title": "壹视界·心相知 | 榫卯相扣跨山海",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750186.shtml",
-        "publishedAt": "2026-12-17T13:42:51.000+08:00"
+        "title": "CBA常规赛第14轮：广州队胜四川队",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750266.shtml",
+        "publishedAt": "2026-12-17T13:57:36.000+08:00"
       },
       {
-        "title": "海南已启动761个城市更新项目 总投资5200亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750246.shtml",
-        "publishedAt": "2026-12-17T13:42:29.000+08:00"
+        "title": "从“一袋洗衣粉”到全球行业龙头，这家民企做对了什么？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750263.shtml",
+        "publishedAt": "2026-12-17T13:56:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T14:00:03.080+08:00",
+    "fetchedAt": "2026-12-17T14:10:12.322+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 39,
+          "usedPct": 40,
           "resetAt": "2026-12-17T14:40:49.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T14:00:07.925+08:00",
+      "fetchedAt": "2026-12-17T14:10:16.798+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T14:00:07.929+08:00",
+      "fetchedAt": "2026-12-17T14:10:16.805+08:00",
       "error": null
     }
   }
