@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T08:00:10.945+08:00",
+  "updatedAt": "2026-12-17T08:10:13.640+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-17T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T08:00:10.946+08:00",
+    "fetchedAt": "2026-12-17T08:10:13.640+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "真相来了丨“甲醛焦虑”催生的高价检测治理服务靠谱吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750092.shtml",
+        "publishedAt": "2026-12-17T08:00:03.000+08:00"
+      },
+      {
+        "title": "借5000元3天后要还8000元，这样的贷款合法吗？",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-17/10750090.shtml",
+        "publishedAt": "2026-12-17T07:56:39.000+08:00"
+      },
+      {
+        "title": "“赠品”变成“租”着用？ 智能驾驶商业化走到分岔口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750088.shtml",
+        "publishedAt": "2026-12-17T07:53:19.000+08:00"
+      },
       {
         "title": "中国海上风电，规模技术“双领跑”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750087.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "这届年轻人，为何爱上“手搓”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750083.shtml",
         "publishedAt": "2026-12-17T07:48:52.000+08:00"
-      },
-      {
-        "title": "陪诊代办发生纠纷，侵权责任如何承担？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750082.shtml",
-        "publishedAt": "2026-12-17T07:46:38.000+08:00"
-      },
-      {
-        "title": "2026年，超八成受访者尝试过“零基础大胆开局”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750081.shtml",
-        "publishedAt": "2026-12-17T07:44:38.000+08:00"
-      },
-      {
-        "title": "好几百块的羊毛衫，洗一次就成了童装！到底还有救吗？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750080.shtml",
-        "publishedAt": "2026-12-17T07:42:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T08:00:03.080+08:00",
+    "fetchedAt": "2026-12-17T08:10:03.292+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T13:00:10.000+08:00"
+          "resetAt": "2026-12-17T13:10:12.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 59,
-          "resetAt": "2026-12-19T13:56:25.000+08:00"
+          "resetAt": "2026-12-19T13:56:28.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T08:00:09.796+08:00",
+      "fetchedAt": "2026-12-17T08:10:07.931+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T08:00:09.801+08:00",
+      "fetchedAt": "2026-12-17T08:10:07.936+08:00",
       "error": null
     }
   }
