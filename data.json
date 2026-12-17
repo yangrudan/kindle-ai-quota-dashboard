@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:00:15.550+08:00",
+  "updatedAt": "2026-12-17T16:10:16.948+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-17T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T16:00:15.551+08:00",
+    "fetchedAt": "2026-12-17T16:10:16.948+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "王毅将主持召开中国—中亚外长第七次会晤 中方介绍安排与期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750371.shtml",
-        "publishedAt": "2026-12-17T15:47:06.000+08:00"
+        "title": "天津企业家学访取经：在研修中“蓄能”，在握手中“成势”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750345.shtml",
+        "publishedAt": "2026-12-17T16:05:29.000+08:00"
       },
       {
-        "title": "外交部：中方在美国输华芯片问题上的立场是一贯、明确的",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750369.shtml",
-        "publishedAt": "2026-12-17T15:47:02.000+08:00"
+        "title": "全澳门都成了追“星”族！",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750362.shtml",
+        "publishedAt": "2026-12-17T16:05:01.000+08:00"
       },
       {
-        "title": "外交部：敦促美方停止将经贸问题政治化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750360.shtml",
-        "publishedAt": "2026-12-17T15:38:36.000+08:00"
+        "title": "甘肃持续对会宁震区农村供水工程开展拉网式隐患排查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750343.shtml",
+        "publishedAt": "2026-12-17T16:02:17.000+08:00"
       },
       {
-        "title": "一名韩国工程师因间谍罪在中国获刑？中方回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750359.shtml",
-        "publishedAt": "2026-12-17T15:37:42.000+08:00"
+        "title": "（经济观察）G20峰会折射全球经济治理新动向",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750332.shtml",
+        "publishedAt": "2026-12-17T16:01:07.000+08:00"
       },
       {
-        "title": "中方：望欧盟机构重视在欧中国企业的合理关切和意见建议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750358.shtml",
-        "publishedAt": "2026-12-17T15:37:38.000+08:00"
+        "title": "云南哀牢山：梯田映暖冬 童趣满山村",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750380.shtml",
+        "publishedAt": "2026-12-17T16:01:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T16:00:03.822+08:00",
+    "fetchedAt": "2026-12-17T16:10:03.210+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T16:00:14.275+08:00",
+      "fetchedAt": "2026-12-17T16:10:14.845+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T16:00:14.283+08:00",
+      "fetchedAt": "2026-12-17T16:10:14.854+08:00",
       "error": null
     }
   }
