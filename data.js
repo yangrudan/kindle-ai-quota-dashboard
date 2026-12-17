@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T07:30:08.280+08:00",
+  "updatedAt": "2026-12-18T07:40:16.495+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T07:30:08.280+08:00",
+    "fetchedAt": "2026-12-18T07:40:16.496+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "网传土豆减肥法靠谱吗？专家拆解土豆食用误区",
-        "url": "https://www.chinanews.com.cn/life/2026/12-18/10750748.shtml",
-        "publishedAt": "2026-12-18T07:21:33.000+08:00"
+        "title": "这样洗衣服影响家人健康 安全使用清洁产品指南请收好",
+        "url": "https://www.chinanews.com.cn/life/2026/12-18/10750753.shtml",
+        "publishedAt": "2026-12-18T07:32:48.000+08:00"
       },
       {
-        "title": "12月18日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-18/10750747.shtml",
-        "publishedAt": "2026-12-18T07:05:52.000+08:00"
+        "title": "一个千亿级“冷”市场，来了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750752.shtml",
+        "publishedAt": "2026-12-18T07:31:30.000+08:00"
       },
       {
-        "title": "普京宣布：俄控制乌军多个重要防御枢纽",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750736.shtml",
-        "publishedAt": "2026-12-18T06:55:56.000+08:00"
+        "title": "几十元手搓“保暖房”火了！消防提示：太危险！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750751.shtml",
+        "publishedAt": "2026-12-18T07:29:44.000+08:00"
       },
       {
-        "title": "中国团队分子筛“极微观”研究获突破 实现从“推测”到原子尺度“观测”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750732.shtml",
-        "publishedAt": "2026-12-18T03:05:39.000+08:00"
+        "title": "我国旅游列车未来或将评定星级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750749.shtml",
+        "publishedAt": "2026-12-18T07:25:24.000+08:00"
       },
       {
-        "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
-        "publishedAt": "2026-12-18T03:01:41.000+08:00"
+        "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750750.shtml",
+        "publishedAt": "2026-12-18T07:24:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T07:30:02.825+08:00",
+    "fetchedAt": "2026-12-18T07:40:03.268+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T12:30:08.000+08:00"
+          "resetAt": "2026-12-18T12:40:16.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T07:30:06.856+08:00",
+      "fetchedAt": "2026-12-18T07:40:08.395+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T07:30:06.865+08:00",
+      "fetchedAt": "2026-12-18T07:40:08.399+08:00",
       "error": null
     }
   }
