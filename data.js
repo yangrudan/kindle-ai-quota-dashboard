@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T21:50:11.709+08:00",
+  "updatedAt": "2026-12-17T22:00:08.618+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 2.3,
-    "feelsLikeC": -0.5,
+    "feelsLikeC": -0.7,
     "humidity": 81,
-    "windKph": 4.2,
-    "windDir": "北风",
+    "windKph": 5.1,
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-17T21:50:11.709+08:00",
+    "observedAt": "2026-12-17T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-17T22:00:08.618+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤港澳三地警方同台竞技 大湾区警察运动会在穗举办",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750692.shtml",
-        "publishedAt": "2026-12-17T21:47:24.000+08:00"
+        "title": "新加坡国立大学高级副校长：中国创新生态带来机遇",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750708.shtml",
+        "publishedAt": "2026-12-17T21:53:54.000+08:00"
       },
       {
-        "title": "侨乡优质食材优选供应 “台山味”香飘东莞",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-17/10750693.shtml",
-        "publishedAt": "2026-12-17T21:47:22.000+08:00"
+        "title": "平陆运河赋能 广西多地加速拓展东盟市场",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750703.shtml",
+        "publishedAt": "2026-12-17T21:53:48.000+08:00"
       },
       {
-        "title": "延吉口岸今年出入境客流突破80万人次 创历史新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750696.shtml",
-        "publishedAt": "2026-12-17T21:47:20.000+08:00"
+        "title": "广东湛江边检开通紧急救助通道 送医救治中国台湾籍船员",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750701.shtml",
+        "publishedAt": "2026-12-17T21:53:26.000+08:00"
       },
       {
-        "title": "广西武宣：内陆县“依江向海”走出特色发展路",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750698.shtml",
-        "publishedAt": "2026-12-17T21:47:18.000+08:00"
+        "title": "巴媒：中国展现全球合作新机制构建者的担当",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750702.shtml",
+        "publishedAt": "2026-12-17T21:51:40.000+08:00"
       },
       {
-        "title": "一稻万年：一座馆如何装下“远古中华第一村”？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750680.shtml",
-        "publishedAt": "2026-12-17T21:46:06.000+08:00"
+        "title": "菲律宾中东部9处海域受赤潮影响 贝类及小虾禁采禁食",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml",
+        "publishedAt": "2026-12-17T21:48:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T21:50:03.397+08:00",
+    "fetchedAt": "2026-12-17T22:00:03.696+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T02:50:11.000+08:00"
+          "resetAt": "2026-12-18T03:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T21:50:10.524+08:00",
+      "fetchedAt": "2026-12-17T22:00:07.573+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T21:50:10.532+08:00",
+      "fetchedAt": "2026-12-17T22:00:07.578+08:00",
       "error": null
     }
   }
