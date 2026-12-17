@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T07:00:09.977+08:00",
+  "updatedAt": "2026-12-18T07:10:09.072+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T07:00:09.978+08:00",
+    "fetchedAt": "2026-12-18T07:10:09.073+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "普京宣布：俄控制乌军多个重要防御枢纽",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750736.shtml",
+        "publishedAt": "2026-12-18T06:55:56.000+08:00"
+      },
       {
         "title": "中国团队分子筛“极微观”研究获突破 实现从“推测”到原子尺度“观测”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750732.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "CBA常规赛第14轮：浙江队客场胜广东队 豪取六连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750728.shtml",
         "publishedAt": "2026-12-17T23:47:48.000+08:00"
-      },
-      {
-        "title": "东盟香港经贸中心成立 搭建区域性经贸合作平台",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750727.shtml",
-        "publishedAt": "2026-12-17T23:46:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T07:00:03.499+08:00",
+    "fetchedAt": "2026-12-18T07:10:03.412+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T12:00:09.000+08:00"
+          "resetAt": "2026-12-18T12:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T07:00:08.466+08:00",
+      "fetchedAt": "2026-12-18T07:10:07.980+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T07:00:08.471+08:00",
+      "fetchedAt": "2026-12-18T07:10:07.985+08:00",
       "error": null
     }
   }
