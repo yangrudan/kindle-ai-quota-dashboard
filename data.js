@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T08:40:07.819+08:00",
+  "updatedAt": "2026-12-17T08:50:07.902+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.7,
-    "feelsLikeC": -1.5,
-    "humidity": 83,
+    "tempC": 1.9,
+    "feelsLikeC": -1.3,
+    "humidity": 81,
     "windKph": 6.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T08:40:07.819+08:00",
+    "observedAt": "2026-12-17T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T08:50:07.902+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "法国总统马克龙与乌克兰总统泽连斯基举行会谈",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214204.shtml",
+        "publishedAt": "2026-12-17T08:38:38.000+08:00"
+      },
       {
         "title": "中央气象台：17至19日黄河以南将有新一轮雨雪冰冻天气",
         "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750094.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "借5000元3天后要还8000元，这样的贷款合法吗？",
         "url": "https://www.chinanews.com.cn/fz/2026/12-17/10750090.shtml",
         "publishedAt": "2026-12-17T07:56:39.000+08:00"
-      },
-      {
-        "title": "“赠品”变成“租”着用？智能驾驶商业化走到分岔口",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750088.shtml",
-        "publishedAt": "2026-12-17T07:53:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T08:40:03.074+08:00",
+    "fetchedAt": "2026-12-17T08:50:02.746+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T13:40:07.000+08:00"
+          "resetAt": "2026-12-17T13:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T08:40:06.574+08:00",
+      "fetchedAt": "2026-12-17T08:50:06.834+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T08:40:06.577+08:00",
+      "fetchedAt": "2026-12-17T08:50:06.840+08:00",
       "error": null
     }
   }
