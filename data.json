@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T14:40:10.083+08:00",
+  "updatedAt": "2026-12-17T14:50:40.603+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 7.8,
-    "feelsLikeC": 5.3,
+    "feelsLikeC": 5.2,
     "humidity": 62,
-    "windKph": 3.2,
+    "windKph": 3.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T14:40:10.083+08:00",
+    "observedAt": "2026-12-17T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T14:50:40.603+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一则《建议》连“两山” 吉林牵手新疆建冰雪“试验田”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750303.shtml",
-        "publishedAt": "2026-12-17T14:34:24.000+08:00"
+        "title": "第三届华语音乐文学盛典在重庆开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750318.shtml",
+        "publishedAt": "2026-12-17T14:46:21.000+08:00"
       },
       {
-        "title": "“洋老板”扎堆中国搞创新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750297.shtml",
-        "publishedAt": "2026-12-17T14:34:12.000+08:00"
+        "title": "四川：今年1月至11月 全省刑事、治安案件立案数双降",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750316.shtml",
+        "publishedAt": "2026-12-17T14:45:43.000+08:00"
       },
       {
-        "title": "2027年中央广播电视总台春晚主题、主标识发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750301.shtml",
-        "publishedAt": "2026-12-17T14:33:46.000+08:00"
+        "title": "雪地胎，什么时候换最合适？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-17/10750308.shtml",
+        "publishedAt": "2026-12-17T14:44:25.000+08:00"
       },
       {
-        "title": "杨丽萍谈舞蹈与AI：AI替代不了一棵树的生长",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-17/10750299.shtml",
-        "publishedAt": "2026-12-17T14:33:36.000+08:00"
+        "title": "中网斩获WTA两项年度大奖 赛事品质与团队实力获国际认可",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-17/10750314.shtml",
+        "publishedAt": "2026-12-17T14:43:43.000+08:00"
       },
       {
-        "title": "封关一年，海南自贸港开放型经济跑出加速度",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-17/10750298.shtml",
-        "publishedAt": "2026-12-17T14:33:06.000+08:00"
+        "title": "珠海万山海洋开发试验区党委原书记赵力被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750273.shtml",
+        "publishedAt": "2026-12-17T14:41:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T14:40:03.586+08:00",
+    "fetchedAt": "2026-12-17T14:50:03.581+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 42,
-          "resetAt": "2026-12-17T14:40:49.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-17T19:48:59.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T14:40:08.997+08:00",
+      "fetchedAt": "2026-12-17T14:50:39.425+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T14:40:09.003+08:00",
+      "fetchedAt": "2026-12-17T14:50:39.435+08:00",
       "error": null
     }
   }
