@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T15:40:12.267+08:00",
+  "updatedAt": "2026-12-17T15:50:09.624+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.3,
+    "tempC": 7.2,
     "feelsLikeC": 5,
     "humidity": 66,
-    "windKph": 2.3,
-    "windDir": "东北风",
+    "windKph": 2.2,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-17T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-17T15:40:12.267+08:00",
+    "observedAt": "2026-12-17T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-17T15:50:09.625+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国—中亚外长第七次会晤将启动第三届中国—中亚峰会筹备工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750354.shtml",
-        "publishedAt": "2026-12-17T15:33:05.000+08:00"
+        "title": "王毅将主持召开中国—中亚外长第七次会晤 中方介绍安排与期待",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750371.shtml",
+        "publishedAt": "2026-12-17T15:47:06.000+08:00"
       },
       {
-        "title": "一块块拼布打开援疆新天地",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750352.shtml",
-        "publishedAt": "2026-12-17T15:30:49.000+08:00"
+        "title": "外交部：中方在美国输华芯片问题上的立场是一贯、明确的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750369.shtml",
+        "publishedAt": "2026-12-17T15:47:02.000+08:00"
       },
       {
-        "title": "外交部：敦促日方停止在台湾问题上挑衅越线",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750351.shtml",
-        "publishedAt": "2026-12-17T15:30:19.000+08:00"
+        "title": "外交部：敦促美方停止将经贸问题政治化",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750360.shtml",
+        "publishedAt": "2026-12-17T15:38:36.000+08:00"
       },
       {
-        "title": "百场宣讲 讲透团结法理",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750350.shtml",
-        "publishedAt": "2026-12-17T15:29:37.000+08:00"
+        "title": "一名韩国工程师因间谍罪在中国获刑？中方回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750359.shtml",
+        "publishedAt": "2026-12-17T15:37:42.000+08:00"
       },
       {
-        "title": "阴山雪域同根脉 手足同心共繁荣",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750349.shtml",
-        "publishedAt": "2026-12-17T15:28:31.000+08:00"
+        "title": "中方：望欧盟机构重视在欧中国企业的合理关切和意见建议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750358.shtml",
+        "publishedAt": "2026-12-17T15:37:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T15:40:02.835+08:00",
+    "fetchedAt": "2026-12-17T15:50:03.299+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 6,
           "resetAt": "2026-12-17T19:48:59.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 66,
+          "usedPct": 67,
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T15:40:10.807+08:00",
+      "fetchedAt": "2026-12-17T15:50:08.467+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T15:40:10.812+08:00",
+      "fetchedAt": "2026-12-17T15:50:08.472+08:00",
       "error": null
     }
   }
