@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T11:10:08.274+08:00",
+  "updatedAt": "2026-12-17T11:20:09.233+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.9,
-    "feelsLikeC": 2.1,
-    "humidity": 69,
+    "tempC": 5.3,
+    "feelsLikeC": 2.5,
+    "humidity": 67,
     "windKph": 4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T11:10:08.274+08:00",
+    "observedAt": "2026-12-17T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T11:20:09.233+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“四海传福——福文化走进印尼”活动在雅加达举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750173.shtml",
-        "publishedAt": "2026-12-17T10:59:23.000+08:00"
+        "title": "菲律宾首都地区部署逾1.2万警力 应对副总统莎拉弹劾案裁决",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml",
+        "publishedAt": "2026-12-17T11:15:29.000+08:00"
       },
       {
-        "title": "十四世达赖，该卸妆了",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750178.shtml",
-        "publishedAt": "2026-12-17T10:58:11.000+08:00"
+        "title": "国家太空领域“两个中心”挂牌运行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750200.shtml",
+        "publishedAt": "2026-12-17T11:14:53.000+08:00"
       },
       {
-        "title": "日本执政联盟就“无核三原则”磋商仍存分歧",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750165.shtml",
-        "publishedAt": "2026-12-17T10:55:38.000+08:00"
+        "title": "日本大阪发生多车相撞事故 致11人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750196.shtml",
+        "publishedAt": "2026-12-17T11:11:09.000+08:00"
       },
       {
-        "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml",
-        "publishedAt": "2026-12-17T10:55:10.000+08:00"
+        "title": "《机器人产品标识码》国家标准正式发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750193.shtml",
+        "publishedAt": "2026-12-17T11:09:15.000+08:00"
       },
       {
-        "title": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml",
-        "publishedAt": "2026-12-17T10:52:34.000+08:00"
+        "title": "货拉拉技术总监亓隆基：Agent已覆盖用户下单、司机找单与订单撮合等核心环节",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750188.shtml",
+        "publishedAt": "2026-12-17T11:05:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T11:10:02.535+08:00",
+    "fetchedAt": "2026-12-17T11:20:03.005+08:00",
     "error": null
   },
   "sources": {
@@ -61,7 +61,7 @@
         }
       ],
       "fetchedAt": "2026-11-18T12:51:49.135+08:00",
-      "error": "云端查询失败：Copilot 数据中没有 premium_interactions",
+      "error": "云端查询失败：Copilot 额度字段无效",
       "stale": true
     },
     "codex": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T11:10:07.108+08:00",
+      "fetchedAt": "2026-12-17T11:20:07.559+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T11:10:07.115+08:00",
+      "fetchedAt": "2026-12-17T11:20:07.568+08:00",
       "error": null
     }
   }
