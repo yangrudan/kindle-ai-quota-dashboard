@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T11:30:18.199+08:00",
+  "updatedAt": "2026-12-17T11:40:09.863+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.3,
-    "feelsLikeC": 2.5,
-    "humidity": 67,
-    "windKph": 4,
+    "tempC": 5.7,
+    "feelsLikeC": 2.9,
+    "humidity": 66,
+    "windKph": 4.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-17T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-17T11:30:18.199+08:00",
+    "observedAt": "2026-12-17T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-17T11:40:09.863+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "丽江兴起冬日观星热潮",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750192.shtml",
-        "publishedAt": "2026-12-17T11:19:22.000+08:00"
+        "title": "商务部公布36个绿色消费试点单位名单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750197.shtml",
+        "publishedAt": "2026-12-17T11:28:56.000+08:00"
       },
       {
-        "title": "日本学者：日政府企图修订“无核三原则”错误且危险",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750159.shtml",
-        "publishedAt": "2026-12-17T11:18:50.000+08:00"
+        "title": "巴西坎皮纳斯举行多项活动庆祝与中国福州缔结友城30周年",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-17/1214256.shtml",
+        "publishedAt": "2026-12-17T11:27:53.000+08:00"
       },
       {
-        "title": "菲律宾首都地区部署逾1.2万警力 应对副总统莎拉弹劾案裁决",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml",
-        "publishedAt": "2026-12-17T11:15:29.000+08:00"
+        "title": "乌蒙山城的“医”路跨越",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-17/10750202.shtml",
+        "publishedAt": "2026-12-17T11:27:46.000+08:00"
       },
       {
-        "title": "国家太空领域“两个中心”挂牌运行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750200.shtml",
-        "publishedAt": "2026-12-17T11:14:53.000+08:00"
+        "title": "今年以来十余款海外新准入农食新品在上海口岸首次入境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750195.shtml",
+        "publishedAt": "2026-12-17T11:26:34.000+08:00"
       },
       {
-        "title": "日本大阪发生多车相撞事故 致11人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750196.shtml",
-        "publishedAt": "2026-12-17T11:11:09.000+08:00"
+        "title": "黑客盯上AI，网络安全防线须前移",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750199.shtml",
+        "publishedAt": "2026-12-17T11:26:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T11:30:12.348+08:00",
+    "fetchedAt": "2026-12-17T11:40:03.460+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 29,
+          "usedPct": 30,
           "resetAt": "2026-12-17T14:40:49.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T11:30:17.147+08:00",
+      "fetchedAt": "2026-12-17T11:40:08.503+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T11:30:17.154+08:00",
+      "fetchedAt": "2026-12-17T11:40:08.507+08:00",
       "error": null
     }
   }
