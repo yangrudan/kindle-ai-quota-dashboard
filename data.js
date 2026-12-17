@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T16:10:16.948+08:00",
+  "updatedAt": "2026-12-17T16:20:08.920+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.8,
-    "humidity": 67,
-    "windKph": 2.4,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 6.9,
+    "feelsLikeC": 4.7,
+    "humidity": 68,
+    "windKph": 2.2,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-17T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-17T16:10:16.948+08:00",
+    "observedAt": "2026-12-17T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-17T16:20:08.920+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "天津企业家学访取经：在研修中“蓄能”，在握手中“成势”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750345.shtml",
-        "publishedAt": "2026-12-17T16:05:29.000+08:00"
+        "title": "天津签发北方首张“无目的地海上游”出入境通行证",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750367.shtml",
+        "publishedAt": "2026-12-17T16:15:44.000+08:00"
       },
       {
-        "title": "全澳门都成了追“星”族！",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-17/10750362.shtml",
-        "publishedAt": "2026-12-17T16:05:01.000+08:00"
+        "title": "日本执政联盟就“安保三文件”修订草案达成一致",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750375.shtml",
+        "publishedAt": "2026-12-17T16:14:54.000+08:00"
       },
       {
-        "title": "甘肃持续对会宁震区农村供水工程开展拉网式隐患排查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-17/10750343.shtml",
-        "publishedAt": "2026-12-17T16:02:17.000+08:00"
+        "title": "“知行中国”泰国青年研学行在北京举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750346.shtml",
+        "publishedAt": "2026-12-17T16:14:54.000+08:00"
       },
       {
-        "title": "（经济观察）G20峰会折射全球经济治理新动向",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750332.shtml",
-        "publishedAt": "2026-12-17T16:01:07.000+08:00"
+        "title": "古特雷斯赞赏中国支持联合国和助力全球能源转型",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750353.shtml",
+        "publishedAt": "2026-12-17T16:12:52.000+08:00"
       },
       {
-        "title": "云南哀牢山：梯田映暖冬 童趣满山村",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-17/10750380.shtml",
-        "publishedAt": "2026-12-17T16:01:05.000+08:00"
+        "title": "商务部：希望欧方提供公平、透明、开放、可预期的营商环境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750382.shtml",
+        "publishedAt": "2026-12-17T16:10:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-17T16:10:03.210+08:00",
+    "fetchedAt": "2026-12-17T16:20:03.384+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T13:56:25.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T16:10:14.845+08:00",
+      "fetchedAt": "2026-12-17T16:20:07.820+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-17T16:10:14.854+08:00",
+      "fetchedAt": "2026-12-17T16:20:07.828+08:00",
       "error": null
     }
   }
