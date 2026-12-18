@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T10:30:18.301+08:00",
+  "updatedAt": "2026-12-18T10:40:08.849+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5,
+    "tempC": 5.1,
     "feelsLikeC": 2.4,
     "humidity": 95,
-    "windKph": 8.3,
+    "windKph": 9.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:30:18.302+08:00",
+    "observedAt": "2026-12-18T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T10:40:08.849+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "河南省委统战部举办学习贯彻党的二十届五中全会精神宣讲报告会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750851.shtml",
+        "publishedAt": "2026-12-18T10:36:26.000+08:00"
+      },
+      {
+        "title": "王沪宁将访问越南、柬埔寨",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750852.shtml",
+        "publishedAt": "2026-12-18T10:35:52.000+08:00"
+      },
+      {
+        "title": "深耕架构与工艺 中国空调制造书写出新“美的”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750843.shtml",
+        "publishedAt": "2026-12-18T10:35:02.000+08:00"
+      },
       {
         "title": "加油后在“交易即开票”模式下能否汇总开票？国家税务总局回应",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750838.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2026抚仙湖高原国际帆船精英赛开赛 39支中外队伍扬帆竞逐",
         "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750833.shtml",
         "publishedAt": "2026-12-18T10:23:13.000+08:00"
-      },
-      {
-        "title": "【光明论坛】同心协力推动经济持续向新向优向好",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750826.shtml",
-        "publishedAt": "2026-12-18T10:20:37.000+08:00"
-      },
-      {
-        "title": "做好投资工作的“加减乘除”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750822.shtml",
-        "publishedAt": "2026-12-18T10:20:13.000+08:00"
-      },
-      {
-        "title": "2026中国怒江皮划艇野水国际公开赛在泸水市开桨",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750825.shtml",
-        "publishedAt": "2026-12-18T10:14:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:30:12.644+08:00",
+    "fetchedAt": "2026-12-18T10:40:03.496+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
-          "resetAt": "2026-12-18T14:19:35.000+08:00"
+          "usedPct": 3,
+          "resetAt": "2026-12-18T14:19:36.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:30:16.848+08:00",
+      "fetchedAt": "2026-12-18T10:40:07.852+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T10:30:16.857+08:00",
+      "fetchedAt": "2026-12-18T10:40:07.861+08:00",
       "error": null
     }
   }
