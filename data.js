@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T22:20:08.107+08:00",
+  "updatedAt": "2026-12-18T22:30:10.470+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.6,
     "feelsLikeC": 3.8,
     "humidity": 97,
-    "windKph": 12.6,
+    "windKph": 12.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T22:20:08.107+08:00",
+    "observedAt": "2026-12-18T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T22:30:10.470+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新疆留学生规模较2023年增长3.5倍",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-18/10751430.shtml",
+        "publishedAt": "2026-12-18T22:26:10.000+08:00"
+      },
+      {
+        "title": "中餐出海纪录片国际共创 把“由胃至心”的故事讲给世界",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751427.shtml",
+        "publishedAt": "2026-12-18T22:22:14.000+08:00"
+      },
+      {
+        "title": "小学生写个“估计”都被画红线？台湾这场“用语纠察”，查的根本不是语言",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751429.shtml",
+        "publishedAt": "2026-12-18T22:20:08.000+08:00"
+      },
       {
         "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
         "publishedAt": "2026-12-18T22:05:05.000+08:00"
-      },
-      {
-        "title": "马来西亚最大电子钱包将向商家收取手续费",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751407.shtml",
-        "publishedAt": "2026-12-18T22:02:34.000+08:00"
-      },
-      {
-        "title": "第22批中国援圭亚那医疗队赴莱瑟姆开展义诊活动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751334.shtml",
-        "publishedAt": "2026-12-18T22:02:32.000+08:00"
-      },
-      {
-        "title": "平陆运河经济带“施工图”出炉 布局面向东盟产业链",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751417.shtml",
-        "publishedAt": "2026-12-18T22:02:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T22:20:02.899+08:00",
+    "fetchedAt": "2026-12-18T22:30:04.350+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T03:20:07.000+08:00"
+          "resetAt": "2026-12-19T03:30:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T22:20:06.925+08:00",
+      "fetchedAt": "2026-12-18T22:30:09.122+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T22:20:06.932+08:00",
+      "fetchedAt": "2026-12-18T22:30:09.127+08:00",
       "error": null
     }
   }
