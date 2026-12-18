@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:00:09.093+08:00",
+  "updatedAt": "2026-12-18T10:10:10.089+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:00:09.093+08:00",
+    "fetchedAt": "2026-12-18T10:10:10.090+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "元旦假期首日火车票今天开售 购票指南请收好",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750815.shtml",
-        "publishedAt": "2026-12-18T09:54:32.000+08:00"
+        "title": "【新思想引领新征程】我国不断提升农业综合产能和质量效益",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750782.shtml",
+        "publishedAt": "2026-12-18T10:06:22.000+08:00"
       },
       {
-        "title": "老旧小区改造，如何让好房子长久宜居？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750792.shtml",
-        "publishedAt": "2026-12-18T09:51:19.000+08:00"
+        "title": "加纳东部发生交通事故已致18人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750791.shtml",
+        "publishedAt": "2026-12-18T10:06:14.000+08:00"
       },
       {
-        "title": "安理会致敬即将卸任的联合国秘书长古特雷斯",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750805.shtml",
-        "publishedAt": "2026-12-18T09:51:03.000+08:00"
+        "title": "习主席的外交故事：一本书，一座桥",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750781.shtml",
+        "publishedAt": "2026-12-18T10:06:08.000+08:00"
       },
       {
-        "title": "A股开盘：超4600只个股飘红，三大指数集体高开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750800.shtml",
-        "publishedAt": "2026-12-18T09:48:43.000+08:00"
+        "title": "时政微纪录丨习主席的迈阿密时间",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750780.shtml",
+        "publishedAt": "2026-12-18T10:05:52.000+08:00"
       },
       {
-        "title": "北方低温、南方湿冷 这轮寒意还要持续多久？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750790.shtml",
-        "publishedAt": "2026-12-18T09:46:37.000+08:00"
+        "title": "家长们注意：这种病毒冬季活跃 专爱找婴幼儿“下手”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750821.shtml",
+        "publishedAt": "2026-12-18T10:05:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:00:03.345+08:00",
+    "fetchedAt": "2026-12-18T10:10:03.910+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 2,
-          "resetAt": "2026-12-18T14:19:35.000+08:00"
+          "resetAt": "2026-12-18T14:19:36.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:00:08.090+08:00",
+      "fetchedAt": "2026-12-18T10:10:09.038+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T10:00:08.099+08:00",
+      "fetchedAt": "2026-12-18T10:10:09.042+08:00",
       "error": null
     }
   }
