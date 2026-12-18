@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T13:00:14.271+08:00",
+  "updatedAt": "2026-12-18T13:10:17.085+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T13:00:14.271+08:00",
+    "fetchedAt": "2026-12-18T13:10:17.085+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "女子中巡锦标赛：陈恩慧领先任怡嘉3杆争冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750918.shtml",
-        "publishedAt": "2026-12-18T12:42:39.000+08:00"
+        "title": "香港学生走进国家大剧院 感受科技与艺术融合",
+        "url": "http://www.chinanews.com.cn/ga/shipin/cns-d/2026/12-18/news1078328.shtml",
+        "publishedAt": "2026-12-18T13:04:27.000+08:00"
       },
       {
-        "title": "报告认为比利时智利联合申办《海洋生物多样性协定》秘书处方案难以成立",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750915.shtml",
-        "publishedAt": "2026-12-18T12:42:11.000+08:00"
+        "title": "两岸青年媒体人辽宁冰雪行走进朝阳：冰雪映红山 青春叙辽情",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750923.shtml",
+        "publishedAt": "2026-12-18T13:03:56.000+08:00"
       },
       {
-        "title": "青海海西新能源基地装机突破3000万千瓦",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750916.shtml",
-        "publishedAt": "2026-12-18T12:40:59.000+08:00"
+        "title": "华策影视：一群人，一件事，三十多年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750921.shtml",
+        "publishedAt": "2026-12-18T13:03:18.000+08:00"
       },
       {
-        "title": "瓦楞原纸期货及期权在上期所挂牌交易",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750914.shtml",
-        "publishedAt": "2026-12-18T12:33:42.000+08:00"
+        "title": "中新网评：WPS，对诈骗不设防？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750922.shtml",
+        "publishedAt": "2026-12-18T13:01:14.000+08:00"
       },
       {
-        "title": "从静态展陈到公众参与 侨乡探索侨批保护传承新路径",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10750913.shtml",
-        "publishedAt": "2026-12-18T12:31:52.000+08:00"
+        "title": "（走进中国乡村）山东鄄城一缕发丝“织”全球",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750919.shtml",
+        "publishedAt": "2026-12-18T12:57:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T13:00:03.448+08:00",
+    "fetchedAt": "2026-12-18T13:10:08.511+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T13:00:12.791+08:00",
+      "fetchedAt": "2026-12-18T13:10:16.056+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T13:00:12.799+08:00",
+      "fetchedAt": "2026-12-18T13:10:16.066+08:00",
       "error": null
     }
   }
