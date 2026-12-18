@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T14:40:25.295+08:00",
+  "updatedAt": "2026-12-18T14:50:08.823+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7,
-    "feelsLikeC": 4.7,
-    "humidity": 92,
-    "windKph": 8.6,
+    "tempC": 7.2,
+    "feelsLikeC": 4.8,
+    "humidity": 91,
+    "windKph": 9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T14:40:25.295+08:00",
+    "observedAt": "2026-12-18T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T14:50:08.823+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "绥滨白鹅“全链突围” 黑龙江鹅产业加速升级",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750947.shtml",
-        "publishedAt": "2026-12-18T14:32:24.000+08:00"
+        "title": "河南首个水运类海关监管作业场所通过验收",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750958.shtml",
+        "publishedAt": "2026-12-18T14:45:03.000+08:00"
       },
       {
-        "title": "单纯打卡已经留不住人了？为什么现在的景区都在拼NPC",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750966.shtml",
-        "publishedAt": "2026-12-18T14:26:26.000+08:00"
+        "title": "福建漳州：托育进社区 “一老一小”皆有所依",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750962.shtml",
+        "publishedAt": "2026-12-18T14:44:27.000+08:00"
       },
       {
-        "title": "日本民众在首相官邸前举行抗议集会 反对修订“安保三文件”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750961.shtml",
-        "publishedAt": "2026-12-18T14:21:56.000+08:00"
+        "title": "越冬管护正当时 浙江洞头大黄鱼蓄力“游向”旺季餐桌",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750953.shtml",
+        "publishedAt": "2026-12-18T14:44:03.000+08:00"
       },
       {
-        "title": "市场监管总局批准发布新版《商品经营服务质量管理规范》国标",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750960.shtml",
-        "publishedAt": "2026-12-18T14:21:38.000+08:00"
+        "title": "意大利青年烟台海滨开小店：做那不勒斯家常味",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750963.shtml",
+        "publishedAt": "2026-12-18T14:43:49.000+08:00"
       },
       {
-        "title": "一年狂揽十余项海外大奖，中国激光电视凭什么走进180国客厅",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750941.shtml",
-        "publishedAt": "2026-12-18T14:07:43.000+08:00"
+        "title": "青海省海北州：以法治力量铸牢中华民族共同体意识",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750979.shtml",
+        "publishedAt": "2026-12-18T14:43:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T14:40:12.490+08:00",
+    "fetchedAt": "2026-12-18T14:50:03.355+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
+          "usedPct": 3,
           "resetAt": "2026-12-18T19:21:56.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T14:40:24.316+08:00",
+      "fetchedAt": "2026-12-18T14:50:07.688+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T14:40:24.324+08:00",
+      "fetchedAt": "2026-12-18T14:50:07.697+08:00",
       "error": null
     }
   }
