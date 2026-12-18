@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T06:50:08.444+08:00",
+  "updatedAt": "2026-12-19T07:00:11.493+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.9,
     "feelsLikeC": 2.8,
     "humidity": 96,
-    "windKph": 13.4,
+    "windKph": 13.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T06:50:08.444+08:00",
+    "observedAt": "2026-12-19T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T07:00:11.494+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "首艘、首次、首台！本周多领域硬核成果上新",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
+        "publishedAt": "2026-12-19T06:55:40.000+08:00"
+      },
       {
         "title": "我国成功发射遥感五十号05星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
         "url": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
         "publishedAt": "2026-12-19T00:00:56.000+08:00"
-      },
-      {
-        "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
-        "publishedAt": "2026-12-18T23:50:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T06:50:03.129+08:00",
+    "fetchedAt": "2026-12-19T07:00:04.684+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T11:50:08.000+08:00"
+          "resetAt": "2026-12-19T12:00:11.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T06:50:07.318+08:00",
+      "fetchedAt": "2026-12-19T07:00:10.468+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T06:50:07.323+08:00",
+      "fetchedAt": "2026-12-19T07:00:10.474+08:00",
       "error": null
     }
   }
