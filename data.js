@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T13:20:08.593+08:00",
+  "updatedAt": "2026-12-18T13:30:10.419+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.8,
     "feelsLikeC": 4.5,
-    "humidity": 91,
-    "windKph": 8.2,
+    "humidity": 92,
+    "windKph": 8.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T13:20:08.594+08:00",
+    "observedAt": "2026-12-18T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T13:30:10.419+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新思想引领新征程·南疆新貌 | 丝路南道焕新 开放赋能南疆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750875.shtml",
-        "publishedAt": "2026-12-18T13:17:33.000+08:00"
+        "title": "这座令康熙皇帝都赞叹不已的城市，如今在历史与现代共生间找到了新的解法",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-18/10750934.shtml",
+        "publishedAt": "2026-12-18T13:25:53.000+08:00"
       },
       {
-        "title": "马杜罗夫妇在美国再出庭：身穿囚服，通过西班牙语翻译跟进庭审",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750929.shtml",
-        "publishedAt": "2026-12-18T13:14:02.000+08:00"
+        "title": "守文脉兴乡土绘新卷 海南推动传统村落保护利用提质增效",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750924.shtml",
+        "publishedAt": "2026-12-18T13:23:57.000+08:00"
       },
       {
-        "title": "意大利学者：中国助力发展中国家提升自主科创能力",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750840.shtml",
-        "publishedAt": "2026-12-18T13:13:56.000+08:00"
+        "title": "不做封闭博物馆，一座活着的古城这样生长",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-18/10750933.shtml",
+        "publishedAt": "2026-12-18T13:22:41.000+08:00"
       },
       {
-        "title": "依法严惩“保护伞”“关系网” 5件涉黑恶案件宣判",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750928.shtml",
-        "publishedAt": "2026-12-18T13:11:50.000+08:00"
+        "title": "【中国游记】泰山专治“嘴硬”？外国博主纷纷亲测，却意外邂逅一座宝藏城市",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750882.shtml",
+        "publishedAt": "2026-12-18T13:19:59.000+08:00"
       },
       {
-        "title": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml",
-        "publishedAt": "2026-12-18T13:11:04.000+08:00"
+        "title": "海外博主看中国｜“中国的太阳能电站夜晚也在供能！”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750878.shtml",
+        "publishedAt": "2026-12-18T13:18:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T13:20:02.782+08:00",
+    "fetchedAt": "2026-12-18T13:30:04.557+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 6,
-          "resetAt": "2026-12-18T14:19:35.000+08:00"
+          "resetAt": "2026-12-18T14:19:36.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T13:20:07.334+08:00",
+      "fetchedAt": "2026-12-18T13:30:09.135+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T13:20:07.345+08:00",
+      "fetchedAt": "2026-12-18T13:30:09.143+08:00",
       "error": null
     }
   }
