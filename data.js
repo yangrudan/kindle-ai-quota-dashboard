@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T18:20:09.130+08:00",
+  "updatedAt": "2026-12-18T18:30:08.490+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.8,
-    "feelsLikeC": 4.3,
+    "tempC": 6.9,
+    "feelsLikeC": 4.4,
     "humidity": 97,
-    "windKph": 10.7,
+    "windKph": 10.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T18:20:09.130+08:00",
+    "observedAt": "2026-12-18T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T18:30:08.491+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南：交警联合多部门冰雪路上保畅通",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751159.shtml",
-        "publishedAt": "2026-12-18T18:13:22.000+08:00"
+        "title": "2026东南现代农业博览会·花卉博览会在福建漳州开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751163.shtml",
+        "publishedAt": "2026-12-18T18:19:36.000+08:00"
       },
       {
-        "title": "江西上高：统战聚力 富“甲”一方",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751198.shtml",
-        "publishedAt": "2026-12-18T18:13:16.000+08:00"
+        "title": "河南南阳：冬日百合采收忙",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751190.shtml",
+        "publishedAt": "2026-12-18T18:18:00.000+08:00"
       },
       {
-        "title": "今年前11个月中国快递业务量同比增长3.5%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751197.shtml",
-        "publishedAt": "2026-12-18T18:12:58.000+08:00"
+        "title": "山西汾阳新石器时代遗址呈现仰韶文化向龙山文化过渡",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml",
+        "publishedAt": "2026-12-18T18:14:42.000+08:00"
       },
       {
-        "title": "青海西宁：湿地公园雪景美如画",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751157.shtml",
-        "publishedAt": "2026-12-18T18:12:56.000+08:00"
+        "title": "奉新县召开法院工作和检察工作协商会暨优化营商环境民主监督工作情况通报会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751206.shtml",
+        "publishedAt": "2026-12-18T18:13:54.000+08:00"
       },
       {
-        "title": "横琴口岸澳门单牌车年通行量首次突破300万辆次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751196.shtml",
-        "publishedAt": "2026-12-18T18:12:32.000+08:00"
+        "title": "民革吉林省委会举办基层组织负责人培训班",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751202.shtml",
+        "publishedAt": "2026-12-18T18:13:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T18:20:03.110+08:00",
+    "fetchedAt": "2026-12-18T18:30:03.057+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T18:20:08.008+08:00",
+      "fetchedAt": "2026-12-18T18:30:07.578+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T18:20:08.015+08:00",
+      "fetchedAt": "2026-12-18T18:30:07.584+08:00",
       "error": null
     }
   }
