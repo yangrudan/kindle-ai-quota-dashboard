@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T18:40:09.408+08:00",
+  "updatedAt": "2026-12-18T18:50:07.391+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.9,
     "feelsLikeC": 4.4,
-    "humidity": 97,
-    "windKph": 10.9,
+    "humidity": 96,
+    "windKph": 10.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T18:40:09.408+08:00",
+    "observedAt": "2026-12-18T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T18:50:07.391+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“台企联大讲堂”昆山开讲 聚焦AI如何赋能台企智能化转型",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751208.shtml",
+        "publishedAt": "2026-12-18T18:40:14.000+08:00"
+      },
+      {
+        "title": "关于乌鲁木齐市3例中东呼吸综合征病例的情况通报",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751212.shtml",
+        "publishedAt": "2026-12-18T18:40:02.000+08:00"
+      },
       {
         "title": "中新健康｜先声药业董事长兼CEO任晋生正在配合调查",
         "url": "https://www.chinanews.com.cn/jk/2026/12-18/10751204.shtml",
@@ -33,19 +43,9 @@
         "title": "河南南阳：冬日百合采收忙",
         "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751190.shtml",
         "publishedAt": "2026-12-18T18:18:00.000+08:00"
-      },
-      {
-        "title": "山西汾阳新石器时代遗址呈现仰韶文化向龙山文化过渡",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751207.shtml",
-        "publishedAt": "2026-12-18T18:14:42.000+08:00"
-      },
-      {
-        "title": "奉新县召开法院工作和检察工作协商会暨优化营商环境民主监督工作情况通报会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751206.shtml",
-        "publishedAt": "2026-12-18T18:13:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T18:40:03.191+08:00",
+    "fetchedAt": "2026-12-18T18:50:02.935+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T18:40:07.294+08:00",
+      "fetchedAt": "2026-12-18T18:50:06.152+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T18:40:07.303+08:00",
+      "fetchedAt": "2026-12-18T18:50:06.159+08:00",
       "error": null
     }
   }
