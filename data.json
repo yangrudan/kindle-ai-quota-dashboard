@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:00:11.493+08:00",
+  "updatedAt": "2026-12-19T07:10:08.598+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T07:00:11.494+08:00",
+    "fetchedAt": "2026-12-19T07:10:08.598+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今日考研！这份提示出门前必看",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
+        "publishedAt": "2026-12-19T07:00:46.000+08:00"
+      },
       {
         "title": "首艘、首次、首台！本周多领域硬核成果上新",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751445.shtml",
@@ -38,14 +43,9 @@
         "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
         "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
         "publishedAt": "2026-12-19T00:03:34.000+08:00"
-      },
-      {
-        "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
-        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
-        "publishedAt": "2026-12-19T00:00:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T07:00:04.684+08:00",
+    "fetchedAt": "2026-12-19T07:10:03.257+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T12:00:11.000+08:00"
+          "resetAt": "2026-12-19T12:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T07:00:10.468+08:00",
+      "fetchedAt": "2026-12-19T07:10:07.447+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T07:00:10.474+08:00",
+      "fetchedAt": "2026-12-19T07:10:07.452+08:00",
       "error": null
     }
   }
