@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T16:20:09.449+08:00",
+  "updatedAt": "2026-12-18T16:30:09.442+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.6,
-    "feelsLikeC": 4.4,
-    "humidity": 98,
-    "windKph": 9.1,
+    "feelsLikeC": 4.3,
+    "humidity": 97,
+    "windKph": 9.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T16:20:09.449+08:00",
+    "observedAt": "2026-12-18T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T16:30:09.442+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重庆举行高校党外知识分子“双岗建功”成果展示会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751063.shtml",
-        "publishedAt": "2026-12-18T16:19:13.000+08:00"
+        "title": "美国常驻联合国副代表遭特朗普解雇",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751042.shtml",
+        "publishedAt": "2026-12-18T16:23:37.000+08:00"
       },
       {
-        "title": "京港高铁九江至南昌段开始联调联试",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751062.shtml",
-        "publishedAt": "2026-12-18T16:18:37.000+08:00"
+        "title": "（经济观察）持续筑牢农业农村发展基础 中央农村工作会议释放新信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751043.shtml",
+        "publishedAt": "2026-12-18T16:22:35.000+08:00"
       },
       {
-        "title": "从“不愿再来”到“深耕发展”：侨青张颖的埃塞十五年",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751061.shtml",
-        "publishedAt": "2026-12-18T16:18:03.000+08:00"
+        "title": "南京大屠杀2026东京证言集会举行，日本有识之士呼吁——“正视历史是日本避免重蹈覆辙的第一步”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751064.shtml",
+        "publishedAt": "2026-12-18T16:22:23.000+08:00"
       },
       {
-        "title": "近50国代表中国行：看到了中国保障经社文权利的具体实践",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751047.shtml",
-        "publishedAt": "2026-12-18T16:17:51.000+08:00"
+        "title": "2027年福建省春节联欢晚会印尼分会场录制完成",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751066.shtml",
+        "publishedAt": "2026-12-18T16:21:37.000+08:00"
       },
       {
-        "title": "大连、沈阳海关协同促进鞍山宠物出海流速倍增、规模跃升",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751021.shtml",
-        "publishedAt": "2026-12-18T16:15:49.000+08:00"
+        "title": "茂吴高速开工建设 预计2030年建成通车",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751065.shtml",
+        "publishedAt": "2026-12-18T16:20:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T16:20:03.286+08:00",
+    "fetchedAt": "2026-12-18T16:30:03.659+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T16:20:08.393+08:00",
+      "fetchedAt": "2026-12-18T16:30:08.137+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T16:20:08.402+08:00",
+      "fetchedAt": "2026-12-18T16:30:08.143+08:00",
       "error": null
     }
   }
