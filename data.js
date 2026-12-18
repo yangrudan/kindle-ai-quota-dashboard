@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T19:20:11.442+08:00",
+  "updatedAt": "2026-12-18T19:30:09.127+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.9,
-    "feelsLikeC": 4.4,
+    "feelsLikeC": 4.3,
     "humidity": 96,
-    "windKph": 11,
+    "windKph": 11.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T19:20:11.443+08:00",
+    "observedAt": "2026-12-18T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T19:30:09.127+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "治村兴业 青年何为？北京市政协委员建言献策",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751220.shtml",
-        "publishedAt": "2026-12-18T19:14:42.000+08:00"
+        "title": "新一轮寒潮影响福建 两条“小三通”客运航线将停航",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751217.shtml",
+        "publishedAt": "2026-12-18T19:21:16.000+08:00"
       },
       {
-        "title": "安徽合肥：汽车零部件产业加速发展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751232.shtml",
-        "publishedAt": "2026-12-18T19:14:38.000+08:00"
+        "title": "今年前11月中国铁路发送旅客45亿人次 创历史同期新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751216.shtml",
+        "publishedAt": "2026-12-18T19:20:24.000+08:00"
       },
       {
-        "title": "大江论坛·第九届两岸青年成长创业论坛在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751221.shtml",
-        "publishedAt": "2026-12-18T19:14:36.000+08:00"
+        "title": "香港首个全方位半导体服务平台将落地 投资2亿港元",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751215.shtml",
+        "publishedAt": "2026-12-18T19:19:38.000+08:00"
       },
       {
-        "title": "广东推动“人工智能+制造”进场景、进产线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751223.shtml",
-        "publishedAt": "2026-12-18T19:14:34.000+08:00"
+        "title": "科技手段助湖北两件国家一级文物元青花四爱图梅瓶“认亲”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751218.shtml",
+        "publishedAt": "2026-12-18T19:16:50.000+08:00"
       },
       {
-        "title": "浙江安吉，如何“人与青山两不负”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751224.shtml",
-        "publishedAt": "2026-12-18T19:14:30.000+08:00"
+        "title": "2026年中国已累计清理废止地方标准2.2万项",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751219.shtml",
+        "publishedAt": "2026-12-18T19:15:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T19:20:03.217+08:00",
+    "fetchedAt": "2026-12-18T19:30:03.407+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 80,
-          "resetAt": "2026-12-18T19:21:56.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-19T00:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T19:20:10.074+08:00",
+      "fetchedAt": "2026-12-18T19:30:08.004+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T19:20:10.081+08:00",
+      "fetchedAt": "2026-12-18T19:30:08.013+08:00",
       "error": null
     }
   }
