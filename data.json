@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T07:50:13.003+08:00",
+  "updatedAt": "2026-12-18T08:00:08.667+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
     "iconKey": "rain",
     "tempC": 4,
-    "feelsLikeC": 0.9,
+    "feelsLikeC": 1,
     "humidity": 95,
-    "windKph": 9.9,
+    "windKph": 9.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T07:50:13.004+08:00",
+    "observedAt": "2026-12-18T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T08:00:08.668+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国把发展承诺变成全球增量",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750757.shtml",
+        "publishedAt": "2026-12-18T07:54:09.000+08:00"
+      },
+      {
+        "title": "一名中国公民在智利首都遭持枪抢劫身亡",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10750758.shtml",
+        "publishedAt": "2026-12-18T07:51:33.000+08:00"
+      },
+      {
+        "title": "AI猫咪，互联网新顶流",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750756.shtml",
+        "publishedAt": "2026-12-18T07:44:55.000+08:00"
+      },
       {
         "title": "武契奇当选塞尔维亚前进党新任主席",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750755.shtml",
@@ -28,24 +43,9 @@
         "title": "骑手“不超速就超时”，咋解？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750754.shtml",
         "publishedAt": "2026-12-18T07:36:14.000+08:00"
-      },
-      {
-        "title": "这样洗衣服影响家人健康 安全使用清洁产品指南请收好",
-        "url": "https://www.chinanews.com.cn/life/2026/12-18/10750753.shtml",
-        "publishedAt": "2026-12-18T07:32:48.000+08:00"
-      },
-      {
-        "title": "一个千亿级“冷”市场，来了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750752.shtml",
-        "publishedAt": "2026-12-18T07:31:30.000+08:00"
-      },
-      {
-        "title": "几十元手搓“保暖房”火了！消防提示：太危险！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750751.shtml",
-        "publishedAt": "2026-12-18T07:29:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T07:50:02.810+08:00",
+    "fetchedAt": "2026-12-18T08:00:03.035+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T12:50:09.000+08:00"
+          "resetAt": "2026-12-18T13:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-25T07:50:09.000+08:00"
+          "resetAt": "2026-12-25T08:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T07:50:07.864+08:00",
+      "fetchedAt": "2026-12-18T08:00:07.636+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T07:50:07.870+08:00",
+      "fetchedAt": "2026-12-18T08:00:07.640+08:00",
       "error": null
     }
   }
