@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T12:30:10.768+08:00",
+  "updatedAt": "2026-12-18T12:40:13.491+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T12:30:10.768+08:00",
+    "fetchedAt": "2026-12-18T12:40:13.492+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "港澳台人士走进山东：“拥抱”智能时代 寻觅合作新机",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750906.shtml",
-        "publishedAt": "2026-12-18T12:17:57.000+08:00"
+        "title": "瓦楞原纸期货及期权在上期所挂牌交易",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750914.shtml",
+        "publishedAt": "2026-12-18T12:33:42.000+08:00"
       },
       {
-        "title": "湖北发布暴雪黄色省级预警 注意防范",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750911.shtml",
-        "publishedAt": "2026-12-18T12:16:57.000+08:00"
+        "title": "从静态展陈到公众参与 侨乡探索侨批保护传承新路径",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10750913.shtml",
+        "publishedAt": "2026-12-18T12:31:52.000+08:00"
       },
       {
-        "title": "以AI之笔绘“七彩云南” 全球AIGC作品征集在丽江启动",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10750894.shtml",
-        "publishedAt": "2026-12-18T11:54:02.000+08:00"
+        "title": "山西洪洞应急救援队的立体答卷：山有战图 城有守护 险有逆行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750899.shtml",
+        "publishedAt": "2026-12-18T12:29:46.000+08:00"
       },
       {
-        "title": "A股午评：超2800只个股上涨，沪指涨，深指、创指跌；餐饮旅游、海运、半导体上涨，海南自贸港概念爆发；房",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750908.shtml",
-        "publishedAt": "2026-12-18T11:54:00.000+08:00"
+        "title": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750905.shtml",
+        "publishedAt": "2026-12-18T12:29:08.000+08:00"
       },
       {
-        "title": "“中国洋浦港”登记在册船舶达116艘 封关一年新增39艘",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750895.shtml",
-        "publishedAt": "2026-12-18T11:53:58.000+08:00"
+        "title": "王沪宁将访问越南、柬埔寨",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750912.shtml",
+        "publishedAt": "2026-12-18T12:22:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T12:30:05.538+08:00",
+    "fetchedAt": "2026-12-18T12:40:02.599+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T12:30:09.739+08:00",
+      "fetchedAt": "2026-12-18T12:40:12.442+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T12:30:09.746+08:00",
+      "fetchedAt": "2026-12-18T12:40:12.445+08:00",
       "error": null
     }
   }
