@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T11:50:13.319+08:00",
+  "updatedAt": "2026-12-18T12:00:09.173+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.6,
-    "feelsLikeC": 2.9,
+    "tempC": 5.8,
+    "feelsLikeC": 3.1,
     "humidity": 95,
-    "windKph": 9.9,
-    "windDir": "北风",
+    "windKph": 9.7,
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:50:13.319+08:00",
+    "observedAt": "2026-12-18T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T12:00:09.173+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "港澳台人士：“拥抱”智能时代 寻觅合作新机",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750888.shtml",
-        "publishedAt": "2026-12-18T11:45:12.000+08:00"
+        "title": "以AI之笔绘“七彩云南” 全球AIGC作品征集在丽江启动",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10750894.shtml",
+        "publishedAt": "2026-12-18T11:54:02.000+08:00"
       },
       {
-        "title": "注意！黄河以南地区过程最强降雪时段即将到来 局地有特大暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750903.shtml",
-        "publishedAt": "2026-12-18T11:44:26.000+08:00"
+        "title": "A股午评：超2800只个股上涨，沪指涨，深指、创指跌；餐饮旅游、海运、半导体上涨，海南自贸港概念爆发；房",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750908.shtml",
+        "publishedAt": "2026-12-18T11:54:00.000+08:00"
       },
       {
-        "title": "世界第一高坝“边建边发” 双江口水电站为阿坝清洁能源添动能",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750880.shtml",
-        "publishedAt": "2026-12-18T11:42:35.000+08:00"
+        "title": "“中国洋浦港”登记在册船舶达116艘 封关一年新增39艘",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750895.shtml",
+        "publishedAt": "2026-12-18T11:53:58.000+08:00"
       },
       {
-        "title": "今天夜间将迎降雪最强时段 交通运输部部署应对",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750902.shtml",
-        "publishedAt": "2026-12-18T11:41:41.000+08:00"
+        "title": "连续13年破3亿吨的苏北运河：用身边榜样凝聚高质量发展力量",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750897.shtml",
+        "publishedAt": "2026-12-18T11:53:12.000+08:00"
       },
       {
-        "title": "日本民间团体反对政府修订“安保三文件”扩张军备",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750867.shtml",
-        "publishedAt": "2026-12-18T11:41:13.000+08:00"
+        "title": "广西推动家庭医生签约服务提质扩面 数字化手段助基层“减负”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750891.shtml",
+        "publishedAt": "2026-12-18T11:51:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:50:03.816+08:00",
+    "fetchedAt": "2026-12-18T12:00:03.295+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 6,
-          "resetAt": "2026-12-18T14:19:36.000+08:00"
+          "resetAt": "2026-12-18T14:19:35.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:50:12.244+08:00",
+      "fetchedAt": "2026-12-18T12:00:07.665+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T11:50:12.253+08:00",
+      "fetchedAt": "2026-12-18T12:00:07.668+08:00",
       "error": null
     }
   }
