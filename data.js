@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T23:30:09.392+08:00",
+  "updatedAt": "2026-12-18T23:40:09.268+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T23:30:09.392+08:00",
+    "fetchedAt": "2026-12-18T23:40:09.269+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml",
+        "publishedAt": "2026-12-18T23:33:16.000+08:00"
+      },
       {
         "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中餐出海纪录片国际共创 把“由胃至心”的故事讲给世界",
         "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751427.shtml",
         "publishedAt": "2026-12-18T22:22:14.000+08:00"
-      },
-      {
-        "title": "小学生写个“估计”都被画红线？台湾这场“用语纠察”，查的根本不是语言",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751429.shtml",
-        "publishedAt": "2026-12-18T22:20:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T23:30:03.424+08:00",
+    "fetchedAt": "2026-12-18T23:40:03.246+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T04:30:09.000+08:00"
+          "resetAt": "2026-12-19T04:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T23:30:08.185+08:00",
+      "fetchedAt": "2026-12-18T23:40:08.238+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T23:30:08.190+08:00",
+      "fetchedAt": "2026-12-18T23:40:08.248+08:00",
       "error": null
     }
   }
