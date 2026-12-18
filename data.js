@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T10:10:10.089+08:00",
+  "updatedAt": "2026-12-18T10:20:09.713+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.9,
+    "tempC": 5,
     "feelsLikeC": 2.4,
     "humidity": 95,
-    "windKph": 7.6,
+    "windKph": 8.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:10:10.090+08:00",
+    "observedAt": "2026-12-18T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T10:20:09.713+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026中国怒江皮划艇野水国际公开赛在泸水市开桨",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750825.shtml",
+        "publishedAt": "2026-12-18T10:14:51.000+08:00"
+      },
+      {
+        "title": "习言道｜G20峰会期间唯一一场双边晚宴意味深远",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750803.shtml",
+        "publishedAt": "2026-12-18T10:07:24.000+08:00"
+      },
       {
         "title": "【新思想引领新征程】我国不断提升农业综合产能和质量效益",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750782.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "习主席的外交故事：一本书，一座桥",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750781.shtml",
         "publishedAt": "2026-12-18T10:06:08.000+08:00"
-      },
-      {
-        "title": "时政微纪录丨习主席的迈阿密时间",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750780.shtml",
-        "publishedAt": "2026-12-18T10:05:52.000+08:00"
-      },
-      {
-        "title": "家长们注意：这种病毒冬季活跃 专爱找婴幼儿“下手”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750821.shtml",
-        "publishedAt": "2026-12-18T10:05:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:10:03.910+08:00",
+    "fetchedAt": "2026-12-18T10:20:03.210+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:10:09.038+08:00",
+      "fetchedAt": "2026-12-18T10:20:08.183+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T10:10:09.042+08:00",
+      "fetchedAt": "2026-12-18T10:20:08.193+08:00",
       "error": null
     }
   }
