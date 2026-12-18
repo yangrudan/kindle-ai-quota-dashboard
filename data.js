@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T18:10:09.186+08:00",
+  "updatedAt": "2026-12-18T18:20:09.130+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 10.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T18:10:09.186+08:00",
+    "observedAt": "2026-12-18T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T18:20:09.130+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“蹭书看”到建图书馆：河北“85后”设计师和她的乡村“烛光”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751185.shtml",
-        "publishedAt": "2026-12-18T18:08:30.000+08:00"
+        "title": "河南：交警联合多部门冰雪路上保畅通",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751159.shtml",
+        "publishedAt": "2026-12-18T18:13:22.000+08:00"
       },
       {
-        "title": "哈尔滨中央大街“冰堡琼廊”流光绽放",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751184.shtml",
-        "publishedAt": "2026-12-18T18:08:24.000+08:00"
+        "title": "江西上高：统战聚力 富“甲”一方",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751198.shtml",
+        "publishedAt": "2026-12-18T18:13:16.000+08:00"
       },
       {
-        "title": "中央军委主席习近平签署命令 发布《军队卫生条例》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751203.shtml",
-        "publishedAt": "2026-12-18T18:08:02.000+08:00"
+        "title": "今年前11个月中国快递业务量同比增长3.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751197.shtml",
+        "publishedAt": "2026-12-18T18:12:58.000+08:00"
       },
       {
-        "title": "新一轮寒潮影响福建 “两马”航线19日起连续停航三日",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751183.shtml",
-        "publishedAt": "2026-12-18T18:07:38.000+08:00"
+        "title": "青海西宁：湿地公园雪景美如画",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751157.shtml",
+        "publishedAt": "2026-12-18T18:12:56.000+08:00"
       },
       {
-        "title": "中央军委主席习近平签署命令 发布《中外联合军事训练条例》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751199.shtml",
-        "publishedAt": "2026-12-18T18:05:46.000+08:00"
+        "title": "横琴口岸澳门单牌车年通行量首次突破300万辆次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751196.shtml",
+        "publishedAt": "2026-12-18T18:12:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T18:10:03.267+08:00",
+    "fetchedAt": "2026-12-18T18:20:03.110+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T18:10:07.540+08:00",
+      "fetchedAt": "2026-12-18T18:20:08.008+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T18:10:07.548+08:00",
+      "fetchedAt": "2026-12-18T18:20:08.015+08:00",
       "error": null
     }
   }
