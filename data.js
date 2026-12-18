@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T17:20:10.085+08:00",
+  "updatedAt": "2026-12-18T17:30:09.042+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.6,
-    "feelsLikeC": 4.1,
+    "tempC": 6.7,
+    "feelsLikeC": 4.2,
     "humidity": 97,
-    "windKph": 10.4,
+    "windKph": 10.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T17:20:10.085+08:00",
+    "observedAt": "2026-12-18T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T17:30:09.042+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "济南推动跨境贸易便利化 赋能外贸稳增提质",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751121.shtml",
-        "publishedAt": "2026-12-18T17:16:10.000+08:00"
+        "title": "会宁震区青龙村加紧搭建活动板房 热食取暖有保障",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751151.shtml",
+        "publishedAt": "2026-12-18T17:27:15.000+08:00"
       },
       {
-        "title": "浙江义乌：“5元理发”从街头“剪”进社区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751117.shtml",
-        "publishedAt": "2026-12-18T17:15:02.000+08:00"
+        "title": "直播海报：民歌大观“民歌新韵·拾光共声”特别节目",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751148.shtml",
+        "publishedAt": "2026-12-18T17:24:23.000+08:00"
       },
       {
-        "title": "“蓝白之韵——中国元青花瓷特展”在湖北武汉开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751051.shtml",
-        "publishedAt": "2026-12-18T17:14:50.000+08:00"
+        "title": "一根链条串起千家民企 河南产业集群加速生长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751122.shtml",
+        "publishedAt": "2026-12-18T17:22:17.000+08:00"
       },
       {
-        "title": "青海多地持续降雪降温 72小时日最低气温降幅最高达17.2℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751116.shtml",
-        "publishedAt": "2026-12-18T17:14:12.000+08:00"
+        "title": "一床厚被、一碗姜汤、一句叮咛……筑起冬日关爱网守护每一位长者",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751143.shtml",
+        "publishedAt": "2026-12-18T17:20:47.000+08:00"
       },
       {
-        "title": "《山河同珍》数字化项目战略签约仪式在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751115.shtml",
-        "publishedAt": "2026-12-18T17:13:38.000+08:00"
+        "title": "从“隔江相望”到“牵手相连” 湖北织密长江跨江通道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751119.shtml",
+        "publishedAt": "2026-12-18T17:19:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T17:20:03.190+08:00",
+    "fetchedAt": "2026-12-18T17:30:02.942+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T17:20:08.892+08:00",
+      "fetchedAt": "2026-12-18T17:30:07.782+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T17:20:08.897+08:00",
+      "fetchedAt": "2026-12-18T17:30:07.788+08:00",
       "error": null
     }
   }
