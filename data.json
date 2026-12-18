@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T15:40:10.561+08:00",
+  "updatedAt": "2026-12-18T15:50:09.303+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.8,
-    "feelsLikeC": 4.6,
+    "tempC": 6.7,
+    "feelsLikeC": 4.5,
     "humidity": 97,
     "windKph": 8.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T15:40:10.561+08:00",
+    "observedAt": "2026-12-18T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T15:50:09.303+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本通过新版“安保三文件”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751007.shtml",
-        "publishedAt": "2026-12-18T15:31:08.000+08:00"
+        "title": "日本通过新版“安保三文件” 民众集会抗议",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751019.shtml",
+        "publishedAt": "2026-12-18T15:38:34.000+08:00"
       },
       {
-        "title": "斯凯里特连任多米尼克总理 中方表示祝贺",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751006.shtml",
-        "publishedAt": "2026-12-18T15:30:54.000+08:00"
+        "title": "美国拟出台新规追踪芯片位置去向 外交部：中方在美国输华芯片问题上的立场是一贯的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751018.shtml",
+        "publishedAt": "2026-12-18T15:38:30.000+08:00"
       },
       {
-        "title": "中国首个科考船专用口岸开放码头启用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751001.shtml",
-        "publishedAt": "2026-12-18T15:30:18.000+08:00"
+        "title": "创历史新高！今年1至11月全国铁路发送旅客45亿人次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751005.shtml",
+        "publishedAt": "2026-12-18T15:38:14.000+08:00"
       },
       {
-        "title": "中国四川盆地首个亿吨级页岩油田诞生",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751000.shtml",
-        "publishedAt": "2026-12-18T15:27:50.000+08:00"
+        "title": "中方：尽己所能帮助发展中国家提高应对气候变化综合能力",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751002.shtml",
+        "publishedAt": "2026-12-18T15:37:34.000+08:00"
       },
       {
-        "title": "外交部：不接受不制造不拥有不扩散核武器 是日方不容辩驳不可推卸的国际法义务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751004.shtml",
-        "publishedAt": "2026-12-18T15:27:22.000+08:00"
+        "title": "外交部：中国减贫理念和实践经验正加速转化为惠及世界的公共产品",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751014.shtml",
+        "publishedAt": "2026-12-18T15:35:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T15:40:03.904+08:00",
+    "fetchedAt": "2026-12-18T15:50:02.865+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 36,
+          "usedPct": 47,
           "resetAt": "2026-12-18T19:21:56.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "usedPct": 9,
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T15:40:09.343+08:00",
+      "fetchedAt": "2026-12-18T15:50:08.095+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T15:40:09.352+08:00",
+      "fetchedAt": "2026-12-18T15:50:08.104+08:00",
       "error": null
     }
   }
