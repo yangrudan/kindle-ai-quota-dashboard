@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T00:00:09.054+08:00",
+  "updatedAt": "2026-12-19T00:10:09.001+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T00:00:09.054+08:00",
+    "fetchedAt": "2026-12-19T00:10:09.001+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
+        "publishedAt": "2026-12-19T00:03:34.000+08:00"
+      },
+      {
+        "title": "补脾胃、壮筋骨、益气血！冬天吃它正合适",
+        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751442.shtml",
+        "publishedAt": "2026-12-19T00:00:56.000+08:00"
+      },
       {
         "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml",
         "publishedAt": "2026-12-18T23:33:16.000+08:00"
-      },
-      {
-        "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml",
-        "publishedAt": "2026-12-18T22:43:29.000+08:00"
-      },
-      {
-        "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml",
-        "publishedAt": "2026-12-18T22:34:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T00:00:02.961+08:00",
+    "fetchedAt": "2026-12-19T00:10:03.166+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T05:00:08.000+08:00"
+          "resetAt": "2026-12-19T05:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T00:00:07.956+08:00",
+      "fetchedAt": "2026-12-19T00:10:07.872+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T00:00:07.960+08:00",
+      "fetchedAt": "2026-12-19T00:10:07.877+08:00",
       "error": null
     }
   }
