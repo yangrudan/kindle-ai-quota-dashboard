@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:00:10.011+08:00",
+  "updatedAt": "2026-12-18T20:10:08.896+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T20:00:10.012+08:00",
+    "fetchedAt": "2026-12-18T20:10:08.896+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年中国人均快递使用量将超145件",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751253.shtml",
-        "publishedAt": "2026-12-18T19:55:22.000+08:00"
+        "title": "美国网红“甲亢哥”“二刷”香港 品肠粉唱粤语歌享受特色文化",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751270.shtml",
+        "publishedAt": "2026-12-18T20:06:37.000+08:00"
       },
       {
-        "title": "（粤港澳大湾区）广东将推进商事登记“湾区通办、一地多注”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751251.shtml",
-        "publishedAt": "2026-12-18T19:51:52.000+08:00"
+        "title": "央地国企携手共建粤港澳现代化肉类加工产业园",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751257.shtml",
+        "publishedAt": "2026-12-18T20:06:03.000+08:00"
       },
       {
-        "title": "整体进度过半！广州鱼珠隧道第二批首节沉管完成沉放",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751250.shtml",
-        "publishedAt": "2026-12-18T19:50:00.000+08:00"
+        "title": "四川阿坝：微网格里“兜”住百家事",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751271.shtml",
+        "publishedAt": "2026-12-18T20:05:49.000+08:00"
       },
       {
-        "title": "湖南省“新时代新雷锋”先进事迹宣讲在长沙举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751249.shtml",
-        "publishedAt": "2026-12-18T19:48:52.000+08:00"
+        "title": "“机器人世界杯”长沙开赛 中外青年开发者在“算法”里过招",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751272.shtml",
+        "publishedAt": "2026-12-18T20:05:19.000+08:00"
       },
       {
-        "title": "中国首个港口集装箱智慧场站在山东青岛投产",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751248.shtml",
-        "publishedAt": "2026-12-18T19:47:12.000+08:00"
+        "title": "1至11月云南规上工业增加值同比增长0.8％",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751256.shtml",
+        "publishedAt": "2026-12-18T20:05:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T20:00:03.678+08:00",
+    "fetchedAt": "2026-12-18T20:10:03.132+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T01:00:09.000+08:00"
+          "resetAt": "2026-12-19T01:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T20:00:09.011+08:00",
+      "fetchedAt": "2026-12-18T20:10:07.674+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T20:00:09.016+08:00",
+      "fetchedAt": "2026-12-18T20:10:07.679+08:00",
       "error": null
     }
   }
