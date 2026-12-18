@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:00:10.185+08:00",
+  "updatedAt": "2026-12-18T11:10:08.467+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:00:10.185+08:00",
+    "fetchedAt": "2026-12-18T11:10:08.467+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "持续防范化解重点领域风险——论学习贯彻中央经济工作会议精神",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750823.shtml",
+        "publishedAt": "2026-12-18T11:05:01.000+08:00"
+      },
+      {
+        "title": "海南自贸港封关一年见成效 “零关税”综合享惠货值同比增34.2%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml",
+        "publishedAt": "2026-12-18T11:04:49.000+08:00"
+      },
+      {
+        "title": "用电负荷首创冬季新高 各地电力供应平稳有序",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750862.shtml",
+        "publishedAt": "2026-12-18T11:04:47.000+08:00"
+      },
+      {
+        "title": "一线城市房价同比转涨，楼市释放回暖信号",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750857.shtml",
+        "publishedAt": "2026-12-18T11:00:07.000+08:00"
+      },
+      {
         "title": "三亚再添2家跨境资金集中运营中心",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750863.shtml",
         "publishedAt": "2026-12-18T10:54:43.000+08:00"
-      },
-      {
-        "title": "湖北黄石市召开专题座谈会 就政府工作报告征求党外人士及相关代表意见建议",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750865.shtml",
-        "publishedAt": "2026-12-18T10:54:01.000+08:00"
-      },
-      {
-        "title": "港澳台琼志愿者相聚海南 共筑志愿连心桥",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750858.shtml",
-        "publishedAt": "2026-12-18T10:45:46.000+08:00"
-      },
-      {
-        "title": "安徽庐江：雪霁天晴 山野如画",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214306.shtml",
-        "publishedAt": "2026-12-18T10:43:16.000+08:00"
-      },
-      {
-        "title": "中央气象台发布暴雪橙色预警 多地有大到暴雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750839.shtml",
-        "publishedAt": "2026-12-18T10:42:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:00:03.618+08:00",
+    "fetchedAt": "2026-12-18T11:10:03.045+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:00:09.044+08:00",
+      "fetchedAt": "2026-12-18T11:10:07.220+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T11:00:09.048+08:00",
+      "fetchedAt": "2026-12-18T11:10:07.226+08:00",
       "error": null
     }
   }
