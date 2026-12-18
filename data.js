@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T14:00:09.352+08:00",
+  "updatedAt": "2026-12-18T14:10:09.141+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T14:00:09.352+08:00",
+    "fetchedAt": "2026-12-18T14:10:09.142+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "涉“村霸”“街霸”等，5件黑恶犯罪案宣判65人获刑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750939.shtml",
+        "publishedAt": "2026-12-18T14:01:49.000+08:00"
+      },
+      {
+        "title": "东方雨虹重新定义石膏板：从一块板，到人居系统",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750938.shtml",
+        "publishedAt": "2026-12-18T14:00:43.000+08:00"
+      },
       {
         "title": "各地开展创新国防教育 筑牢全民国防根基",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750910.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "湖南发布暴雪橙色预警 局地积雪深度可达20厘米以上",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750937.shtml",
         "publishedAt": "2026-12-18T13:44:48.000+08:00"
-      },
-      {
-        "title": "“三农”发展新图景｜沃野“耕”新好“丰”景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750844.shtml",
-        "publishedAt": "2026-12-18T13:41:36.000+08:00"
-      },
-      {
-        "title": "武契奇重新当选塞尔维亚前进党主席",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750917.shtml",
-        "publishedAt": "2026-12-18T13:41:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T14:00:03.895+08:00",
+    "fetchedAt": "2026-12-18T14:10:03.339+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T14:00:08.255+08:00",
+      "fetchedAt": "2026-12-18T14:10:07.561+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T14:00:08.264+08:00",
+      "fetchedAt": "2026-12-18T14:10:07.570+08:00",
       "error": null
     }
   }
