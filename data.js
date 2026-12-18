@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T18:30:08.490+08:00",
+  "updatedAt": "2026-12-18T18:40:09.408+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T18:30:08.491+08:00",
+    "fetchedAt": "2026-12-18T18:40:09.408+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中新健康｜先声药业董事长兼CEO任晋生正在配合调查",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-18/10751204.shtml",
+        "publishedAt": "2026-12-18T18:25:27.000+08:00"
+      },
       {
         "title": "2026东南现代农业博览会·花卉博览会在福建漳州开幕",
         "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751163.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "奉新县召开法院工作和检察工作协商会暨优化营商环境民主监督工作情况通报会",
         "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751206.shtml",
         "publishedAt": "2026-12-18T18:13:54.000+08:00"
-      },
-      {
-        "title": "民革吉林省委会举办基层组织负责人培训班",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751202.shtml",
-        "publishedAt": "2026-12-18T18:13:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T18:30:03.057+08:00",
+    "fetchedAt": "2026-12-18T18:40:03.191+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T18:30:07.578+08:00",
+      "fetchedAt": "2026-12-18T18:40:07.294+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T18:30:07.584+08:00",
+      "fetchedAt": "2026-12-18T18:40:07.303+08:00",
       "error": null
     }
   }
