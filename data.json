@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T13:10:17.085+08:00",
+  "updatedAt": "2026-12-18T13:20:08.593+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.8,
-    "feelsLikeC": 4.4,
+    "feelsLikeC": 4.5,
     "humidity": 91,
     "windKph": 8.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T13:10:17.085+08:00",
+    "observedAt": "2026-12-18T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T13:20:08.594+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "香港学生走进国家大剧院 感受科技与艺术融合",
-        "url": "http://www.chinanews.com.cn/ga/shipin/cns-d/2026/12-18/news1078328.shtml",
-        "publishedAt": "2026-12-18T13:04:27.000+08:00"
+        "title": "新思想引领新征程·南疆新貌 | 丝路南道焕新 开放赋能南疆",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750875.shtml",
+        "publishedAt": "2026-12-18T13:17:33.000+08:00"
       },
       {
-        "title": "两岸青年媒体人辽宁冰雪行走进朝阳：冰雪映红山 青春叙辽情",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750923.shtml",
-        "publishedAt": "2026-12-18T13:03:56.000+08:00"
+        "title": "马杜罗夫妇在美国再出庭：身穿囚服，通过西班牙语翻译跟进庭审",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750929.shtml",
+        "publishedAt": "2026-12-18T13:14:02.000+08:00"
       },
       {
-        "title": "华策影视：一群人，一件事，三十多年",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750921.shtml",
-        "publishedAt": "2026-12-18T13:03:18.000+08:00"
+        "title": "意大利学者：中国助力发展中国家提升自主科创能力",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750840.shtml",
+        "publishedAt": "2026-12-18T13:13:56.000+08:00"
       },
       {
-        "title": "中新网评：WPS，对诈骗不设防？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750922.shtml",
-        "publishedAt": "2026-12-18T13:01:14.000+08:00"
+        "title": "依法严惩“保护伞”“关系网” 5件涉黑恶案件宣判",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750928.shtml",
+        "publishedAt": "2026-12-18T13:11:50.000+08:00"
       },
       {
-        "title": "（走进中国乡村）山东鄄城一缕发丝“织”全球",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750919.shtml",
-        "publishedAt": "2026-12-18T12:57:30.000+08:00"
+        "title": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml",
+        "publishedAt": "2026-12-18T13:11:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T13:10:08.511+08:00",
+    "fetchedAt": "2026-12-18T13:20:02.782+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T13:10:16.056+08:00",
+      "fetchedAt": "2026-12-18T13:20:07.334+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T13:10:16.066+08:00",
+      "fetchedAt": "2026-12-18T13:20:07.345+08:00",
       "error": null
     }
   }
