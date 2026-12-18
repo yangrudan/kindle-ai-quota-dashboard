@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T17:00:12.758+08:00",
+  "updatedAt": "2026-12-18T17:10:09.303+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T17:00:12.758+08:00",
+    "fetchedAt": "2026-12-18T17:10:09.304+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "把航权开放给世界——海南自由贸易港探索第七航权落地一年观察",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751111.shtml",
-        "publishedAt": "2026-12-18T16:55:21.000+08:00"
+        "title": "冰雪微笑曲线｜雪道向下，经济向上：中国冰雪的冷热辩证法",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751112.shtml",
+        "publishedAt": "2026-12-18T17:06:00.000+08:00"
       },
       {
-        "title": "科技助力古籍修复项目（2026）启动 将抢救性修复《赵城金藏》等珍贵典籍",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml",
-        "publishedAt": "2026-12-18T16:55:17.000+08:00"
+        "title": "官方通报ChinaGT上海站撞车起火事故：承办公司被罚50万元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751108.shtml",
+        "publishedAt": "2026-12-18T17:05:44.000+08:00"
       },
       {
-        "title": "【理响中国】单剑平：一个蓝色信箱，陪伴留守儿童成长",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10751036.shtml",
-        "publishedAt": "2026-12-18T16:54:49.000+08:00"
+        "title": "市场监管总局：超2300万个体工商户入驻平台经营",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751089.shtml",
+        "publishedAt": "2026-12-18T17:04:12.000+08:00"
       },
       {
-        "title": "基层医疗，如何让基层群众有“医”靠？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751086.shtml",
-        "publishedAt": "2026-12-18T16:53:31.000+08:00"
+        "title": "日本“再军事化”历史镜鉴：进击的“专守防卫”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751081.shtml",
+        "publishedAt": "2026-12-18T17:02:52.000+08:00"
       },
       {
-        "title": "钟声：继续把稳中美关系这艘大船的航向",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10751024.shtml",
-        "publishedAt": "2026-12-18T16:52:59.000+08:00"
+        "title": "用户冒充少年诱骗胁迫未成年人发裸照、实施性侵害，交友APP能免责吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751110.shtml",
+        "publishedAt": "2026-12-18T17:01:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T17:00:03.304+08:00",
+    "fetchedAt": "2026-12-18T17:10:03.656+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T17:00:11.724+08:00",
+      "fetchedAt": "2026-12-18T17:10:08.088+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T17:00:11.730+08:00",
+      "fetchedAt": "2026-12-18T17:10:08.093+08:00",
       "error": null
     }
   }
