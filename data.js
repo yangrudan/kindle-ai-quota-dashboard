@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T16:00:10.205+08:00",
+  "updatedAt": "2026-12-18T16:10:08.553+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T16:00:10.205+08:00",
+    "fetchedAt": "2026-12-18T16:10:08.554+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“板凳姑娘”苏晓琳“攒了个局” 启东残疾人吃上“手艺饭”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751015.shtml",
-        "publishedAt": "2026-12-18T15:51:07.000+08:00"
+        "title": "今年前11个月全国一般公共预算收入保持平稳增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751053.shtml",
+        "publishedAt": "2026-12-18T16:07:56.000+08:00"
       },
       {
-        "title": "台湾美食组团亮相湖北武穴 特色风味受欢迎",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751012.shtml",
-        "publishedAt": "2026-12-18T15:49:55.000+08:00"
+        "title": "第七届海峡两岸电商科技文化节福州专场启幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751031.shtml",
+        "publishedAt": "2026-12-18T16:04:58.000+08:00"
       },
       {
-        "title": "（友城故事）巴西坎皮纳斯与中国福州结好卅年：“把了解彼此的窗口开得更大”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751010.shtml",
-        "publishedAt": "2026-12-18T15:48:47.000+08:00"
+        "title": "市场监管总局发布牛羊肉及其制品中猪鸭鸡成分定量检验方法",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751046.shtml",
+        "publishedAt": "2026-12-18T16:03:56.000+08:00"
       },
       {
-        "title": "外交部回应欧盟通过第22轮对俄制裁：中方一贯反对非法单边制裁",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751027.shtml",
-        "publishedAt": "2026-12-18T15:46:55.000+08:00"
+        "title": "特朗普称中美正探讨将美国原油运往中国进行提炼 中方回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751045.shtml",
+        "publishedAt": "2026-12-18T16:03:34.000+08:00"
       },
       {
-        "title": "一意孤行修订日本“安保三文件”，高市政府“图穷匕见”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751026.shtml",
-        "publishedAt": "2026-12-18T15:44:53.000+08:00"
+        "title": "中国加快建立健全人形机器人产业标准体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751029.shtml",
+        "publishedAt": "2026-12-18T16:02:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T16:00:03.383+08:00",
+    "fetchedAt": "2026-12-18T16:10:03.190+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 66,
+          "usedPct": 70,
           "resetAt": "2026-12-18T19:21:56.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 11,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "usedPct": 12,
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T16:00:09.061+08:00",
+      "fetchedAt": "2026-12-18T16:10:07.295+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T16:00:09.064+08:00",
+      "fetchedAt": "2026-12-18T16:10:07.302+08:00",
       "error": null
     }
   }
