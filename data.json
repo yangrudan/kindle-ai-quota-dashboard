@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T20:50:08.806+08:00",
+  "updatedAt": "2026-12-18T21:00:08.463+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.8,
+    "tempC": 6.7,
     "feelsLikeC": 4.1,
     "humidity": 96,
     "windKph": 11.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T20:50:08.807+08:00",
+    "observedAt": "2026-12-18T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T21:00:08.464+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "战雨雪、保民生 多地联动保障“菜篮子”供应不断档",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751319.shtml",
-        "publishedAt": "2026-12-18T20:47:16.000+08:00"
+        "title": "从打样到卖货 AI重塑中国服装工厂",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751331.shtml",
+        "publishedAt": "2026-12-18T20:58:08.000+08:00"
       },
       {
-        "title": "封关一年，海南国际旅游消费中心建设加速推进",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751310.shtml",
-        "publishedAt": "2026-12-18T20:43:11.000+08:00"
+        "title": "两岸青年“云端”连线 共探OPC创业合作机遇",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751318.shtml",
+        "publishedAt": "2026-12-18T20:58:06.000+08:00"
       },
       {
-        "title": "英国计划大改BBC收费模式：所有家庭都要缴费，失明人士减半",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751320.shtml",
-        "publishedAt": "2026-12-18T20:41:57.000+08:00"
+        "title": "青海持续优化营商环境 打造“投资兴业 优选青海”品牌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751317.shtml",
+        "publishedAt": "2026-12-18T20:58:06.000+08:00"
       },
       {
-        "title": "从“稳住”到“筑牢”的深层转向 三张图读懂中央农村工作会议",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751309.shtml",
-        "publishedAt": "2026-12-18T20:41:13.000+08:00"
+        "title": "广西北海泳池伉俪携手逐梦残运 碧波书写自强人生",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751315.shtml",
+        "publishedAt": "2026-12-18T20:57:56.000+08:00"
       },
       {
-        "title": "国务院举行宪法宣誓仪式 李强总理监誓",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751306.shtml",
-        "publishedAt": "2026-12-18T20:33:39.000+08:00"
+        "title": "山西方山“十五五”谋篇：文旅名县 农业富民 清水护源",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751316.shtml",
+        "publishedAt": "2026-12-18T20:57:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T20:50:03.626+08:00",
+    "fetchedAt": "2026-12-18T21:00:03.342+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T01:50:08.000+08:00"
+          "resetAt": "2026-12-19T02:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T20:50:07.535+08:00",
+      "fetchedAt": "2026-12-18T21:00:07.451+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T20:50:07.543+08:00",
+      "fetchedAt": "2026-12-18T21:00:07.455+08:00",
       "error": null
     }
   }
