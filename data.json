@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T21:10:09.183+08:00",
+  "updatedAt": "2026-12-18T21:20:08.610+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.7,
-    "feelsLikeC": 4.1,
+    "feelsLikeC": 4,
     "humidity": 96,
-    "windKph": 11.3,
+    "windKph": 11.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T21:10:09.184+08:00",
+    "observedAt": "2026-12-18T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T21:20:08.610+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "张凌赫、田曦薇霸榜！台媒评2026十大热剧，大陆剧领先台剧、韩剧",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751351.shtml",
-        "publishedAt": "2026-12-18T21:07:55.000+08:00"
+        "title": "“翰墨绘长征”展在杭开幕 国美师生以画笔重走长征路",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751362.shtml",
+        "publishedAt": "2026-12-18T21:14:49.000+08:00"
       },
       {
-        "title": "内蒙古锡林郭勒：气温跌破−20℃ 冰上赛龙舟",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751348.shtml",
-        "publishedAt": "2026-12-18T21:06:59.000+08:00"
+        "title": "港企加码上海首发经济 沪港双城联动探索消费新场景",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751361.shtml",
+        "publishedAt": "2026-12-18T21:14:47.000+08:00"
       },
       {
-        "title": "既要AI跑得快，又要饭碗端得稳，如何来平衡？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751350.shtml",
-        "publishedAt": "2026-12-18T21:05:07.000+08:00"
+        "title": "中国北方首次船对船LNG加注作业在天津港完成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751325.shtml",
+        "publishedAt": "2026-12-18T21:14:47.000+08:00"
       },
       {
-        "title": "哈尔滨中华巴洛克冰雕加紧制作",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751321.shtml",
-        "publishedAt": "2026-12-18T21:04:45.000+08:00"
+        "title": "上海启动2027届高校毕业生冬季招聘会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751308.shtml",
+        "publishedAt": "2026-12-18T21:14:45.000+08:00"
       },
       {
-        "title": "日本北海道发生7.2级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751349.shtml",
-        "publishedAt": "2026-12-18T21:04:27.000+08:00"
+        "title": "今年中国风光装机预计超21亿千瓦",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751332.shtml",
+        "publishedAt": "2026-12-18T21:14:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T21:10:03.535+08:00",
+    "fetchedAt": "2026-12-18T21:20:03.040+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T02:10:09.000+08:00"
+          "resetAt": "2026-12-19T02:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T21:10:07.894+08:00",
+      "fetchedAt": "2026-12-18T21:20:07.289+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T21:10:07.903+08:00",
+      "fetchedAt": "2026-12-18T21:20:07.293+08:00",
       "error": null
     }
   }
