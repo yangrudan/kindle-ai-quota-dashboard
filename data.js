@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T07:10:08.598+08:00",
+  "updatedAt": "2026-12-19T07:20:08.752+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.9,
-    "feelsLikeC": 2.8,
+    "feelsLikeC": 2.7,
     "humidity": 96,
-    "windKph": 13.6,
+    "windKph": 14.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T07:10:08.598+08:00",
+    "observedAt": "2026-12-19T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T07:20:08.752+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+        "publishedAt": "2026-12-19T07:04:51.000+08:00"
+      },
       {
         "title": "今日考研！这份提示出门前必看",
         "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751446.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名",
         "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751443.shtml",
         "publishedAt": "2026-12-19T00:29:20.000+08:00"
-      },
-      {
-        "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml",
-        "publishedAt": "2026-12-19T00:03:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T07:10:03.257+08:00",
+    "fetchedAt": "2026-12-19T07:20:03.164+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T12:10:08.000+08:00"
+          "resetAt": "2026-12-19T12:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T07:10:07.447+08:00",
+      "fetchedAt": "2026-12-19T07:20:07.758+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T07:10:07.452+08:00",
+      "fetchedAt": "2026-12-19T07:20:07.765+08:00",
       "error": null
     }
   }
