@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T20:10:08.896+08:00",
+  "updatedAt": "2026-12-18T20:20:08.923+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 11.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T20:10:08.896+08:00",
+    "observedAt": "2026-12-18T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T20:20:08.923+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "美国网红“甲亢哥”“二刷”香港 品肠粉唱粤语歌享受特色文化",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751270.shtml",
-        "publishedAt": "2026-12-18T20:06:37.000+08:00"
+        "title": "实施新时代立德树人工程 努力培养合格的社会主义建设者和接班人——习近平对高校思想政治工作的重要指示引发热",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751262.shtml",
+        "publishedAt": "2026-12-18T20:15:10.000+08:00"
       },
       {
-        "title": "央地国企携手共建粤港澳现代化肉类加工产业园",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751257.shtml",
-        "publishedAt": "2026-12-18T20:06:03.000+08:00"
+        "title": "金色相框｜习近平主席迈阿密之行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751261.shtml",
+        "publishedAt": "2026-12-18T20:15:04.000+08:00"
       },
       {
-        "title": "四川阿坝：微网格里“兜”住百家事",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751271.shtml",
-        "publishedAt": "2026-12-18T20:05:49.000+08:00"
+        "title": "微视频｜千里沃野 向“新”而生",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751260.shtml",
+        "publishedAt": "2026-12-18T20:14:58.000+08:00"
       },
       {
-        "title": "“机器人世界杯”长沙开赛 中外青年开发者在“算法”里过招",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751272.shtml",
-        "publishedAt": "2026-12-18T20:05:19.000+08:00"
+        "title": "记者手记｜为各国人民谋福祉的历史担当",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751258.shtml",
+        "publishedAt": "2026-12-18T20:14:50.000+08:00"
       },
       {
-        "title": "1至11月云南规上工业增加值同比增长0.8％",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751256.shtml",
-        "publishedAt": "2026-12-18T20:05:03.000+08:00"
+        "title": "证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751288.shtml",
+        "publishedAt": "2026-12-18T20:14:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T20:10:03.132+08:00",
+    "fetchedAt": "2026-12-18T20:20:03.659+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T01:10:08.000+08:00"
+          "resetAt": "2026-12-19T01:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T20:10:07.674+08:00",
+      "fetchedAt": "2026-12-18T20:20:07.810+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T20:10:07.679+08:00",
+      "fetchedAt": "2026-12-18T20:20:07.815+08:00",
       "error": null
     }
   }
