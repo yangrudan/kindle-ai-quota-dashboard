@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T10:40:08.849+08:00",
+  "updatedAt": "2026-12-18T10:50:11.157+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.1,
+    "tempC": 5.2,
     "feelsLikeC": 2.4,
     "humidity": 95,
-    "windKph": 9.2,
+    "windKph": 10.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:40:08.849+08:00",
+    "observedAt": "2026-12-18T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T10:50:11.157+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南省委统战部举办学习贯彻党的二十届五中全会精神宣讲报告会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750851.shtml",
-        "publishedAt": "2026-12-18T10:36:26.000+08:00"
+        "title": "安徽庐江：雪霁天晴 山野如画",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214306.shtml",
+        "publishedAt": "2026-12-18T10:43:16.000+08:00"
       },
       {
-        "title": "王沪宁将访问越南、柬埔寨",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750852.shtml",
-        "publishedAt": "2026-12-18T10:35:52.000+08:00"
+        "title": "中央气象台发布暴雪橙色预警 多地有大到暴雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750839.shtml",
+        "publishedAt": "2026-12-18T10:42:30.000+08:00"
       },
       {
-        "title": "深耕架构与工艺 中国空调制造书写出新“美的”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750843.shtml",
-        "publishedAt": "2026-12-18T10:35:02.000+08:00"
+        "title": "一颗珍珠、一粒种子与一张机票：封关一年三亚的“开放注脚”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750850.shtml",
+        "publishedAt": "2026-12-18T10:41:52.000+08:00"
       },
       {
-        "title": "加油后在“交易即开票”模式下能否汇总开票？国家税务总局回应",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750838.shtml",
-        "publishedAt": "2026-12-18T10:26:13.000+08:00"
+        "title": "不间断清理路面积雪、排查农业灾情 甘肃会宁震区最新情况",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750854.shtml",
+        "publishedAt": "2026-12-18T10:41:24.000+08:00"
       },
       {
-        "title": "2026抚仙湖高原国际帆船精英赛开赛 39支中外队伍扬帆竞逐",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750833.shtml",
-        "publishedAt": "2026-12-18T10:23:13.000+08:00"
+        "title": "昆仑不只是一座山，更是中华文明的千年见证丨新闻会客厅",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750845.shtml",
+        "publishedAt": "2026-12-18T10:40:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:40:03.496+08:00",
+    "fetchedAt": "2026-12-18T10:50:03.167+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
-          "resetAt": "2026-12-18T14:19:36.000+08:00"
+          "usedPct": 5,
+          "resetAt": "2026-12-18T14:19:35.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:40:07.852+08:00",
+      "fetchedAt": "2026-12-18T10:50:10.012+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T10:40:07.861+08:00",
+      "fetchedAt": "2026-12-18T10:50:10.017+08:00",
       "error": null
     }
   }
