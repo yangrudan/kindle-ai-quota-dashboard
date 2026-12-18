@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T19:50:08.572+08:00",
+  "updatedAt": "2026-12-18T20:00:10.011+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.9,
-    "feelsLikeC": 4.3,
+    "tempC": 6.8,
+    "feelsLikeC": 4.2,
     "humidity": 96,
     "windKph": 11.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T19:50:08.572+08:00",
+    "observedAt": "2026-12-18T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T20:00:10.012+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第三届黄河流域九省（区）冰球邀请赛开赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751243.shtml",
-        "publishedAt": "2026-12-18T19:31:59.000+08:00"
+        "title": "2026年中国人均快递使用量将超145件",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751253.shtml",
+        "publishedAt": "2026-12-18T19:55:22.000+08:00"
       },
       {
-        "title": "三村夜话",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751246.shtml",
-        "publishedAt": "2026-12-18T19:31:45.000+08:00"
+        "title": "（粤港澳大湾区）广东将推进商事登记“湾区通办、一地多注”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-18/10751251.shtml",
+        "publishedAt": "2026-12-18T19:51:52.000+08:00"
       },
       {
-        "title": "四川省第20届摄影艺术展在蓉开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751245.shtml",
-        "publishedAt": "2026-12-18T19:30:45.000+08:00"
+        "title": "整体进度过半！广州鱼珠隧道第二批首节沉管完成沉放",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751250.shtml",
+        "publishedAt": "2026-12-18T19:50:00.000+08:00"
       },
       {
-        "title": "广西荔浦芋文化活动周开幕 农文旅融合兴产旺市",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751238.shtml",
-        "publishedAt": "2026-12-18T19:30:35.000+08:00"
+        "title": "湖南省“新时代新雷锋”先进事迹宣讲在长沙举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751249.shtml",
+        "publishedAt": "2026-12-18T19:48:52.000+08:00"
       },
       {
-        "title": "中国政和动物群发现秀美大溪鳄 侏罗纪离龙类“稀客名单”上新",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751244.shtml",
-        "publishedAt": "2026-12-18T19:30:15.000+08:00"
+        "title": "中国首个港口集装箱智慧场站在山东青岛投产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751248.shtml",
+        "publishedAt": "2026-12-18T19:47:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T19:50:03.130+08:00",
+    "fetchedAt": "2026-12-18T20:00:03.678+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T00:50:08.000+08:00"
+          "resetAt": "2026-12-19T01:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T19:50:07.335+08:00",
+      "fetchedAt": "2026-12-18T20:00:09.011+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T19:50:07.342+08:00",
+      "fetchedAt": "2026-12-18T20:00:09.016+08:00",
       "error": null
     }
   }
