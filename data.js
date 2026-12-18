@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T19:00:08.732+08:00",
+  "updatedAt": "2026-12-18T19:10:08.642+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T19:00:08.732+08:00",
+    "fetchedAt": "2026-12-18T19:10:08.643+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "深耕乡村守初心 医者同心促团结——记藏族村医阿老三十载山村行医记",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751209.shtml",
-        "publishedAt": "2026-12-18T18:53:43.000+08:00"
+        "title": "中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751231.shtml",
+        "publishedAt": "2026-12-18T19:02:57.000+08:00"
       },
       {
-        "title": "国务院任免国家工作人员",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751211.shtml",
-        "publishedAt": "2026-12-18T18:52:03.000+08:00"
+        "title": "湖南省政协原副主席张灼华严重职务违法被开除公职",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751227.shtml",
+        "publishedAt": "2026-12-18T19:01:39.000+08:00"
       },
       {
-        "title": "广西消防“重生”记： 一场“前所未有”的系统性重建",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751210.shtml",
-        "publishedAt": "2026-12-18T18:51:42.000+08:00"
+        "title": "中国岩应—越南板空货运通道正式开通",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751214.shtml",
+        "publishedAt": "2026-12-18T18:59:43.000+08:00"
       },
       {
-        "title": "一张新疆菜单，胜过“语言灭绝”谬论千倍",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751213.shtml",
-        "publishedAt": "2026-12-18T18:49:46.000+08:00"
+        "title": "万载县开展“统战赋能、金融活水”政银企联合活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751179.shtml",
+        "publishedAt": "2026-12-18T18:58:27.000+08:00"
       },
       {
-        "title": "“台企联大讲堂”昆山开讲 聚焦AI如何赋能台企智能化转型",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751208.shtml",
-        "publishedAt": "2026-12-18T18:40:14.000+08:00"
+        "title": "寒潮来袭 重庆动物园用烤灯、空调保障动物温暖过冬",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751167.shtml",
+        "publishedAt": "2026-12-18T18:58:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T19:00:03.097+08:00",
+    "fetchedAt": "2026-12-18T19:10:02.949+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T19:00:07.717+08:00",
+      "fetchedAt": "2026-12-18T19:10:07.139+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T19:00:07.724+08:00",
+      "fetchedAt": "2026-12-18T19:10:07.143+08:00",
       "error": null
     }
   }
