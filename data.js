@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T21:00:08.463+08:00",
+  "updatedAt": "2026-12-18T21:10:09.183+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T21:00:08.464+08:00",
+    "fetchedAt": "2026-12-18T21:10:09.184+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从打样到卖货 AI重塑中国服装工厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751331.shtml",
-        "publishedAt": "2026-12-18T20:58:08.000+08:00"
+        "title": "张凌赫、田曦薇霸榜！台媒评2026十大热剧，大陆剧领先台剧、韩剧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751351.shtml",
+        "publishedAt": "2026-12-18T21:07:55.000+08:00"
       },
       {
-        "title": "两岸青年“云端”连线 共探OPC创业合作机遇",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751318.shtml",
-        "publishedAt": "2026-12-18T20:58:06.000+08:00"
+        "title": "内蒙古锡林郭勒：气温跌破−20℃ 冰上赛龙舟",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751348.shtml",
+        "publishedAt": "2026-12-18T21:06:59.000+08:00"
       },
       {
-        "title": "青海持续优化营商环境 打造“投资兴业 优选青海”品牌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751317.shtml",
-        "publishedAt": "2026-12-18T20:58:06.000+08:00"
+        "title": "既要AI跑得快，又要饭碗端得稳，如何来平衡？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751350.shtml",
+        "publishedAt": "2026-12-18T21:05:07.000+08:00"
       },
       {
-        "title": "广西北海泳池伉俪携手逐梦残运 碧波书写自强人生",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10751315.shtml",
-        "publishedAt": "2026-12-18T20:57:56.000+08:00"
+        "title": "哈尔滨中华巴洛克冰雕加紧制作",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751321.shtml",
+        "publishedAt": "2026-12-18T21:04:45.000+08:00"
       },
       {
-        "title": "山西方山“十五五”谋篇：文旅名县 农业富民 清水护源",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751316.shtml",
-        "publishedAt": "2026-12-18T20:57:54.000+08:00"
+        "title": "日本北海道发生7.2级地震",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751349.shtml",
+        "publishedAt": "2026-12-18T21:04:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T21:00:03.342+08:00",
+    "fetchedAt": "2026-12-18T21:10:03.535+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T02:00:08.000+08:00"
+          "resetAt": "2026-12-19T02:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T21:00:07.451+08:00",
+      "fetchedAt": "2026-12-18T21:10:07.894+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T21:00:07.455+08:00",
+      "fetchedAt": "2026-12-18T21:10:07.903+08:00",
       "error": null
     }
   }
