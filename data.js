@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T09:40:09.671+08:00",
+  "updatedAt": "2026-12-18T09:50:08.448+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.7,
-    "feelsLikeC": 2.2,
-    "humidity": 96,
-    "windKph": 7.5,
+    "tempC": 4.8,
+    "feelsLikeC": 2.3,
+    "humidity": 95,
+    "windKph": 7.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T09:40:09.671+08:00",
+    "observedAt": "2026-12-18T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T09:50:08.448+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "千万别错过！多项民生补贴12月底即将截止申报",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750788.shtml",
-        "publishedAt": "2026-12-18T09:24:00.000+08:00"
+        "title": "12月18日央行开展2465亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml",
+        "publishedAt": "2026-12-18T09:45:19.000+08:00"
       },
       {
-        "title": "今年以来平潭口岸对共建“一带一路”国家出口港口工程设备超2亿元",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10750786.shtml",
-        "publishedAt": "2026-12-18T09:16:08.000+08:00"
-      },
-      {
-        "title": "中央气象台发布暴雪和冰冻预警 今明两天鄂湘皖有强降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750778.shtml",
-        "publishedAt": "2026-12-18T09:12:25.000+08:00"
+        "title": "12月18日人民币对美元中间价报6.7060 上调27个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750787.shtml",
+        "publishedAt": "2026-12-18T09:45:11.000+08:00"
       },
       {
         "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750783.shtml",
-        "publishedAt": "2026-12-18T09:12:15.000+08:00"
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
+        "publishedAt": "2026-12-18T09:45:03.000+08:00"
       },
       {
-        "title": "18至19日黄河以南将有新一轮雨雪冰冻天气 全国大部地区气温持续偏低",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750764.shtml",
-        "publishedAt": "2026-12-18T09:12:15.000+08:00"
+        "title": "专属通道上线 我国首个科考船专用口岸今天落地启用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750798.shtml",
+        "publishedAt": "2026-12-18T09:42:05.000+08:00"
+      },
+      {
+        "title": "专爱找婴幼儿“下手”，这种病毒冬季活跃，家长小心！",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-18/10750784.shtml",
+        "publishedAt": "2026-12-18T09:36:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T09:40:04.066+08:00",
+    "fetchedAt": "2026-12-18T09:50:03.428+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2026-12-18T14:19:35.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T09:40:08.212+08:00",
+      "fetchedAt": "2026-12-18T09:50:07.452+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T09:40:08.222+08:00",
+      "fetchedAt": "2026-12-18T09:50:07.460+08:00",
       "error": null
     }
   }
