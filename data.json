@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T22:10:09.045+08:00",
+  "updatedAt": "2026-12-18T22:20:08.107+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.7,
-    "feelsLikeC": 3.9,
-    "humidity": 96,
-    "windKph": 12.5,
+    "tempC": 6.6,
+    "feelsLikeC": 3.8,
+    "humidity": 97,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T22:10:09.045+08:00",
+    "observedAt": "2026-12-18T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T22:20:08.107+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml",
+        "publishedAt": "2026-12-18T22:10:45.000+08:00"
+      },
       {
         "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
@@ -38,14 +43,9 @@
         "title": "平陆运河经济带“施工图”出炉 布局面向东盟产业链",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751417.shtml",
         "publishedAt": "2026-12-18T22:02:18.000+08:00"
-      },
-      {
-        "title": "寒潮来袭 长江干线部分航段实施临时交通管制",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751419.shtml",
-        "publishedAt": "2026-12-18T22:02:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T22:10:02.765+08:00",
+    "fetchedAt": "2026-12-18T22:20:02.899+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T03:10:09.000+08:00"
+          "resetAt": "2026-12-19T03:20:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T22:10:07.756+08:00",
+      "fetchedAt": "2026-12-18T22:20:06.925+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T22:10:07.763+08:00",
+      "fetchedAt": "2026-12-18T22:20:06.932+08:00",
       "error": null
     }
   }
