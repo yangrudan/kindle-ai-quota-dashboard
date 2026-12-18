@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T09:50:08.448+08:00",
+  "updatedAt": "2026-12-18T10:00:09.093+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.8,
-    "feelsLikeC": 2.3,
+    "tempC": 4.9,
+    "feelsLikeC": 2.4,
     "humidity": 95,
-    "windKph": 7.4,
+    "windKph": 7.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T09:50:08.448+08:00",
+    "observedAt": "2026-12-18T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T10:00:09.093+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月18日央行开展2465亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml",
-        "publishedAt": "2026-12-18T09:45:19.000+08:00"
+        "title": "元旦假期首日火车票今天开售 购票指南请收好",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750815.shtml",
+        "publishedAt": "2026-12-18T09:54:32.000+08:00"
       },
       {
-        "title": "12月18日人民币对美元中间价报6.7060 上调27个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750787.shtml",
-        "publishedAt": "2026-12-18T09:45:11.000+08:00"
+        "title": "老旧小区改造，如何让好房子长久宜居？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750792.shtml",
+        "publishedAt": "2026-12-18T09:51:19.000+08:00"
       },
       {
-        "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml",
-        "publishedAt": "2026-12-18T09:45:03.000+08:00"
+        "title": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750805.shtml",
+        "publishedAt": "2026-12-18T09:51:03.000+08:00"
       },
       {
-        "title": "专属通道上线 我国首个科考船专用口岸今天落地启用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750798.shtml",
-        "publishedAt": "2026-12-18T09:42:05.000+08:00"
+        "title": "A股开盘：超4600只个股飘红，三大指数集体高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750800.shtml",
+        "publishedAt": "2026-12-18T09:48:43.000+08:00"
       },
       {
-        "title": "专爱找婴幼儿“下手”，这种病毒冬季活跃，家长小心！",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-18/10750784.shtml",
-        "publishedAt": "2026-12-18T09:36:43.000+08:00"
+        "title": "北方低温、南方湿冷 这轮寒意还要持续多久？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750790.shtml",
+        "publishedAt": "2026-12-18T09:46:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T09:50:03.428+08:00",
+    "fetchedAt": "2026-12-18T10:00:03.345+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T09:50:07.452+08:00",
+      "fetchedAt": "2026-12-18T10:00:08.090+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T09:50:07.460+08:00",
+      "fetchedAt": "2026-12-18T10:00:08.099+08:00",
       "error": null
     }
   }
