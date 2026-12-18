@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:30:08.443+08:00",
+  "updatedAt": "2026-12-18T08:40:10.317+08:00",
   "weather": {
     "ok": true,
     "description": "阵雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T08:30:08.443+08:00",
+    "fetchedAt": "2026-12-18T08:40:10.318+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "基层医疗，如何让基层群众有“医”靠？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750767.shtml",
+        "publishedAt": "2026-12-18T08:25:03.000+08:00"
+      },
       {
         "title": "全国流感处于中流行水平 人偏肺病毒检测阳性率有上升",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750765.shtml",
@@ -38,14 +43,9 @@
         "title": "中国把发展承诺变成全球增量",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750757.shtml",
         "publishedAt": "2026-12-18T07:54:09.000+08:00"
-      },
-      {
-        "title": "一名中国公民在智利首都遭持枪抢劫身亡",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10750758.shtml",
-        "publishedAt": "2026-12-18T07:51:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T08:30:03.133+08:00",
+    "fetchedAt": "2026-12-18T08:40:03.373+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T13:30:08.000+08:00"
+          "resetAt": "2026-12-18T13:40:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-25T08:30:08.000+08:00"
+          "resetAt": "2026-12-25T08:40:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T08:30:07.155+08:00",
+      "fetchedAt": "2026-12-18T08:40:07.826+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T08:30:07.160+08:00",
+      "fetchedAt": "2026-12-18T08:40:07.835+08:00",
       "error": null
     }
   }
