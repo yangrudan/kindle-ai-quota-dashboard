@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:30:15.776+08:00",
+  "updatedAt": "2026-12-18T14:40:25.295+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T14:30:15.776+08:00",
+    "fetchedAt": "2026-12-18T14:40:25.295+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "绥滨白鹅“全链突围” 黑龙江鹅产业加速升级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750947.shtml",
+        "publishedAt": "2026-12-18T14:32:24.000+08:00"
+      },
       {
         "title": "单纯打卡已经留不住人了？为什么现在的景区都在拼NPC",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750966.shtml",
@@ -38,14 +43,9 @@
         "title": "一年狂揽十余项海外大奖，中国激光电视凭什么走进180国客厅",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750941.shtml",
         "publishedAt": "2026-12-18T14:07:43.000+08:00"
-      },
-      {
-        "title": "事关能源计量审查 市场监管总局发布新规",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750944.shtml",
-        "publishedAt": "2026-12-18T14:06:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T14:30:04.367+08:00",
+    "fetchedAt": "2026-12-18T14:40:12.490+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T14:30:14.537+08:00",
+      "fetchedAt": "2026-12-18T14:40:24.316+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T14:30:14.540+08:00",
+      "fetchedAt": "2026-12-18T14:40:24.324+08:00",
       "error": null
     }
   }
