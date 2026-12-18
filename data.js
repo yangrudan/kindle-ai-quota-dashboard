@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T13:50:08.117+08:00",
+  "updatedAt": "2026-12-18T14:00:09.352+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.8,
     "feelsLikeC": 4.5,
-    "humidity": 92,
-    "windKph": 8.3,
+    "humidity": 93,
+    "windKph": 8.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T13:50:08.117+08:00",
+    "observedAt": "2026-12-18T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T14:00:09.352+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "各地开展创新国防教育 筑牢全民国防根基",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750910.shtml",
+        "publishedAt": "2026-12-18T13:49:36.000+08:00"
+      },
+      {
+        "title": "一张图的“快”与“慢”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750909.shtml",
+        "publishedAt": "2026-12-18T13:47:18.000+08:00"
+      },
+      {
+        "title": "湖南发布暴雪橙色预警 局地积雪深度可达20厘米以上",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750937.shtml",
+        "publishedAt": "2026-12-18T13:44:48.000+08:00"
+      },
       {
         "title": "“三农”发展新图景｜沃野“耕”新好“丰”景",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750844.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "武契奇重新当选塞尔维亚前进党主席",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750917.shtml",
         "publishedAt": "2026-12-18T13:41:04.000+08:00"
-      },
-      {
-        "title": "城市提质、山区补短板 各地普惠托育探索新解法",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750936.shtml",
-        "publishedAt": "2026-12-18T13:40:54.000+08:00"
-      },
-      {
-        "title": "这座令康熙皇帝都赞叹不已的城市，如今在历史与现代共生间找到了新的解法",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-18/10750934.shtml",
-        "publishedAt": "2026-12-18T13:25:53.000+08:00"
-      },
-      {
-        "title": "守文脉兴乡土绘新卷 海南推动传统村落保护利用提质增效",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750924.shtml",
-        "publishedAt": "2026-12-18T13:23:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T13:50:02.849+08:00",
+    "fetchedAt": "2026-12-18T14:00:03.895+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 6,
-          "resetAt": "2026-12-18T14:19:36.000+08:00"
+          "usedPct": 7,
+          "resetAt": "2026-12-18T14:19:35.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T13:50:07.063+08:00",
+      "fetchedAt": "2026-12-18T14:00:08.255+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T13:50:07.071+08:00",
+      "fetchedAt": "2026-12-18T14:00:08.264+08:00",
       "error": null
     }
   }
