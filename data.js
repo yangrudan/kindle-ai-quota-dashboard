@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T21:30:10.586+08:00",
+  "updatedAt": "2026-12-18T21:40:08.092+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T21:30:10.587+08:00",
+    "fetchedAt": "2026-12-18T21:40:08.093+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "开放之门越开越大，海南如何让好生态变成发展新优势？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751371.shtml",
-        "publishedAt": "2026-12-18T21:23:14.000+08:00"
+        "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751363.shtml",
+        "publishedAt": "2026-12-18T21:38:05.000+08:00"
       },
       {
-        "title": "第19届柬埔寨贸易博览会在金边举办",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214378.shtml",
-        "publishedAt": "2026-12-18T21:22:58.000+08:00"
+        "title": "“秦马跃山河——秦陵宝藏系列展”在秦始皇帝陵博物院开展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751384.shtml",
+        "publishedAt": "2026-12-18T21:37:43.000+08:00"
       },
       {
-        "title": "“翰墨绘长征”展在杭开幕 国美师生以画笔重走长征路",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751362.shtml",
-        "publishedAt": "2026-12-18T21:14:49.000+08:00"
+        "title": "中法马主题文化展登陆香港 以马为媒促进文明交流互鉴",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751383.shtml",
+        "publishedAt": "2026-12-18T21:36:31.000+08:00"
       },
       {
-        "title": "港企加码上海首发经济 沪港双城联动探索消费新场景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751361.shtml",
-        "publishedAt": "2026-12-18T21:14:47.000+08:00"
+        "title": "视频节目《风起闽宁》播出 系统阐释闽宁协作30年理论意义",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751381.shtml",
+        "publishedAt": "2026-12-18T21:35:05.000+08:00"
       },
       {
-        "title": "中国北方首次船对船LNG加注作业在天津港完成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751325.shtml",
-        "publishedAt": "2026-12-18T21:14:47.000+08:00"
+        "title": "北京亦庄生物技术和大健康产业规模力争2030年超2000亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751368.shtml",
+        "publishedAt": "2026-12-18T21:34:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T21:30:03.985+08:00",
+    "fetchedAt": "2026-12-18T21:40:02.463+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T02:30:10.000+08:00"
+          "resetAt": "2026-12-19T02:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T21:30:09.369+08:00",
+      "fetchedAt": "2026-12-18T21:40:06.764+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T21:30:09.377+08:00",
+      "fetchedAt": "2026-12-18T21:40:06.770+08:00",
       "error": null
     }
   }
