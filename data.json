@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:40:09.252+08:00",
+  "updatedAt": "2026-12-18T22:50:07.917+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -10,8 +10,8 @@
     "windKph": 12.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T22:40:09.252+08:00",
+    "observedAt": "2026-12-18T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T22:50:07.917+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多部门增加调拨5万件中央救灾物资 支持皖鄂湘低温雨雪冰冻救灾救助工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751435.shtml",
+        "publishedAt": "2026-12-18T22:43:29.000+08:00"
+      },
       {
         "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml",
@@ -38,14 +43,9 @@
         "title": "小学生写个“估计”都被画红线？台湾这场“用语纠察”，查的根本不是语言",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751429.shtml",
         "publishedAt": "2026-12-18T22:20:08.000+08:00"
-      },
-      {
-        "title": "王毅同塔吉克斯坦外长穆赫里丁会谈",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751416.shtml",
-        "publishedAt": "2026-12-18T22:10:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T22:40:03.394+08:00",
+    "fetchedAt": "2026-12-18T22:50:03.055+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T03:40:08.000+08:00"
+          "resetAt": "2026-12-19T03:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T22:40:07.932+08:00",
+      "fetchedAt": "2026-12-18T22:50:06.646+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T22:40:07.941+08:00",
+      "fetchedAt": "2026-12-18T22:50:06.655+08:00",
       "error": null
     }
   }
