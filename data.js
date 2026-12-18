@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T16:50:13.914+08:00",
+  "updatedAt": "2026-12-18T17:00:12.758+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.6,
     "feelsLikeC": 4.2,
     "humidity": 97,
-    "windKph": 9.9,
+    "windKph": 10.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T16:50:13.914+08:00",
+    "observedAt": "2026-12-18T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T17:00:12.758+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本各界人士：高市政府推进军事扩张 加剧地区紧张局势",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751070.shtml",
-        "publishedAt": "2026-12-18T16:45:13.000+08:00"
+        "title": "把航权开放给世界——海南自由贸易港探索第七航权落地一年观察",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751111.shtml",
+        "publishedAt": "2026-12-18T16:55:21.000+08:00"
       },
       {
-        "title": "王毅将出席世界人工智能合作组织理事会全体会议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751094.shtml",
-        "publishedAt": "2026-12-18T16:44:55.000+08:00"
+        "title": "科技助力古籍修复项目（2026）启动 将抢救性修复《赵城金藏》等珍贵典籍",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751105.shtml",
+        "publishedAt": "2026-12-18T16:55:17.000+08:00"
       },
       {
-        "title": "今年前11个月福建省对东盟进出口超3500亿元",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751107.shtml",
-        "publishedAt": "2026-12-18T16:44:16.000+08:00"
+        "title": "【理响中国】单剑平：一个蓝色信箱，陪伴留守儿童成长",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10751036.shtml",
+        "publishedAt": "2026-12-18T16:54:49.000+08:00"
       },
       {
-        "title": "最高人民法院发布未成年人保护民事公益诉讼典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751016.shtml",
-        "publishedAt": "2026-12-18T16:44:12.000+08:00"
+        "title": "基层医疗，如何让基层群众有“医”靠？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751086.shtml",
+        "publishedAt": "2026-12-18T16:53:31.000+08:00"
       },
       {
-        "title": "广东提出新目标：到2030年公平竞争治理水平显著提升",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751084.shtml",
-        "publishedAt": "2026-12-18T16:44:06.000+08:00"
+        "title": "钟声：继续把稳中美关系这艘大船的航向",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10751024.shtml",
+        "publishedAt": "2026-12-18T16:52:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T16:50:03.585+08:00",
+    "fetchedAt": "2026-12-18T17:00:03.304+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T16:50:08.512+08:00",
+      "fetchedAt": "2026-12-18T17:00:11.724+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T16:50:08.516+08:00",
+      "fetchedAt": "2026-12-18T17:00:11.730+08:00",
       "error": null
     }
   }
