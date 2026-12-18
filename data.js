@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T10:50:11.157+08:00",
+  "updatedAt": "2026-12-18T11:00:10.185+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.2,
-    "feelsLikeC": 2.4,
+    "tempC": 5.3,
+    "feelsLikeC": 2.5,
     "humidity": 95,
-    "windKph": 10.1,
+    "windKph": 10.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T10:50:11.157+08:00",
+    "observedAt": "2026-12-18T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-18T11:00:10.185+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "三亚再添2家跨境资金集中运营中心",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750863.shtml",
+        "publishedAt": "2026-12-18T10:54:43.000+08:00"
+      },
+      {
+        "title": "湖北黄石市召开专题座谈会 就政府工作报告征求党外人士及相关代表意见建议",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750865.shtml",
+        "publishedAt": "2026-12-18T10:54:01.000+08:00"
+      },
+      {
+        "title": "港澳台琼志愿者相聚海南 共筑志愿连心桥",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750858.shtml",
+        "publishedAt": "2026-12-18T10:45:46.000+08:00"
+      },
       {
         "title": "安徽庐江：雪霁天晴 山野如画",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214306.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中央气象台发布暴雪橙色预警 多地有大到暴雪",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750839.shtml",
         "publishedAt": "2026-12-18T10:42:30.000+08:00"
-      },
-      {
-        "title": "一颗珍珠、一粒种子与一张机票：封关一年三亚的“开放注脚”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750850.shtml",
-        "publishedAt": "2026-12-18T10:41:52.000+08:00"
-      },
-      {
-        "title": "不间断清理路面积雪、排查农业灾情 甘肃会宁震区最新情况",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750854.shtml",
-        "publishedAt": "2026-12-18T10:41:24.000+08:00"
-      },
-      {
-        "title": "昆仑不只是一座山，更是中华文明的千年见证丨新闻会客厅",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10750845.shtml",
-        "publishedAt": "2026-12-18T10:40:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T10:50:03.167+08:00",
+    "fetchedAt": "2026-12-18T11:00:03.618+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T10:50:10.012+08:00",
+      "fetchedAt": "2026-12-18T11:00:09.044+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T10:50:10.017+08:00",
+      "fetchedAt": "2026-12-18T11:00:09.048+08:00",
       "error": null
     }
   }
