@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T12:40:13.491+08:00",
+  "updatedAt": "2026-12-18T12:50:15.727+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.3,
-    "feelsLikeC": 3.9,
-    "humidity": 93,
-    "windKph": 8.8,
+    "tempC": 6.6,
+    "feelsLikeC": 4.2,
+    "humidity": 91,
+    "windKph": 8.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T12:40:13.492+08:00",
+    "observedAt": "2026-12-18T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T12:50:15.727+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "女子中巡锦标赛：陈恩慧领先任怡嘉3杆争冠",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-18/10750918.shtml",
+        "publishedAt": "2026-12-18T12:42:39.000+08:00"
+      },
+      {
+        "title": "报告认为比利时智利联合申办《海洋生物多样性协定》秘书处方案难以成立",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750915.shtml",
+        "publishedAt": "2026-12-18T12:42:11.000+08:00"
+      },
+      {
+        "title": "青海海西新能源基地装机突破3000万千瓦",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750916.shtml",
+        "publishedAt": "2026-12-18T12:40:59.000+08:00"
+      },
       {
         "title": "瓦楞原纸期货及期权在上期所挂牌交易",
         "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750914.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "从静态展陈到公众参与 侨乡探索侨批保护传承新路径",
         "url": "https://www.chinanews.com.cn/hr/2026/12-18/10750913.shtml",
         "publishedAt": "2026-12-18T12:31:52.000+08:00"
-      },
-      {
-        "title": "山西洪洞应急救援队的立体答卷：山有战图 城有守护 险有逆行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750899.shtml",
-        "publishedAt": "2026-12-18T12:29:46.000+08:00"
-      },
-      {
-        "title": "岁末杨凌“卖树”忙 仿真植物链装点全球四季",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750905.shtml",
-        "publishedAt": "2026-12-18T12:29:08.000+08:00"
-      },
-      {
-        "title": "王沪宁将访问越南、柬埔寨",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750912.shtml",
-        "publishedAt": "2026-12-18T12:22:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T12:40:02.599+08:00",
+    "fetchedAt": "2026-12-18T12:50:03.759+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T12:40:12.442+08:00",
+      "fetchedAt": "2026-12-18T12:50:14.254+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T12:40:12.445+08:00",
+      "fetchedAt": "2026-12-18T12:50:14.263+08:00",
       "error": null
     }
   }
