@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T11:20:08.460+08:00",
+  "updatedAt": "2026-12-18T11:30:08.342+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.4,
-    "feelsLikeC": 2.6,
+    "tempC": 5.5,
+    "feelsLikeC": 2.8,
     "humidity": 95,
-    "windKph": 10.5,
+    "windKph": 10.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:20:08.460+08:00",
+    "observedAt": "2026-12-18T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T11:30:08.342+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "10家网店竟是同一出餐点 起底超4亿元罚单背后的幽灵外卖乱象",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750874.shtml",
-        "publishedAt": "2026-12-18T11:06:50.000+08:00"
+        "title": "国台新生态营销年会观察：在行业调整中重建增长基础",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750869.shtml",
+        "publishedAt": "2026-12-18T11:23:58.000+08:00"
       },
       {
-        "title": "把严明的规矩立起来（大家谈·身边的全面从严治党③）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750829.shtml",
-        "publishedAt": "2026-12-18T11:05:11.000+08:00"
+        "title": "冻雨有哪些危害？公众如何防护？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-18/10750873.shtml",
+        "publishedAt": "2026-12-18T11:23:12.000+08:00"
       },
       {
-        "title": "持续防范化解重点领域风险——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750823.shtml",
-        "publishedAt": "2026-12-18T11:05:01.000+08:00"
+        "title": "甘肃金塔：冬雪落戈壁 鸳鸯池绘就边塞冬韵",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214311.shtml",
+        "publishedAt": "2026-12-18T11:19:04.000+08:00"
       },
       {
-        "title": "海南自贸港封关一年见成效 “零关税”综合享惠货值同比增34.2%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750866.shtml",
-        "publishedAt": "2026-12-18T11:04:49.000+08:00"
+        "title": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml",
+        "publishedAt": "2026-12-18T11:15:50.000+08:00"
       },
       {
-        "title": "用电负荷首创冬季新高 各地电力供应平稳有序",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750862.shtml",
-        "publishedAt": "2026-12-18T11:04:47.000+08:00"
+        "title": "两岸学子武汉体验中华传统文化 共话同根同源情谊",
+        "url": "http://www.chinanews.com.cn/tw/shipin/cns-d/2026/12-18/news1078323.shtml",
+        "publishedAt": "2026-12-18T11:11:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:20:03.144+08:00",
+    "fetchedAt": "2026-12-18T11:30:03.116+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 6,
-          "resetAt": "2026-12-18T14:19:36.000+08:00"
+          "resetAt": "2026-12-18T14:19:35.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:20:07.318+08:00",
+      "fetchedAt": "2026-12-18T11:30:07.178+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T11:20:07.322+08:00",
+      "fetchedAt": "2026-12-18T11:30:07.183+08:00",
       "error": null
     }
   }
