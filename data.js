@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T11:10:08.467+08:00",
+  "updatedAt": "2026-12-18T11:20:08.460+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.3,
-    "feelsLikeC": 2.5,
+    "tempC": 5.4,
+    "feelsLikeC": 2.6,
     "humidity": 95,
-    "windKph": 10.6,
+    "windKph": 10.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:10:08.467+08:00",
+    "observedAt": "2026-12-18T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-18T11:20:08.460+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "10家网店竟是同一出餐点 起底超4亿元罚单背后的幽灵外卖乱象",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750874.shtml",
+        "publishedAt": "2026-12-18T11:06:50.000+08:00"
+      },
+      {
+        "title": "把严明的规矩立起来（大家谈·身边的全面从严治党③）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750829.shtml",
+        "publishedAt": "2026-12-18T11:05:11.000+08:00"
+      },
       {
         "title": "持续防范化解重点领域风险——论学习贯彻中央经济工作会议精神",
         "url": "https://www.chinanews.com.cn/ll/2026/12-18/10750823.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "用电负荷首创冬季新高 各地电力供应平稳有序",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750862.shtml",
         "publishedAt": "2026-12-18T11:04:47.000+08:00"
-      },
-      {
-        "title": "一线城市房价同比转涨，楼市释放回暖信号",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750857.shtml",
-        "publishedAt": "2026-12-18T11:00:07.000+08:00"
-      },
-      {
-        "title": "三亚再添2家跨境资金集中运营中心",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750863.shtml",
-        "publishedAt": "2026-12-18T10:54:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:10:03.045+08:00",
+    "fetchedAt": "2026-12-18T11:20:03.144+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 5,
-          "resetAt": "2026-12-18T14:19:35.000+08:00"
+          "usedPct": 6,
+          "resetAt": "2026-12-18T14:19:36.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:10:07.220+08:00",
+      "fetchedAt": "2026-12-18T11:20:07.318+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T11:10:07.226+08:00",
+      "fetchedAt": "2026-12-18T11:20:07.322+08:00",
       "error": null
     }
   }
