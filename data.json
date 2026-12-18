@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:30:08.342+08:00",
+  "updatedAt": "2026-12-18T11:40:18.398+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T11:30:08.342+08:00",
+    "fetchedAt": "2026-12-18T11:40:18.398+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台新生态营销年会观察：在行业调整中重建增长基础",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750869.shtml",
-        "publishedAt": "2026-12-18T11:23:58.000+08:00"
+        "title": "民警温情帮扶变惊人反转 独居窑洞老人竟是潜逃43年的嫌犯",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750884.shtml",
+        "publishedAt": "2026-12-18T11:33:35.000+08:00"
       },
       {
-        "title": "冻雨有哪些危害？公众如何防护？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-18/10750873.shtml",
-        "publishedAt": "2026-12-18T11:23:12.000+08:00"
+        "title": "山东省政协围绕“开发老年人力资源，发挥活力老人作用” 开展月度协商",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750893.shtml",
+        "publishedAt": "2026-12-18T11:32:43.000+08:00"
       },
       {
-        "title": "甘肃金塔：冬雪落戈壁 鸳鸯池绘就边塞冬韵",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-18/1214311.shtml",
-        "publishedAt": "2026-12-18T11:19:04.000+08:00"
+        "title": "“将两国元首达成的共识落实为行动”——访美中关系全国委员会会长贝莎兰",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750837.shtml",
+        "publishedAt": "2026-12-18T11:30:53.000+08:00"
       },
       {
-        "title": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml",
-        "publishedAt": "2026-12-18T11:15:50.000+08:00"
+        "title": "德国近期报告流感病例数大幅增加",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750879.shtml",
+        "publishedAt": "2026-12-18T11:29:53.000+08:00"
       },
       {
-        "title": "两岸学子武汉体验中华传统文化 共话同根同源情谊",
-        "url": "http://www.chinanews.com.cn/tw/shipin/cns-d/2026/12-18/news1078323.shtml",
-        "publishedAt": "2026-12-18T11:11:45.000+08:00"
+        "title": "安徽滁州警方侦破特大跨境销售伪劣卷烟案",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750887.shtml",
+        "publishedAt": "2026-12-18T11:29:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T11:30:03.116+08:00",
+    "fetchedAt": "2026-12-18T11:40:04.748+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 6,
-          "resetAt": "2026-12-18T14:19:35.000+08:00"
+          "resetAt": "2026-12-18T14:19:36.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 1,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T11:30:07.178+08:00",
+      "fetchedAt": "2026-12-18T11:40:16.915+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T11:30:07.183+08:00",
+      "fetchedAt": "2026-12-18T11:40:16.924+08:00",
       "error": null
     }
   }
