@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T22:00:08.627+08:00",
+  "updatedAt": "2026-12-18T22:10:09.045+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-18T22:00:08.627+08:00",
+    "fetchedAt": "2026-12-18T22:10:09.045+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海外华裔青少年艺术作品展分享会举行 覆盖21国",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751402.shtml",
-        "publishedAt": "2026-12-18T21:54:22.000+08:00"
+        "title": "敦煌限定版139.9万元，焕新极氪009光辉上市发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751422.shtml",
+        "publishedAt": "2026-12-18T22:05:05.000+08:00"
       },
       {
-        "title": "“冰雪绘丹青”哈尔滨优秀美术作品展开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751403.shtml",
-        "publishedAt": "2026-12-18T21:54:20.000+08:00"
+        "title": "马来西亚最大电子钱包将向商家收取手续费",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751407.shtml",
+        "publishedAt": "2026-12-18T22:02:34.000+08:00"
       },
       {
-        "title": "宋基会第九届理事：传承先辈精神 搭建民心之桥",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751406.shtml",
-        "publishedAt": "2026-12-18T21:54:18.000+08:00"
+        "title": "第22批中国援圭亚那医疗队赴莱瑟姆开展义诊活动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751334.shtml",
+        "publishedAt": "2026-12-18T22:02:32.000+08:00"
       },
       {
-        "title": "硬核装备就位 国产超大直径盾构机将助力攻克海底工程难题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751411.shtml",
-        "publishedAt": "2026-12-18T21:54:16.000+08:00"
+        "title": "平陆运河经济带“施工图”出炉 布局面向东盟产业链",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-18/10751417.shtml",
+        "publishedAt": "2026-12-18T22:02:18.000+08:00"
       },
       {
-        "title": "汕头千亿级纺织服装产业集群引领2027年春夏市场新风向",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751405.shtml",
-        "publishedAt": "2026-12-18T21:53:24.000+08:00"
+        "title": "寒潮来袭 长江干线部分航段实施临时交通管制",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751419.shtml",
+        "publishedAt": "2026-12-18T22:02:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T22:00:03.103+08:00",
+    "fetchedAt": "2026-12-18T22:10:02.765+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T03:00:08.000+08:00"
+          "resetAt": "2026-12-19T03:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T22:00:07.589+08:00",
+      "fetchedAt": "2026-12-18T22:10:07.756+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T22:00:07.597+08:00",
+      "fetchedAt": "2026-12-18T22:10:07.763+08:00",
       "error": null
     }
   }
