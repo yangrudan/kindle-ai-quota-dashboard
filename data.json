@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:30:09.042+08:00",
+  "updatedAt": "2026-12-18T17:40:14.374+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-18T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T17:30:09.042+08:00",
+    "fetchedAt": "2026-12-18T17:40:14.374+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "会宁震区青龙村加紧搭建活动板房 热食取暖有保障",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751151.shtml",
-        "publishedAt": "2026-12-18T17:27:15.000+08:00"
+        "title": "封关一年，开放海南蓄势向前",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751131.shtml",
+        "publishedAt": "2026-12-18T17:35:22.000+08:00"
       },
       {
-        "title": "直播海报：民歌大观“民歌新韵·拾光共声”特别节目",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751148.shtml",
-        "publishedAt": "2026-12-18T17:24:23.000+08:00"
+        "title": "塞上雪域共脉搏 山海同心手足亲",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751079.shtml",
+        "publishedAt": "2026-12-18T17:35:20.000+08:00"
       },
       {
-        "title": "一根链条串起千家民企 河南产业集群加速生长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751122.shtml",
-        "publishedAt": "2026-12-18T17:22:17.000+08:00"
+        "title": "聚民族团结磅礴力量 护航自贸港封关新征程",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-18/10751077.shtml",
+        "publishedAt": "2026-12-18T17:34:30.000+08:00"
       },
       {
-        "title": "一床厚被、一碗姜汤、一句叮咛……筑起冬日关爱网守护每一位长者",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751143.shtml",
-        "publishedAt": "2026-12-18T17:20:47.000+08:00"
+        "title": "以场景开放激发民营经济活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751150.shtml",
+        "publishedAt": "2026-12-18T17:34:06.000+08:00"
       },
       {
-        "title": "从“隔江相望”到“牵手相连” 湖北织密长江跨江通道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751119.shtml",
-        "publishedAt": "2026-12-18T17:19:39.000+08:00"
+        "title": "第四届餐饮业社会责任大会举行",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751128.shtml",
+        "publishedAt": "2026-12-18T17:31:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T17:30:02.942+08:00",
+    "fetchedAt": "2026-12-18T17:40:03.453+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 70,
+          "usedPct": 71,
           "resetAt": "2026-12-18T19:21:56.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T17:30:07.782+08:00",
+      "fetchedAt": "2026-12-18T17:40:11.914+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T17:30:07.788+08:00",
+      "fetchedAt": "2026-12-18T17:40:11.918+08:00",
       "error": null
     }
   }
