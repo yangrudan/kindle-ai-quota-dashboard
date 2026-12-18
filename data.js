@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T21:40:08.092+08:00",
+  "updatedAt": "2026-12-18T21:50:08.948+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.7,
     "feelsLikeC": 4,
     "humidity": 96,
-    "windKph": 12.1,
+    "windKph": 12.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-18T21:40:08.093+08:00",
+    "observedAt": "2026-12-18T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-18T21:50:08.948+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“跨越山河·遇见陕西”——“同心杯”征文及短视频大赛颁奖会在西安举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751363.shtml",
-        "publishedAt": "2026-12-18T21:38:05.000+08:00"
+        "title": "泰国玛哈沙拉坎大学孔子学院举行建院20周年庆祝活动",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751396.shtml",
+        "publishedAt": "2026-12-18T21:48:38.000+08:00"
       },
       {
-        "title": "“秦马跃山河——秦陵宝藏系列展”在秦始皇帝陵博物院开展",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751384.shtml",
-        "publishedAt": "2026-12-18T21:37:43.000+08:00"
+        "title": "“大音希声：八大山人诞辰四百周年书画艺术大展”亮相上博",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751385.shtml",
+        "publishedAt": "2026-12-18T21:48:16.000+08:00"
       },
       {
-        "title": "中法马主题文化展登陆香港 以马为媒促进文明交流互鉴",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-18/10751383.shtml",
-        "publishedAt": "2026-12-18T21:36:31.000+08:00"
+        "title": "千岛群岛发生7.0级地震 国家海洋预报台：不会对我国沿岸造成影响",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751399.shtml",
+        "publishedAt": "2026-12-18T21:48:06.000+08:00"
       },
       {
-        "title": "视频节目《风起闽宁》播出 系统阐释闽宁协作30年理论意义",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751381.shtml",
-        "publishedAt": "2026-12-18T21:35:05.000+08:00"
+        "title": "封关运作一周年 海南织密立体交通网畅通开放通道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-18/10751393.shtml",
+        "publishedAt": "2026-12-18T21:48:04.000+08:00"
       },
       {
-        "title": "北京亦庄生物技术和大健康产业规模力争2030年超2000亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751368.shtml",
-        "publishedAt": "2026-12-18T21:34:55.000+08:00"
+        "title": "第五届中国设计大展及公共艺术专题展在浙江杭州开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-18/10751379.shtml",
+        "publishedAt": "2026-12-18T21:47:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T21:40:02.463+08:00",
+    "fetchedAt": "2026-12-18T21:50:02.901+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T02:40:08.000+08:00"
+          "resetAt": "2026-12-19T02:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T21:40:06.764+08:00",
+      "fetchedAt": "2026-12-18T21:50:07.636+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T21:40:06.770+08:00",
+      "fetchedAt": "2026-12-18T21:50:07.640+08:00",
       "error": null
     }
   }
