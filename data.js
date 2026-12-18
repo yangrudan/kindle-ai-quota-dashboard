@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T23:50:08.655+08:00",
+  "updatedAt": "2026-12-19T00:00:09.054+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 6.6,
     "feelsLikeC": 3.8,
     "humidity": 97,
-    "windKph": 12.1,
+    "windKph": 12,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-18T23:50:08.655+08:00",
+    "observedAt": "2026-12-19T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T00:00:09.054+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751440.shtml",
+        "publishedAt": "2026-12-18T23:50:31.000+08:00"
+      },
+      {
+        "title": "中方回应日本通过新版“安保三文件”：坚决反对，已提出严正交涉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751439.shtml",
+        "publishedAt": "2026-12-18T23:45:39.000+08:00"
+      },
       {
         "title": "哈萨克斯坦应对原核试验场遗留问题获联大决议支持",
         "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751438.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
         "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751434.shtml",
         "publishedAt": "2026-12-18T22:34:16.000+08:00"
-      },
-      {
-        "title": "新疆留学生规模较2023年增长3.5倍",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-18/10751430.shtml",
-        "publishedAt": "2026-12-18T22:26:10.000+08:00"
-      },
-      {
-        "title": "中餐出海纪录片国际共创 把“由胃至心”的故事讲给世界",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-18/10751427.shtml",
-        "publishedAt": "2026-12-18T22:22:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T23:50:03.268+08:00",
+    "fetchedAt": "2026-12-19T00:00:02.961+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T04:50:08.000+08:00"
+          "resetAt": "2026-12-19T05:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T23:50:07.363+08:00",
+      "fetchedAt": "2026-12-19T00:00:07.956+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T23:50:07.370+08:00",
+      "fetchedAt": "2026-12-19T00:00:07.960+08:00",
       "error": null
     }
   }
