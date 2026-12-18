@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T15:20:09.732+08:00",
+  "updatedAt": "2026-12-18T15:30:08.717+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.8,
     "feelsLikeC": 4.6,
-    "humidity": 96,
-    "windKph": 8.9,
+    "humidity": 97,
+    "windKph": 8.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-18T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-18T15:20:09.732+08:00",
+    "observedAt": "2026-12-18T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-18T15:30:08.717+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "莎拉·杜特尔特回应遭弹劾：已接受裁决，未游说参议员寻求支持、未屈从政客意志",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750983.shtml",
+        "publishedAt": "2026-12-18T15:18:35.000+08:00"
+      },
+      {
+        "title": "依法严惩“保护伞”“关系网” 全国部分法院宣判5件涉黑恶案件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750935.shtml",
+        "publishedAt": "2026-12-18T15:17:47.000+08:00"
+      },
+      {
+        "title": "视频丨凝聚共识谋大势 传递信心展担当——国际人士高度评价习近平主席出席二十国集团领导人第二十一次峰会",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750932.shtml",
+        "publishedAt": "2026-12-18T15:16:37.000+08:00"
+      },
+      {
+        "title": "学习新语｜习近平总书记心系乡村全面振兴",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750930.shtml",
+        "publishedAt": "2026-12-18T15:15:23.000+08:00"
+      },
+      {
         "title": "职工医保个账资金，能买啥",
         "url": "https://www.chinanews.com.cn/sh/2026/12-18/10750999.shtml",
         "publishedAt": "2026-12-18T15:08:38.000+08:00"
-      },
-      {
-        "title": "A股收评：超3700只个股飘绿，沪指涨，深指、创指跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750997.shtml",
-        "publishedAt": "2026-12-18T15:06:44.000+08:00"
-      },
-      {
-        "title": "重庆历史名人之院士科技报国展在重庆开幕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750994.shtml",
-        "publishedAt": "2026-12-18T15:04:28.000+08:00"
-      },
-      {
-        "title": "陕西牵手中亚共拓人工智能产业应用新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750990.shtml",
-        "publishedAt": "2026-12-18T15:03:42.000+08:00"
-      },
-      {
-        "title": "中国首个专业货运机场配套综保区在湖北鄂州设立",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750988.shtml",
-        "publishedAt": "2026-12-18T15:03:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-18T15:20:03.672+08:00",
+    "fetchedAt": "2026-12-18T15:30:02.885+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 11,
+          "usedPct": 23,
           "resetAt": "2026-12-18T19:21:56.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 3,
+          "usedPct": 5,
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T15:20:08.484+08:00",
+      "fetchedAt": "2026-12-18T15:30:07.706+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-18T15:20:08.489+08:00",
+      "fetchedAt": "2026-12-18T15:30:07.715+08:00",
       "error": null
     }
   }
