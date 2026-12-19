@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:30:08.616+08:00",
+  "updatedAt": "2026-12-19T18:40:08.505+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T18:30:08.617+08:00",
+    "fetchedAt": "2026-12-19T18:40:08.506+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "美味鱼生暗藏隐患 警惕肝吸虫感染风险",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751687.shtml",
-        "publishedAt": "2026-12-19T18:21:05.000+08:00"
+        "title": "送公益体育课进校园 湖南社会体育指导员助力青少年健身",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751694.shtml",
+        "publishedAt": "2026-12-19T18:31:38.000+08:00"
       },
       {
-        "title": "外媒：海南自贸港持续释放高水平开放红利",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751684.shtml",
-        "publishedAt": "2026-12-19T18:19:05.000+08:00"
+        "title": "云南康养大学联盟在大理大学成立",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751692.shtml",
+        "publishedAt": "2026-12-19T18:31:02.000+08:00"
       },
       {
-        "title": "四川成都：市民在冬日暖阳下漫步花海",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751666.shtml",
-        "publishedAt": "2026-12-19T18:18:17.000+08:00"
+        "title": "大幅修改“安保三文件”，推动引进核动力潜艇，东京再轰“历史倒车”油门",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751696.shtml",
+        "publishedAt": "2026-12-19T18:30:01.000+08:00"
       },
       {
-        "title": "近80件青白瓷在上海展出 尽显宋代清雅美学",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751663.shtml",
-        "publishedAt": "2026-12-19T18:17:47.000+08:00"
+        "title": "日本通过新版“安保三文件” 专家称将影响亚洲安全格局",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751689.shtml",
+        "publishedAt": "2026-12-19T18:25:51.000+08:00"
       },
       {
-        "title": "广西加大知识产权全链条财政投入 助力知识产权强区建设",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751677.shtml",
-        "publishedAt": "2026-12-19T18:16:57.000+08:00"
+        "title": "“欢乐冰雪季·秘境火山行” 启幕 乌兰哈达火山解锁冬日年味",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751686.shtml",
+        "publishedAt": "2026-12-19T18:23:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T18:30:03.070+08:00",
+    "fetchedAt": "2026-12-19T18:40:03.135+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T18:30:07.649+08:00",
+      "fetchedAt": "2026-12-19T18:40:07.329+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T18:30:07.657+08:00",
+      "fetchedAt": "2026-12-19T18:40:07.334+08:00",
       "error": null
     }
   }
