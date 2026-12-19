@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T12:40:08.216+08:00",
+  "updatedAt": "2026-12-19T12:50:08.079+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 3.1,
-    "feelsLikeC": -0.7,
+    "tempC": 2.7,
+    "feelsLikeC": -1,
     "humidity": 99,
-    "windKph": 14.4,
+    "windKph": 14,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T12:40:08.216+08:00",
+    "observedAt": "2026-12-19T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T12:50:08.080+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "开局之年“三农”探新丨川西深山里的“黑色黄金”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751539.shtml",
+        "publishedAt": "2026-12-19T12:47:24.000+08:00"
+      },
+      {
+        "title": "中央经济工作会议为何强调“统筹近中远期问题”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751513.shtml",
+        "publishedAt": "2026-12-19T12:46:40.000+08:00"
+      },
+      {
+        "title": "海南自贸港封关运作一周年观察",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751512.shtml",
+        "publishedAt": "2026-12-19T12:46:10.000+08:00"
+      },
       {
         "title": "扎实办好民生实事——论学习贯彻中央经济工作会议精神",
         "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751544.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "作风建设重在久久为功",
         "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751543.shtml",
         "publishedAt": "2026-12-19T12:32:17.000+08:00"
-      },
-      {
-        "title": "海南自贸港建设离不开决心、信心与耐心",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751542.shtml",
-        "publishedAt": "2026-12-19T12:30:51.000+08:00"
-      },
-      {
-        "title": "从四个关键词感受海南自贸港的开放与活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751540.shtml",
-        "publishedAt": "2026-12-19T12:28:13.000+08:00"
-      },
-      {
-        "title": "赛场扎根日常 冰雪融入城市",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751538.shtml",
-        "publishedAt": "2026-12-19T12:23:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T12:40:03.003+08:00",
+    "fetchedAt": "2026-12-19T12:50:03.067+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T17:40:08.000+08:00"
+          "resetAt": "2026-12-19T17:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T12:40:06.960+08:00",
+      "fetchedAt": "2026-12-19T12:50:06.949+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T12:40:06.966+08:00",
+      "fetchedAt": "2026-12-19T12:50:06.956+08:00",
       "error": null
     }
   }
