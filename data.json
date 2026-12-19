@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:00:09.399+08:00",
+  "updatedAt": "2026-12-19T11:10:08.799+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T11:00:09.399+08:00",
+    "fetchedAt": "2026-12-19T11:10:08.800+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "糖吃多了全身健康可能都会受到影响，三招帮你健康吃糖",
-        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751506.shtml",
-        "publishedAt": "2026-12-19T10:53:01.000+08:00"
+        "title": "美国外教丹尼斯的中国情缘",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751483.shtml",
+        "publishedAt": "2026-12-19T11:04:18.000+08:00"
       },
       {
-        "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751502.shtml",
-        "publishedAt": "2026-12-19T10:45:46.000+08:00"
+        "title": "内蒙古包头市：4.3万新就业群体感受城市温度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751497.shtml",
+        "publishedAt": "2026-12-19T11:02:57.000+08:00"
       },
       {
-        "title": "11月份国家铁路日均装车数突破20万 创历史新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751501.shtml",
-        "publishedAt": "2026-12-19T10:43:32.000+08:00"
+        "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751500.shtml",
+        "publishedAt": "2026-12-19T11:02:03.000+08:00"
       },
       {
-        "title": "日本扩武狂飙背后不散的“兴亚”幽魂",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751496.shtml",
-        "publishedAt": "2026-12-19T10:36:06.000+08:00"
+        "title": "第五届中国设计大展及公共艺术专题展在杭州启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751495.shtml",
+        "publishedAt": "2026-12-19T11:00:19.000+08:00"
       },
       {
-        "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751490.shtml",
-        "publishedAt": "2026-12-19T10:31:26.000+08:00"
+        "title": "以政府计划给哈马斯设定四个月解除武装期限",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751504.shtml",
+        "publishedAt": "2026-12-19T10:59:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T11:00:03.441+08:00",
+    "fetchedAt": "2026-12-19T11:10:03.010+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T16:00:09.000+08:00"
+          "resetAt": "2026-12-19T16:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T11:00:08.389+08:00",
+      "fetchedAt": "2026-12-19T11:10:07.519+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T11:00:08.397+08:00",
+      "fetchedAt": "2026-12-19T11:10:07.528+08:00",
       "error": null
     }
   }
