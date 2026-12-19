@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T17:00:08.076+08:00",
+  "updatedAt": "2026-12-19T17:10:09.543+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T17:00:08.077+08:00",
+    "fetchedAt": "2026-12-19T17:10:09.544+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "首艘、首次、首台！本周多领域硬核成果上新",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751630.shtml",
+        "publishedAt": "2026-12-19T17:03:48.000+08:00"
+      },
+      {
+        "title": "中华龙狮在印尼迎来新发展",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751531.shtml",
+        "publishedAt": "2026-12-19T16:56:30.000+08:00"
+      },
+      {
+        "title": "述评：和机器狗赛跑的孩子，跑出了什么？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751626.shtml",
+        "publishedAt": "2026-12-19T16:55:39.000+08:00"
+      },
       {
         "title": "海南放大政策叠加效应 畅通外籍旅客出入境通道",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751621.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "东西问丨吴志良：为何唯有中华文明五千多年不断流？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
         "publishedAt": "2026-12-19T16:49:11.000+08:00"
-      },
-      {
-        "title": "不只管一餐热饭——助老食堂政策落地三年追踪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751624.shtml",
-        "publishedAt": "2026-12-19T16:48:09.000+08:00"
-      },
-      {
-        "title": "黄河宁夏段进入年度凌汛期",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751617.shtml",
-        "publishedAt": "2026-12-19T16:37:12.000+08:00"
-      },
-      {
-        "title": "中核三门核电3号机组开始首次装料",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751620.shtml",
-        "publishedAt": "2026-12-19T16:35:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T17:00:03.375+08:00",
+    "fetchedAt": "2026-12-19T17:10:03.026+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T17:00:06.845+08:00",
+      "fetchedAt": "2026-12-19T17:10:07.960+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T17:00:06.854+08:00",
+      "fetchedAt": "2026-12-19T17:10:07.969+08:00",
       "error": null
     }
   }
