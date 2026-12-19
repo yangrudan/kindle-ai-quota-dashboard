@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T09:10:08.507+08:00",
+  "updatedAt": "2026-12-19T09:20:08.978+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.6,
-    "feelsLikeC": 1.8,
+    "feelsLikeC": 1.6,
     "humidity": 96,
-    "windKph": 18.1,
+    "windKph": 18.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T09:10:08.508+08:00",
+    "observedAt": "2026-12-19T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T09:20:08.979+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751470.shtml",
+        "publishedAt": "2026-12-19T09:10:12.000+08:00"
+      },
       {
         "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026年全国县域足球冠军赛在广西贵港启幕",
         "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
         "publishedAt": "2026-12-19T08:50:53.000+08:00"
-      },
-      {
-        "title": "封关一年，中外学者建言海南自贸港提速开放",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
-        "publishedAt": "2026-12-19T08:49:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T09:10:03.086+08:00",
+    "fetchedAt": "2026-12-19T09:20:03.473+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T14:10:08.000+08:00"
+          "resetAt": "2026-12-19T14:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T09:10:07.173+08:00",
+      "fetchedAt": "2026-12-19T09:20:07.916+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T09:10:07.181+08:00",
+      "fetchedAt": "2026-12-19T09:20:07.925+08:00",
       "error": null
     }
   }
