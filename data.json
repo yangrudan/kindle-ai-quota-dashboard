@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T16:20:09.177+08:00",
+  "updatedAt": "2026-12-19T16:30:07.850+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 1.3,
-    "feelsLikeC": -3.1,
+    "tempC": 1.2,
+    "feelsLikeC": -3,
     "humidity": 100,
-    "windKph": 16.8,
+    "windKph": 15.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T16:20:09.177+08:00",
+    "observedAt": "2026-12-19T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T16:30:07.851+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "专访科幻作家宝树：当机器也会写小说，人为什么还要写？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751608.shtml",
+        "publishedAt": "2026-12-19T16:16:19.000+08:00"
+      },
+      {
+        "title": "1至11月份中欧班列累计开行超2万列",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751606.shtml",
+        "publishedAt": "2026-12-19T16:14:31.000+08:00"
+      },
       {
         "title": "福建师范大学发布大千新文科大模型",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751605.shtml",
@@ -33,19 +43,9 @@
         "title": "第九届郁达夫小说奖颁奖典礼在杭州富阳举行",
         "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751603.shtml",
         "publishedAt": "2026-12-19T16:11:39.000+08:00"
-      },
-      {
-        "title": "居家检测结果到底准不准？如何读懂检测报告正确用药？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751612.shtml",
-        "publishedAt": "2026-12-19T16:09:47.000+08:00"
-      },
-      {
-        "title": "突发故障、烟雾弥漫！地铁火灾怎样逃生？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751611.shtml",
-        "publishedAt": "2026-12-19T16:07:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T16:20:03.413+08:00",
+    "fetchedAt": "2026-12-19T16:30:02.884+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T16:20:07.857+08:00",
+      "fetchedAt": "2026-12-19T16:30:06.540+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T16:20:07.864+08:00",
+      "fetchedAt": "2026-12-19T16:30:06.547+08:00",
       "error": null
     }
   }
