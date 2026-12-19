@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T09:30:18.023+08:00",
+  "updatedAt": "2026-12-19T09:40:08.467+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.6,
-    "feelsLikeC": 1.6,
+    "tempC": 5.5,
+    "feelsLikeC": 1.5,
     "humidity": 96,
-    "windKph": 18.4,
+    "windKph": 18.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T09:30:18.023+08:00",
+    "observedAt": "2026-12-19T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T09:40:08.467+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广东民族乐团《南风雅乐——湾区花正红》民族管弦音乐会在乌鲁木齐上演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751458.shtml",
+        "publishedAt": "2026-12-19T09:32:46.000+08:00"
+      },
+      {
+        "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
+        "publishedAt": "2026-12-19T09:27:24.000+08:00"
+      },
       {
         "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml",
         "publishedAt": "2026-12-19T09:18:15.000+08:00"
-      },
-      {
-        "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
-        "publishedAt": "2026-12-19T09:14:57.000+08:00"
-      },
-      {
-        "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751470.shtml",
-        "publishedAt": "2026-12-19T09:10:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T09:30:12.539+08:00",
+    "fetchedAt": "2026-12-19T09:40:02.679+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T14:30:17.000+08:00"
+          "resetAt": "2026-12-19T14:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T09:30:16.754+08:00",
+      "fetchedAt": "2026-12-19T09:40:07.117+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T09:30:16.762+08:00",
+      "fetchedAt": "2026-12-19T09:40:07.124+08:00",
       "error": null
     }
   }
