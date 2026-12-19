@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T15:50:12.168+08:00",
+  "updatedAt": "2026-12-19T16:00:08.453+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
     "tempC": 1.4,
-    "feelsLikeC": -3,
+    "feelsLikeC": -3.1,
     "humidity": 100,
-    "windKph": 17.2,
+    "windKph": 17.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T15:50:12.168+08:00",
+    "observedAt": "2026-12-19T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T16:00:08.453+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "深圳设计博物馆正式挂牌 五展齐开呈现多元设计视野",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml",
+        "publishedAt": "2026-12-19T15:49:21.000+08:00"
+      },
       {
         "title": "海南织密国际医疗配套服务网 为外国人来琼就医体检提供便利",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751601.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习近平总书记关切事｜沃野千里产业兴",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751572.shtml",
         "publishedAt": "2026-12-19T15:41:45.000+08:00"
-      },
-      {
-        "title": "独家视频丨习近平同G20与会多国领导人友好交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751568.shtml",
-        "publishedAt": "2026-12-19T15:41:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T15:50:03.291+08:00",
+    "fetchedAt": "2026-12-19T16:00:02.914+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 93,
+          "usedPct": 96,
           "resetAt": "2026-12-19T19:50:43.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 28,
+          "usedPct": 29,
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T15:50:11.249+08:00",
+      "fetchedAt": "2026-12-19T16:00:07.483+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T15:50:11.254+08:00",
+      "fetchedAt": "2026-12-19T16:00:07.486+08:00",
       "error": null
     }
   }
