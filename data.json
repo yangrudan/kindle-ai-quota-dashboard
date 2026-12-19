@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:10:08.857+08:00",
+  "updatedAt": "2026-12-19T20:20:10.090+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -10,8 +10,8 @@
     "windKph": 14.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T20:10:08.858+08:00",
+    "observedAt": "2026-12-19T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T20:20:10.090+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "海口⇌金边航线开通 织密海南自贸港与东盟航空网",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751751.shtml",
+        "publishedAt": "2026-12-19T20:12:18.000+08:00"
+      },
+      {
+        "title": "一锅年猪菜，炖着北方乡村的年味与乡愁",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751737.shtml",
+        "publishedAt": "2026-12-19T20:09:46.000+08:00"
+      },
+      {
+        "title": "青海画院第五届院展在西宁市开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751739.shtml",
+        "publishedAt": "2026-12-19T20:05:35.000+08:00"
+      },
+      {
+        "title": "“流动的边界——沙与水的协商”生态特展在银川开展",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751704.shtml",
+        "publishedAt": "2026-12-19T20:05:19.000+08:00"
+      },
+      {
         "title": "（文化中国行）古建里熬出“新味道”：一杯“王爷的茶”留住中外游客",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751736.shtml",
         "publishedAt": "2026-12-19T19:57:45.000+08:00"
-      },
-      {
-        "title": "福建漳州：工艺美术精品集中亮相",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751691.shtml",
-        "publishedAt": "2026-12-19T19:56:55.000+08:00"
-      },
-      {
-        "title": "中国国际学术会议发展蓝皮书2026发布 解码学术会议影响力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751720.shtml",
-        "publishedAt": "2026-12-19T19:49:54.000+08:00"
-      },
-      {
-        "title": "跨越山水之阻 浙江丽水多学科交叉推动航空应急医疗发展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751732.shtml",
-        "publishedAt": "2026-12-19T19:49:16.000+08:00"
-      },
-      {
-        "title": "昆山市台湾同胞投资企业协会第十六届第三次会员大会召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751731.shtml",
-        "publishedAt": "2026-12-19T19:48:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T20:10:03.149+08:00",
+    "fetchedAt": "2026-12-19T20:20:03.900+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T01:10:08.000+08:00"
+          "resetAt": "2026-12-20T01:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:10:07.941+08:00",
+      "fetchedAt": "2026-12-19T20:20:08.045+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T20:10:07.944+08:00",
+      "fetchedAt": "2026-12-19T20:20:08.054+08:00",
       "error": null
     }
   }
