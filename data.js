@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T10:20:11.858+08:00",
+  "updatedAt": "2026-12-19T10:30:09.461+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.1,
+    "tempC": 5,
     "feelsLikeC": 0.9,
     "humidity": 96,
     "windKph": 19.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T10:20:11.858+08:00",
+    "observedAt": "2026-12-19T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T10:30:09.461+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "业委会被判侵权 诉讼费该谁出？律师解答",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751488.shtml",
+        "publishedAt": "2026-12-19T10:27:25.000+08:00"
+      },
+      {
+        "title": "感受科技惠民成果 携手共促发展 各国代表点赞这个研修班",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751487.shtml",
+        "publishedAt": "2026-12-19T10:25:43.000+08:00"
+      },
       {
         "title": "“四海共冀 强省有我”专家助企燕赵行（张家口站）活动举行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751482.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "视频画报｜习近平主席的G20峰会时间",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751465.shtml",
         "publishedAt": "2026-12-19T10:03:32.000+08:00"
-      },
-      {
-        "title": "强化重农意识 厚植爱农情怀 提高强农本领",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751475.shtml",
-        "publishedAt": "2026-12-19T10:02:52.000+08:00"
-      },
-      {
-        "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751466.shtml",
-        "publishedAt": "2026-12-19T10:02:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T10:20:07.533+08:00",
+    "fetchedAt": "2026-12-19T10:30:03.454+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T15:20:11.000+08:00"
+          "resetAt": "2026-12-19T15:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T10:20:10.831+08:00",
+      "fetchedAt": "2026-12-19T10:30:07.725+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T10:20:10.834+08:00",
+      "fetchedAt": "2026-12-19T10:30:07.734+08:00",
       "error": null
     }
   }
