@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:00:07.800+08:00",
+  "updatedAt": "2026-12-19T19:10:09.642+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T19:00:07.800+08:00",
+    "fetchedAt": "2026-12-19T19:10:09.643+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "26万亿资金流向“六张网” 培育经济增长新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751706.shtml",
+        "publishedAt": "2026-12-19T19:03:36.000+08:00"
+      },
+      {
+        "title": "“希望以后越来越好！”外国博主对北京科技发展很期待",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751671.shtml",
+        "publishedAt": "2026-12-19T18:58:09.000+08:00"
+      },
+      {
+        "title": "美在内蒙古｜草原之上 算力奔流",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751670.shtml",
+        "publishedAt": "2026-12-19T18:57:33.000+08:00"
+      },
+      {
+        "title": "工业经济平稳增长 高端制造支撑明显",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751623.shtml",
+        "publishedAt": "2026-12-19T18:56:57.000+08:00"
+      },
+      {
         "title": "从“十年磨一种”到“三年出好种”，藏粮于技端牢中国饭碗",
         "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751702.shtml",
         "publishedAt": "2026-12-19T18:51:07.000+08:00"
-      },
-      {
-        "title": "广东水利系统多举措部署防御工作 应对低温冰冻天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751697.shtml",
-        "publishedAt": "2026-12-19T18:48:35.000+08:00"
-      },
-      {
-        "title": "日本将建大型军事基地 扩军野心嵌入地方经济产业链条",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751700.shtml",
-        "publishedAt": "2026-12-19T18:48:23.000+08:00"
-      },
-      {
-        "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751641.shtml",
-        "publishedAt": "2026-12-19T18:46:32.000+08:00"
-      },
-      {
-        "title": "中国是维护世界稳定繁荣的中坚力量",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751634.shtml",
-        "publishedAt": "2026-12-19T18:46:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T19:00:02.427+08:00",
+    "fetchedAt": "2026-12-19T19:10:02.904+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T19:00:06.317+08:00",
+      "fetchedAt": "2026-12-19T19:10:07.467+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T19:00:06.324+08:00",
+      "fetchedAt": "2026-12-19T19:10:07.472+08:00",
       "error": null
     }
   }
