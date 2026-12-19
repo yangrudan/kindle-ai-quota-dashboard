@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T11:10:08.799+08:00",
+  "updatedAt": "2026-12-19T11:20:09.131+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.8,
-    "feelsLikeC": 0.7,
+    "tempC": 4.6,
+    "feelsLikeC": 0.6,
     "humidity": 96,
-    "windKph": 18.4,
+    "windKph": 17.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T11:10:08.800+08:00",
+    "observedAt": "2026-12-19T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T11:20:09.131+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "南疆新貌 | 发展成就自信 奋斗筑就幸福",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751505.shtml",
+        "publishedAt": "2026-12-19T11:11:20.000+08:00"
+      },
+      {
+        "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751503.shtml",
+        "publishedAt": "2026-12-19T11:10:10.000+08:00"
+      },
+      {
+        "title": "G20峰会闭幕，中国如何用务实行动回答全球治理之问？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751486.shtml",
+        "publishedAt": "2026-12-19T11:09:22.000+08:00"
+      },
       {
         "title": "美国外教丹尼斯的中国情缘",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751483.shtml",
@@ -28,24 +43,9 @@
         "title": "内蒙古包头市：4.3万新就业群体感受城市温度",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751497.shtml",
         "publishedAt": "2026-12-19T11:02:57.000+08:00"
-      },
-      {
-        "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751500.shtml",
-        "publishedAt": "2026-12-19T11:02:03.000+08:00"
-      },
-      {
-        "title": "第五届中国设计大展及公共艺术专题展在杭州启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751495.shtml",
-        "publishedAt": "2026-12-19T11:00:19.000+08:00"
-      },
-      {
-        "title": "以政府计划给哈马斯设定四个月解除武装期限",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751504.shtml",
-        "publishedAt": "2026-12-19T10:59:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T11:10:03.010+08:00",
+    "fetchedAt": "2026-12-19T11:20:03.467+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T16:10:08.000+08:00"
+          "resetAt": "2026-12-19T16:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T11:10:07.519+08:00",
+      "fetchedAt": "2026-12-19T11:20:08.051+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T11:10:07.528+08:00",
+      "fetchedAt": "2026-12-19T11:20:08.057+08:00",
       "error": null
     }
   }
