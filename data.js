@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T11:20:09.131+08:00",
+  "updatedAt": "2026-12-19T11:30:09.161+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.6,
-    "feelsLikeC": 0.6,
-    "humidity": 96,
-    "windKph": 17.9,
+    "tempC": 4.4,
+    "feelsLikeC": 0.5,
+    "humidity": 97,
+    "windKph": 17,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T11:20:09.131+08:00",
+    "observedAt": "2026-12-19T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T11:30:09.161+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2027年全国硕士研究生招生考试初试开考",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751499.shtml",
+        "publishedAt": "2026-12-19T11:21:27.000+08:00"
+      },
+      {
+        "title": "【最华人】一手握针，一手执笔 他在迪拜既疗愈身体也抚慰人心",
+        "url": "http://www.chinanews.com.cn/hr/shipin/2026/12-19/news1078409.shtml",
+        "publishedAt": "2026-12-19T11:19:41.000+08:00"
+      },
+      {
+        "title": "快递业务收入增速“跑赢”业务量增速",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751510.shtml",
+        "publishedAt": "2026-12-19T11:17:24.000+08:00"
+      },
       {
         "title": "南疆新貌 | 发展成就自信 奋斗筑就幸福",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751505.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
         "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751503.shtml",
         "publishedAt": "2026-12-19T11:10:10.000+08:00"
-      },
-      {
-        "title": "G20峰会闭幕，中国如何用务实行动回答全球治理之问？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751486.shtml",
-        "publishedAt": "2026-12-19T11:09:22.000+08:00"
-      },
-      {
-        "title": "美国外教丹尼斯的中国情缘",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751483.shtml",
-        "publishedAt": "2026-12-19T11:04:18.000+08:00"
-      },
-      {
-        "title": "内蒙古包头市：4.3万新就业群体感受城市温度",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751497.shtml",
-        "publishedAt": "2026-12-19T11:02:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T11:20:03.467+08:00",
+    "fetchedAt": "2026-12-19T11:30:03.184+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T16:20:09.000+08:00"
+          "resetAt": "2026-12-19T16:30:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T11:20:08.051+08:00",
+      "fetchedAt": "2026-12-19T11:30:07.868+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T11:20:08.057+08:00",
+      "fetchedAt": "2026-12-19T11:30:07.879+08:00",
       "error": null
     }
   }
