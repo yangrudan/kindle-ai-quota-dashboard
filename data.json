@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:10:09.642+08:00",
+  "updatedAt": "2026-12-19T19:20:09.900+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -10,8 +10,8 @@
     "windKph": 15,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T19:10:09.643+08:00",
+    "observedAt": "2026-12-19T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T19:20:09.901+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "26万亿资金流向“六张网” 培育经济增长新动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751706.shtml",
-        "publishedAt": "2026-12-19T19:03:36.000+08:00"
+        "title": "江西加入下雪“群聊” 交通部门保障雪天安全顺畅通行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751710.shtml",
+        "publishedAt": "2026-12-19T19:13:48.000+08:00"
       },
       {
-        "title": "“希望以后越来越好！”外国博主对北京科技发展很期待",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751671.shtml",
-        "publishedAt": "2026-12-19T18:58:09.000+08:00"
+        "title": "云南文山绘就幸福图景：民族团结兴边富民底气足",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751711.shtml",
+        "publishedAt": "2026-12-19T19:13:40.000+08:00"
       },
       {
-        "title": "美在内蒙古｜草原之上 算力奔流",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751670.shtml",
-        "publishedAt": "2026-12-19T18:57:33.000+08:00"
+        "title": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着高兴”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751714.shtml",
+        "publishedAt": "2026-12-19T19:10:28.000+08:00"
       },
       {
-        "title": "工业经济平稳增长 高端制造支撑明显",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751623.shtml",
-        "publishedAt": "2026-12-19T18:56:57.000+08:00"
+        "title": "产业向新、动能向优：发展新质生产力成为投资重点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751713.shtml",
+        "publishedAt": "2026-12-19T19:09:22.000+08:00"
       },
       {
-        "title": "从“十年磨一种”到“三年出好种”，藏粮于技端牢中国饭碗",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751702.shtml",
-        "publishedAt": "2026-12-19T18:51:07.000+08:00"
+        "title": "中美青少年湖南芷江结对研学 续写飞虎情谊",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751709.shtml",
+        "publishedAt": "2026-12-19T19:07:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T19:10:02.904+08:00",
+    "fetchedAt": "2026-12-19T19:20:03.873+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T19:10:07.467+08:00",
+      "fetchedAt": "2026-12-19T19:20:08.682+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T19:10:07.472+08:00",
+      "fetchedAt": "2026-12-19T19:20:08.688+08:00",
       "error": null
     }
   }
