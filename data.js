@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T14:10:08.330+08:00",
+  "updatedAt": "2026-12-19T14:20:09.198+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 1.9,
-    "feelsLikeC": -2.2,
+    "tempC": 1.8,
+    "feelsLikeC": -2.3,
     "humidity": 100,
     "windKph": 15.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T14:10:08.330+08:00",
+    "observedAt": "2026-12-19T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T14:20:09.198+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“晒回本账单”刷屏社交平台 临近岁末，你的游园年卡回本了吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751571.shtml",
+        "publishedAt": "2026-12-19T14:13:07.000+08:00"
+      },
+      {
+        "title": "从“别麻烦人”到“我需要你”：大学生如何建立友谊网",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
+        "publishedAt": "2026-12-19T14:06:13.000+08:00"
+      },
       {
         "title": "基层宣讲形式多样 推动全会精神深入人心",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751547.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "专家“复盘”2026年两岸经贸：流量向好、增量拓展、红利释放",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751561.shtml",
         "publishedAt": "2026-12-19T13:56:32.000+08:00"
-      },
-      {
-        "title": "广西促消费提质扩容嘉年华激发冬春市场新活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751555.shtml",
-        "publishedAt": "2026-12-19T13:48:40.000+08:00"
-      },
-      {
-        "title": "四川一批存在重大事故隐患的“带病”矿山依法关闭退出",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751556.shtml",
-        "publishedAt": "2026-12-19T13:48:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T14:10:03.113+08:00",
+    "fetchedAt": "2026-12-19T14:20:02.971+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T19:10:08.000+08:00"
+          "resetAt": "2026-12-19T19:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T14:10:07.196+08:00",
+      "fetchedAt": "2026-12-19T14:20:07.909+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T14:10:07.203+08:00",
+      "fetchedAt": "2026-12-19T14:20:07.918+08:00",
       "error": null
     }
   }
