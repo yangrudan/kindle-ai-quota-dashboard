@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T13:30:08.462+08:00",
+  "updatedAt": "2026-12-19T13:40:07.507+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T13:30:08.463+08:00",
+    "fetchedAt": "2026-12-19T13:40:07.507+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“甲醛焦虑”催生高价上门除甲醛服务，真的有用吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751548.shtml",
+        "publishedAt": "2026-12-19T13:32:09.000+08:00"
+      },
       {
         "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751546.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海南自贸港封关运作一周年观察",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751512.shtml",
         "publishedAt": "2026-12-19T12:46:10.000+08:00"
-      },
-      {
-        "title": "扎实办好民生实事——论学习贯彻中央经济工作会议精神",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751544.shtml",
-        "publishedAt": "2026-12-19T12:33:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T13:30:03.540+08:00",
+    "fetchedAt": "2026-12-19T13:40:03.251+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T18:30:08.000+08:00"
+          "resetAt": "2026-12-19T18:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T13:30:07.536+08:00",
+      "fetchedAt": "2026-12-19T13:40:06.232+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T13:30:07.541+08:00",
+      "fetchedAt": "2026-12-19T13:40:06.236+08:00",
       "error": null
     }
   }
