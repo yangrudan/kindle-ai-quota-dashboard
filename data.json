@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:50:08.308+08:00",
+  "updatedAt": "2026-12-19T22:00:08.863+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@
     "tempC": 1,
     "feelsLikeC": -3,
     "humidity": 98,
-    "windKph": 14,
+    "windKph": 13.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T21:50:08.308+08:00",
+    "observedAt": "2026-12-19T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T22:00:08.863+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "风雪山路间，救灾物资接力向前",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
+        "publishedAt": "2026-12-19T21:49:56.000+08:00"
+      },
+      {
+        "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
+        "publishedAt": "2026-12-19T21:47:38.000+08:00"
+      },
       {
         "title": "战略引领，2026年中美元首互动的重要时刻",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
@@ -33,19 +43,9 @@
         "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
         "publishedAt": "2026-12-19T21:33:39.000+08:00"
-      },
-      {
-        "title": "探访智慧煤矿-陕西陕煤曹家滩矿",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214430.shtml",
-        "publishedAt": "2026-12-19T21:33:31.000+08:00"
-      },
-      {
-        "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
-        "publishedAt": "2026-12-19T21:33:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T21:50:03.201+08:00",
+    "fetchedAt": "2026-12-19T22:00:03.423+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T02:50:08.000+08:00"
+          "resetAt": "2026-12-20T03:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T21:50:07.176+08:00",
+      "fetchedAt": "2026-12-19T22:00:07.343+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T21:50:07.184+08:00",
+      "fetchedAt": "2026-12-19T22:00:07.352+08:00",
       "error": null
     }
   }
