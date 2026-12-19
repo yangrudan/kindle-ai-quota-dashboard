@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T23:50:08.502+08:00",
+  "updatedAt": "2026-12-20T00:00:10.146+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 0.9,
     "feelsLikeC": -3.4,
     "humidity": 96,
-    "windKph": 15.2,
+    "windKph": 15,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T23:50:08.502+08:00",
+    "observedAt": "2026-12-20T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T00:00:10.146+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
+        "publishedAt": "2026-12-19T23:48:03.000+08:00"
+      },
       {
         "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
         "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
         "publishedAt": "2026-12-19T22:48:04.000+08:00"
-      },
-      {
-        "title": "借力冰雪盛会 走好赛旅融合绿色发展之路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml",
-        "publishedAt": "2026-12-19T22:47:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T23:50:03.388+08:00",
+    "fetchedAt": "2026-12-20T00:00:03.391+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T04:50:08.000+08:00"
+          "resetAt": "2026-12-20T05:00:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T23:50:07.421+08:00",
+      "fetchedAt": "2026-12-20T00:00:08.799+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T23:50:07.429+08:00",
+      "fetchedAt": "2026-12-20T00:00:08.806+08:00",
       "error": null
     }
   }
