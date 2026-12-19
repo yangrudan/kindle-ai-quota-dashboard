@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T09:50:08.874+08:00",
+  "updatedAt": "2026-12-19T10:00:08.285+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.5,
-    "feelsLikeC": 1.4,
+    "tempC": 5.4,
+    "feelsLikeC": 1.3,
     "humidity": 95,
     "windKph": 19.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T09:50:08.874+08:00",
+    "observedAt": "2026-12-19T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T10:00:08.285+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "韩国首尔广场滑冰场正式开放",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214385.shtml",
+        "publishedAt": "2026-12-19T09:49:31.000+08:00"
+      },
+      {
+        "title": "9200公里护栏难挡牛羊 哈萨克斯坦列车前11个月撞上动物762次",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751457.shtml",
+        "publishedAt": "2026-12-19T09:48:49.000+08:00"
+      },
       {
         "title": "纪念黄纬禄院士诞辰110周年座谈会在北京举办",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751477.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "（乡村行·看振兴）松花湖畔画家村：一支画笔画出乡村增收新路径",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751479.shtml",
         "publishedAt": "2026-12-19T09:41:02.000+08:00"
-      },
-      {
-        "title": "中国成功发射遥感五十号05星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml",
-        "publishedAt": "2026-12-19T09:38:22.000+08:00"
-      },
-      {
-        "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml",
-        "publishedAt": "2026-12-19T09:37:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T09:50:03.122+08:00",
+    "fetchedAt": "2026-12-19T10:00:02.681+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T14:50:08.000+08:00"
+          "resetAt": "2026-12-19T15:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T09:50:07.607+08:00",
+      "fetchedAt": "2026-12-19T10:00:06.676+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T09:50:07.612+08:00",
+      "fetchedAt": "2026-12-19T10:00:06.681+08:00",
       "error": null
     }
   }
