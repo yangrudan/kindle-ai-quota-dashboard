@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:50:07.823+08:00",
+  "updatedAt": "2026-12-19T20:00:09.373+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@
     "tempC": 1,
     "feelsLikeC": -3.1,
     "humidity": 99,
-    "windKph": 14.6,
+    "windKph": 14.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T19:50:07.823+08:00",
+    "observedAt": "2026-12-19T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T20:00:09.373+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第十三届海峡两岸老少书画交流活动在厦门举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751727.shtml",
-        "publishedAt": "2026-12-19T19:42:12.000+08:00"
+        "title": "中国国际学术会议发展蓝皮书2026发布 解码学术会议影响力",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751720.shtml",
+        "publishedAt": "2026-12-19T19:49:54.000+08:00"
       },
       {
-        "title": "“第十三届大江论坛·2026两岸文化出版对话交流活动”在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751723.shtml",
-        "publishedAt": "2026-12-19T19:41:32.000+08:00"
+        "title": "跨越山水之阻 浙江丽水多学科交叉推动航空应急医疗发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751732.shtml",
+        "publishedAt": "2026-12-19T19:49:16.000+08:00"
       },
       {
-        "title": "蝴蝶“飞过”二十年：一座江南古镇的文脉保护实践",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751725.shtml",
-        "publishedAt": "2026-12-19T19:41:26.000+08:00"
+        "title": "昆山市台湾同胞投资企业协会第十六届第三次会员大会召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751731.shtml",
+        "publishedAt": "2026-12-19T19:48:54.000+08:00"
       },
       {
-        "title": "广东制造业优化升级：“老树”如何迸发新芽？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml",
-        "publishedAt": "2026-12-19T19:40:08.000+08:00"
+        "title": "一拳一礼百余年 精武武术活在上海街巷里",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751728.shtml",
+        "publishedAt": "2026-12-19T19:48:48.000+08:00"
       },
       {
-        "title": "海南自贸港封关一年：封关展新程 开放向未来",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
-        "publishedAt": "2026-12-19T19:37:30.000+08:00"
+        "title": "第三届中俄中小企业投资发展论坛在莫斯科举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751734.shtml",
+        "publishedAt": "2026-12-19T19:47:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T19:50:02.948+08:00",
+    "fetchedAt": "2026-12-19T20:00:04.034+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-19T19:50:43.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-20T01:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T19:50:06.809+08:00",
+      "fetchedAt": "2026-12-19T20:00:08.025+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T19:50:06.818+08:00",
+      "fetchedAt": "2026-12-19T20:00:08.030+08:00",
       "error": null
     }
   }
