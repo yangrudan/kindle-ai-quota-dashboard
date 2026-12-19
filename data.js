@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T21:20:08.717+08:00",
+  "updatedAt": "2026-12-19T21:30:08.757+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 1,
     "feelsLikeC": -3.1,
     "humidity": 99,
-    "windKph": 14.6,
+    "windKph": 14.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T21:20:08.717+08:00",
+    "observedAt": "2026-12-19T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T21:30:08.757+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
-        "publishedAt": "2026-12-19T21:16:10.000+08:00"
+        "title": "天津发布2026冬季文旅活动 四大系列500余项点亮冬日",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml",
+        "publishedAt": "2026-12-19T21:24:26.000+08:00"
       },
       {
-        "title": "西藏那曲农畜产品展销会开幕 极地好品助力牧民增收",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml",
-        "publishedAt": "2026-12-19T21:09:05.000+08:00"
+        "title": "广西人大网络宣传 “破圈” 立法监督更接地气",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751774.shtml",
+        "publishedAt": "2026-12-19T21:24:14.000+08:00"
       },
       {
-        "title": "青海西宁：百余名选手角逐花样滑冰赛场",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
-        "publishedAt": "2026-12-19T21:02:41.000+08:00"
+        "title": "直播海报：2026广州马拉松赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751797.shtml",
+        "publishedAt": "2026-12-19T21:23:46.000+08:00"
       },
       {
-        "title": "乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
-        "publishedAt": "2026-12-19T21:02:19.000+08:00"
+        "title": "广西柳州打工业旅游“特色牌”赋能文旅融合发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+        "publishedAt": "2026-12-19T21:23:28.000+08:00"
       },
       {
-        "title": "一纸法案焊死了美国汽车产业创新的门",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
-        "publishedAt": "2026-12-19T21:01:07.000+08:00"
+        "title": "广西侨联涉侨纠纷多元化解工作经验交流活动在南宁举行",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751784.shtml",
+        "publishedAt": "2026-12-19T21:23:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T21:20:03.200+08:00",
+    "fetchedAt": "2026-12-19T21:30:02.824+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T02:20:08.000+08:00"
+          "resetAt": "2026-12-20T02:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:07.433+08:00",
+      "fetchedAt": "2026-12-19T21:30:07.267+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T21:20:07.440+08:00",
+      "fetchedAt": "2026-12-19T21:30:07.273+08:00",
       "error": null
     }
   }
