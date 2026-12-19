@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T10:50:08.617+08:00",
+  "updatedAt": "2026-12-19T11:00:09.399+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5,
-    "feelsLikeC": 0.9,
-    "humidity": 95,
-    "windKph": 18.7,
+    "tempC": 4.8,
+    "feelsLikeC": 0.7,
+    "humidity": 96,
+    "windKph": 18.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T10:50:08.617+08:00",
+    "observedAt": "2026-12-19T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T11:00:09.399+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "糖吃多了全身健康可能都会受到影响，三招帮你健康吃糖",
+        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751506.shtml",
+        "publishedAt": "2026-12-19T10:53:01.000+08:00"
+      },
       {
         "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑",
         "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751502.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751490.shtml",
         "publishedAt": "2026-12-19T10:31:26.000+08:00"
-      },
-      {
-        "title": "业委会被判侵权 诉讼费该谁出？律师解答",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751488.shtml",
-        "publishedAt": "2026-12-19T10:27:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T10:50:03.333+08:00",
+    "fetchedAt": "2026-12-19T11:00:03.441+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T15:50:08.000+08:00"
+          "resetAt": "2026-12-19T16:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T10:50:07.300+08:00",
+      "fetchedAt": "2026-12-19T11:00:08.389+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T10:50:07.308+08:00",
+      "fetchedAt": "2026-12-19T11:00:08.397+08:00",
       "error": null
     }
   }
