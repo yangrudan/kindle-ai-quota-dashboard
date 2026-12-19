@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:30:09.161+08:00",
+  "updatedAt": "2026-12-19T11:40:09.037+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T11:30:09.161+08:00",
+    "fetchedAt": "2026-12-19T11:40:09.038+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "持续筑牢发展基础，推动农业农村现代化",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751508.shtml",
+        "publishedAt": "2026-12-19T11:35:05.000+08:00"
+      },
+      {
+        "title": "2027年全国硕士研究生招生考试初试开考 合肥考生冒雪赴考",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751498.shtml",
+        "publishedAt": "2026-12-19T11:30:15.000+08:00"
+      },
+      {
+        "title": "直击救援一线｜谢家岔村首批受灾群众入住板房 生活秩序逐步恢复",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751514.shtml",
+        "publishedAt": "2026-12-19T11:27:41.000+08:00"
+      },
       {
         "title": "2027年全国硕士研究生招生考试初试开考",
         "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751499.shtml",
@@ -28,24 +43,9 @@
         "title": "【最华人】一手握针，一手执笔 他在迪拜既疗愈身体也抚慰人心",
         "url": "http://www.chinanews.com.cn/hr/shipin/2026/12-19/news1078409.shtml",
         "publishedAt": "2026-12-19T11:19:41.000+08:00"
-      },
-      {
-        "title": "快递业务收入增速“跑赢”业务量增速",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751510.shtml",
-        "publishedAt": "2026-12-19T11:17:24.000+08:00"
-      },
-      {
-        "title": "南疆新貌 | 发展成就自信 奋斗筑就幸福",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751505.shtml",
-        "publishedAt": "2026-12-19T11:11:20.000+08:00"
-      },
-      {
-        "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751503.shtml",
-        "publishedAt": "2026-12-19T11:10:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T11:30:03.184+08:00",
+    "fetchedAt": "2026-12-19T11:40:02.852+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T16:30:09.000+08:00"
+          "resetAt": "2026-12-19T16:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T11:30:07.868+08:00",
+      "fetchedAt": "2026-12-19T11:40:07.557+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T11:30:07.879+08:00",
+      "fetchedAt": "2026-12-19T11:40:07.562+08:00",
       "error": null
     }
   }
