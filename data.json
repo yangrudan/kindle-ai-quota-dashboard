@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T19:20:09.900+08:00",
+  "updatedAt": "2026-12-19T19:30:08.013+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
     "tempC": 1,
-    "feelsLikeC": -3.2,
-    "humidity": 100,
-    "windKph": 15,
+    "feelsLikeC": -3.1,
+    "humidity": 99,
+    "windKph": 14.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T19:20:09.901+08:00",
+    "observedAt": "2026-12-19T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T19:30:08.013+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江西加入下雪“群聊” 交通部门保障雪天安全顺畅通行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751710.shtml",
-        "publishedAt": "2026-12-19T19:13:48.000+08:00"
+        "title": "办好普惠民生实事 江西南昌打造“幸福之城”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751717.shtml",
+        "publishedAt": "2026-12-19T19:23:47.000+08:00"
       },
       {
-        "title": "云南文山绘就幸福图景：民族团结兴边富民底气足",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751711.shtml",
-        "publishedAt": "2026-12-19T19:13:40.000+08:00"
+        "title": "内蒙古锡林郭勒第四届冬季蒙古马超级联赛迎总决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751716.shtml",
+        "publishedAt": "2026-12-19T19:18:22.000+08:00"
       },
       {
-        "title": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着高兴”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751714.shtml",
-        "publishedAt": "2026-12-19T19:10:28.000+08:00"
+        "title": "山货出山、订单翻番：粤北韶关“村村通”让邮路变富路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751715.shtml",
+        "publishedAt": "2026-12-19T19:15:18.000+08:00"
       },
       {
-        "title": "产业向新、动能向优：发展新质生产力成为投资重点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751713.shtml",
-        "publishedAt": "2026-12-19T19:09:22.000+08:00"
+        "title": "第九届“紫荆杯”两岸暨港澳青少年书画大赛在香港启动",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751712.shtml",
+        "publishedAt": "2026-12-19T19:14:28.000+08:00"
       },
       {
-        "title": "中美青少年湖南芷江结对研学 续写飞虎情谊",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751709.shtml",
-        "publishedAt": "2026-12-19T19:07:44.000+08:00"
+        "title": "湖南长沙县、长沙经开区赴深圳招引先进制造项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751718.shtml",
+        "publishedAt": "2026-12-19T19:14:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T19:20:03.873+08:00",
+    "fetchedAt": "2026-12-19T19:30:03.694+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T19:20:08.682+08:00",
+      "fetchedAt": "2026-12-19T19:30:07.094+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T19:20:08.688+08:00",
+      "fetchedAt": "2026-12-19T19:30:07.102+08:00",
       "error": null
     }
   }
