@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T07:00:08.489+08:00",
+  "updatedAt": "2026-12-20T07:10:09.496+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T07:00:08.490+08:00",
+    "fetchedAt": "2026-12-20T07:10:09.496+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播：2026广州马拉松赛",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751830.shtml",
+        "publishedAt": "2026-12-20T06:59:33.000+08:00"
+      },
       {
         "title": "2026，中国人能飞",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751829.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美军在东太平洋打击一艘所谓“贩毒船”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
         "publishedAt": "2026-12-20T06:28:25.000+08:00"
-      },
-      {
-        "title": "中国男子冰球职业联赛（沈阳站）开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
-        "publishedAt": "2026-12-20T06:24:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T07:00:03.344+08:00",
+    "fetchedAt": "2026-12-20T07:10:03.091+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T12:00:08.000+08:00"
+          "resetAt": "2026-12-20T12:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T07:00:08.000+08:00"
+          "resetAt": "2026-12-27T07:10:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T07:00:07.331+08:00",
+      "fetchedAt": "2026-12-20T07:10:07.327+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T07:00:07.339+08:00",
+      "fetchedAt": "2026-12-20T07:10:07.333+08:00",
       "error": null
     }
   }
