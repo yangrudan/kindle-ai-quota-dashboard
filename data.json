@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T22:10:08.986+08:00",
+  "updatedAt": "2026-12-19T22:20:10.192+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
     "tempC": 1,
-    "feelsLikeC": -3,
-    "humidity": 98,
-    "windKph": 13.9,
+    "feelsLikeC": -3.2,
+    "humidity": 97,
+    "windKph": 14.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T22:10:08.986+08:00",
+    "observedAt": "2026-12-19T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T22:20:10.192+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
+        "publishedAt": "2026-12-19T22:12:29.000+08:00"
+      },
+      {
+        "title": "持续筑牢农业农村发展基础",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+        "publishedAt": "2026-12-19T22:12:11.000+08:00"
+      },
       {
         "title": "风雪山路间，救灾物资接力向前",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
@@ -33,19 +43,9 @@
         "title": "战略引领，2026年中美元首互动的重要时刻",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
         "publishedAt": "2026-12-19T21:34:11.000+08:00"
-      },
-      {
-        "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
-        "publishedAt": "2026-12-19T21:34:01.000+08:00"
-      },
-      {
-        "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
-        "publishedAt": "2026-12-19T21:33:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T22:10:02.930+08:00",
+    "fetchedAt": "2026-12-19T22:20:03.626+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T03:10:08.000+08:00"
+          "resetAt": "2026-12-20T03:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T22:10:07.209+08:00",
+      "fetchedAt": "2026-12-19T22:20:08.239+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T22:10:07.213+08:00",
+      "fetchedAt": "2026-12-19T22:20:08.245+08:00",
       "error": null
     }
   }
