@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T13:40:07.507+08:00",
+  "updatedAt": "2026-12-19T13:50:12.600+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 2.1,
-    "feelsLikeC": -1.8,
+    "tempC": 2,
+    "feelsLikeC": -2,
     "humidity": 100,
-    "windKph": 14.9,
+    "windKph": 15.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T13:40:07.507+08:00",
+    "observedAt": "2026-12-19T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T13:50:12.600+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“甲醛焦虑”催生高价上门除甲醛服务，真的有用吗？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-19/10751548.shtml",
-        "publishedAt": "2026-12-19T13:32:09.000+08:00"
+        "title": "榫卯之间见匠心 “报告剧”展现广东技能人才风貌",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751557.shtml",
+        "publishedAt": "2026-12-19T13:43:15.000+08:00"
       },
       {
-        "title": "前三季度检察机关起诉医保骗保犯罪3200余人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751546.shtml",
-        "publishedAt": "2026-12-19T13:07:07.000+08:00"
+        "title": "广西残特奥会在北海闭幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751554.shtml",
+        "publishedAt": "2026-12-19T13:42:03.000+08:00"
       },
       {
-        "title": "开局之年“三农”探新丨川西深山里的“黑色黄金”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751539.shtml",
-        "publishedAt": "2026-12-19T12:47:24.000+08:00"
+        "title": "“潮起两岸 智慧康养”两岸智慧康养产业对接会在北京举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751558.shtml",
+        "publishedAt": "2026-12-19T13:40:51.000+08:00"
       },
       {
-        "title": "中央经济工作会议为何强调“统筹近中远期问题”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751513.shtml",
-        "publishedAt": "2026-12-19T12:46:40.000+08:00"
+        "title": "年产盆栽超3.8亿盆（株） 广州发布年花“藏宝图”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751553.shtml",
+        "publishedAt": "2026-12-19T13:40:07.000+08:00"
       },
       {
-        "title": "海南自贸港封关运作一周年观察",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751512.shtml",
-        "publishedAt": "2026-12-19T12:46:10.000+08:00"
+        "title": "不惧风雪 河南交警多部门联动战冰雪保畅通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751552.shtml",
+        "publishedAt": "2026-12-19T13:39:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T13:40:03.251+08:00",
+    "fetchedAt": "2026-12-19T13:50:03.450+08:00",
     "error": null
   },
   "sources": {
@@ -80,7 +80,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-19T13:40:06.232+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-19T13:50:07.439+08:00"
     },
     "mimo": {
       "ok": true,
@@ -98,7 +100,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T13:40:06.236+08:00",
+      "fetchedAt": "2026-12-19T13:50:07.445+08:00",
       "error": null
     }
   }
