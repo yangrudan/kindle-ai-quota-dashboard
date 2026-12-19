@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T21:10:08.490+08:00",
+  "updatedAt": "2026-12-19T21:20:08.717+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 1,
     "feelsLikeC": -3.1,
     "humidity": 99,
-    "windKph": 14.9,
+    "windKph": 14.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T21:10:08.490+08:00",
+    "observedAt": "2026-12-19T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T21:20:08.717+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
+        "publishedAt": "2026-12-19T21:16:10.000+08:00"
+      },
+      {
+        "title": "西藏那曲农畜产品展销会开幕 极地好品助力牧民增收",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751764.shtml",
+        "publishedAt": "2026-12-19T21:09:05.000+08:00"
+      },
       {
         "title": "青海西宁：百余名选手角逐花样滑冰赛场",
         "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751754.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "一纸法案焊死了美国汽车产业创新的门",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
         "publishedAt": "2026-12-19T21:01:07.000+08:00"
-      },
-      {
-        "title": "一边喊缺钱 一边扩舰队：日本打的什么算盘？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml",
-        "publishedAt": "2026-12-19T20:59:15.000+08:00"
-      },
-      {
-        "title": "大量日本民众举行集会反对通过新版“安保三文件”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml",
-        "publishedAt": "2026-12-19T20:56:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T21:10:03.533+08:00",
+    "fetchedAt": "2026-12-19T21:20:03.200+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T02:10:08.000+08:00"
+          "resetAt": "2026-12-20T02:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T21:10:07.432+08:00",
+      "fetchedAt": "2026-12-19T21:20:07.433+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T21:10:07.437+08:00",
+      "fetchedAt": "2026-12-19T21:20:07.440+08:00",
       "error": null
     }
   }
