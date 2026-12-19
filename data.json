@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T16:10:08.604+08:00",
+  "updatedAt": "2026-12-19T16:20:09.177+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 1.4,
+    "tempC": 1.3,
     "feelsLikeC": -3.1,
     "humidity": 100,
-    "windKph": 17.4,
+    "windKph": 16.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T16:10:08.605+08:00",
+    "observedAt": "2026-12-19T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T16:20:09.177+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "深圳设计博物馆正式挂牌 五展齐开呈现多元设计视野",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751602.shtml",
-        "publishedAt": "2026-12-19T15:49:21.000+08:00"
+        "title": "福建师范大学发布大千新文科大模型",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751605.shtml",
+        "publishedAt": "2026-12-19T16:13:25.000+08:00"
       },
       {
-        "title": "海南织密国际医疗配套服务网 为外国人来琼就医体检提供便利",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751601.shtml",
-        "publishedAt": "2026-12-19T15:48:19.000+08:00"
+        "title": "中尼选手齐聚博克拉 山野竞速龙舟竞渡",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751585.shtml",
+        "publishedAt": "2026-12-19T16:13:03.000+08:00"
       },
       {
-        "title": "亮相APEC会议周的岭南非遗展面向公众开放",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751596.shtml",
-        "publishedAt": "2026-12-19T15:46:29.000+08:00"
+        "title": "第九届郁达夫小说奖颁奖典礼在杭州富阳举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751603.shtml",
+        "publishedAt": "2026-12-19T16:11:39.000+08:00"
       },
       {
-        "title": "一习话丨“始终绷紧粮食安全这根弦”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751574.shtml",
-        "publishedAt": "2026-12-19T15:42:05.000+08:00"
+        "title": "居家检测结果到底准不准？如何读懂检测报告正确用药？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751612.shtml",
+        "publishedAt": "2026-12-19T16:09:47.000+08:00"
       },
       {
-        "title": "习近平总书记关切事｜沃野千里产业兴",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751572.shtml",
-        "publishedAt": "2026-12-19T15:41:45.000+08:00"
+        "title": "突发故障、烟雾弥漫！地铁火灾怎样逃生？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751611.shtml",
+        "publishedAt": "2026-12-19T16:07:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T16:10:03.101+08:00",
+    "fetchedAt": "2026-12-19T16:20:03.413+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 98,
+          "usedPct": 100,
           "resetAt": "2026-12-19T19:50:43.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T16:10:07.242+08:00",
+      "fetchedAt": "2026-12-19T16:20:07.857+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T16:10:07.249+08:00",
+      "fetchedAt": "2026-12-19T16:20:07.864+08:00",
       "error": null
     }
   }
