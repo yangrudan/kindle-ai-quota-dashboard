@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T23:30:10.587+08:00",
+  "updatedAt": "2026-12-19T23:40:09.410+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-19T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T23:30:10.587+08:00",
+    "fetchedAt": "2026-12-19T23:40:09.410+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
+        "publishedAt": "2026-12-19T23:27:24.000+08:00"
+      },
       {
         "title": "澳门特区政府公布2026年度授勋名单",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "借力冰雪盛会 走好赛旅融合绿色发展之路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml",
         "publishedAt": "2026-12-19T22:47:26.000+08:00"
-      },
-      {
-        "title": "7名军人在俄军方医院火灾中死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
-        "publishedAt": "2026-12-19T22:35:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T23:30:03.062+08:00",
+    "fetchedAt": "2026-12-19T23:40:03.133+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T04:30:10.000+08:00"
+          "resetAt": "2026-12-20T04:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T23:30:09.552+08:00",
+      "fetchedAt": "2026-12-19T23:40:08.124+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T23:30:09.559+08:00",
+      "fetchedAt": "2026-12-19T23:40:08.133+08:00",
       "error": null
     }
   }
