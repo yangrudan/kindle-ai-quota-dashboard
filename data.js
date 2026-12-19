@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T12:00:08.590+08:00",
+  "updatedAt": "2026-12-19T12:10:08.821+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T12:00:08.590+08:00",
+    "fetchedAt": "2026-12-19T12:10:08.821+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "陇深蓉台商母亲河畔共谋发展",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751517.shtml",
-        "publishedAt": "2026-12-19T11:55:31.000+08:00"
+        "title": "广东紧急调拨防寒保暖物资支援各地防御强冷空气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751528.shtml",
+        "publishedAt": "2026-12-19T12:06:11.000+08:00"
       },
       {
-        "title": "海南清洁能源国际创新联合会揭牌 共建清洁能源岛产业生态",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751516.shtml",
-        "publishedAt": "2026-12-19T11:54:45.000+08:00"
+        "title": "第十届粤港澳温州人大会聚温商之力 促大湾区发展",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751526.shtml",
+        "publishedAt": "2026-12-19T12:04:13.000+08:00"
       },
       {
-        "title": "新编赣剧《黄庭坚》南昌首演 千年文人风骨激荡舞台",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751515.shtml",
-        "publishedAt": "2026-12-19T11:54:09.000+08:00"
+        "title": "2026“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛楚雄站开幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751527.shtml",
+        "publishedAt": "2026-12-19T12:03:07.000+08:00"
       },
       {
-        "title": "山东济南：聊斋题材新编话剧《时痕渡》首演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751493.shtml",
-        "publishedAt": "2026-12-19T11:47:42.000+08:00"
+        "title": "新编赣剧《黄庭坚》在江西南昌首演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751524.shtml",
+        "publishedAt": "2026-12-19T12:03:05.000+08:00"
       },
       {
-        "title": "邵鸿会见中国新闻社社长陈陆军一行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751523.shtml",
-        "publishedAt": "2026-12-19T11:46:36.000+08:00"
+        "title": "2026黄埔马拉松12月27日鸣枪开跑",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751525.shtml",
+        "publishedAt": "2026-12-19T12:01:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T12:00:02.793+08:00",
+    "fetchedAt": "2026-12-19T12:10:03.445+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T17:00:07.000+08:00"
+          "resetAt": "2026-12-19T17:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 14,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T12:00:06.149+08:00",
+      "fetchedAt": "2026-12-19T12:10:07.796+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T12:00:06.153+08:00",
+      "fetchedAt": "2026-12-19T12:10:07.804+08:00",
       "error": null
     }
   }
