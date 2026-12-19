@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T17:10:09.543+08:00",
+  "updatedAt": "2026-12-19T17:20:08.398+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 1.1,
+    "tempC": 1,
     "feelsLikeC": -2.9,
     "humidity": 100,
-    "windKph": 13.5,
+    "windKph": 13.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T17:10:09.544+08:00",
+    "observedAt": "2026-12-19T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T17:20:08.398+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界人工智能合作组织进入实体化运行新阶段",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751645.shtml",
+        "publishedAt": "2026-12-19T17:12:01.000+08:00"
+      },
+      {
+        "title": "雪假连秋假，错峰游带动消费热",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751644.shtml",
+        "publishedAt": "2026-12-19T17:11:22.000+08:00"
+      },
       {
         "title": "首艘、首次、首台！本周多领域硬核成果上新",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751630.shtml",
@@ -33,19 +43,9 @@
         "title": "述评：和机器狗赛跑的孩子，跑出了什么？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751626.shtml",
         "publishedAt": "2026-12-19T16:55:39.000+08:00"
-      },
-      {
-        "title": "海南放大政策叠加效应 畅通外籍旅客出入境通道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751621.shtml",
-        "publishedAt": "2026-12-19T16:54:39.000+08:00"
-      },
-      {
-        "title": "东西问丨吴志良：为何唯有中华文明五千多年不断流？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
-        "publishedAt": "2026-12-19T16:49:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T17:10:03.026+08:00",
+    "fetchedAt": "2026-12-19T17:20:03.107+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T17:10:07.960+08:00",
+      "fetchedAt": "2026-12-19T17:20:07.167+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T17:10:07.969+08:00",
+      "fetchedAt": "2026-12-19T17:20:07.174+08:00",
       "error": null
     }
   }
