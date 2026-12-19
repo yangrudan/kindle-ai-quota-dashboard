@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T12:20:08.196+08:00",
+  "updatedAt": "2026-12-19T12:30:08.387+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 3.5,
-    "feelsLikeC": -0.3,
+    "tempC": 3.1,
+    "feelsLikeC": -0.7,
     "humidity": 99,
-    "windKph": 14.8,
+    "windKph": 14.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T12:20:08.197+08:00",
+    "observedAt": "2026-12-19T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T12:30:08.387+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "赛场扎根日常 冰雪融入城市",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751538.shtml",
+        "publishedAt": "2026-12-19T12:23:30.000+08:00"
+      },
+      {
+        "title": "原创红色情境歌舞剧《回眸》在广州上演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751522.shtml",
+        "publishedAt": "2026-12-19T12:22:24.000+08:00"
+      },
+      {
+        "title": "乌蒙山里的“生命接力”：农工党重庆市委会“地域+领域”组团式帮扶毕节纪实",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751535.shtml",
+        "publishedAt": "2026-12-19T12:19:12.000+08:00"
+      },
+      {
+        "title": "日本通过新版“安保三文件” 扩军野心绑架地区和平",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751537.shtml",
+        "publishedAt": "2026-12-19T12:18:12.000+08:00"
+      },
+      {
         "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751536.shtml",
         "publishedAt": "2026-12-19T12:16:10.000+08:00"
-      },
-      {
-        "title": "清花高速通过交工验收 计划12月27日开通",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751534.shtml",
-        "publishedAt": "2026-12-19T12:16:08.000+08:00"
-      },
-      {
-        "title": "成都院在藏七十年建成200余个重大工程 创100余项纪录",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751533.shtml",
-        "publishedAt": "2026-12-19T12:15:12.000+08:00"
-      },
-      {
-        "title": "湖北崇阳：冰雪封山，“马帮”踏冰送物资",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751532.shtml",
-        "publishedAt": "2026-12-19T12:13:58.000+08:00"
-      },
-      {
-        "title": "巴西将再赴华发行人民币债券",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml",
-        "publishedAt": "2026-12-19T12:10:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T12:20:02.715+08:00",
+    "fetchedAt": "2026-12-19T12:30:02.828+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T17:20:08.000+08:00"
+          "resetAt": "2026-12-19T17:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T12:20:06.950+08:00",
+      "fetchedAt": "2026-12-19T12:30:07.336+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T12:20:06.956+08:00",
+      "fetchedAt": "2026-12-19T12:30:07.341+08:00",
       "error": null
     }
   }
