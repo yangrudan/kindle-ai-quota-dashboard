@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T06:40:08.640+08:00",
+  "updatedAt": "2026-12-20T06:50:14.525+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0,
-    "feelsLikeC": -4.5,
+    "tempC": -0.1,
+    "feelsLikeC": -4.6,
     "humidity": 89,
-    "windKph": 14.3,
+    "windKph": 14.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T06:40:08.640+08:00",
+    "observedAt": "2026-12-20T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T06:50:14.526+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "土耳其发生5.5级地震 震源深度10千米",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
+        "publishedAt": "2026-12-20T06:38:45.000+08:00"
+      },
       {
         "title": "美国空军学院附近发生枪击案 致一名警察重伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "戒酒屡戒屡败，真的是“没毅力”吗？",
         "url": "https://www.chinanews.com.cn/life/2026/12-19/10751824.shtml",
         "publishedAt": "2026-12-19T23:48:03.000+08:00"
-      },
-      {
-        "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
-        "publishedAt": "2026-12-19T23:27:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T06:40:03.299+08:00",
+    "fetchedAt": "2026-12-20T06:50:03.390+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T11:40:08.000+08:00"
+          "resetAt": "2026-12-20T11:50:13.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T06:40:08.000+08:00"
+          "resetAt": "2026-12-27T06:50:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T06:40:07.523+08:00",
+      "fetchedAt": "2026-12-20T06:50:11.982+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T06:40:07.528+08:00",
+      "fetchedAt": "2026-12-20T06:50:11.989+08:00",
       "error": null
     }
   }
