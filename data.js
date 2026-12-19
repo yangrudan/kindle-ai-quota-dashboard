@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T17:40:08.792+08:00",
+  "updatedAt": "2026-12-19T17:50:08.025+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
     "tempC": 1,
-    "feelsLikeC": -3,
+    "feelsLikeC": -3.1,
     "humidity": 100,
-    "windKph": 13.8,
+    "windKph": 14.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T17:40:08.793+08:00",
+    "observedAt": "2026-12-19T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T17:50:08.025+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长沙城区迎2026年冬季首场降雪",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751607.shtml",
-        "publishedAt": "2026-12-19T17:17:03.000+08:00"
+        "title": "新疆兵团25条线路入选全国乡村旅游精品线路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751639.shtml",
+        "publishedAt": "2026-12-19T17:41:12.000+08:00"
       },
       {
-        "title": "世界人工智能合作组织进入实体化运行新阶段",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751645.shtml",
-        "publishedAt": "2026-12-19T17:12:01.000+08:00"
+        "title": "在浙江，残疾人这样叩开就业之门",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751637.shtml",
+        "publishedAt": "2026-12-19T17:39:48.000+08:00"
       },
       {
-        "title": "雪假连秋假，错峰游带动消费热",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751644.shtml",
-        "publishedAt": "2026-12-19T17:11:22.000+08:00"
+        "title": "述评：取舍之间，广西这场体育盛会留下什么？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751655.shtml",
+        "publishedAt": "2026-12-19T17:39:18.000+08:00"
       },
       {
-        "title": "首艘、首次、首台！本周多领域硬核成果上新",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751630.shtml",
-        "publishedAt": "2026-12-19T17:03:48.000+08:00"
+        "title": "全国越野滑雪青少年U系列赛固原站在泾源开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751636.shtml",
+        "publishedAt": "2026-12-19T17:38:58.000+08:00"
       },
       {
-        "title": "中华龙狮在印尼迎来新发展",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751531.shtml",
-        "publishedAt": "2026-12-19T16:56:30.000+08:00"
+        "title": "在AI短剧中“造梦” 残疾人在浙江打开就业新空间",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751665.shtml",
+        "publishedAt": "2026-12-19T17:38:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T17:40:03.352+08:00",
+    "fetchedAt": "2026-12-19T17:50:02.483+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T17:40:07.372+08:00",
+      "fetchedAt": "2026-12-19T17:50:07.084+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T17:40:07.381+08:00",
+      "fetchedAt": "2026-12-19T17:50:07.092+08:00",
       "error": null
     }
   }
