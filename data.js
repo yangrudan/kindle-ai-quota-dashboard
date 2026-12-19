@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T10:00:08.285+08:00",
+  "updatedAt": "2026-12-19T10:10:08.583+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.4,
     "feelsLikeC": 1.3,
-    "humidity": 95,
+    "humidity": 94,
     "windKph": 19.1,
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T10:00:08.285+08:00",
+    "fetchedAt": "2026-12-19T10:10:08.583+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "韩国首尔广场滑冰场正式开放",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214385.shtml",
-        "publishedAt": "2026-12-19T09:49:31.000+08:00"
+        "title": "视频画报｜习近平主席的G20峰会时间",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751465.shtml",
+        "publishedAt": "2026-12-19T10:03:32.000+08:00"
       },
       {
-        "title": "9200公里护栏难挡牛羊 哈萨克斯坦列车前11个月撞上动物762次",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751457.shtml",
-        "publishedAt": "2026-12-19T09:48:49.000+08:00"
+        "title": "强化重农意识 厚植爱农情怀 提高强农本领",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751475.shtml",
+        "publishedAt": "2026-12-19T10:02:52.000+08:00"
       },
       {
-        "title": "纪念黄纬禄院士诞辰110周年座谈会在北京举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751477.shtml",
-        "publishedAt": "2026-12-19T09:43:43.000+08:00"
+        "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751466.shtml",
+        "publishedAt": "2026-12-19T10:02:04.000+08:00"
       },
       {
-        "title": "最新天文研究：“伯利恒之星”或非天文现象",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751476.shtml",
-        "publishedAt": "2026-12-19T09:42:45.000+08:00"
+        "title": "中汽协会：吸取经验教训 持续提升汽车产品质量安全水平",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751484.shtml",
+        "publishedAt": "2026-12-19T10:00:50.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）松花湖畔画家村：一支画笔画出乡村增收新路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751479.shtml",
-        "publishedAt": "2026-12-19T09:41:02.000+08:00"
+        "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751464.shtml",
+        "publishedAt": "2026-12-19T09:57:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T10:00:02.681+08:00",
+    "fetchedAt": "2026-12-19T10:10:02.894+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T15:00:07.000+08:00"
+          "resetAt": "2026-12-19T15:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T10:00:06.676+08:00",
+      "fetchedAt": "2026-12-19T10:10:07.226+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T10:00:06.681+08:00",
+      "fetchedAt": "2026-12-19T10:10:07.234+08:00",
       "error": null
     }
   }
