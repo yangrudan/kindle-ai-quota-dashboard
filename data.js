@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T17:50:08.025+08:00",
+  "updatedAt": "2026-12-19T18:00:07.052+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 1,
     "feelsLikeC": -3.1,
     "humidity": 100,
-    "windKph": 14.2,
+    "windKph": 14.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T17:50:08.025+08:00",
+    "observedAt": "2026-12-19T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T18:00:07.052+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆兵团25条线路入选全国乡村旅游精品线路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751639.shtml",
-        "publishedAt": "2026-12-19T17:41:12.000+08:00"
+        "title": "湖北电力立体巡检守护高铁供电生命线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751660.shtml",
+        "publishedAt": "2026-12-19T17:51:07.000+08:00"
       },
       {
-        "title": "在浙江，残疾人这样叩开就业之门",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751637.shtml",
-        "publishedAt": "2026-12-19T17:39:48.000+08:00"
+        "title": "海南将以“免签+中转”拓展入境客源",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751656.shtml",
+        "publishedAt": "2026-12-19T17:50:27.000+08:00"
       },
       {
-        "title": "述评：取舍之间，广西这场体育盛会留下什么？",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751655.shtml",
-        "publishedAt": "2026-12-19T17:39:18.000+08:00"
+        "title": "滇泰“空中快线”再加密 昆明直飞泰国航班日均达15班",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751653.shtml",
+        "publishedAt": "2026-12-19T17:49:53.000+08:00"
       },
       {
-        "title": "全国越野滑雪青少年U系列赛固原站在泾源开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751636.shtml",
-        "publishedAt": "2026-12-19T17:38:58.000+08:00"
+        "title": "广西52支大学生队伍同台竞技 四足机器人“上岗”巡检",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-19/10751654.shtml",
+        "publishedAt": "2026-12-19T17:49:33.000+08:00"
       },
       {
-        "title": "在AI短剧中“造梦” 残疾人在浙江打开就业新空间",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751665.shtml",
-        "publishedAt": "2026-12-19T17:38:02.000+08:00"
+        "title": "机构预计2027年中国智能体市场规模将达337.4亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751652.shtml",
+        "publishedAt": "2026-12-19T17:47:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T17:50:02.483+08:00",
+    "fetchedAt": "2026-12-19T18:00:02.558+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T17:50:07.084+08:00",
+      "fetchedAt": "2026-12-19T18:00:05.718+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T17:50:07.092+08:00",
+      "fetchedAt": "2026-12-19T18:00:05.724+08:00",
       "error": null
     }
   }
