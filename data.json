@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:30:08.308+08:00",
+  "updatedAt": "2026-12-19T20:40:08.474+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T20:30:08.309+08:00",
+    "fetchedAt": "2026-12-19T20:40:08.475+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第二届辽宁“九九消费季”启动 活动覆盖数九寒天全周期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751740.shtml",
-        "publishedAt": "2026-12-19T20:25:49.000+08:00"
+        "title": "上海浦东持续构建人才创新生态 助力青年创新创业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751762.shtml",
+        "publishedAt": "2026-12-19T20:35:41.000+08:00"
       },
       {
-        "title": "围炉煮茶、关窗烧炭 消防提示：当心急性一氧化碳中毒",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751742.shtml",
-        "publishedAt": "2026-12-19T20:25:39.000+08:00"
+        "title": "草原上的“明星狗”：蒙古獒也有了自己的T台",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751761.shtml",
+        "publishedAt": "2026-12-19T20:35:27.000+08:00"
       },
       {
-        "title": "从取景地到第一出品方：四川电影如何撬动“主控支点”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751750.shtml",
-        "publishedAt": "2026-12-19T20:24:51.000+08:00"
+        "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751760.shtml",
+        "publishedAt": "2026-12-19T20:34:43.000+08:00"
       },
       {
-        "title": "喜剧院线电影《功夫烧烤》在深圳沙井金蚝节上启动",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751752.shtml",
-        "publishedAt": "2026-12-19T20:24:25.000+08:00"
+        "title": "湖北十堰水源地绿色农产品在北京展销",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751758.shtml",
+        "publishedAt": "2026-12-19T20:34:07.000+08:00"
       },
       {
-        "title": "全球洞察丨瑞典学者：中国践行大国担当 推动与各国互利共赢",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751683.shtml",
-        "publishedAt": "2026-12-19T20:22:57.000+08:00"
+        "title": "在北回归线上的小城墨江，“烤”出一个暖冬",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751759.shtml",
+        "publishedAt": "2026-12-19T20:33:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T20:30:02.865+08:00",
+    "fetchedAt": "2026-12-19T20:40:03.179+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T01:30:08.000+08:00"
+          "resetAt": "2026-12-20T01:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:30:07.401+08:00",
+      "fetchedAt": "2026-12-19T20:40:07.330+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T20:30:07.406+08:00",
+      "fetchedAt": "2026-12-19T20:40:07.336+08:00",
       "error": null
     }
   }
