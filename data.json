@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T09:40:08.467+08:00",
+  "updatedAt": "2026-12-19T09:50:08.874+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.5,
-    "feelsLikeC": 1.5,
-    "humidity": 96,
-    "windKph": 18.8,
+    "feelsLikeC": 1.4,
+    "humidity": 95,
+    "windKph": 19.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T09:40:08.467+08:00",
+    "observedAt": "2026-12-19T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T09:50:08.874+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广东民族乐团《南风雅乐——湾区花正红》民族管弦音乐会在乌鲁木齐上演",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751458.shtml",
-        "publishedAt": "2026-12-19T09:32:46.000+08:00"
+        "title": "纪念黄纬禄院士诞辰110周年座谈会在北京举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751477.shtml",
+        "publishedAt": "2026-12-19T09:43:43.000+08:00"
       },
       {
-        "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
-        "publishedAt": "2026-12-19T09:27:24.000+08:00"
+        "title": "最新天文研究：“伯利恒之星”或非天文现象",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751476.shtml",
+        "publishedAt": "2026-12-19T09:42:45.000+08:00"
       },
       {
-        "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
-        "publishedAt": "2026-12-19T09:19:29.000+08:00"
+        "title": "（乡村行·看振兴）松花湖畔画家村：一支画笔画出乡村增收新路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751479.shtml",
+        "publishedAt": "2026-12-19T09:41:02.000+08:00"
       },
       {
-        "title": "CBA常规赛：上海久事队战胜南京同曦宙光队",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751459.shtml",
-        "publishedAt": "2026-12-19T09:18:59.000+08:00"
+        "title": "中国成功发射遥感五十号05星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml",
+        "publishedAt": "2026-12-19T09:38:22.000+08:00"
       },
       {
-        "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml",
-        "publishedAt": "2026-12-19T09:18:15.000+08:00"
+        "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml",
+        "publishedAt": "2026-12-19T09:37:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T09:40:02.679+08:00",
+    "fetchedAt": "2026-12-19T09:50:03.122+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T14:40:08.000+08:00"
+          "resetAt": "2026-12-19T14:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T09:40:07.117+08:00",
+      "fetchedAt": "2026-12-19T09:50:07.607+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T09:40:07.124+08:00",
+      "fetchedAt": "2026-12-19T09:50:07.612+08:00",
       "error": null
     }
   }
