@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T18:50:08.951+08:00",
+  "updatedAt": "2026-12-19T19:00:07.800+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 15,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T18:50:08.951+08:00",
+    "observedAt": "2026-12-19T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T19:00:07.800+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京丽泽城市航站楼即将实现主体结构封顶",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214406.shtml",
-        "publishedAt": "2026-12-19T18:39:58.000+08:00"
+        "title": "从“十年磨一种”到“三年出好种”，藏粮于技端牢中国饭碗",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751702.shtml",
+        "publishedAt": "2026-12-19T18:51:07.000+08:00"
       },
       {
-        "title": "送公益体育课进校园 湖南社会体育指导员助力青少年健身",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751694.shtml",
-        "publishedAt": "2026-12-19T18:31:38.000+08:00"
+        "title": "广东水利系统多举措部署防御工作 应对低温冰冻天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751697.shtml",
+        "publishedAt": "2026-12-19T18:48:35.000+08:00"
       },
       {
-        "title": "云南康养大学联盟在大理大学成立",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751692.shtml",
-        "publishedAt": "2026-12-19T18:31:02.000+08:00"
+        "title": "日本将建大型军事基地 扩军野心嵌入地方经济产业链条",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751700.shtml",
+        "publishedAt": "2026-12-19T18:48:23.000+08:00"
       },
       {
-        "title": "大幅修改“安保三文件”，推动引进核动力潜艇，东京再轰“历史倒车”油门",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751696.shtml",
-        "publishedAt": "2026-12-19T18:30:01.000+08:00"
+        "title": "心相近｜跨越大洋，感受中美青春之约的暖流",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751641.shtml",
+        "publishedAt": "2026-12-19T18:46:32.000+08:00"
       },
       {
-        "title": "日本通过新版“安保三文件” 专家称将影响亚洲安全格局",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751689.shtml",
-        "publishedAt": "2026-12-19T18:25:51.000+08:00"
+        "title": "中国是维护世界稳定繁荣的中坚力量",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751634.shtml",
+        "publishedAt": "2026-12-19T18:46:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T18:50:03.114+08:00",
+    "fetchedAt": "2026-12-19T19:00:02.427+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T18:50:07.713+08:00",
+      "fetchedAt": "2026-12-19T19:00:06.317+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T18:50:07.720+08:00",
+      "fetchedAt": "2026-12-19T19:00:06.324+08:00",
       "error": null
     }
   }
