@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T07:10:09.496+08:00",
+  "updatedAt": "2026-12-20T07:20:09.950+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.1,
+    "tempC": -0.2,
     "feelsLikeC": -4.7,
     "humidity": 89,
     "windKph": 14.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T07:10:09.496+08:00",
+    "observedAt": "2026-12-20T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T07:20:09.950+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月20日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751832.shtml",
+        "publishedAt": "2026-12-20T07:13:38.000+08:00"
+      },
+      {
+        "title": "正牌官网也会藏“毒”？国家安全部提示",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml",
+        "publishedAt": "2026-12-20T07:10:15.000+08:00"
+      },
       {
         "title": "直播：2026广州马拉松赛",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751830.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "土耳其发生5.5级地震 震源深度10千米",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
         "publishedAt": "2026-12-20T06:38:45.000+08:00"
-      },
-      {
-        "title": "美国空军学院附近发生枪击案 致一名警察重伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
-        "publishedAt": "2026-12-20T06:32:13.000+08:00"
-      },
-      {
-        "title": "美军在东太平洋打击一艘所谓“贩毒船”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
-        "publishedAt": "2026-12-20T06:28:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T07:10:03.091+08:00",
+    "fetchedAt": "2026-12-20T07:20:03.700+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T12:10:09.000+08:00"
+          "resetAt": "2026-12-20T12:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T07:10:09.000+08:00"
+          "resetAt": "2026-12-27T07:20:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T07:10:07.327+08:00",
+      "fetchedAt": "2026-12-20T07:20:08.621+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T07:10:07.333+08:00",
+      "fetchedAt": "2026-12-20T07:20:08.626+08:00",
       "error": null
     }
   }
