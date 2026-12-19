@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T08:50:07.528+08:00",
+  "updatedAt": "2026-12-19T09:00:07.637+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 5.7,
-    "feelsLikeC": 1.9,
+    "tempC": 5.6,
+    "feelsLikeC": 1.8,
     "humidity": 96,
-    "windKph": 17.8,
+    "windKph": 18.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T08:50:07.528+08:00",
+    "observedAt": "2026-12-19T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T09:00:07.637+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751463.shtml",
-        "publishedAt": "2026-12-19T08:46:39.000+08:00"
+        "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml",
+        "publishedAt": "2026-12-19T08:58:32.000+08:00"
       },
       {
-        "title": "感冒后别大意！警惕“偷袭”心脏的急症",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751455.shtml",
-        "publishedAt": "2026-12-19T08:40:02.000+08:00"
+        "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
+        "publishedAt": "2026-12-19T08:54:51.000+08:00"
       },
       {
-        "title": "“剧宿”火了！住酒店还能当演员？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml",
-        "publishedAt": "2026-12-19T08:34:38.000+08:00"
+        "title": "2026年全国县域足球冠军赛在广西贵港启幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
+        "publishedAt": "2026-12-19T08:50:53.000+08:00"
       },
       {
-        "title": "孩子得了流感，抗病毒药什么时候吃、吃多久？家长要记清这几个关键点",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-19/10751453.shtml",
-        "publishedAt": "2026-12-19T08:27:38.000+08:00"
+        "title": "封关一年，中外学者建言海南自贸港提速开放",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
+        "publishedAt": "2026-12-19T08:49:31.000+08:00"
       },
       {
-        "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
-        "publishedAt": "2026-12-19T07:28:22.000+08:00"
+        "title": "广西81条线路覆冰 电网维持三级应急响应抗冰保供电",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751456.shtml",
+        "publishedAt": "2026-12-19T08:48:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T08:50:03.079+08:00",
+    "fetchedAt": "2026-12-19T09:00:03.286+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T13:50:07.000+08:00"
+          "resetAt": "2026-12-19T14:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T08:50:06.280+08:00",
+      "fetchedAt": "2026-12-19T09:00:06.598+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T08:50:06.287+08:00",
+      "fetchedAt": "2026-12-19T09:00:06.605+08:00",
       "error": null
     }
   }
