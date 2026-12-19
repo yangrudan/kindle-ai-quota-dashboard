@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:30:09.461+08:00",
+  "updatedAt": "2026-12-19T10:40:08.692+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T10:30:09.461+08:00",
+    "fetchedAt": "2026-12-19T10:40:08.692+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本扩武狂飙背后不散的“兴亚”幽魂",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751496.shtml",
+        "publishedAt": "2026-12-19T10:36:06.000+08:00"
+      },
+      {
+        "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751490.shtml",
+        "publishedAt": "2026-12-19T10:31:26.000+08:00"
+      },
       {
         "title": "业委会被判侵权 诉讼费该谁出？律师解答",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751488.shtml",
@@ -33,19 +43,9 @@
         "title": "“四海共冀 强省有我”专家助企燕赵行（张家口站）活动举行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751482.shtml",
         "publishedAt": "2026-12-19T10:08:46.000+08:00"
-      },
-      {
-        "title": "研发先讲用户，体验重于参数：跨界共鸣背后看中国制造的“美的”新解法",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751485.shtml",
-        "publishedAt": "2026-12-19T10:07:52.000+08:00"
-      },
-      {
-        "title": "视频画报｜习近平主席的G20峰会时间",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751465.shtml",
-        "publishedAt": "2026-12-19T10:03:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T10:30:03.454+08:00",
+    "fetchedAt": "2026-12-19T10:40:02.999+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T15:30:08.000+08:00"
+          "resetAt": "2026-12-19T15:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T10:30:07.725+08:00",
+      "fetchedAt": "2026-12-19T10:40:07.727+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T10:30:07.734+08:00",
+      "fetchedAt": "2026-12-19T10:40:07.736+08:00",
       "error": null
     }
   }
