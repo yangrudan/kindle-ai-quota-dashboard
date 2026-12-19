@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T11:40:09.037+08:00",
+  "updatedAt": "2026-12-19T11:50:08.131+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.4,
-    "feelsLikeC": 0.5,
+    "tempC": 4.1,
+    "feelsLikeC": 0.3,
     "humidity": 97,
-    "windKph": 17,
+    "windKph": 16.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T11:40:09.038+08:00",
+    "observedAt": "2026-12-19T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T11:50:08.131+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751518.shtml",
+        "publishedAt": "2026-12-19T11:38:04.000+08:00"
+      },
       {
         "title": "持续筑牢发展基础，推动农业农村现代化",
         "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751508.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2027年全国硕士研究生招生考试初试开考",
         "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751499.shtml",
         "publishedAt": "2026-12-19T11:21:27.000+08:00"
-      },
-      {
-        "title": "【最华人】一手握针，一手执笔 他在迪拜既疗愈身体也抚慰人心",
-        "url": "http://www.chinanews.com.cn/hr/shipin/2026/12-19/news1078409.shtml",
-        "publishedAt": "2026-12-19T11:19:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T11:40:02.852+08:00",
+    "fetchedAt": "2026-12-19T11:50:02.911+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T16:40:08.000+08:00"
+          "resetAt": "2026-12-19T16:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T11:40:07.557+08:00",
+      "fetchedAt": "2026-12-19T11:50:07.079+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T11:40:07.562+08:00",
+      "fetchedAt": "2026-12-19T11:50:07.085+08:00",
       "error": null
     }
   }
