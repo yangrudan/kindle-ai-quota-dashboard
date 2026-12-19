@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T22:20:10.192+08:00",
+  "updatedAt": "2026-12-19T22:30:07.602+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
-    "tempC": 1,
-    "feelsLikeC": -3.2,
-    "humidity": 97,
-    "windKph": 14.4,
+    "tempC": 0.9,
+    "feelsLikeC": -3.3,
+    "humidity": 98,
+    "windKph": 15.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T22:20:10.192+08:00",
+    "observedAt": "2026-12-19T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-19T22:30:07.603+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
+        "publishedAt": "2026-12-19T22:26:44.000+08:00"
+      },
+      {
+        "title": "怒江大峡谷多民族共庆千年“阔时”节",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751809.shtml",
+        "publishedAt": "2026-12-19T22:26:30.000+08:00"
+      },
+      {
+        "title": "中外专家共议具身智能落地“最后一公里”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+        "publishedAt": "2026-12-19T22:21:06.000+08:00"
+      },
+      {
+        "title": "中国建成世界最大规模强流质子超导直线加速器",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+        "publishedAt": "2026-12-19T22:21:02.000+08:00"
+      },
+      {
         "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
         "publishedAt": "2026-12-19T22:12:29.000+08:00"
-      },
-      {
-        "title": "持续筑牢农业农村发展基础",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
-        "publishedAt": "2026-12-19T22:12:11.000+08:00"
-      },
-      {
-        "title": "风雪山路间，救灾物资接力向前",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
-        "publishedAt": "2026-12-19T21:49:56.000+08:00"
-      },
-      {
-        "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
-        "publishedAt": "2026-12-19T21:47:38.000+08:00"
-      },
-      {
-        "title": "战略引领，2026年中美元首互动的重要时刻",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
-        "publishedAt": "2026-12-19T21:34:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T22:20:03.626+08:00",
+    "fetchedAt": "2026-12-19T22:30:03.331+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T03:20:09.000+08:00"
+          "resetAt": "2026-12-20T03:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T22:20:08.239+08:00",
+      "fetchedAt": "2026-12-19T22:30:06.591+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T22:20:08.245+08:00",
+      "fetchedAt": "2026-12-19T22:30:06.598+08:00",
       "error": null
     }
   }
