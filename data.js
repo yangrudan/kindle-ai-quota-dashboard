@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T22:50:08.887+08:00",
+  "updatedAt": "2026-12-19T23:00:09.356+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
     "tempC": 0.9,
-    "feelsLikeC": -3.4,
-    "humidity": 98,
-    "windKph": 15.5,
+    "feelsLikeC": -3.5,
+    "humidity": 97,
+    "windKph": 15.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T22:50:08.887+08:00",
+    "observedAt": "2026-12-19T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T23:00:09.357+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "澳门特区政府公布2026年度授勋名单",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
+        "publishedAt": "2026-12-19T22:56:58.000+08:00"
+      },
+      {
+        "title": "今天，我们为什么需要社区景点？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
+        "publishedAt": "2026-12-19T22:54:22.000+08:00"
+      },
       {
         "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "7名军人在俄军方医院火灾中死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
         "publishedAt": "2026-12-19T22:35:13.000+08:00"
-      },
-      {
-        "title": "解读中央经济工作会议：进出口增长如何延续？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
-        "publishedAt": "2026-12-19T22:33:47.000+08:00"
-      },
-      {
-        "title": "第七届庐山国际爱情电影周开幕 近50部中外影片集中展映",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751806.shtml",
-        "publishedAt": "2026-12-19T22:26:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T22:50:03.675+08:00",
+    "fetchedAt": "2026-12-19T23:00:02.978+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T03:50:08.000+08:00"
+          "resetAt": "2026-12-20T04:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T22:50:07.862+08:00",
+      "fetchedAt": "2026-12-19T23:00:07.819+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T22:50:07.867+08:00",
+      "fetchedAt": "2026-12-19T23:00:07.829+08:00",
       "error": null
     }
   }
