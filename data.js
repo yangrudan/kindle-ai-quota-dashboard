@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T10:40:08.692+08:00",
+  "updatedAt": "2026-12-19T10:50:08.617+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5,
     "feelsLikeC": 0.9,
-    "humidity": 96,
-    "windKph": 19.1,
+    "humidity": 95,
+    "windKph": 18.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T10:40:08.692+08:00",
+    "observedAt": "2026-12-19T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T10:50:08.617+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日政府拟2027财年决定是否引进核潜艇 民间质疑",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751502.shtml",
+        "publishedAt": "2026-12-19T10:45:46.000+08:00"
+      },
+      {
+        "title": "11月份国家铁路日均装车数突破20万 创历史新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751501.shtml",
+        "publishedAt": "2026-12-19T10:43:32.000+08:00"
+      },
       {
         "title": "日本扩武狂飙背后不散的“兴亚”幽魂",
         "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751496.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "业委会被判侵权 诉讼费该谁出？律师解答",
         "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751488.shtml",
         "publishedAt": "2026-12-19T10:27:25.000+08:00"
-      },
-      {
-        "title": "感受科技惠民成果 携手共促发展 各国代表点赞这个研修班",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751487.shtml",
-        "publishedAt": "2026-12-19T10:25:43.000+08:00"
-      },
-      {
-        "title": "“四海共冀 强省有我”专家助企燕赵行（张家口站）活动举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751482.shtml",
-        "publishedAt": "2026-12-19T10:08:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T10:40:02.999+08:00",
+    "fetchedAt": "2026-12-19T10:50:03.333+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T15:40:08.000+08:00"
+          "resetAt": "2026-12-19T15:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T10:40:07.727+08:00",
+      "fetchedAt": "2026-12-19T10:50:07.300+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T10:40:07.736+08:00",
+      "fetchedAt": "2026-12-19T10:50:07.308+08:00",
       "error": null
     }
   }
