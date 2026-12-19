@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:30:11.506+08:00",
+  "updatedAt": "2026-12-20T06:40:08.640+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T06:30:11.506+08:00",
+    "fetchedAt": "2026-12-20T06:40:08.640+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美国空军学院附近发生枪击案 致一名警察重伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
+        "publishedAt": "2026-12-20T06:32:13.000+08:00"
+      },
+      {
+        "title": "美军在东太平洋打击一艘所谓“贩毒船”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
+        "publishedAt": "2026-12-20T06:28:25.000+08:00"
+      },
       {
         "title": "中国男子冰球职业联赛（沈阳站）开幕",
         "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
@@ -33,19 +43,9 @@
         "title": "“2027立春除夕春节连一块了”上热搜 专家称不罕见",
         "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751823.shtml",
         "publishedAt": "2026-12-19T23:27:24.000+08:00"
-      },
-      {
-        "title": "澳门特区政府公布2026年度授勋名单",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751822.shtml",
-        "publishedAt": "2026-12-19T22:56:58.000+08:00"
-      },
-      {
-        "title": "今天，我们为什么需要社区景点？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
-        "publishedAt": "2026-12-19T22:54:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T06:30:04.505+08:00",
+    "fetchedAt": "2026-12-20T06:40:03.299+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T11:30:11.000+08:00"
+          "resetAt": "2026-12-20T11:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T06:30:11.000+08:00"
+          "resetAt": "2026-12-27T06:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T06:30:10.503+08:00",
+      "fetchedAt": "2026-12-20T06:40:07.523+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T06:30:10.512+08:00",
+      "fetchedAt": "2026-12-20T06:40:07.528+08:00",
       "error": null
     }
   }
