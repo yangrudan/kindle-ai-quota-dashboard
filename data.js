@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T15:10:07.770+08:00",
+  "updatedAt": "2026-12-19T15:20:09.142+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
     "iconKey": "snow",
     "tempC": 1.6,
-    "feelsLikeC": -2.4,
+    "feelsLikeC": -2.6,
     "humidity": 100,
-    "windKph": 15.1,
+    "windKph": 15.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-19T15:10:07.770+08:00",
+    "observedAt": "2026-12-19T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-19T15:20:09.142+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "天地之中再起“武林风” 2000余名“武林高手”河南郑州以武会友",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751583.shtml",
+        "publishedAt": "2026-12-19T15:11:21.000+08:00"
+      },
+      {
+        "title": "国家图书馆中餐知识库上线试运行：收藏近2万种文献、5000余分钟影像",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751582.shtml",
+        "publishedAt": "2026-12-19T15:09:39.000+08:00"
+      },
+      {
+        "title": "游客密云水库畔观冬日“北京的海”",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-19/1214394.shtml",
+        "publishedAt": "2026-12-19T15:09:38.000+08:00"
+      },
       {
         "title": "台青聚大江论坛：发挥所长 顺势而为",
         "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751577.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "海南自贸港6项出入境新政落地 口岸通关“快上加快”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751576.shtml",
         "publishedAt": "2026-12-19T14:29:52.000+08:00"
-      },
-      {
-        "title": "抛弃战后和平承诺，日本新版“安保三文件”为新型军国主义招魂",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751573.shtml",
-        "publishedAt": "2026-12-19T14:19:20.000+08:00"
-      },
-      {
-        "title": "“晒回本账单”刷屏社交平台 临近岁末，你的游园年卡回本了吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751571.shtml",
-        "publishedAt": "2026-12-19T14:13:07.000+08:00"
-      },
-      {
-        "title": "从“别麻烦人”到“我需要你”：大学生如何建立友谊网",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-19/10751565.shtml",
-        "publishedAt": "2026-12-19T14:06:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T15:10:02.503+08:00",
+    "fetchedAt": "2026-12-19T15:20:03.594+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 24,
+          "usedPct": 40,
           "resetAt": "2026-12-19T19:50:43.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 17,
-          "resetAt": "2026-12-25T09:19:36.000+08:00"
+          "usedPct": 20,
+          "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T15:10:06.664+08:00",
+      "fetchedAt": "2026-12-19T15:20:07.859+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T15:10:06.670+08:00",
+      "fetchedAt": "2026-12-19T15:20:07.866+08:00",
       "error": null
     }
   }
