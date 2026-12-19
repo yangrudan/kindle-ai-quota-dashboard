@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T11:50:08.131+08:00",
+  "updatedAt": "2026-12-19T12:00:08.590+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 4.1,
-    "feelsLikeC": 0.3,
-    "humidity": 97,
-    "windKph": 16.1,
+    "tempC": 3.8,
+    "feelsLikeC": 0,
+    "humidity": 98,
+    "windKph": 15.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-19T11:50:08.131+08:00",
+    "observedAt": "2026-12-19T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-19T12:00:08.590+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国务院食安办等四部门约谈哈尔滨市人民政府主要负责人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751518.shtml",
-        "publishedAt": "2026-12-19T11:38:04.000+08:00"
+        "title": "陇深蓉台商母亲河畔共谋发展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751517.shtml",
+        "publishedAt": "2026-12-19T11:55:31.000+08:00"
       },
       {
-        "title": "持续筑牢发展基础，推动农业农村现代化",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-19/10751508.shtml",
-        "publishedAt": "2026-12-19T11:35:05.000+08:00"
+        "title": "海南清洁能源国际创新联合会揭牌 共建清洁能源岛产业生态",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751516.shtml",
+        "publishedAt": "2026-12-19T11:54:45.000+08:00"
       },
       {
-        "title": "2027年全国硕士研究生招生考试初试开考 合肥考生冒雪赴考",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751498.shtml",
-        "publishedAt": "2026-12-19T11:30:15.000+08:00"
+        "title": "新编赣剧《黄庭坚》南昌首演 千年文人风骨激荡舞台",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751515.shtml",
+        "publishedAt": "2026-12-19T11:54:09.000+08:00"
       },
       {
-        "title": "直击救援一线｜谢家岔村首批受灾群众入住板房 生活秩序逐步恢复",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751514.shtml",
-        "publishedAt": "2026-12-19T11:27:41.000+08:00"
+        "title": "山东济南：聊斋题材新编话剧《时痕渡》首演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751493.shtml",
+        "publishedAt": "2026-12-19T11:47:42.000+08:00"
       },
       {
-        "title": "2027年全国硕士研究生招生考试初试开考",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751499.shtml",
-        "publishedAt": "2026-12-19T11:21:27.000+08:00"
+        "title": "邵鸿会见中国新闻社社长陈陆军一行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-19/10751523.shtml",
+        "publishedAt": "2026-12-19T11:46:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T11:50:02.911+08:00",
+    "fetchedAt": "2026-12-19T12:00:02.793+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T16:50:08.000+08:00"
+          "resetAt": "2026-12-19T17:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T11:50:07.079+08:00",
+      "fetchedAt": "2026-12-19T12:00:06.149+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T11:50:07.085+08:00",
+      "fetchedAt": "2026-12-19T12:00:06.153+08:00",
       "error": null
     }
   }
