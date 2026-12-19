@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T19:40:07.550+08:00",
+  "updatedAt": "2026-12-19T19:50:07.823+08:00",
   "weather": {
     "ok": true,
     "description": "雪",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 1,
     "feelsLikeC": -3.1,
     "humidity": 99,
-    "windKph": 14.8,
+    "windKph": 14.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-19T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-19T19:40:07.550+08:00",
+    "observedAt": "2026-12-19T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-19T19:50:07.823+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "办好普惠民生实事 江西南昌打造“幸福之城”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751717.shtml",
-        "publishedAt": "2026-12-19T19:23:47.000+08:00"
+        "title": "第十三届海峡两岸老少书画交流活动在厦门举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751727.shtml",
+        "publishedAt": "2026-12-19T19:42:12.000+08:00"
       },
       {
-        "title": "内蒙古锡林郭勒第四届冬季蒙古马超级联赛迎总决赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751716.shtml",
-        "publishedAt": "2026-12-19T19:18:22.000+08:00"
+        "title": "“第十三届大江论坛·2026两岸文化出版对话交流活动”在北京举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751723.shtml",
+        "publishedAt": "2026-12-19T19:41:32.000+08:00"
       },
       {
-        "title": "山货出山、订单翻番：粤北韶关“村村通”让邮路变富路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751715.shtml",
-        "publishedAt": "2026-12-19T19:15:18.000+08:00"
+        "title": "蝴蝶“飞过”二十年：一座江南古镇的文脉保护实践",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751725.shtml",
+        "publishedAt": "2026-12-19T19:41:26.000+08:00"
       },
       {
-        "title": "第九届“紫荆杯”两岸暨港澳青少年书画大赛在香港启动",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-19/10751712.shtml",
-        "publishedAt": "2026-12-19T19:14:28.000+08:00"
+        "title": "广东制造业优化升级：“老树”如何迸发新芽？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751722.shtml",
+        "publishedAt": "2026-12-19T19:40:08.000+08:00"
       },
       {
-        "title": "湖南长沙县、长沙经开区赴深圳招引先进制造项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751718.shtml",
-        "publishedAt": "2026-12-19T19:14:20.000+08:00"
+        "title": "海南自贸港封关一年：封关展新程 开放向未来",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751729.shtml",
+        "publishedAt": "2026-12-19T19:37:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T19:40:02.547+08:00",
+    "fetchedAt": "2026-12-19T19:50:02.948+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 29,
-          "resetAt": "2026-12-25T09:19:35.000+08:00"
+          "resetAt": "2026-12-25T09:19:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T19:40:06.338+08:00",
+      "fetchedAt": "2026-12-19T19:50:06.809+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T19:40:06.345+08:00",
+      "fetchedAt": "2026-12-19T19:50:06.818+08:00",
       "error": null
     }
   }
