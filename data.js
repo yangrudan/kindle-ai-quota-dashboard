@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T09:20:08.978+08:00",
+  "updatedAt": "2026-12-19T09:30:18.023+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-19T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-19T09:20:08.979+08:00",
+    "fetchedAt": "2026-12-19T09:30:18.023+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
+        "publishedAt": "2026-12-19T09:19:29.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：上海久事队战胜南京同曦宙光队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-19/10751459.shtml",
+        "publishedAt": "2026-12-19T09:18:59.000+08:00"
+      },
+      {
+        "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml",
+        "publishedAt": "2026-12-19T09:18:15.000+08:00"
+      },
+      {
+        "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml",
+        "publishedAt": "2026-12-19T09:14:57.000+08:00"
+      },
+      {
         "title": "印尼日惹崇德三语国民学校孔子课堂揭牌",
         "url": "https://www.chinanews.com.cn/hr/2026/12-19/10751470.shtml",
         "publishedAt": "2026-12-19T09:10:12.000+08:00"
-      },
-      {
-        "title": "尊界V800汽车制动踏板总成支架断裂问题调查情况公布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751469.shtml",
-        "publishedAt": "2026-12-19T09:00:42.000+08:00"
-      },
-      {
-        "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml",
-        "publishedAt": "2026-12-19T08:58:32.000+08:00"
-      },
-      {
-        "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml",
-        "publishedAt": "2026-12-19T08:54:51.000+08:00"
-      },
-      {
-        "title": "2026年全国县域足球冠军赛在广西贵港启幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
-        "publishedAt": "2026-12-19T08:50:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-19T09:20:03.473+08:00",
+    "fetchedAt": "2026-12-19T09:30:12.539+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-19T14:20:09.000+08:00"
+          "resetAt": "2026-12-19T14:30:17.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-25T09:19:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T09:20:07.916+08:00",
+      "fetchedAt": "2026-12-19T09:30:16.754+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-19T09:20:07.925+08:00",
+      "fetchedAt": "2026-12-19T09:30:16.762+08:00",
       "error": null
     }
   }
