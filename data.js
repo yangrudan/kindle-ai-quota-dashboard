@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T17:50:10.057+08:00",
+  "updatedAt": "2026-12-20T18:00:09.186+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.5,
-    "feelsLikeC": -3.6,
-    "humidity": 73,
+    "tempC": 0.3,
+    "feelsLikeC": -3.8,
+    "humidity": 74,
     "windKph": 10.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T17:50:10.057+08:00",
+    "observedAt": "2026-12-20T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T18:00:09.187+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "两岸名家迎新水墨画联展在台北开幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752025.shtml",
+        "publishedAt": "2026-12-20T17:50:52.000+08:00"
+      },
+      {
+        "title": "天津：2030年人均体育场地面积达3.5平方米以上",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752024.shtml",
+        "publishedAt": "2026-12-20T17:49:12.000+08:00"
+      },
       {
         "title": "甘肃会宁震区：昼夜清障拓路 板房进村到位",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752020.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2026南宁马拉松鸣枪开赛",
         "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752018.shtml",
         "publishedAt": "2026-12-20T17:41:09.000+08:00"
-      },
-      {
-        "title": "中央气象台：近期中东部地区低温雨雪冰冻过程为近两年最强",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752017.shtml",
-        "publishedAt": "2026-12-20T17:35:29.000+08:00"
-      },
-      {
-        "title": "“柬埔寨制造”出海谋求新身价",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752009.shtml",
-        "publishedAt": "2026-12-20T17:27:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T17:50:03.638+08:00",
+    "fetchedAt": "2026-12-20T18:00:02.896+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T22:50:09.000+08:00"
+          "resetAt": "2026-12-20T23:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T17:50:09.000+08:00"
+          "resetAt": "2026-12-27T18:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T17:50:08.700+08:00",
+      "fetchedAt": "2026-12-20T18:00:08.009+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T17:50:08.704+08:00",
+      "fetchedAt": "2026-12-20T18:00:08.014+08:00",
       "error": null
     }
   }
