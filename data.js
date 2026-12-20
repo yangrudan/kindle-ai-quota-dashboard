@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T12:20:08.900+08:00",
+  "updatedAt": "2026-12-20T12:30:07.790+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.2,
-    "feelsLikeC": -2.1,
-    "humidity": 71,
-    "windKph": 15,
+    "tempC": 2.3,
+    "feelsLikeC": -2,
+    "humidity": 70,
+    "windKph": 14.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T12:20:08.900+08:00",
+    "observedAt": "2026-12-20T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T12:30:07.791+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751914.shtml",
+        "publishedAt": "2026-12-20T12:26:55.000+08:00"
+      },
+      {
+        "title": "兰州17年冬至有约：一碗饺子情暖空巢老人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751904.shtml",
+        "publishedAt": "2026-12-20T12:21:09.000+08:00"
+      },
+      {
+        "title": "“白海豚杯”网络文学大赛在广西北海揭晓16部获奖作品",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751908.shtml",
+        "publishedAt": "2026-12-20T12:21:05.000+08:00"
+      },
       {
         "title": "中通快递全面自查自纠 暂停涉事网店国际业务",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "评论：厦金共用一座机场，何乐不为？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751897.shtml",
         "publishedAt": "2026-12-20T12:07:44.000+08:00"
-      },
-      {
-        "title": "朱杨柱连续在轨突破200天 神二十四乘组在轨工作顺利",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751905.shtml",
-        "publishedAt": "2026-12-20T12:06:30.000+08:00"
-      },
-      {
-        "title": "也门胡塞武装称将袭击沙特所有红海港口",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
-        "publishedAt": "2026-12-20T12:05:42.000+08:00"
-      },
-      {
-        "title": "2026广州马拉松赛鸣枪开跑",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214461.shtml",
-        "publishedAt": "2026-12-20T12:04:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T12:20:03.385+08:00",
+    "fetchedAt": "2026-12-20T12:30:02.761+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T17:20:08.000+08:00"
+          "resetAt": "2026-12-20T17:30:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T12:20:08.000+08:00"
+          "resetAt": "2026-12-27T12:30:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T12:20:07.500+08:00",
+      "fetchedAt": "2026-12-20T12:30:06.861+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T12:20:07.506+08:00",
+      "fetchedAt": "2026-12-20T12:30:06.868+08:00",
       "error": null
     }
   }
