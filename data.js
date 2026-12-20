@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T20:40:08.616+08:00",
+  "updatedAt": "2026-12-20T20:50:09.120+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.8,
-    "feelsLikeC": -5.1,
-    "humidity": 74,
-    "windKph": 10.3,
+    "tempC": -0.9,
+    "feelsLikeC": -5.2,
+    "humidity": 73,
+    "windKph": 10.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T20:40:08.617+08:00",
+    "observedAt": "2026-12-20T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T20:50:09.120+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "云南“神兽”走下屋脊 500多岁明代瓦猫首次公开展出",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752093.shtml",
-        "publishedAt": "2026-12-20T20:34:20.000+08:00"
+        "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
+        "publishedAt": "2026-12-20T20:45:37.000+08:00"
       },
       {
-        "title": "砺安全本领守青春平安 江苏省第十五届大学生安全知识竞赛决赛在南京举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752101.shtml",
-        "publishedAt": "2026-12-20T20:30:44.000+08:00"
+        "title": "“95后”扎堆奔赴深圳背后：年轻人算清了三笔账",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752104.shtml",
+        "publishedAt": "2026-12-20T20:42:07.000+08:00"
       },
       {
-        "title": "（走进中国乡村）一颗冰糖橙连山海 湖南永兴拓宽“甜蜜”销路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752090.shtml",
-        "publishedAt": "2026-12-20T20:29:16.000+08:00"
+        "title": "“与人民同行”2026年文艺志愿服务成果展演在西安举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752103.shtml",
+        "publishedAt": "2026-12-20T20:39:52.000+08:00"
       },
       {
-        "title": "（经济观察）向新而行 中国民营经济打开增长新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
-        "publishedAt": "2026-12-20T20:18:17.000+08:00"
+        "title": "第三届京津冀东盟学生“我与中国”中文故事短视频总展演在天津举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752102.shtml",
+        "publishedAt": "2026-12-20T20:38:40.000+08:00"
       },
       {
-        "title": "四川成都：“溪山行旅——吴绪经艺术文献展”吸引参观者",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752088.shtml",
-        "publishedAt": "2026-12-20T20:06:48.000+08:00"
+        "title": "2026年第三届江布拉克冰原雪地徒步大赛举办",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752100.shtml",
+        "publishedAt": "2026-12-20T20:38:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T20:40:02.840+08:00",
+    "fetchedAt": "2026-12-20T20:50:03.677+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T01:40:08.000+08:00"
+          "resetAt": "2026-12-21T01:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T20:40:08.000+08:00"
+          "resetAt": "2026-12-27T20:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T20:40:07.685+08:00",
+      "fetchedAt": "2026-12-20T20:50:07.862+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T20:40:07.689+08:00",
+      "fetchedAt": "2026-12-20T20:50:07.865+08:00",
       "error": null
     }
   }
