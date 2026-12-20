@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T16:50:08.537+08:00",
+  "updatedAt": "2026-12-20T17:00:08.076+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.6,
-    "feelsLikeC": -2.6,
-    "humidity": 69,
-    "windKph": 11,
+    "tempC": 1.3,
+    "feelsLikeC": -2.9,
+    "humidity": 70,
+    "windKph": 10.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T16:50:08.537+08:00",
+    "observedAt": "2026-12-20T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T17:00:08.076+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南自贸港封关红利释放 三亚站涉外客流增长明显",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752000.shtml",
-        "publishedAt": "2026-12-20T16:42:48.000+08:00"
+        "title": "中国首列锂电池通用集装箱专列开行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752008.shtml",
+        "publishedAt": "2026-12-20T16:54:00.000+08:00"
       },
       {
-        "title": "宁夏中部弧形山地首次发现岩画群",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751996.shtml",
-        "publishedAt": "2026-12-20T16:40:39.000+08:00"
+        "title": "中国国家文物局原副局长胡冰被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752007.shtml",
+        "publishedAt": "2026-12-20T16:53:50.000+08:00"
       },
       {
-        "title": "安徽广德：在长三角错位分工中找准产业工序坐标",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751995.shtml",
-        "publishedAt": "2026-12-20T16:40:17.000+08:00"
+        "title": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml",
+        "publishedAt": "2026-12-20T16:44:24.000+08:00"
       },
       {
-        "title": "以案促治，让生态环境法典落地生根",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752003.shtml",
-        "publishedAt": "2026-12-20T16:34:43.000+08:00"
+        "title": "生命面前不坐等 上海民警跨前联动抢救回一突发疾病司机",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752004.shtml",
+        "publishedAt": "2026-12-20T16:43:34.000+08:00"
       },
       {
-        "title": "“三剑客”到“四剑客”，不是简单数字增加丨2026年人民军队年终盘点→",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752001.shtml",
-        "publishedAt": "2026-12-20T16:33:07.000+08:00"
+        "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751999.shtml",
+        "publishedAt": "2026-12-20T16:43:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T16:50:03.414+08:00",
+    "fetchedAt": "2026-12-20T17:00:02.930+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T21:50:08.000+08:00"
+          "resetAt": "2026-12-20T22:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T16:50:08.000+08:00"
+          "resetAt": "2026-12-27T17:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T16:50:07.289+08:00",
+      "fetchedAt": "2026-12-20T17:00:07.089+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T16:50:07.294+08:00",
+      "fetchedAt": "2026-12-20T17:00:07.093+08:00",
       "error": null
     }
   }
