@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T21:20:07.553+08:00",
+  "updatedAt": "2026-12-20T21:30:09.403+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.1,
-    "feelsLikeC": -5.3,
+    "tempC": -1.3,
+    "feelsLikeC": -5.5,
     "humidity": 74,
-    "windKph": 9.6,
+    "windKph": 8.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T21:20:07.554+08:00",
+    "observedAt": "2026-12-20T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T21:30:09.403+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
+        "publishedAt": "2026-12-20T21:23:39.000+08:00"
+      },
+      {
+        "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
+        "publishedAt": "2026-12-20T21:18:29.000+08:00"
+      },
       {
         "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
         "publishedAt": "2026-12-20T21:12:33.000+08:00"
-      },
-      {
-        "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
-        "publishedAt": "2026-12-20T21:12:01.000+08:00"
-      },
-      {
-        "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
-        "publishedAt": "2026-12-20T21:10:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T21:20:02.755+08:00",
+    "fetchedAt": "2026-12-20T21:30:03.280+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T02:20:07.000+08:00"
+          "resetAt": "2026-12-21T02:30:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T21:20:07.000+08:00"
+          "resetAt": "2026-12-27T21:30:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T21:20:06.405+08:00",
+      "fetchedAt": "2026-12-20T21:30:08.138+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T21:20:06.414+08:00",
+      "fetchedAt": "2026-12-20T21:30:08.146+08:00",
       "error": null
     }
   }
