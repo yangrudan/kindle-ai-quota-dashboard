@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T08:10:07.394+08:00",
+  "updatedAt": "2026-12-20T08:20:08.415+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.3,
-    "feelsLikeC": -4.8,
-    "humidity": 87,
-    "windKph": 14.2,
+    "tempC": -0.2,
+    "feelsLikeC": -4.6,
+    "humidity": 86,
+    "windKph": 13.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T08:10:07.394+08:00",
+    "observedAt": "2026-12-20T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T08:20:08.415+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大风、低温双预警齐发！这些地方请注意",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751833.shtml",
+        "publishedAt": "2026-12-20T08:11:59.000+08:00"
+      },
       {
         "title": "12月20日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751832.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026，中国人能飞",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751829.shtml",
         "publishedAt": "2026-12-20T06:47:42.000+08:00"
-      },
-      {
-        "title": "土耳其发生5.5级地震 震源深度10千米",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
-        "publishedAt": "2026-12-20T06:38:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T08:10:02.987+08:00",
+    "fetchedAt": "2026-12-20T08:20:03.111+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T13:10:07.000+08:00"
+          "resetAt": "2026-12-20T13:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T08:10:07.000+08:00"
+          "resetAt": "2026-12-27T08:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T08:10:06.300+08:00",
+      "fetchedAt": "2026-12-20T08:20:07.303+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T08:10:06.309+08:00",
+      "fetchedAt": "2026-12-20T08:20:07.307+08:00",
       "error": null
     }
   }
