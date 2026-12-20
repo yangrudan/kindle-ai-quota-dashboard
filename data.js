@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T14:20:09.185+08:00",
+  "updatedAt": "2026-12-20T14:30:18.237+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T14:20:09.185+08:00",
+    "fetchedAt": "2026-12-20T14:30:18.238+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "莆籍侨领陈永辉获圣保罗市议会嘉奖：缘起湄洲 情牵巴西",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-20/10751943.shtml",
+        "publishedAt": "2026-12-20T14:07:42.000+08:00"
+      },
       {
         "title": "长三角地区外贸连续21个月保持增长",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751945.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "斯诺克苏格兰公开赛：中国球手会师决赛",
         "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751939.shtml",
         "publishedAt": "2026-12-20T14:03:01.000+08:00"
-      },
-      {
-        "title": "广西调拨1.44万件御寒物资 支撑做好救灾应急准备工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751941.shtml",
-        "publishedAt": "2026-12-20T14:02:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T14:20:03.085+08:00",
+    "fetchedAt": "2026-12-20T14:30:12.243+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T19:20:09.000+08:00"
+          "resetAt": "2026-12-20T19:30:18.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T14:20:09.000+08:00"
+          "resetAt": "2026-12-27T14:30:18.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T14:20:07.809+08:00",
+      "fetchedAt": "2026-12-20T14:30:17.243+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T14:20:07.817+08:00",
+      "fetchedAt": "2026-12-20T14:30:17.250+08:00",
       "error": null
     }
   }
