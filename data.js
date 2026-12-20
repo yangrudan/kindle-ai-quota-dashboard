@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T21:10:07.851+08:00",
+  "updatedAt": "2026-12-20T21:20:07.553+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1,
-    "feelsLikeC": -5.2,
-    "humidity": 73,
-    "windKph": 10,
+    "tempC": -1.1,
+    "feelsLikeC": -5.3,
+    "humidity": 74,
+    "windKph": 9.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T21:10:07.851+08:00",
+    "observedAt": "2026-12-20T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T21:20:07.554+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "聚焦保护、传承与创新 “文化遗产数智创新研讨会”举办",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752112.shtml",
-        "publishedAt": "2026-12-20T21:04:54.000+08:00"
+        "title": "中国科学院院士叶志镇：长三角半导体集群呈“一超多强”格局",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752118.shtml",
+        "publishedAt": "2026-12-20T21:17:57.000+08:00"
       },
       {
-        "title": "南海救助局救起8名遇险渔民",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752109.shtml",
-        "publishedAt": "2026-12-20T21:00:34.000+08:00"
+        "title": "中国红外望远镜半分钟内响应伽马暴 填补北天近红外快速观测空白",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752116.shtml",
+        "publishedAt": "2026-12-20T21:14:21.000+08:00"
       },
       {
-        "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
-        "publishedAt": "2026-12-20T21:00:30.000+08:00"
+        "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+        "publishedAt": "2026-12-20T21:12:33.000+08:00"
       },
       {
-        "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
-        "publishedAt": "2026-12-20T20:58:44.000+08:00"
+        "title": "为生命继航，北京铁路民警成功捐献造血干细胞",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752110.shtml",
+        "publishedAt": "2026-12-20T21:12:01.000+08:00"
       },
       {
-        "title": "30万元拖拉机只卖19.8万元 跨省倒卖套取惠农补贴被曝光",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752106.shtml",
-        "publishedAt": "2026-12-20T20:45:37.000+08:00"
+        "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+        "publishedAt": "2026-12-20T21:10:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T21:10:03.207+08:00",
+    "fetchedAt": "2026-12-20T21:20:02.755+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T02:10:07.000+08:00"
+          "resetAt": "2026-12-21T02:20:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T21:10:07.000+08:00"
+          "resetAt": "2026-12-27T21:20:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T21:10:06.549+08:00",
+      "fetchedAt": "2026-12-20T21:20:06.405+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T21:10:06.558+08:00",
+      "fetchedAt": "2026-12-20T21:20:06.414+08:00",
       "error": null
     }
   }
