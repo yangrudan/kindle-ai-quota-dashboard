@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T09:50:08.740+08:00",
+  "updatedAt": "2026-12-20T10:00:08.812+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.1,
-    "feelsLikeC": -3.1,
-    "humidity": 79,
-    "windKph": 12,
+    "tempC": 1.3,
+    "feelsLikeC": -2.9,
+    "humidity": 77,
+    "windKph": 12.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T09:50:08.741+08:00",
+    "observedAt": "2026-12-20T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T10:00:08.812+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "这种病冬季高发 比心梗还凶险 4类人群要警惕",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10751849.shtml",
+        "publishedAt": "2026-12-20T09:53:50.000+08:00"
+      },
       {
         "title": "奕境注册资本增至55亿元 战略加码落地",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "@国务院 我为政府工作报告提建议",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751844.shtml",
         "publishedAt": "2026-12-20T09:03:32.000+08:00"
-      },
-      {
-        "title": "高校新增专业、安防体系加强……2027年研考哪些新变化值得关注？",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-20/10751843.shtml",
-        "publishedAt": "2026-12-20T09:02:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T09:50:02.700+08:00",
+    "fetchedAt": "2026-12-20T10:00:03.438+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T14:50:08.000+08:00"
+          "resetAt": "2026-12-20T15:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T09:50:08.000+08:00"
+          "resetAt": "2026-12-27T10:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T09:50:07.707+08:00",
+      "fetchedAt": "2026-12-20T10:00:07.579+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T09:50:07.714+08:00",
+      "fetchedAt": "2026-12-20T10:00:07.584+08:00",
       "error": null
     }
   }
