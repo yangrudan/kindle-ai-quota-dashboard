@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T22:50:08.086+08:00",
+  "updatedAt": "2026-12-20T23:00:10.771+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2.6,
-    "feelsLikeC": -6.3,
-    "humidity": 80,
-    "windKph": 6.2,
+    "tempC": -2.9,
+    "feelsLikeC": -6.6,
+    "humidity": 81,
+    "windKph": 5.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T22:50:08.086+08:00",
+    "observedAt": "2026-12-20T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T23:00:10.772+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "内地对澳门送电量突破870亿千瓦时",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
+        "publishedAt": "2026-12-20T22:55:07.000+08:00"
+      },
+      {
+        "title": "澳门青年范定的甬城“球事”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
+        "publishedAt": "2026-12-20T22:54:19.000+08:00"
+      },
       {
         "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
@@ -33,19 +43,9 @@
         "title": "语言资源保护项目“響應”计划丛书湖南湘潭首发",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752123.shtml",
         "publishedAt": "2026-12-20T21:35:34.000+08:00"
-      },
-      {
-        "title": "从“工业牙齿”到“工业味精” 湖南“硬核之链”迈向价值链上游",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752121.shtml",
-        "publishedAt": "2026-12-20T21:23:39.000+08:00"
-      },
-      {
-        "title": "浙江56条水上客运航线因大风停航 141个涉水工程停工",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752119.shtml",
-        "publishedAt": "2026-12-20T21:18:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T22:50:02.872+08:00",
+    "fetchedAt": "2026-12-20T23:00:05.303+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T03:50:07.000+08:00"
+          "resetAt": "2026-12-21T04:00:10.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T22:50:07.000+08:00"
+          "resetAt": "2026-12-27T23:00:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T22:50:06.808+08:00",
+      "fetchedAt": "2026-12-20T23:00:09.555+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T22:50:06.813+08:00",
+      "fetchedAt": "2026-12-20T23:00:09.558+08:00",
       "error": null
     }
   }
