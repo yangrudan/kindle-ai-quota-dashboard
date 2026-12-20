@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T10:30:08.580+08:00",
+  "updatedAt": "2026-12-20T10:40:08.682+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T10:30:08.581+08:00",
+    "fetchedAt": "2026-12-20T10:40:08.682+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "法国总统安全组车辆涉嫌撞死行人，检方展开调查",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751857.shtml",
-        "publishedAt": "2026-12-20T10:25:20.000+08:00"
+        "title": "（国际观察）中国游客激增八成 巴西抢抓文旅红利",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751860.shtml",
+        "publishedAt": "2026-12-20T10:36:04.000+08:00"
       },
       {
-        "title": "俄罗斯一处军方医院发生火灾 已致7名军人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751854.shtml",
-        "publishedAt": "2026-12-20T10:19:21.000+08:00"
+        "title": "应对低温 南水北调中线一期工程优化调度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751861.shtml",
+        "publishedAt": "2026-12-20T10:36:00.000+08:00"
       },
       {
-        "title": "上中国新闻网@国务院！为政府工作报告建言献策",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751853.shtml",
-        "publishedAt": "2026-12-20T10:17:29.000+08:00"
+        "title": "法国内政部称7.3万人参与节日假期前的示威游行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751836.shtml",
+        "publishedAt": "2026-12-20T10:35:32.000+08:00"
       },
       {
-        "title": "2026电影贺岁档票房超13亿元 各地迎来观影热潮",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751851.shtml",
-        "publishedAt": "2026-12-20T09:57:46.000+08:00"
+        "title": "2026年中国街舞联赛总决赛武汉开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751856.shtml",
+        "publishedAt": "2026-12-20T10:33:40.000+08:00"
       },
       {
-        "title": "这种病冬季高发 比心梗还凶险 4类人群要警惕",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-20/10751849.shtml",
-        "publishedAt": "2026-12-20T09:53:50.000+08:00"
+        "title": "1-11月全国全社会用电量累计同比增长3.7%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751855.shtml",
+        "publishedAt": "2026-12-20T10:33:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T10:30:03.090+08:00",
+    "fetchedAt": "2026-12-20T10:40:03.254+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T15:30:08.000+08:00"
+          "resetAt": "2026-12-20T15:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T10:30:08.000+08:00"
+          "resetAt": "2026-12-27T10:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T10:30:07.671+08:00",
+      "fetchedAt": "2026-12-20T10:40:07.228+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T10:30:07.680+08:00",
+      "fetchedAt": "2026-12-20T10:40:07.234+08:00",
       "error": null
     }
   }
