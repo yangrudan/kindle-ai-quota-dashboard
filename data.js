@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T19:00:08.254+08:00",
+  "updatedAt": "2026-12-20T19:10:08.834+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T19:00:08.254+08:00",
+    "fetchedAt": "2026-12-20T19:10:08.834+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界技能大赛深港澳选手在“职教新深代”开讲成才故事",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752051.shtml",
+        "publishedAt": "2026-12-20T18:57:52.000+08:00"
+      },
+      {
+        "title": "3.6万人竞逐南宁马拉松赛 非洲选手包揽冠军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752056.shtml",
+        "publishedAt": "2026-12-20T18:57:02.000+08:00"
+      },
+      {
+        "title": "6G工业场景技术试验在湖北武汉启动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
+        "publishedAt": "2026-12-20T18:56:28.000+08:00"
+      },
       {
         "title": "竹内亮将“再会黄河”：把真实中国“分享”给日本观众",
         "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752055.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
         "publishedAt": "2026-12-20T18:52:42.000+08:00"
-      },
-      {
-        "title": "未来之城全国展评在国家速滑馆举办 千余名青少年共绘未来城市新蓝图",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752053.shtml",
-        "publishedAt": "2026-12-20T18:48:55.000+08:00"
-      },
-      {
-        "title": "韩文秀：我国GDP规模和人均水平将迈上新台阶 实现新突破",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752052.shtml",
-        "publishedAt": "2026-12-20T18:44:23.000+08:00"
-      },
-      {
-        "title": "（粤港澳大湾区）中山东部外环高速一期通车 湾区纵向大动脉衔接深中通道",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752045.shtml",
-        "publishedAt": "2026-12-20T18:37:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T19:00:03.955+08:00",
+    "fetchedAt": "2026-12-20T19:10:02.985+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T00:00:08.000+08:00"
+          "resetAt": "2026-12-21T00:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T19:00:08.000+08:00"
+          "resetAt": "2026-12-27T19:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T19:00:07.345+08:00",
+      "fetchedAt": "2026-12-20T19:10:07.598+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T19:00:07.350+08:00",
+      "fetchedAt": "2026-12-20T19:10:07.606+08:00",
       "error": null
     }
   }
