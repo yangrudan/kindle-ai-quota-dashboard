@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T19:30:10.378+08:00",
+  "updatedAt": "2026-12-20T19:40:08.260+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T19:30:10.379+08:00",
+    "fetchedAt": "2026-12-20T19:40:08.261+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "第二届长三角产业创新发展大会启幕 协同共创“芯”未来",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
+        "publishedAt": "2026-12-20T19:23:16.000+08:00"
+      },
+      {
+        "title": "第三届青海·巴桑曼玛文化体验日在西宁举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752047.shtml",
+        "publishedAt": "2026-12-20T19:23:02.000+08:00"
+      },
+      {
+        "title": "多国皮划艇选手逐浪怒江竞逐巅峰",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752061.shtml",
+        "publishedAt": "2026-12-20T19:22:50.000+08:00"
+      },
       {
         "title": "云南西双版纳中老边境今年出入境人员突破300万人次",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752063.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "美媒：美情报评估称伊朗可能策划袭击华盛顿高级官员",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml",
         "publishedAt": "2026-12-20T19:16:03.000+08:00"
-      },
-      {
-        "title": "东西问丨德国汉学家顾彬：要增进理解，先要愿意倾听",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-20/10752059.shtml",
-        "publishedAt": "2026-12-20T19:11:47.000+08:00"
-      },
-      {
-        "title": "冷到超级加“被”！0℃线直抵南岭，好在之后气温回升",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752060.shtml",
-        "publishedAt": "2026-12-20T19:02:14.000+08:00"
-      },
-      {
-        "title": "世界技能大赛深港澳选手在“职教新深代”开讲成才故事",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752051.shtml",
-        "publishedAt": "2026-12-20T18:57:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T19:30:03.541+08:00",
+    "fetchedAt": "2026-12-20T19:40:03.202+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T00:30:10.000+08:00"
+          "resetAt": "2026-12-21T00:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T19:30:10.000+08:00"
+          "resetAt": "2026-12-27T19:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T19:30:08.878+08:00",
+      "fetchedAt": "2026-12-20T19:40:07.259+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T19:30:08.887+08:00",
+      "fetchedAt": "2026-12-20T19:40:07.264+08:00",
       "error": null
     }
   }
