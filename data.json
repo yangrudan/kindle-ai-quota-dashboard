@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:00:08.090+08:00",
+  "updatedAt": "2026-12-20T12:10:08.494+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T12:00:08.091+08:00",
+    "fetchedAt": "2026-12-20T12:10:08.494+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "6G试点启动 未来将展现哪些新图景？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751894.shtml",
-        "publishedAt": "2026-12-20T11:47:29.000+08:00"
+        "title": "“中国纪录片年度收藏计划”发布 首批16部作品入藏",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751898.shtml",
+        "publishedAt": "2026-12-20T12:03:42.000+08:00"
       },
       {
-        "title": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
-        "publishedAt": "2026-12-20T11:30:58.000+08:00"
+        "title": "境外旅行商文旅考察行在浙江金华启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751899.shtml",
+        "publishedAt": "2026-12-20T12:02:16.000+08:00"
       },
       {
-        "title": "莫斯科市中心餐厅突发火灾：138人在场，包括66名儿童，9人被送医",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751888.shtml",
-        "publishedAt": "2026-12-20T11:30:24.000+08:00"
+        "title": "第三届全国青少年三大球运动会在渝举行开幕式",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751890.shtml",
+        "publishedAt": "2026-12-20T12:01:18.000+08:00"
       },
       {
-        "title": "专家团队赴会宁震区开展次生地质灾害应急调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
-        "publishedAt": "2026-12-20T11:30:14.000+08:00"
+        "title": "中国云南与印尼巴厘生态农旅合作项目落成交接",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml",
+        "publishedAt": "2026-12-20T12:01:14.000+08:00"
       },
       {
-        "title": "海南多地发布寒冷黄色预警 民众出行穿厚衣御寒",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214437.shtml",
-        "publishedAt": "2026-12-20T11:13:35.000+08:00"
+        "title": "中国男子冰球职业联赛沈阳站开幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751893.shtml",
+        "publishedAt": "2026-12-20T12:00:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T12:00:03.436+08:00",
+    "fetchedAt": "2026-12-20T12:10:03.001+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T17:00:07.000+08:00"
+          "resetAt": "2026-12-20T17:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T12:00:07.000+08:00"
+          "resetAt": "2026-12-27T12:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T12:00:06.815+08:00",
+      "fetchedAt": "2026-12-20T12:10:07.217+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T12:00:06.824+08:00",
+      "fetchedAt": "2026-12-20T12:10:07.224+08:00",
       "error": null
     }
   }
