@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T15:20:10.006+08:00",
+  "updatedAt": "2026-12-20T15:30:09.537+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.4,
-    "feelsLikeC": -2.2,
-    "humidity": 67,
-    "windKph": 13.9,
+    "tempC": 2.2,
+    "feelsLikeC": -2.3,
+    "humidity": 68,
+    "windKph": 13.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T15:20:10.007+08:00",
+    "observedAt": "2026-12-20T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T15:30:09.537+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026广州马拉松赛鸣枪开跑",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751957.shtml",
+        "publishedAt": "2026-12-20T15:21:28.000+08:00"
+      },
+      {
+        "title": "世界人工智能合作组织理事会全体会议与会嘉宾参观上海AI创新场景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751956.shtml",
+        "publishedAt": "2026-12-20T15:20:30.000+08:00"
+      },
+      {
+        "title": "广西三江：芦笙比响展风情",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751955.shtml",
+        "publishedAt": "2026-12-20T15:19:06.000+08:00"
+      },
+      {
+        "title": "“它经济”串起河南城乡产业链",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751950.shtml",
+        "publishedAt": "2026-12-20T15:14:14.000+08:00"
+      },
+      {
         "title": "菲律宾大部分地区高温指数达33至41摄氏度 气象部门提醒防暑",
         "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751940.shtml",
         "publishedAt": "2026-12-20T15:09:00.000+08:00"
-      },
-      {
-        "title": "以色列特拉维夫爆发反新政府示威：43名警察受伤45人被捕",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751927.shtml",
-        "publishedAt": "2026-12-20T15:08:30.000+08:00"
-      },
-      {
-        "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751949.shtml",
-        "publishedAt": "2026-12-20T14:38:20.000+08:00"
-      },
-      {
-        "title": "袁岳：年轻消费群体是新消费产业革命的重要推动力量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751948.shtml",
-        "publishedAt": "2026-12-20T14:35:38.000+08:00"
-      },
-      {
-        "title": "希腊考古展“黄金浪潮：希腊化时期的黄金艺术”开启在华巡展第二站",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751947.shtml",
-        "publishedAt": "2026-12-20T14:35:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T15:20:02.966+08:00",
+    "fetchedAt": "2026-12-20T15:30:03.076+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T20:20:10.000+08:00"
+          "resetAt": "2026-12-20T20:30:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T15:20:10.000+08:00"
+          "resetAt": "2026-12-27T15:30:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T15:20:08.046+08:00",
+      "fetchedAt": "2026-12-20T15:30:08.612+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T15:20:08.054+08:00",
+      "fetchedAt": "2026-12-20T15:30:08.620+08:00",
       "error": null
     }
   }
