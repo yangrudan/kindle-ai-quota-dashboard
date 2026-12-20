@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T14:40:08.680+08:00",
+  "updatedAt": "2026-12-20T14:50:07.990+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 2.7,
-    "feelsLikeC": -1.9,
+    "feelsLikeC": -2,
     "humidity": 66,
     "windKph": 14.3,
-    "windDir": "西北风",
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T14:40:08.680+08:00",
+    "observedAt": "2026-12-20T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T14:50:07.990+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751949.shtml",
+        "publishedAt": "2026-12-20T14:38:20.000+08:00"
+      },
       {
         "title": "袁岳：年轻消费群体是新消费产业革命的重要推动力量",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751948.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "莆籍侨领陈永辉获圣保罗市议会嘉奖：缘起湄洲 情牵巴西",
         "url": "https://www.chinanews.com.cn/hr/2026/12-20/10751943.shtml",
         "publishedAt": "2026-12-20T14:07:42.000+08:00"
-      },
-      {
-        "title": "长三角地区外贸连续21个月保持增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751945.shtml",
-        "publishedAt": "2026-12-20T14:06:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T14:40:03.007+08:00",
+    "fetchedAt": "2026-12-20T14:50:02.643+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T19:40:08.000+08:00"
+          "resetAt": "2026-12-20T19:50:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T14:40:08.000+08:00"
+          "resetAt": "2026-12-27T14:50:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T14:40:07.515+08:00",
+      "fetchedAt": "2026-12-20T14:50:06.750+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T14:40:07.523+08:00",
+      "fetchedAt": "2026-12-20T14:50:06.758+08:00",
       "error": null
     }
   }
