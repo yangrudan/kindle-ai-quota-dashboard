@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T17:00:08.076+08:00",
+  "updatedAt": "2026-12-20T17:10:09.226+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T17:00:08.076+08:00",
+    "fetchedAt": "2026-12-20T17:10:09.226+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江西婺源：古村长桌宴 民俗迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751991.shtml",
+        "publishedAt": "2026-12-20T17:05:09.000+08:00"
+      },
+      {
+        "title": "黑龙江省对哈尔滨市有关企业宰销濒死病猪问题提级调查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752012.shtml",
+        "publishedAt": "2026-12-20T17:04:05.000+08:00"
+      },
+      {
+        "title": "30余场跨年演唱会同步开唱 看演出成为今年跨年消费大热点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752010.shtml",
+        "publishedAt": "2026-12-20T17:02:15.000+08:00"
+      },
       {
         "title": "中国首列锂电池通用集装箱专列开行",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752008.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国国家文物局原副局长胡冰被查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752007.shtml",
         "publishedAt": "2026-12-20T16:53:50.000+08:00"
-      },
-      {
-        "title": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml",
-        "publishedAt": "2026-12-20T16:44:24.000+08:00"
-      },
-      {
-        "title": "生命面前不坐等 上海民警跨前联动抢救回一突发疾病司机",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752004.shtml",
-        "publishedAt": "2026-12-20T16:43:34.000+08:00"
-      },
-      {
-        "title": "上海新版出租汽车条例施行 首日普法执法同步展开",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751999.shtml",
-        "publishedAt": "2026-12-20T16:43:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T17:00:02.930+08:00",
+    "fetchedAt": "2026-12-20T17:10:03.183+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T22:00:08.000+08:00"
+          "resetAt": "2026-12-20T22:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T17:00:08.000+08:00"
+          "resetAt": "2026-12-27T17:10:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T17:00:07.089+08:00",
+      "fetchedAt": "2026-12-20T17:10:07.897+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T17:00:07.093+08:00",
+      "fetchedAt": "2026-12-20T17:10:07.901+08:00",
       "error": null
     }
   }
