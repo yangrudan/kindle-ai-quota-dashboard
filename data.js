@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T16:00:09.543+08:00",
+  "updatedAt": "2026-12-20T16:10:08.506+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-20T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T16:00:09.544+08:00",
+    "fetchedAt": "2026-12-20T16:10:08.506+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "马科斯·阿亚拉舞团携全新舞剧《探戈·魅影暗舞2》在京登台",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751968.shtml",
-        "publishedAt": "2026-12-20T15:37:15.000+08:00"
+        "title": "国家文物局原党组成员、副局长胡冰接受中央纪委国家监委纪律审查和监察调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml",
+        "publishedAt": "2026-12-20T16:01:05.000+08:00"
       },
       {
-        "title": "“五羊杯”民间象棋擂台赛年度总决赛在广州举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751970.shtml",
-        "publishedAt": "2026-12-20T15:37:09.000+08:00"
+        "title": "风雪保电煤 湖南铁路全力抢运电煤守护民生用电",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751974.shtml",
+        "publishedAt": "2026-12-20T15:58:49.000+08:00"
       },
       {
-        "title": "“冰超”2026第二届上海合作组织花样滑冰比赛在齐齐哈尔开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751954.shtml",
-        "publishedAt": "2026-12-20T15:29:49.000+08:00"
+        "title": "《西塘宣言》二十年：传统村落保护如何守住活的灵魂？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751975.shtml",
+        "publishedAt": "2026-12-20T15:58:29.000+08:00"
       },
       {
-        "title": "孙景淼：六大动能激发浙江民企澎湃活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751959.shtml",
-        "publishedAt": "2026-12-20T15:29:47.000+08:00"
+        "title": "冬日“暖经济”升温 安徽造“过冬神器”走俏海内外",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751973.shtml",
+        "publishedAt": "2026-12-20T15:57:15.000+08:00"
       },
       {
-        "title": "钢架雪车世界杯科尔蒂纳站 中国选手赵丹斩获1金1银",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751966.shtml",
-        "publishedAt": "2026-12-20T15:28:09.000+08:00"
+        "title": "（经济观察）多方合力助中国民营经济发展环境“向优而进”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751972.shtml",
+        "publishedAt": "2026-12-20T15:56:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T16:00:03.447+08:00",
+    "fetchedAt": "2026-12-20T16:10:02.883+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T21:00:09.000+08:00"
+          "resetAt": "2026-12-20T21:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T16:00:09.000+08:00"
+          "resetAt": "2026-12-27T16:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T16:00:08.274+08:00",
+      "fetchedAt": "2026-12-20T16:10:07.348+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T16:00:08.282+08:00",
+      "fetchedAt": "2026-12-20T16:10:07.353+08:00",
       "error": null
     }
   }
