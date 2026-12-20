@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T12:10:08.494+08:00",
+  "updatedAt": "2026-12-20T12:20:08.900+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.1,
+    "tempC": 2.2,
     "feelsLikeC": -2.1,
     "humidity": 71,
     "windKph": 15,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T12:10:08.494+08:00",
+    "observedAt": "2026-12-20T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T12:20:08.900+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“中国纪录片年度收藏计划”发布 首批16部作品入藏",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751898.shtml",
-        "publishedAt": "2026-12-20T12:03:42.000+08:00"
+        "title": "中通快递全面自查自纠 暂停涉事网店国际业务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751907.shtml",
+        "publishedAt": "2026-12-20T12:08:26.000+08:00"
       },
       {
-        "title": "境外旅行商文旅考察行在浙江金华启动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751899.shtml",
-        "publishedAt": "2026-12-20T12:02:16.000+08:00"
+        "title": "评论：厦金共用一座机场，何乐不为？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751897.shtml",
+        "publishedAt": "2026-12-20T12:07:44.000+08:00"
       },
       {
-        "title": "第三届全国青少年三大球运动会在渝举行开幕式",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751890.shtml",
-        "publishedAt": "2026-12-20T12:01:18.000+08:00"
+        "title": "朱杨柱连续在轨突破200天 神二十四乘组在轨工作顺利",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751905.shtml",
+        "publishedAt": "2026-12-20T12:06:30.000+08:00"
       },
       {
-        "title": "中国云南与印尼巴厘生态农旅合作项目落成交接",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751895.shtml",
-        "publishedAt": "2026-12-20T12:01:14.000+08:00"
+        "title": "也门胡塞武装称将袭击沙特所有红海港口",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
+        "publishedAt": "2026-12-20T12:05:42.000+08:00"
       },
       {
-        "title": "中国男子冰球职业联赛沈阳站开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751893.shtml",
-        "publishedAt": "2026-12-20T12:00:52.000+08:00"
+        "title": "2026广州马拉松赛鸣枪开跑",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214461.shtml",
+        "publishedAt": "2026-12-20T12:04:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T12:10:03.001+08:00",
+    "fetchedAt": "2026-12-20T12:20:03.385+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T17:10:08.000+08:00"
+          "resetAt": "2026-12-20T17:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T12:10:08.000+08:00"
+          "resetAt": "2026-12-27T12:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T12:10:07.217+08:00",
+      "fetchedAt": "2026-12-20T12:20:07.500+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T12:10:07.224+08:00",
+      "fetchedAt": "2026-12-20T12:20:07.506+08:00",
       "error": null
     }
   }
