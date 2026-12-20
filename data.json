@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:30:10.610+08:00",
+  "updatedAt": "2026-12-21T06:40:12.638+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-21T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T06:30:10.611+08:00",
+    "fetchedAt": "2026-12-21T06:40:12.638+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“法拉利大叔”到“闪身步” 舞蹈“名场面”掀起新大众文艺浪潮",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
+        "publishedAt": "2026-12-21T06:29:51.000+08:00"
+      },
+      {
+        "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
+        "publishedAt": "2026-12-21T06:27:01.000+08:00"
+      },
       {
         "title": "普惠养老，账单晒在阳光下",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752143.shtml",
@@ -33,19 +43,9 @@
         "title": "12306“铁路畅行”会员积分 年底会清零吗？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752141.shtml",
         "publishedAt": "2026-12-21T06:15:41.000+08:00"
-      },
-      {
-        "title": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752140.shtml",
-        "publishedAt": "2026-12-21T06:03:22.000+08:00"
-      },
-      {
-        "title": "CBA一周综述：宁波队迎首胜 第一集团竞争激烈",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752139.shtml",
-        "publishedAt": "2026-12-21T05:58:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T06:30:04.564+08:00",
+    "fetchedAt": "2026-12-21T06:40:03.409+08:00",
     "error": null
   },
   "sources": {
@@ -80,7 +80,9 @@
         }
       ],
       "fetchedAt": "2026-12-21T06:30:09.171+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-21T06:40:07.482+08:00"
     },
     "mimo": {
       "ok": true,
@@ -98,7 +100,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T06:30:09.176+08:00",
+      "fetchedAt": "2026-12-21T06:40:07.487+08:00",
       "error": null
     }
   }
