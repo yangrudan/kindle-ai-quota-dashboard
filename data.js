@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T11:30:09.558+08:00",
+  "updatedAt": "2026-12-20T11:40:08.657+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T11:30:09.558+08:00",
+    "fetchedAt": "2026-12-20T11:40:08.657+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一组数据感受中国经济稳健前行的底气",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751876.shtml",
-        "publishedAt": "2026-12-20T11:08:54.000+08:00"
+        "title": "价差最高10倍：揭开外卖“偷换主料”的三道障眼法",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751889.shtml",
+        "publishedAt": "2026-12-20T11:30:58.000+08:00"
       },
       {
-        "title": "7400多万亩高标准农田建设任务加快推进",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751875.shtml",
-        "publishedAt": "2026-12-20T11:07:18.000+08:00"
+        "title": "莫斯科市中心餐厅突发火灾：138人在场，包括66名儿童，9人被送医",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751888.shtml",
+        "publishedAt": "2026-12-20T11:30:24.000+08:00"
       },
       {
-        "title": "既是“超级卖家”也是“超级买家” 我国中间品出口比重达到约50%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751874.shtml",
-        "publishedAt": "2026-12-20T11:04:10.000+08:00"
+        "title": "专家团队赴会宁震区开展次生地质灾害应急调查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751883.shtml",
+        "publishedAt": "2026-12-20T11:30:14.000+08:00"
       },
       {
-        "title": "黄佳浩夺2026全国斯诺克台球锦标赛冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751868.shtml",
-        "publishedAt": "2026-12-20T11:01:52.000+08:00"
+        "title": "海南多地发布寒冷黄色预警 民众出行穿厚衣御寒",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214437.shtml",
+        "publishedAt": "2026-12-20T11:13:35.000+08:00"
       },
       {
-        "title": "中企承建2000米级巴西超深水海洋装备完成首批交付",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751873.shtml",
-        "publishedAt": "2026-12-20T11:01:44.000+08:00"
+        "title": "第二届“川超”B组第四轮：成都队7比0胜眉山队",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-20/1214444.shtml",
+        "publishedAt": "2026-12-20T11:13:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T11:30:03.388+08:00",
+    "fetchedAt": "2026-12-20T11:40:03.306+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T16:30:09.000+08:00"
+          "resetAt": "2026-12-20T16:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T11:30:09.000+08:00"
+          "resetAt": "2026-12-27T11:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T11:30:08.557+08:00",
+      "fetchedAt": "2026-12-20T11:40:07.211+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T11:30:08.565+08:00",
+      "fetchedAt": "2026-12-20T11:40:07.215+08:00",
       "error": null
     }
   }
