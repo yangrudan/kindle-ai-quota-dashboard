@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T19:10:08.834+08:00",
+  "updatedAt": "2026-12-20T19:20:08.557+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.4,
-    "feelsLikeC": -4.6,
-    "humidity": 76,
+    "tempC": -0.5,
+    "feelsLikeC": -4.7,
+    "humidity": 75,
     "windKph": 10.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T19:10:08.834+08:00",
+    "observedAt": "2026-12-20T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T19:20:08.557+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冷到超级加“被”！0℃线直抵南岭，好在之后气温回升",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752060.shtml",
+        "publishedAt": "2026-12-20T19:02:14.000+08:00"
+      },
       {
         "title": "世界技能大赛深港澳选手在“职教新深代”开讲成才故事",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752051.shtml",
@@ -38,14 +43,9 @@
         "title": "竹内亮将“再会黄河”：把真实中国“分享”给日本观众",
         "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752055.shtml",
         "publishedAt": "2026-12-20T18:53:20.000+08:00"
-      },
-      {
-        "title": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
-        "publishedAt": "2026-12-20T18:52:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T19:10:02.985+08:00",
+    "fetchedAt": "2026-12-20T19:20:02.863+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T00:10:08.000+08:00"
+          "resetAt": "2026-12-21T00:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T19:10:08.000+08:00"
+          "resetAt": "2026-12-27T19:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T19:10:07.598+08:00",
+      "fetchedAt": "2026-12-20T19:20:07.585+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T19:10:07.606+08:00",
+      "fetchedAt": "2026-12-20T19:20:07.590+08:00",
       "error": null
     }
   }
