@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T18:30:08.477+08:00",
+  "updatedAt": "2026-12-20T18:40:09.448+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T18:30:08.477+08:00",
+    "fetchedAt": "2026-12-20T18:40:09.448+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
+        "publishedAt": "2026-12-20T18:29:44.000+08:00"
+      },
+      {
+        "title": "强冷空气持续袭粤 将有大范围5℃以下低温",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752034.shtml",
+        "publishedAt": "2026-12-20T18:28:20.000+08:00"
+      },
+      {
+        "title": "3万跑者低温天气中竞逐2026广州马拉松",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752033.shtml",
+        "publishedAt": "2026-12-20T18:28:10.000+08:00"
+      },
       {
         "title": "网“罗”过往风华 吴罗织造技艺精品展在苏州开幕",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752031.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "让科技之光照亮残疾人家庭 江苏南通探索科技助残新路径",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752029.shtml",
         "publishedAt": "2026-12-20T18:08:33.000+08:00"
-      },
-      {
-        "title": "700项重要国家标准发布！涉高新、安全、民生",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
-        "publishedAt": "2026-12-20T18:07:19.000+08:00"
-      },
-      {
-        "title": "引才聚智赢未来 2026盐城沿海人才发展大会举行",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-20/10752028.shtml",
-        "publishedAt": "2026-12-20T18:07:11.000+08:00"
-      },
-      {
-        "title": "咏春拳在河南郑州圈粉“洋弟子”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752026.shtml",
-        "publishedAt": "2026-12-20T18:07:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T18:30:03.094+08:00",
+    "fetchedAt": "2026-12-20T18:40:03.324+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T23:30:08.000+08:00"
+          "resetAt": "2026-12-20T23:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T18:30:08.000+08:00"
+          "resetAt": "2026-12-27T18:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T18:30:07.432+08:00",
+      "fetchedAt": "2026-12-20T18:40:08.178+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T18:30:07.437+08:00",
+      "fetchedAt": "2026-12-20T18:40:08.182+08:00",
       "error": null
     }
   }
