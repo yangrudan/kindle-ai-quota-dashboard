@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T23:20:08.781+08:00",
+  "updatedAt": "2026-12-20T23:30:09.252+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -3.1,
-    "feelsLikeC": -6.8,
-    "humidity": 82,
+    "tempC": -3.2,
+    "feelsLikeC": -6.9,
+    "humidity": 83,
     "windKph": 5.8,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-20T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-20T23:20:08.781+08:00",
+    "observedAt": "2026-12-20T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-20T23:30:09.252+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃会宁震区搭建完成2200套板房",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
+        "publishedAt": "2026-12-20T23:23:59.000+08:00"
+      },
       {
         "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
         "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "内地对澳门送电量突破870亿千瓦时",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
         "publishedAt": "2026-12-20T22:55:07.000+08:00"
-      },
-      {
-        "title": "澳门青年范定的甬城“球事”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
-        "publishedAt": "2026-12-20T22:54:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T23:20:03.559+08:00",
+    "fetchedAt": "2026-12-20T23:30:03.586+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T04:20:08.000+08:00"
+          "resetAt": "2026-12-21T04:30:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T23:20:08.000+08:00"
+          "resetAt": "2026-12-27T23:30:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T23:20:07.781+08:00",
+      "fetchedAt": "2026-12-20T23:30:08.057+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T23:20:07.784+08:00",
+      "fetchedAt": "2026-12-20T23:30:08.061+08:00",
       "error": null
     }
   }
