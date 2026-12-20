@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T08:50:08.907+08:00",
+  "updatedAt": "2026-12-20T09:00:08.406+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.1,
-    "feelsLikeC": -4.2,
-    "humidity": 84,
-    "windKph": 12.6,
+    "tempC": 0.3,
+    "feelsLikeC": -3.9,
+    "humidity": 83,
+    "windKph": 12.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-20T08:50:08.907+08:00",
+    "observedAt": "2026-12-20T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-20T09:00:08.406+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml",
+        "publishedAt": "2026-12-20T08:48:36.000+08:00"
+      },
       {
         "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751837.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "大风、低温双预警齐发！这些地方请注意",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751833.shtml",
         "publishedAt": "2026-12-20T08:11:59.000+08:00"
-      },
-      {
-        "title": "12月20日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751832.shtml",
-        "publishedAt": "2026-12-20T07:13:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T08:50:03.338+08:00",
+    "fetchedAt": "2026-12-20T09:00:03.259+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T13:50:08.000+08:00"
+          "resetAt": "2026-12-20T14:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T08:50:08.000+08:00"
+          "resetAt": "2026-12-27T09:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T08:50:07.850+08:00",
+      "fetchedAt": "2026-12-20T09:00:07.206+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T08:50:07.859+08:00",
+      "fetchedAt": "2026-12-20T09:00:07.215+08:00",
       "error": null
     }
   }
