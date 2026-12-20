@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T08:40:13.475+08:00",
+  "updatedAt": "2026-12-20T08:50:08.907+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0,
-    "feelsLikeC": -4.4,
-    "humidity": 85,
-    "windKph": 13.1,
+    "tempC": 0.1,
+    "feelsLikeC": -4.2,
+    "humidity": 84,
+    "windKph": 12.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-20T08:40:13.475+08:00",
+    "observedAt": "2026-12-20T08:45:00.000+08:00",
+    "fetchedAt": "2026-12-20T08:50:08.907+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "湖北省终止低温雨雪冰冻灾害四级应急响应",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751837.shtml",
+        "publishedAt": "2026-12-20T08:40:15.000+08:00"
+      },
       {
         "title": "全国大部地区气温持续偏低 东部南部海域有大风",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751834.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "12月20日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-20/10751832.shtml",
         "publishedAt": "2026-12-20T07:13:38.000+08:00"
-      },
-      {
-        "title": "正牌官网也会藏“毒”？国家安全部提示",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml",
-        "publishedAt": "2026-12-20T07:10:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T08:40:03.307+08:00",
+    "fetchedAt": "2026-12-20T08:50:03.338+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T13:40:13.000+08:00"
+          "resetAt": "2026-12-20T13:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T08:40:13.000+08:00"
+          "resetAt": "2026-12-27T08:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T08:40:12.190+08:00",
+      "fetchedAt": "2026-12-20T08:50:07.850+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T08:40:12.199+08:00",
+      "fetchedAt": "2026-12-20T08:50:07.859+08:00",
       "error": null
     }
   }
