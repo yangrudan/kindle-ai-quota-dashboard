@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T06:50:08.703+08:00",
+  "updatedAt": "2026-12-21T07:00:08.560+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": -7.1,
-    "feelsLikeC": -11,
+    "tempC": -7,
+    "feelsLikeC": -10.9,
     "humidity": 95,
     "windKph": 5.8,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-21T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T06:50:08.703+08:00",
+    "observedAt": "2026-12-21T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T07:00:08.561+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+        "publishedAt": "2026-12-21T06:49:35.000+08:00"
+      },
       {
         "title": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752146.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "普惠养老，账单晒在阳光下",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752143.shtml",
         "publishedAt": "2026-12-21T06:22:51.000+08:00"
-      },
-      {
-        "title": "金价回落催生“添金”热 羊年生肖金饰销量走高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752142.shtml",
-        "publishedAt": "2026-12-21T06:17:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T06:50:02.744+08:00",
+    "fetchedAt": "2026-12-21T07:00:03.469+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T11:50:08.000+08:00"
+          "resetAt": "2026-12-21T12:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T06:50:08.000+08:00"
+          "resetAt": "2026-12-28T07:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T06:50:07.664+08:00",
+      "fetchedAt": "2026-12-21T07:00:07.615+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T06:50:07.671+08:00",
+      "fetchedAt": "2026-12-21T07:00:07.622+08:00",
       "error": null
     }
   }
