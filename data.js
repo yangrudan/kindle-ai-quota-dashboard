@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T16:10:08.506+08:00",
+  "updatedAt": "2026-12-20T16:20:08.011+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.7,
-    "feelsLikeC": -2.7,
-    "humidity": 69,
-    "windKph": 12.8,
+    "tempC": 1.4,
+    "feelsLikeC": -3,
+    "humidity": 70,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T16:10:08.506+08:00",
+    "observedAt": "2026-12-20T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T16:20:08.011+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家文物局原党组成员、副局长胡冰接受中央纪委国家监委纪律审查和监察调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751987.shtml",
-        "publishedAt": "2026-12-20T16:01:05.000+08:00"
+        "title": "第五届赣商大会开幕 共话创新发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751986.shtml",
+        "publishedAt": "2026-12-20T16:13:56.000+08:00"
       },
       {
-        "title": "风雪保电煤 湖南铁路全力抢运电煤守护民生用电",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751974.shtml",
-        "publishedAt": "2026-12-20T15:58:49.000+08:00"
+        "title": "中国公共关系发展大会举办 学者建言准确认识AI机遇挑战",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751985.shtml",
+        "publishedAt": "2026-12-20T16:13:52.000+08:00"
       },
       {
-        "title": "《西塘宣言》二十年：传统村落保护如何守住活的灵魂？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751975.shtml",
-        "publishedAt": "2026-12-20T15:58:29.000+08:00"
+        "title": "述评：人文环境也是营商环境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751984.shtml",
+        "publishedAt": "2026-12-20T16:12:48.000+08:00"
       },
       {
-        "title": "冬日“暖经济”升温 安徽造“过冬神器”走俏海内外",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751973.shtml",
-        "publishedAt": "2026-12-20T15:57:15.000+08:00"
+        "title": "浙江：为“新新三样”产品落地“引路”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751980.shtml",
+        "publishedAt": "2026-12-20T16:10:54.000+08:00"
       },
       {
-        "title": "（经济观察）多方合力助中国民营经济发展环境“向优而进”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751972.shtml",
-        "publishedAt": "2026-12-20T15:56:49.000+08:00"
+        "title": "机器人世界杯长沙闭幕 巴西队包揽人形机器人足球赛双冠",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751982.shtml",
+        "publishedAt": "2026-12-20T16:10:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T16:10:02.883+08:00",
+    "fetchedAt": "2026-12-20T16:20:03.498+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T21:10:08.000+08:00"
+          "resetAt": "2026-12-20T21:20:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T16:10:08.000+08:00"
+          "resetAt": "2026-12-27T16:20:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T16:10:07.348+08:00",
+      "fetchedAt": "2026-12-20T16:20:06.768+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T16:10:07.353+08:00",
+      "fetchedAt": "2026-12-20T16:20:06.775+08:00",
       "error": null
     }
   }
