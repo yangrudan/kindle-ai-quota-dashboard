@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T13:00:09.093+08:00",
+  "updatedAt": "2026-12-20T13:10:09.094+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T13:00:09.094+08:00",
+    "fetchedAt": "2026-12-20T13:10:09.094+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "浙江645个艺术自习室，为普通人留一盏灯",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751920.shtml",
+        "publishedAt": "2026-12-20T13:01:42.000+08:00"
+      },
+      {
+        "title": "2026中国田径协会10公里精英赛总决赛（眉山）开赛 男女10公里全国纪录双双刷新",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751919.shtml",
+        "publishedAt": "2026-12-20T12:58:49.000+08:00"
+      },
+      {
+        "title": "2026中国田径协会10公里精英赛总决赛（眉山）开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751918.shtml",
+        "publishedAt": "2026-12-20T12:58:45.000+08:00"
+      },
+      {
+        "title": "怒江大峡谷多民族共庆千年“阔时”节",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10751900.shtml",
+        "publishedAt": "2026-12-20T12:57:51.000+08:00"
+      },
+      {
         "title": "CBA常规赛：广东队主场力克北控队 终结对手五连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751917.shtml",
         "publishedAt": "2026-12-20T12:50:01.000+08:00"
-      },
-      {
-        "title": "重庆江龙高速建成通车 加密三峡库区高速路网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751916.shtml",
-        "publishedAt": "2026-12-20T12:49:37.000+08:00"
-      },
-      {
-        "title": "董煜：优化民营经济发展环境法治要先行",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-20/10751915.shtml",
-        "publishedAt": "2026-12-20T12:48:57.000+08:00"
-      },
-      {
-        "title": "冰雪为桥、青春做伴，两岸青年在辽宁感受冰雪魅力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751913.shtml",
-        "publishedAt": "2026-12-20T12:48:41.000+08:00"
-      },
-      {
-        "title": "中国网络视听扬帆出海，赢得全球观众喜爱",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751912.shtml",
-        "publishedAt": "2026-12-20T12:48:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T13:00:02.942+08:00",
+    "fetchedAt": "2026-12-20T13:10:02.991+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T18:00:08.000+08:00"
+          "resetAt": "2026-12-20T18:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T13:00:08.000+08:00"
+          "resetAt": "2026-12-27T13:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T13:00:07.819+08:00",
+      "fetchedAt": "2026-12-20T13:10:08.084+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T13:00:07.826+08:00",
+      "fetchedAt": "2026-12-20T13:10:08.087+08:00",
       "error": null
     }
   }
