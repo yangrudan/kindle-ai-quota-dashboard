@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T20:00:08.987+08:00",
+  "updatedAt": "2026-12-20T20:10:09.002+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T20:00:08.987+08:00",
+    "fetchedAt": "2026-12-20T20:10:09.003+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“2026年中国小剧场戏曲展演”在沪启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752079.shtml",
+        "publishedAt": "2026-12-20T19:59:56.000+08:00"
+      },
+      {
+        "title": "江西九江加快布局人形机器人和低空制造产业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752083.shtml",
+        "publishedAt": "2026-12-20T19:59:44.000+08:00"
+      },
+      {
+        "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+        "publishedAt": "2026-12-20T19:54:32.000+08:00"
+      },
       {
         "title": "2026广州马拉松落幕 冠军选手点赞广州",
         "url": "https://www.chinanews.com.cn/ty/2026/12-20/10752076.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "新疆铁路年内货运发送量超2.5亿吨",
         "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752078.shtml",
         "publishedAt": "2026-12-20T19:44:49.000+08:00"
-      },
-      {
-        "title": "香港赛马会嘉奖中国香港队亚运获佳绩 111名奖牌得主获奖金3750万港元",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-20/10752075.shtml",
-        "publishedAt": "2026-12-20T19:43:41.000+08:00"
-      },
-      {
-        "title": "广西武鸣沃柑开市 将延伸产业链扩大出口规模",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-20/10752071.shtml",
-        "publishedAt": "2026-12-20T19:43:19.000+08:00"
-      },
-      {
-        "title": "西宁市民感受“巴桑曼玛”藏医药文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-20/10752073.shtml",
-        "publishedAt": "2026-12-20T19:42:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T20:00:02.847+08:00",
+    "fetchedAt": "2026-12-20T20:10:03.455+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T01:00:08.000+08:00"
+          "resetAt": "2026-12-21T01:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T20:00:08.000+08:00"
+          "resetAt": "2026-12-27T20:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T20:00:07.769+08:00",
+      "fetchedAt": "2026-12-20T20:10:07.796+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T20:00:07.776+08:00",
+      "fetchedAt": "2026-12-20T20:10:07.802+08:00",
       "error": null
     }
   }
