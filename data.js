@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T15:10:09.019+08:00",
+  "updatedAt": "2026-12-20T15:20:10.006+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.6,
-    "feelsLikeC": -2,
+    "tempC": 2.4,
+    "feelsLikeC": -2.2,
     "humidity": 67,
-    "windKph": 14.2,
+    "windKph": 13.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-20T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T15:10:09.020+08:00",
+    "observedAt": "2026-12-20T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-20T15:20:10.007+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "菲律宾大部分地区高温指数达33至41摄氏度 气象部门提醒防暑",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751940.shtml",
+        "publishedAt": "2026-12-20T15:09:00.000+08:00"
+      },
+      {
+        "title": "以色列特拉维夫爆发反新政府示威：43名警察受伤45人被捕",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751927.shtml",
+        "publishedAt": "2026-12-20T15:08:30.000+08:00"
+      },
       {
         "title": "新版《上海市出租汽车条例》正式实施 出租车、网约车一体化监管",
         "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751949.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "希腊考古展“黄金浪潮：希腊化时期的黄金艺术”开启在华巡展第二站",
         "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751947.shtml",
         "publishedAt": "2026-12-20T14:35:21.000+08:00"
-      },
-      {
-        "title": "徐冠巨谈传化40年：发展好企业，服务好社会",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751946.shtml",
-        "publishedAt": "2026-12-20T14:34:47.000+08:00"
-      },
-      {
-        "title": "莆籍侨领陈永辉获圣保罗市议会嘉奖：缘起湄洲 情牵巴西",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-20/10751943.shtml",
-        "publishedAt": "2026-12-20T14:07:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T15:10:03.521+08:00",
+    "fetchedAt": "2026-12-20T15:20:02.966+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T20:10:09.000+08:00"
+          "resetAt": "2026-12-20T20:20:10.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T15:10:09.000+08:00"
+          "resetAt": "2026-12-27T15:20:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T15:10:08.084+08:00",
+      "fetchedAt": "2026-12-20T15:20:08.046+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T15:10:08.090+08:00",
+      "fetchedAt": "2026-12-20T15:20:08.054+08:00",
       "error": null
     }
   }
