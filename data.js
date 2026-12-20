@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T14:00:08.929+08:00",
+  "updatedAt": "2026-12-20T14:10:09.268+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-20T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-20T14:00:08.929+08:00",
+    "fetchedAt": "2026-12-20T14:10:09.268+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "今年前11个月泉州对中亚五国进出口值同比增长27.3%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751928.shtml",
-        "publishedAt": "2026-12-20T13:26:39.000+08:00"
+        "title": "长三角地区外贸连续21个月保持增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751945.shtml",
+        "publishedAt": "2026-12-20T14:06:42.000+08:00"
       },
       {
-        "title": "搭载全链条自主研发空地互联系统 中国大型客机C919实现空中上网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751933.shtml",
-        "publishedAt": "2026-12-20T13:25:49.000+08:00"
+        "title": "会宁受灾群众安置工作加紧进行 完成应急评估12000多户",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751944.shtml",
+        "publishedAt": "2026-12-20T14:04:52.000+08:00"
       },
       {
-        "title": "可屏蔽安检？多家电商平台销售“藏手机神器”",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-20/10751936.shtml",
-        "publishedAt": "2026-12-20T13:24:57.000+08:00"
+        "title": "北京落叶去哪儿了？园林废弃物的“重生之路”→",
+        "url": "https://www.chinanews.com.cn/life/2026/12-20/10751942.shtml",
+        "publishedAt": "2026-12-20T14:03:31.000+08:00"
       },
       {
-        "title": "2026年北京TOP游泳国际公开赛开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751926.shtml",
-        "publishedAt": "2026-12-20T13:23:47.000+08:00"
+        "title": "斯诺克苏格兰公开赛：中国球手会师决赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-20/10751939.shtml",
+        "publishedAt": "2026-12-20T14:03:01.000+08:00"
       },
       {
-        "title": "陈耀：民营经济发展环境“向优而进”需政府企业双向发力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751922.shtml",
-        "publishedAt": "2026-12-20T13:21:37.000+08:00"
+        "title": "广西调拨1.44万件御寒物资 支撑做好救灾应急准备工作",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-20/10751941.shtml",
+        "publishedAt": "2026-12-20T14:02:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-20T14:00:03.009+08:00",
+    "fetchedAt": "2026-12-20T14:10:03.739+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T19:00:08.000+08:00"
+          "resetAt": "2026-12-20T19:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T14:00:08.000+08:00"
+          "resetAt": "2026-12-27T14:10:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T14:00:07.703+08:00",
+      "fetchedAt": "2026-12-20T14:10:08.316+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-20T14:00:07.711+08:00",
+      "fetchedAt": "2026-12-20T14:10:08.326+08:00",
       "error": null
     }
   }
