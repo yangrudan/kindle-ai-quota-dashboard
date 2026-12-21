@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T20:00:08.509+08:00",
+  "updatedAt": "2026-12-21T20:10:08.175+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T20:00:08.509+08:00",
+    "fetchedAt": "2026-12-21T20:10:08.175+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "厦金大桥（厦门段）项目本月底具备通车条件",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214574.shtml",
+        "publishedAt": "2026-12-21T20:01:55.000+08:00"
+      },
+      {
+        "title": "法国外长巴罗进入加沙地带",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752514.shtml",
+        "publishedAt": "2026-12-21T19:57:44.000+08:00"
+      },
       {
         "title": "2026青葱青年影展（庐山）开幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752494.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "首都大中小学师生共上廉洁大思政课",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752475.shtml",
         "publishedAt": "2026-12-21T19:48:28.000+08:00"
-      },
-      {
-        "title": "寒冬雪原，让蒙古马跑起来",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752473.shtml",
-        "publishedAt": "2026-12-21T19:47:14.000+08:00"
-      },
-      {
-        "title": "“为人民而舞” 纪念吴晓邦诞辰120周年学术研讨会在京举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752470.shtml",
-        "publishedAt": "2026-12-21T19:46:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T20:00:03.268+08:00",
+    "fetchedAt": "2026-12-21T20:10:02.863+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 53,
-          "resetAt": "2026-12-21T20:09:58.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-22T01:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T20:00:07.492+08:00",
+      "fetchedAt": "2026-12-21T20:10:06.763+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T20:00:07.498+08:00",
+      "fetchedAt": "2026-12-21T20:10:06.771+08:00",
       "error": null
     }
   }
