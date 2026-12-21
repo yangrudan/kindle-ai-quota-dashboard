@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T15:50:31.300+08:00",
+  "updatedAt": "2026-12-21T16:00:19.179+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.3,
-    "feelsLikeC": 2,
-    "humidity": 50,
-    "windKph": 4.2,
+    "tempC": 5,
+    "feelsLikeC": 1.7,
+    "humidity": 52,
+    "windKph": 4.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-21T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T15:50:31.301+08:00",
+    "observedAt": "2026-12-21T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T16:00:19.179+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本2027防卫省预算规模创新高 中方：国际社会应共同遏制日本“再军事化”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752374.shtml",
-        "publishedAt": "2026-12-21T15:40:32.000+08:00"
+        "title": "外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长 得到广泛支持",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752381.shtml",
+        "publishedAt": "2026-12-21T15:53:31.000+08:00"
       },
       {
-        "title": "针对销售连锁企业 市场监管总局发布食品安全风险管控清单",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752366.shtml",
-        "publishedAt": "2026-12-21T15:39:18.000+08:00"
+        "title": "财政部：11月全国共销售彩票578亿元 同比增长9.9%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752378.shtml",
+        "publishedAt": "2026-12-21T15:52:29.000+08:00"
       },
       {
-        "title": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752368.shtml",
-        "publishedAt": "2026-12-21T15:30:08.000+08:00"
+        "title": "美国对古巴制裁涉及中国公司 中方：美方应立即停止干扰破坏中古正常合作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752379.shtml",
+        "publishedAt": "2026-12-21T15:50:11.000+08:00"
       },
       {
-        "title": "海军辽宁舰编队完成远海实战化训练",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752359.shtml",
-        "publishedAt": "2026-12-21T15:28:17.000+08:00"
+        "title": "应急管理部公布2026年第四批化工非法生产典型案例",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752376.shtml",
+        "publishedAt": "2026-12-21T15:49:31.000+08:00"
       },
       {
-        "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752367.shtml",
-        "publishedAt": "2026-12-21T15:28:11.000+08:00"
+        "title": "今年前11月石家庄国际陆港中欧班列开行量超去年全年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752370.shtml",
+        "publishedAt": "2026-12-21T15:48:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T15:50:06.650+08:00",
+    "fetchedAt": "2026-12-21T16:00:06.179+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 25,
+          "usedPct": 27,
           "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T15:50:30.158+08:00",
+      "fetchedAt": "2026-12-21T16:00:17.713+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T15:50:30.166+08:00",
+      "fetchedAt": "2026-12-21T16:00:17.716+08:00",
       "error": null
     }
   }
