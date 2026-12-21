@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T16:40:08.781+08:00",
+  "updatedAt": "2026-12-21T16:50:08.016+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.1,
-    "feelsLikeC": 1,
-    "humidity": 58,
-    "windKph": 3.3,
+    "tempC": 3.5,
+    "feelsLikeC": 0.5,
+    "humidity": 62,
+    "windKph": 2.5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-21T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T16:40:08.781+08:00",
+    "observedAt": "2026-12-21T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T16:50:08.016+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "世界银行上调2026年中国经济增速预期",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752401.shtml",
+        "publishedAt": "2026-12-21T16:37:54.000+08:00"
+      },
       {
         "title": "纪念黄展云诞辰150周年 话剧剧本座谈会在福州举行",
         "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752408.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "东风奕派品牌升级 把AI写进整车架构",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752402.shtml",
         "publishedAt": "2026-12-21T16:33:02.000+08:00"
-      },
-      {
-        "title": "87款违法违规收集使用个人信息的移动应用被通报",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752407.shtml",
-        "publishedAt": "2026-12-21T16:32:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T16:40:03.228+08:00",
+    "fetchedAt": "2026-12-21T16:50:02.845+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 36,
+          "usedPct": 43,
           "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 10,
+          "usedPct": 11,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T16:40:07.728+08:00",
+      "fetchedAt": "2026-12-21T16:50:07.023+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T16:40:07.738+08:00",
+      "fetchedAt": "2026-12-21T16:50:07.032+08:00",
       "error": null
     }
   }
