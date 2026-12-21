@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T16:10:09.638+08:00",
+  "updatedAt": "2026-12-21T16:20:29.605+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5,
-    "feelsLikeC": 1.7,
-    "humidity": 52,
-    "windKph": 4.4,
+    "tempC": 4.6,
+    "feelsLikeC": 1.4,
+    "humidity": 54,
+    "windKph": 4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-21T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T16:10:09.639+08:00",
+    "observedAt": "2026-12-21T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T16:20:29.606+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第11届中国残疾人冰雪运动季全国主会场在内蒙古牙克石启幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752387.shtml",
-        "publishedAt": "2026-12-21T16:09:22.000+08:00"
+        "title": "致公党中央助力健康社区建设工作推进会在广州召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752375.shtml",
+        "publishedAt": "2026-12-21T16:14:00.000+08:00"
       },
       {
-        "title": "中国海军辽宁舰编队完成远海实战化训练 拓展长周期部署纪录",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752386.shtml",
-        "publishedAt": "2026-12-21T16:08:20.000+08:00"
+        "title": "河南新县：红薯粉条加工忙 特色产业促增收",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752369.shtml",
+        "publishedAt": "2026-12-21T16:13:40.000+08:00"
       },
       {
-        "title": "中国最高法发布涉外司法解释 涉“海淘”消费者维权等",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752383.shtml",
-        "publishedAt": "2026-12-21T16:06:40.000+08:00"
+        "title": "百余艺人齐聚海口 星光大赏璀璨上演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752389.shtml",
+        "publishedAt": "2026-12-21T16:13:28.000+08:00"
       },
       {
-        "title": "美国以协助伊朗石油贸易为由制裁中国公司 中方回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752390.shtml",
-        "publishedAt": "2026-12-21T16:00:15.000+08:00"
+        "title": "当好项目遇见好平台——欧美同学会第五届“双创”大赛全国总决赛观察",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752373.shtml",
+        "publishedAt": "2026-12-21T16:12:38.000+08:00"
       },
       {
-        "title": "市场监管总局公布一批燃气相关产品质量安全典型案例",
-        "url": "https://www.chinanews.com.cn/${mypath}/2007/06-21/1.shtml",
-        "publishedAt": "2026-12-21T15:57:23.000+08:00"
+        "title": "筑牢健康根基 彰显界别担当——“十五五”开局之年农工党中央助推健康中国建设工作纪实",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752372.shtml",
+        "publishedAt": "2026-12-21T16:12:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T16:10:03.151+08:00",
+    "fetchedAt": "2026-12-21T16:20:03.832+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T16:10:08.665+08:00",
+      "fetchedAt": "2026-12-21T16:20:28.124+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T16:10:08.674+08:00",
+      "fetchedAt": "2026-12-21T16:20:28.131+08:00",
       "error": null
     }
   }
