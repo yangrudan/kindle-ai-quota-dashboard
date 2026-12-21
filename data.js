@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T10:00:09.214+08:00",
+  "updatedAt": "2026-12-21T10:10:09.645+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0,
-    "feelsLikeC": -3.3,
-    "humidity": 71,
+    "tempC": 0.3,
+    "feelsLikeC": -3,
+    "humidity": 73,
     "windKph": 4.2,
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-21T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T10:00:09.214+08:00",
+    "fetchedAt": "2026-12-21T10:10:09.645+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "江苏检察机关依法对岳普煜涉嫌受贿、利用影响力受贿案提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752220.shtml",
+        "publishedAt": "2026-12-21T10:01:31.000+08:00"
+      },
       {
         "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "数据要素如何成为企业发展新资源？专家浙江绍兴对话",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752212.shtml",
         "publishedAt": "2026-12-21T09:52:22.000+08:00"
-      },
-      {
-        "title": "福建莆仙戏沿袭千年 田间地头出“好戏”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752216.shtml",
-        "publishedAt": "2026-12-21T09:51:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T10:00:04.659+08:00",
+    "fetchedAt": "2026-12-21T10:10:03.110+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 1,
-          "resetAt": "2026-12-21T14:55:15.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-21T14:55:16.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T09:55:15.000+08:00"
+          "resetAt": "2026-12-28T09:55:16.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T10:00:08.074+08:00",
+      "fetchedAt": "2026-12-21T10:10:07.752+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T10:00:08.083+08:00",
+      "fetchedAt": "2026-12-21T10:10:07.759+08:00",
       "error": null
     }
   }
