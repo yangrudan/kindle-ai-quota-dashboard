@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T20:10:08.175+08:00",
+  "updatedAt": "2026-12-21T20:20:08.579+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.7,
-    "feelsLikeC": -2.9,
+    "tempC": 0.5,
+    "feelsLikeC": -3.1,
     "humidity": 69,
-    "windKph": 6,
+    "windKph": 5.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T20:10:08.175+08:00",
+    "observedAt": "2026-12-21T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T20:20:08.580+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国商业航天海上发射协同能力不断增强",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752516.shtml",
+        "publishedAt": "2026-12-21T20:11:11.000+08:00"
+      },
+      {
+        "title": "中金公司成功举办“固本·拓新”2027年度投资策略会",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752513.shtml",
+        "publishedAt": "2026-12-21T20:09:31.000+08:00"
+      },
       {
         "title": "厦金大桥（厦门段）项目本月底具备通车条件",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214574.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2026青葱青年影展（庐山）开幕",
         "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752494.shtml",
         "publishedAt": "2026-12-21T19:49:48.000+08:00"
-      },
-      {
-        "title": "沿黄九城聚首银川建科创协作机制 共促区域协同创新",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752492.shtml",
-        "publishedAt": "2026-12-21T19:48:30.000+08:00"
-      },
-      {
-        "title": "首都大中小学师生共上廉洁大思政课",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752475.shtml",
-        "publishedAt": "2026-12-21T19:48:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T20:10:02.863+08:00",
+    "fetchedAt": "2026-12-21T20:20:03.290+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T01:10:08.000+08:00"
+          "resetAt": "2026-12-22T01:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T20:10:06.763+08:00",
+      "fetchedAt": "2026-12-21T20:20:07.525+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T20:10:06.771+08:00",
+      "fetchedAt": "2026-12-21T20:20:07.531+08:00",
       "error": null
     }
   }
