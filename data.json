@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:30:09.227+08:00",
+  "updatedAt": "2026-12-21T21:40:08.352+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-21T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T21:30:09.227+08:00",
+    "fetchedAt": "2026-12-21T21:40:08.353+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南郑州北龙湖上演“冬季限定色”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752568.shtml",
-        "publishedAt": "2026-12-21T21:21:58.000+08:00"
+        "title": "习近平听取岑浩辉述职报告",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214579.shtml",
+        "publishedAt": "2026-12-21T21:32:16.000+08:00"
       },
       {
-        "title": "第十四届中国郑州国际少林武术大赛闭幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752563.shtml",
-        "publishedAt": "2026-12-21T21:19:50.000+08:00"
+        "title": "何立峰会见日本关西经济界访华团",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752591.shtml",
+        "publishedAt": "2026-12-21T21:29:46.000+08:00"
       },
       {
-        "title": "2026高校科技成果交易会在渝开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752557.shtml",
-        "publishedAt": "2026-12-21T21:17:37.000+08:00"
+        "title": "直播海报：解锁冬至南北“食差” 美味又“消寒”！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752597.shtml",
+        "publishedAt": "2026-12-21T21:29:34.000+08:00"
       },
       {
-        "title": "山东泰安：幼儿园小朋友包饺子迎冬至",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752544.shtml",
-        "publishedAt": "2026-12-21T21:13:57.000+08:00"
+        "title": "习近平听取李家超述职报告",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214577.shtml",
+        "publishedAt": "2026-12-21T21:29:08.000+08:00"
       },
       {
-        "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752525.shtml",
-        "publishedAt": "2026-12-21T21:13:07.000+08:00"
+        "title": "王毅：中国中亚合作成色越来越足",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752584.shtml",
+        "publishedAt": "2026-12-21T21:28:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T21:30:02.945+08:00",
+    "fetchedAt": "2026-12-21T21:40:03.084+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T02:30:09.000+08:00"
+          "resetAt": "2026-12-22T02:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T21:30:08.132+08:00",
+      "fetchedAt": "2026-12-21T21:40:07.308+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T21:30:08.142+08:00",
+      "fetchedAt": "2026-12-21T21:40:07.316+08:00",
       "error": null
     }
   }
