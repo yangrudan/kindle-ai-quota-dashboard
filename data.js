@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T11:10:09.032+08:00",
+  "updatedAt": "2026-12-21T11:20:10.158+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.1,
-    "feelsLikeC": -1.1,
-    "humidity": 61,
+    "tempC": 2.4,
+    "feelsLikeC": -0.8,
+    "humidity": 59,
     "windKph": 3.4,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T11:10:09.032+08:00",
+    "observedAt": "2026-12-21T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T11:20:10.159+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新华述评丨中国大市场 潜力如何变势能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752266.shtml",
+        "publishedAt": "2026-12-21T11:04:19.000+08:00"
+      },
+      {
+        "title": "世界银行上调2026年中国经济增速预期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752269.shtml",
+        "publishedAt": "2026-12-21T11:03:03.000+08:00"
+      },
       {
         "title": "11月中国绿证价格指数环比上涨21.8%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752263.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美食文旅节目《三餐四季》带观众赴一场有滋有味的江南之约",
         "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752261.shtml",
         "publishedAt": "2026-12-21T10:54:38.000+08:00"
-      },
-      {
-        "title": "日本正抛弃和平国家理念，滑向军事扩张路线”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752252.shtml",
-        "publishedAt": "2026-12-21T10:54:36.000+08:00"
-      },
-      {
-        "title": "经济日报编辑部：深刻理解“把准经济工作正确政治方向”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752226.shtml",
-        "publishedAt": "2026-12-21T10:52:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T11:10:02.962+08:00",
+    "fetchedAt": "2026-12-21T11:20:02.832+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 3,
           "resetAt": "2026-12-21T14:55:15.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T11:10:07.706+08:00",
+      "fetchedAt": "2026-12-21T11:20:08.934+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T11:10:07.711+08:00",
+      "fetchedAt": "2026-12-21T11:20:08.939+08:00",
       "error": null
     }
   }
