@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T19:40:09.126+08:00",
+  "updatedAt": "2026-12-21T19:50:08.441+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.1,
-    "feelsLikeC": -2.5,
+    "tempC": 0.9,
+    "feelsLikeC": -2.7,
     "humidity": 68,
-    "windKph": 5.9,
+    "windKph": 6.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:40:09.126+08:00",
+    "observedAt": "2026-12-21T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:50:08.441+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中外运动员北京“雪游龙”竞技雪橇世界杯延庆站",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752464.shtml",
-        "publishedAt": "2026-12-21T19:33:09.000+08:00"
+        "title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml",
+        "publishedAt": "2026-12-21T19:43:20.000+08:00"
       },
       {
-        "title": "国家大剧院与中央戏剧学院联合制作原创舞剧《徐霞客》首演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752486.shtml",
-        "publishedAt": "2026-12-21T19:31:23.000+08:00"
+        "title": "从“守海疆”到“守人气” 一座浙南小镇的千年转身",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752469.shtml",
+        "publishedAt": "2026-12-21T19:43:10.000+08:00"
       },
       {
-        "title": "西藏技能人才总量达54.35万人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752484.shtml",
-        "publishedAt": "2026-12-21T19:31:13.000+08:00"
+        "title": "《中华考工记》讲述从偃师木偶到机器人智造的千年传奇",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752474.shtml",
+        "publishedAt": "2026-12-21T19:42:20.000+08:00"
       },
       {
-        "title": "兰科“新客”红花石仙桃落籍滇西 中国新记录物种再添一员",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752463.shtml",
-        "publishedAt": "2026-12-21T19:31:13.000+08:00"
+        "title": "安徽全力守住农民“种粮卖得出”底线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752498.shtml",
+        "publishedAt": "2026-12-21T19:42:13.000+08:00"
       },
       {
-        "title": "广东湛江遂溪火龙果首次出口俄罗斯",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752481.shtml",
-        "publishedAt": "2026-12-21T19:29:53.000+08:00"
+        "title": "从西北到榕城 甘肃女乒首获全锦赛女团亚军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752495.shtml",
+        "publishedAt": "2026-12-21T19:41:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:40:03.397+08:00",
+    "fetchedAt": "2026-12-21T19:50:02.972+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:40:08.190+08:00",
+      "fetchedAt": "2026-12-21T19:50:07.114+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T19:40:08.195+08:00",
+      "fetchedAt": "2026-12-21T19:50:07.122+08:00",
       "error": null
     }
   }
