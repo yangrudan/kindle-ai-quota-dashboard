@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:20:09.770+08:00",
+  "updatedAt": "2026-12-21T18:30:09.886+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.9,
-    "feelsLikeC": -1.4,
+    "tempC": 1.7,
+    "feelsLikeC": -1.6,
     "humidity": 68,
-    "windKph": 5,
+    "windKph": 5.2,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:20:09.770+08:00",
+    "observedAt": "2026-12-21T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T18:30:09.886+08:00",
     "error": null
   },
   "news": {
@@ -30,7 +30,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-21T18:05:47.000+08:00"
       },
       {
-        "title": "十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职",
+        "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752448.shtml",
         "publishedAt": "2026-12-21T18:01:39.000+08:00"
       },
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-21T17:51:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:20:03.221+08:00",
+    "fetchedAt": "2026-12-21T18:30:03.134+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:20:08.096+08:00",
+      "fetchedAt": "2026-12-21T18:30:08.258+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T18:20:08.106+08:00",
+      "fetchedAt": "2026-12-21T18:30:08.265+08:00",
       "error": null
     }
   }
