@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T06:40:09.381+08:00",
+  "updatedAt": "2026-12-22T06:50:08.758+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": -2.8,
+    "tempC": -2.9,
     "feelsLikeC": -6.1,
     "humidity": 86,
-    "windKph": 3.2,
+    "windKph": 2.7,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T06:40:09.381+08:00",
+    "observedAt": "2026-12-22T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T06:50:08.758+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
+        "publishedAt": "2026-12-22T06:42:49.000+08:00"
+      },
+      {
+        "title": "赴一座城学一门艺 非遗手作体验游成为新风尚",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752662.shtml",
+        "publishedAt": "2026-12-22T06:37:35.000+08:00"
+      },
       {
         "title": "从“一个人”到“一群人” OPC创业者迎接新考题",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "花5000元刷恶意差评 就能逼一家店关门！黑灰产链条如何掐断",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752659.shtml",
         "publishedAt": "2026-12-22T06:24:38.000+08:00"
-      },
-      {
-        "title": "今日冬至 南方实用保暖指南请收好",
-        "url": "https://www.chinanews.com.cn/life/2026/12-22/10752658.shtml",
-        "publishedAt": "2026-12-22T06:17:55.000+08:00"
-      },
-      {
-        "title": "法国外长巴罗进入加沙地带",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752657.shtml",
-        "publishedAt": "2026-12-22T06:09:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T06:40:03.104+08:00",
+    "fetchedAt": "2026-12-22T06:50:03.535+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T11:40:09.000+08:00"
+          "resetAt": "2026-12-22T11:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T06:40:08.205+08:00",
+      "fetchedAt": "2026-12-22T06:50:07.324+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T06:40:08.209+08:00",
+      "fetchedAt": "2026-12-22T06:50:07.333+08:00",
       "error": null
     }
   }
