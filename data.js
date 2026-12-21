@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T08:00:18.734+08:00",
+  "updatedAt": "2026-12-21T08:10:08.649+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": -6.2,
-    "feelsLikeC": -9.8,
-    "humidity": 96,
-    "windKph": 4.8,
-    "windDir": "西风",
+    "tempC": -5.7,
+    "feelsLikeC": -9.3,
+    "humidity": 95,
+    "windKph": 4.6,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-21T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T08:00:18.735+08:00",
+    "observedAt": "2026-12-21T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T08:10:08.650+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央气象台：全国大部地区气温继续偏低",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752157.shtml",
+        "publishedAt": "2026-12-21T08:01:15.000+08:00"
+      },
+      {
+        "title": "友谊没有“大结果”，为什么我们依然需要它",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752159.shtml",
+        "publishedAt": "2026-12-21T07:59:07.000+08:00"
+      },
+      {
+        "title": "第五次全国生态状况变化调查评估完成",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752158.shtml",
+        "publishedAt": "2026-12-21T07:58:37.000+08:00"
+      },
       {
         "title": "6G工业场景技术试验启动 全国6G“一盘棋”发展加快推进",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752156.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "“80后死亡人数”刷屏 背后谁是推手？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752155.shtml",
         "publishedAt": "2026-12-21T07:39:52.000+08:00"
-      },
-      {
-        "title": "守护群众“看病钱” 整治医保基金管理领域多发问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752154.shtml",
-        "publishedAt": "2026-12-21T07:35:20.000+08:00"
-      },
-      {
-        "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
-        "publishedAt": "2026-12-21T07:31:36.000+08:00"
-      },
-      {
-        "title": "低温蓝色预警：浙江广东等12省区部分地区最低气温偏低7℃以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752152.shtml",
-        "publishedAt": "2026-12-21T07:27:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T08:00:12.416+08:00",
+    "fetchedAt": "2026-12-21T08:10:02.844+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T13:00:17.000+08:00"
+          "resetAt": "2026-12-21T13:10:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T08:00:17.000+08:00"
+          "resetAt": "2026-12-28T08:10:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T08:00:16.729+08:00",
+      "fetchedAt": "2026-12-21T08:10:07.443+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T08:00:16.737+08:00",
+      "fetchedAt": "2026-12-21T08:10:07.450+08:00",
       "error": null
     }
   }
