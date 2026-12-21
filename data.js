@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T02:20:08.498+08:00",
+  "updatedAt": "2026-12-22T02:30:13.907+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.2,
+    "tempC": -1.3,
     "feelsLikeC": -4.3,
-    "humidity": 77,
-    "windKph": 2.4,
+    "humidity": 78,
+    "windKph": 2.1,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T02:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T02:20:08.498+08:00",
+    "observedAt": "2026-12-22T02:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T02:30:13.907+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-21T23:08:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T02:20:03.317+08:00",
+    "fetchedAt": "2026-12-22T02:30:03.242+08:00",
     "error": null
   },
   "sources": {
@@ -80,7 +80,9 @@ window.DASH_DATA = {
         }
       ],
       "fetchedAt": "2026-12-22T02:20:07.355+08:00",
-      "error": null
+      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
+      "stale": true,
+      "lastAttemptAt": "2026-12-22T02:30:08.743+08:00"
     },
     "mimo": {
       "ok": true,
@@ -98,7 +100,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T02:20:07.358+08:00",
+      "fetchedAt": "2026-12-22T02:30:08.752+08:00",
       "error": null
     }
   }
