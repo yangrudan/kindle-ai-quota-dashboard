@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T16:50:08.016+08:00",
+  "updatedAt": "2026-12-21T17:00:09.255+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.5,
-    "feelsLikeC": 0.5,
-    "humidity": 62,
-    "windKph": 2.5,
+    "tempC": 3,
+    "feelsLikeC": 0.2,
+    "humidity": 65,
+    "windKph": 2.2,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-21T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T16:50:08.016+08:00",
+    "observedAt": "2026-12-21T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T17:00:09.255+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "世界银行上调2026年中国经济增速预期",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752401.shtml",
-        "publishedAt": "2026-12-21T16:37:54.000+08:00"
+        "title": "纽约再发暴力抢劫：一华裔外卖员遭多名蒙面男子围殴，摩托车被抢",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752422.shtml",
+        "publishedAt": "2026-12-21T16:49:17.000+08:00"
       },
       {
-        "title": "纪念黄展云诞辰150周年 话剧剧本座谈会在福州举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752408.shtml",
-        "publishedAt": "2026-12-21T16:35:20.000+08:00"
+        "title": "闲置园所“变身”聚人气 漳州龙文探索民生服务综合体新“玩”法",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752419.shtml",
+        "publishedAt": "2026-12-21T16:47:14.000+08:00"
       },
       {
-        "title": "吉林训犬员携警犬雪地砺练 提升寒地实战能力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752404.shtml",
-        "publishedAt": "2026-12-21T16:34:20.000+08:00"
+        "title": "中国篮球协会规划与法务部高级专员纪泓序接受监察调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752420.shtml",
+        "publishedAt": "2026-12-21T16:46:46.000+08:00"
       },
       {
-        "title": "“我们的节日·雪域放歌”迎新年群众音乐会在西藏大剧院举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752403.shtml",
-        "publishedAt": "2026-12-21T16:34:14.000+08:00"
+        "title": "中国和乌兹别克斯坦继续联合考古中亚代表性古城址",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-21/10752416.shtml",
+        "publishedAt": "2026-12-21T16:46:34.000+08:00"
       },
       {
-        "title": "东风奕派品牌升级 把AI写进整车架构",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752402.shtml",
-        "publishedAt": "2026-12-21T16:33:02.000+08:00"
+        "title": "中国篮球协会技术部副部长张密接受纪律审查和监察调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752418.shtml",
+        "publishedAt": "2026-12-21T16:46:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T16:50:02.845+08:00",
+    "fetchedAt": "2026-12-21T17:00:03.741+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 43,
+          "usedPct": 47,
           "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T16:50:07.023+08:00",
+      "fetchedAt": "2026-12-21T17:00:08.077+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T16:50:07.032+08:00",
+      "fetchedAt": "2026-12-21T17:00:08.082+08:00",
       "error": null
     }
   }
