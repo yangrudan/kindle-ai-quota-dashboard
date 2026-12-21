@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:20:09.665+08:00",
+  "updatedAt": "2026-12-21T19:30:08.981+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.2,
-    "feelsLikeC": -2.3,
-    "humidity": 69,
-    "windKph": 5.6,
+    "tempC": 1.1,
+    "feelsLikeC": -2.5,
+    "humidity": 68,
+    "windKph": 5.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:20:09.665+08:00",
+    "observedAt": "2026-12-21T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:30:08.981+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "浙江能源建设者侧记：一纸师徒约 千里援疆情",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752491.shtml",
+        "publishedAt": "2026-12-21T19:22:28.000+08:00"
+      },
+      {
+        "title": "中国－中亚外长第七次会晤联合声明",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752445.shtml",
+        "publishedAt": "2026-12-21T19:19:36.000+08:00"
+      },
+      {
+        "title": "福建仙游：萌娃搓汤圆迎冬节",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752479.shtml",
+        "publishedAt": "2026-12-21T19:19:16.000+08:00"
+      },
+      {
+        "title": "8352吨！再度刷新全球单次绿醇加注量纪录，上海电气洮南项目已实现长周期连续稳定运行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752508.shtml",
+        "publishedAt": "2026-12-21T19:18:44.000+08:00"
+      },
+      {
         "title": "上海电气参建世界首个350兆瓦压缩空气储能电站“能储一号”首次并网",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752505.shtml",
         "publishedAt": "2026-12-21T19:18:12.000+08:00"
-      },
-      {
-        "title": "从“夏旺冬淡”到“四季皆景” 河北宽城一湖碧水兴文旅",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752482.shtml",
-        "publishedAt": "2026-12-21T19:17:40.000+08:00"
-      },
-      {
-        "title": "东西问丨吴弘：中国离岸金融如何走出一条不同于西方的新路？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-21/10752444.shtml",
-        "publishedAt": "2026-12-21T19:16:48.000+08:00"
-      },
-      {
-        "title": "22名马来西亚华裔青少年在广东茂名“寻根”",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-21/10752480.shtml",
-        "publishedAt": "2026-12-21T19:15:58.000+08:00"
-      },
-      {
-        "title": "今冬第四场寒潮要来了，还会有大范围雨雪冰冻吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752443.shtml",
-        "publishedAt": "2026-12-21T19:14:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:20:03.418+08:00",
+    "fetchedAt": "2026-12-21T19:30:02.956+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:20:08.421+08:00",
+      "fetchedAt": "2026-12-21T19:30:07.711+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T19:20:08.426+08:00",
+      "fetchedAt": "2026-12-21T19:30:07.716+08:00",
       "error": null
     }
   }
