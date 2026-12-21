@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:00:09.558+08:00",
+  "updatedAt": "2026-12-21T21:10:08.185+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T21:00:09.558+08:00",
+    "fetchedAt": "2026-12-21T21:10:08.185+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "阿联酋发生卡车与客车相撞事故致12人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752528.shtml",
+        "publishedAt": "2026-12-21T21:00:42.000+08:00"
+      },
+      {
+        "title": "浙江义乌“羊商品”走俏海内外",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752526.shtml",
+        "publishedAt": "2026-12-21T20:59:32.000+08:00"
+      },
+      {
+        "title": "（经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
+        "publishedAt": "2026-12-21T20:58:00.000+08:00"
+      },
       {
         "title": "（年终特稿）一把钥匙，打开香港民生新答卷",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752521.shtml",
@@ -28,24 +43,9 @@
         "title": "何立峰会见日本关西经济界访华团",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752518.shtml",
         "publishedAt": "2026-12-21T20:30:02.000+08:00"
-      },
-      {
-        "title": "我国商业航天海上发射协同能力不断增强",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752516.shtml",
-        "publishedAt": "2026-12-21T20:11:11.000+08:00"
-      },
-      {
-        "title": "中金公司成功举办“固本·拓新”2027年度投资策略会",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752513.shtml",
-        "publishedAt": "2026-12-21T20:09:31.000+08:00"
-      },
-      {
-        "title": "厦金大桥（厦门段）项目本月底具备通车条件",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214574.shtml",
-        "publishedAt": "2026-12-21T20:01:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T21:00:03.207+08:00",
+    "fetchedAt": "2026-12-21T21:10:02.905+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T02:00:09.000+08:00"
+          "resetAt": "2026-12-22T02:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T21:00:08.371+08:00",
+      "fetchedAt": "2026-12-21T21:10:06.913+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T21:00:08.379+08:00",
+      "fetchedAt": "2026-12-21T21:10:06.922+08:00",
       "error": null
     }
   }
