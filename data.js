@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T10:20:08.700+08:00",
+  "updatedAt": "2026-12-21T10:30:11.034+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.8,
-    "feelsLikeC": -2.4,
-    "humidity": 70,
-    "windKph": 3.7,
+    "tempC": 1.3,
+    "feelsLikeC": -1.9,
+    "humidity": 67,
+    "windKph": 3.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T10:20:08.700+08:00",
+    "observedAt": "2026-12-21T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T10:30:11.034+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "纪录片《百年巨匠——姚奠中》在山西大学开机",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752229.shtml",
-        "publishedAt": "2026-12-21T10:17:06.000+08:00"
+        "title": "我国成功发射卫星互联网低轨32组卫星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752241.shtml",
+        "publishedAt": "2026-12-21T10:26:32.000+08:00"
       },
       {
-        "title": "为规范携宠消费服务 中消协等联合发出倡议",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752224.shtml",
-        "publishedAt": "2026-12-21T10:14:20.000+08:00"
+        "title": "完善涉外民商事司法裁判规则 最高法发布司法解释",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752238.shtml",
+        "publishedAt": "2026-12-21T10:26:02.000+08:00"
       },
       {
-        "title": "我国中东部现近两年来最强低温雨雪冰冻过程 多地降水量破极值",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752227.shtml",
-        "publishedAt": "2026-12-21T10:12:56.000+08:00"
+        "title": "以防长：将给哈马斯三个月时间解除武装",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752195.shtml",
+        "publishedAt": "2026-12-21T10:19:02.000+08:00"
       },
       {
-        "title": "山西省人大常委会原副主任岳普煜被提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752220.shtml",
-        "publishedAt": "2026-12-21T10:01:31.000+08:00"
+        "title": "上海迎来“冰点早高峰” 高速公路一度全线限速",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752230.shtml",
+        "publishedAt": "2026-12-21T10:18:18.000+08:00"
       },
       {
-        "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
-        "publishedAt": "2026-12-21T09:55:22.000+08:00"
+        "title": "一艘油轮在伊拉克领海遭不明来源无人机袭击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml",
+        "publishedAt": "2026-12-21T10:18:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T10:20:03.200+08:00",
+    "fetchedAt": "2026-12-21T10:30:03.570+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T10:20:07.543+08:00",
+      "fetchedAt": "2026-12-21T10:30:08.558+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T10:20:07.546+08:00",
+      "fetchedAt": "2026-12-21T10:30:08.561+08:00",
       "error": null
     }
   }
