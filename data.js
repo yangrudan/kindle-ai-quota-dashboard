@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T09:10:09.155+08:00",
+  "updatedAt": "2026-12-21T09:20:09.997+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -2.7,
-    "feelsLikeC": -5.9,
-    "humidity": 86,
+    "tempC": -2,
+    "feelsLikeC": -5.1,
+    "humidity": 83,
     "windKph": 2.9,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-21T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T09:10:09.156+08:00",
+    "observedAt": "2026-12-21T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T09:20:09.997+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "AI来了，电影靠什么打动人",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752182.shtml",
+        "publishedAt": "2026-12-21T09:10:16.000+08:00"
+      },
+      {
+        "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
+        "publishedAt": "2026-12-21T09:07:13.000+08:00"
+      },
+      {
+        "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+        "publishedAt": "2026-12-21T09:05:59.000+08:00"
+      },
       {
         "title": "南方多地气温仍显著偏低 新疆北部有明显降雪",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752178.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "财政加力，民生这个底兜得更牢",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752179.shtml",
         "publishedAt": "2026-12-21T08:59:51.000+08:00"
-      },
-      {
-        "title": "涵养克制使用AI的能力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752177.shtml",
-        "publishedAt": "2026-12-21T08:54:39.000+08:00"
-      },
-      {
-        "title": "从创作生产到海外市场 一张小纸片“搓”出一条产业链",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752176.shtml",
-        "publishedAt": "2026-12-21T08:54:33.000+08:00"
-      },
-      {
-        "title": "电子公交站牌为何总“失灵”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
-        "publishedAt": "2026-12-21T08:51:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T09:10:02.911+08:00",
+    "fetchedAt": "2026-12-21T09:20:03.783+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T14:10:09.000+08:00"
+          "resetAt": "2026-12-21T14:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T09:10:09.000+08:00"
+          "resetAt": "2026-12-28T09:20:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T09:10:07.955+08:00",
+      "fetchedAt": "2026-12-21T09:20:08.814+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T09:10:07.962+08:00",
+      "fetchedAt": "2026-12-21T09:20:08.821+08:00",
       "error": null
     }
   }
