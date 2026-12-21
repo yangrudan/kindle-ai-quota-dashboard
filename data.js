@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T12:10:08.025+08:00",
+  "updatedAt": "2026-12-21T12:20:08.547+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.2,
-    "feelsLikeC": -0.2,
-    "humidity": 54,
-    "windKph": 3.5,
+    "tempC": 3.4,
+    "feelsLikeC": 0.1,
+    "humidity": 52,
+    "windKph": 3.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T12:10:08.026+08:00",
+    "observedAt": "2026-12-21T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T12:20:08.548+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752298.shtml",
+        "publishedAt": "2026-12-21T12:08:35.000+08:00"
+      },
+      {
+        "title": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml",
+        "publishedAt": "2026-12-21T12:07:53.000+08:00"
+      },
       {
         "title": "中国成功发射卫星互联网低轨32组卫星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752295.shtml",
@@ -30,22 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-21T11:48:20.000+08:00"
       },
       {
-        "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752293.shtml",
-        "publishedAt": "2026-12-21T11:41:43.000+08:00"
-      },
-      {
         "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752276.shtml",
         "publishedAt": "2026-12-21T11:40:09.000+08:00"
-      },
-      {
-        "title": "澳门独居长者的床头，装了一个红色按钮",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752267.shtml",
-        "publishedAt": "2026-12-21T11:32:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T12:10:03.250+08:00",
+    "fetchedAt": "2026-12-21T12:20:03.187+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T12:10:07.053+08:00",
+      "fetchedAt": "2026-12-21T12:20:07.155+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T12:10:07.058+08:00",
+      "fetchedAt": "2026-12-21T12:20:07.164+08:00",
       "error": null
     }
   }
