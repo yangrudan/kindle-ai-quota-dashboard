@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T09:30:07.516+08:00",
+  "updatedAt": "2026-12-21T09:40:10.679+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-21T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T09:30:07.516+08:00",
+    "fetchedAt": "2026-12-21T09:40:10.679+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "10所高校留学生齐聚广西汽车城比拼新能源技术",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml",
+        "publishedAt": "2026-12-21T09:31:15.000+08:00"
+      },
+      {
+        "title": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752207.shtml",
+        "publishedAt": "2026-12-21T09:30:49.000+08:00"
+      },
+      {
+        "title": "当AI接手基础工作，年轻人如何成长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml",
+        "publishedAt": "2026-12-21T09:28:21.000+08:00"
+      },
       {
         "title": "12月21日央行开展3960亿元隔夜逆回购操作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
@@ -28,24 +43,9 @@
         "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
         "publishedAt": "2026-12-21T09:18:22.000+08:00"
-      },
-      {
-        "title": "困在“48小时”里的工伤认定",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-21/10752200.shtml",
-        "publishedAt": "2026-12-21T09:16:52.000+08:00"
-      },
-      {
-        "title": "AI来了，电影靠什么打动人",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752182.shtml",
-        "publishedAt": "2026-12-21T09:10:16.000+08:00"
-      },
-      {
-        "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
-        "publishedAt": "2026-12-21T09:07:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T09:30:02.791+08:00",
+    "fetchedAt": "2026-12-21T09:40:03.185+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T14:30:07.000+08:00"
+          "resetAt": "2026-12-21T14:40:10.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T09:30:07.000+08:00"
+          "resetAt": "2026-12-28T09:40:10.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T09:30:06.111+08:00",
+      "fetchedAt": "2026-12-21T09:40:06.924+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T09:30:06.117+08:00",
+      "fetchedAt": "2026-12-21T09:40:06.943+08:00",
       "error": null
     }
   }
