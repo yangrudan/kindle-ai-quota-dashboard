@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T06:50:08.758+08:00",
+  "updatedAt": "2026-12-22T07:00:08.553+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
     "iconKey": "fog",
-    "tempC": -2.9,
-    "feelsLikeC": -6.1,
-    "humidity": 86,
-    "windKph": 2.7,
-    "windDir": "西南风",
+    "tempC": -2.7,
+    "feelsLikeC": -5.8,
+    "humidity": 85,
+    "windKph": 2.3,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T06:50:08.758+08:00",
+    "observedAt": "2026-12-22T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T07:00:08.554+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月22日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10752664.shtml",
+        "publishedAt": "2026-12-22T06:52:52.000+08:00"
+      },
       {
         "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
         "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“一老一小”新方案落地——幼儿园来了两岁娃",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752660.shtml",
         "publishedAt": "2026-12-22T06:28:42.000+08:00"
-      },
-      {
-        "title": "花5000元刷恶意差评 就能逼一家店关门！黑灰产链条如何掐断",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752659.shtml",
-        "publishedAt": "2026-12-22T06:24:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T06:50:03.535+08:00",
+    "fetchedAt": "2026-12-22T07:00:02.808+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T11:50:08.000+08:00"
+          "resetAt": "2026-12-22T12:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T06:50:07.324+08:00",
+      "fetchedAt": "2026-12-22T07:00:07.481+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T06:50:07.333+08:00",
+      "fetchedAt": "2026-12-22T07:00:07.486+08:00",
       "error": null
     }
   }
