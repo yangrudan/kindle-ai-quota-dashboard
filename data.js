@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T08:30:08.854+08:00",
+  "updatedAt": "2026-12-21T08:40:08.236+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-21T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T08:30:08.854+08:00",
+    "fetchedAt": "2026-12-21T08:40:08.236+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml",
+        "publishedAt": "2026-12-21T08:33:33.000+08:00"
+      },
+      {
+        "title": "西南证券公司原二级专务彭世斌被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752161.shtml",
+        "publishedAt": "2026-12-21T08:32:03.000+08:00"
+      },
+      {
+        "title": "今年累计清理废止地方标准2.2万项——统一大市场建设纵深推进",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752172.shtml",
+        "publishedAt": "2026-12-21T08:31:37.000+08:00"
+      },
+      {
+        "title": "安徽省委巡视组原副厅级巡视专员刘云接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752160.shtml",
+        "publishedAt": "2026-12-21T08:31:25.000+08:00"
+      },
+      {
         "title": "青岛邮政管理部门依法对虚假“海外直邮”涉事快递企业立案调查",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752171.shtml",
         "publishedAt": "2026-12-21T08:26:39.000+08:00"
-      },
-      {
-        "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
-        "publishedAt": "2026-12-21T08:23:39.000+08:00"
-      },
-      {
-        "title": "短剧让年轻人“上头”，思政教育如何回应",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752169.shtml",
-        "publishedAt": "2026-12-21T08:20:40.000+08:00"
-      },
-      {
-        "title": "万亿家政市场，能否蹚出“员工制”之路？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752168.shtml",
-        "publishedAt": "2026-12-21T08:17:08.000+08:00"
-      },
-      {
-        "title": "骑手不跑单了，还能干什么？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752166.shtml",
-        "publishedAt": "2026-12-21T08:14:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T08:30:02.946+08:00",
+    "fetchedAt": "2026-12-21T08:40:03.582+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T13:30:08.000+08:00"
+          "resetAt": "2026-12-21T13:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T08:30:08.000+08:00"
+          "resetAt": "2026-12-28T08:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T08:30:07.701+08:00",
+      "fetchedAt": "2026-12-21T08:40:07.089+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T08:30:07.710+08:00",
+      "fetchedAt": "2026-12-21T08:40:07.095+08:00",
       "error": null
     }
   }
