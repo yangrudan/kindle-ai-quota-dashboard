@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T13:20:09.557+08:00",
+  "updatedAt": "2026-12-21T13:30:08.641+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.3,
-    "feelsLikeC": 1.1,
-    "humidity": 47,
-    "windKph": 1.7,
+    "tempC": 4.4,
+    "feelsLikeC": 1.3,
+    "humidity": 46,
+    "windKph": 1.4,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T13:20:09.558+08:00",
+    "observedAt": "2026-12-21T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T13:30:08.641+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广西南宁紫花风铃木连片盛放 民众漫步赏花尽享冬日美好",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752314.shtml",
+        "publishedAt": "2026-12-21T13:17:37.000+08:00"
+      },
       {
         "title": "市场监管总局修订发布两项电子商务信用国家标准",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752311.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026年宁夏东西部科技成果转移转化与人才对接活动在银川启幕",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752309.shtml",
         "publishedAt": "2026-12-21T13:06:59.000+08:00"
-      },
-      {
-        "title": "多个跨省定制大巴“重启” 持续探索转型",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752307.shtml",
-        "publishedAt": "2026-12-21T12:49:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T13:20:03.454+08:00",
+    "fetchedAt": "2026-12-21T13:30:03.252+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T13:20:07.583+08:00",
+      "fetchedAt": "2026-12-21T13:30:07.605+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T13:20:07.593+08:00",
+      "fetchedAt": "2026-12-21T13:30:07.608+08:00",
       "error": null
     }
   }
