@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T14:30:09.024+08:00",
+  "updatedAt": "2026-12-21T14:40:12.598+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T14:30:09.024+08:00",
+    "fetchedAt": "2026-12-21T14:40:12.598+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“世界铜都”江西鹰潭推介铜基新材料产业 共谋行业发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752332.shtml",
-        "publishedAt": "2026-12-21T14:25:56.000+08:00"
+        "title": "雨林入镜山海越疆 云南两部纪录短片摘亚洲国际电影节金鹮奖",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752342.shtml",
+        "publishedAt": "2026-12-21T14:31:08.000+08:00"
       },
       {
-        "title": "“有服务”还得“优服务” 江苏建强残疾人之家丰富综合服务供给",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752331.shtml",
-        "publishedAt": "2026-12-21T14:25:20.000+08:00"
+        "title": "银川启动重污染天气黄色Ⅲ级预警 多举措应对污染过程",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752343.shtml",
+        "publishedAt": "2026-12-21T14:30:20.000+08:00"
       },
       {
-        "title": "中国成功发射卫星互联网低轨32组卫星",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214542.shtml",
-        "publishedAt": "2026-12-21T14:12:56.000+08:00"
+        "title": "东海之滨七十载，垦荒精神如何滋养一座城？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752335.shtml",
+        "publishedAt": "2026-12-21T14:30:08.000+08:00"
       },
       {
-        "title": "记者暗访揭开免费AI训练营套路：“一边上课，一边是缴不完的费用”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752336.shtml",
-        "publishedAt": "2026-12-21T14:10:05.000+08:00"
+        "title": "从扎根乡土到走出国门，河南这个“城”如何成就甜蜜事业？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752334.shtml",
+        "publishedAt": "2026-12-21T14:28:34.000+08:00"
       },
       {
-        "title": "贵州：雾凇裹群山 景美如画卷",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752313.shtml",
-        "publishedAt": "2026-12-21T14:03:44.000+08:00"
+        "title": "沈阳博物馆新展“三阳开泰”串联辽海三城千年史",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752333.shtml",
+        "publishedAt": "2026-12-21T14:27:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T14:30:02.857+08:00",
+    "fetchedAt": "2026-12-21T14:40:03.122+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T14:30:07.958+08:00",
+      "fetchedAt": "2026-12-21T14:40:07.463+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T14:30:07.969+08:00",
+      "fetchedAt": "2026-12-21T14:40:07.472+08:00",
       "error": null
     }
   }
