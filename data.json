@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:30:09.179+08:00",
+  "updatedAt": "2026-12-21T15:40:11.974+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-21T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T15:30:09.179+08:00",
+    "fetchedAt": "2026-12-21T15:40:11.975+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752368.shtml",
+        "publishedAt": "2026-12-21T15:30:08.000+08:00"
+      },
+      {
+        "title": "海军辽宁舰编队完成远海实战化训练",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752359.shtml",
+        "publishedAt": "2026-12-21T15:28:17.000+08:00"
+      },
+      {
+        "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752367.shtml",
+        "publishedAt": "2026-12-21T15:28:11.000+08:00"
+      },
       {
         "title": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
         "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752364.shtml",
@@ -28,24 +43,9 @@
         "title": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752353.shtml",
         "publishedAt": "2026-12-21T15:17:45.000+08:00"
-      },
-      {
-        "title": "AI冲击下横店探索产业升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752363.shtml",
-        "publishedAt": "2026-12-21T15:12:33.000+08:00"
-      },
-      {
-        "title": "今年11月份上合示范区中欧班列到发量同比增长超五成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752362.shtml",
-        "publishedAt": "2026-12-21T15:10:04.000+08:00"
-      },
-      {
-        "title": "A股收评：超4700只个股飘红，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752358.shtml",
-        "publishedAt": "2026-12-21T15:06:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T15:30:02.946+08:00",
+    "fetchedAt": "2026-12-21T15:40:04.084+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 21,
+          "usedPct": 25,
           "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 8,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T15:30:08.092+08:00",
+      "fetchedAt": "2026-12-21T15:40:10.133+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T15:30:08.097+08:00",
+      "fetchedAt": "2026-12-21T15:40:10.138+08:00",
       "error": null
     }
   }
