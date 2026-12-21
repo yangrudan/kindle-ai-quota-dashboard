@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T09:40:10.679+08:00",
+  "updatedAt": "2026-12-21T09:50:09.303+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -1.3,
-    "feelsLikeC": -4.5,
-    "humidity": 79,
-    "windKph": 3.1,
+    "tempC": -0.6,
+    "feelsLikeC": -3.9,
+    "humidity": 75,
+    "windKph": 3.7,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T09:40:10.679+08:00",
+    "observedAt": "2026-12-21T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T09:50:09.304+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "10所高校留学生齐聚广西汽车城比拼新能源技术",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml",
-        "publishedAt": "2026-12-21T09:31:15.000+08:00"
+        "title": "AI时代 高校艺术人才培养的破题路径",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752215.shtml",
+        "publishedAt": "2026-12-21T09:46:04.000+08:00"
       },
       {
-        "title": "香港师生“邂逅”陕西非遗 沉浸式感受民俗魅力",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752207.shtml",
-        "publishedAt": "2026-12-21T09:30:49.000+08:00"
+        "title": "中国古典四大名著交响音乐会导赏活动在福州举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752210.shtml",
+        "publishedAt": "2026-12-21T09:45:30.000+08:00"
       },
       {
-        "title": "当AI接手基础工作，年轻人如何成长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml",
-        "publishedAt": "2026-12-21T09:28:21.000+08:00"
+        "title": "卢冠廷现身张杰香港演唱会 同台合唱《一生所爱》",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752206.shtml",
+        "publishedAt": "2026-12-21T09:45:26.000+08:00"
       },
       {
-        "title": "12月21日央行开展3960亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
-        "publishedAt": "2026-12-21T09:23:38.000+08:00"
+        "title": "时政微周刊丨总书记的一周（12月14日—12月20日）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752203.shtml",
+        "publishedAt": "2026-12-21T09:45:00.000+08:00"
       },
       {
-        "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
-        "publishedAt": "2026-12-21T09:18:22.000+08:00"
+        "title": "2026中国青少年冠军锦标赛收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752185.shtml",
+        "publishedAt": "2026-12-21T09:44:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T09:40:03.185+08:00",
+    "fetchedAt": "2026-12-21T09:50:03.350+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T14:40:10.000+08:00"
+          "resetAt": "2026-12-21T14:50:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T09:40:10.000+08:00"
+          "resetAt": "2026-12-28T09:50:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T09:40:06.924+08:00",
+      "fetchedAt": "2026-12-21T09:50:08.057+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T09:40:06.943+08:00",
+      "fetchedAt": "2026-12-21T09:50:08.066+08:00",
       "error": null
     }
   }
