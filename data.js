@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T12:50:08.702+08:00",
+  "updatedAt": "2026-12-21T13:00:08.963+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.9,
-    "feelsLikeC": 0.6,
-    "humidity": 49,
-    "windKph": 2.4,
+    "tempC": 4.1,
+    "feelsLikeC": 0.9,
+    "humidity": 48,
+    "windKph": 2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T12:50:08.703+08:00",
+    "observedAt": "2026-12-21T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T13:00:08.963+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多个跨省定制大巴“重启” 持续探索转型",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752307.shtml",
+        "publishedAt": "2026-12-21T12:49:07.000+08:00"
+      },
       {
         "title": "冬至进补 你补对了吗？",
         "url": "https://www.chinanews.com.cn/jk/2026/12-21/10752306.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "严打医保诈骗 上海警方查获万余盒“回流药”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
         "publishedAt": "2026-12-21T12:22:06.000+08:00"
-      },
-      {
-        "title": "A股午评：三大指数集体收涨，近4700只个股飘红",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752302.shtml",
-        "publishedAt": "2026-12-21T12:18:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T12:50:02.814+08:00",
+    "fetchedAt": "2026-12-21T13:00:02.931+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T12:50:07.306+08:00",
+      "fetchedAt": "2026-12-21T13:00:07.807+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T12:50:07.312+08:00",
+      "fetchedAt": "2026-12-21T13:00:07.812+08:00",
       "error": null
     }
   }
