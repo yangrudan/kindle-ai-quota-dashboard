@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:00:09.934+08:00",
+  "updatedAt": "2026-12-21T19:10:17.894+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:00:09.935+08:00",
+    "fetchedAt": "2026-12-21T19:10:17.894+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国LPR年内未调整 专家称货币政策支持力度并未减弱",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752459.shtml",
+        "publishedAt": "2026-12-21T19:07:09.000+08:00"
+      },
+      {
+        "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752512.shtml",
+        "publishedAt": "2026-12-21T19:04:27.000+08:00"
+      },
+      {
+        "title": "海南自贸港封关一年：政策落地 红利生长",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752414.shtml",
+        "publishedAt": "2026-12-21T18:57:13.000+08:00"
+      },
       {
         "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
         "publishedAt": "2026-12-21T18:48:50.000+08:00"
-      },
-      {
-        "title": "各地“硬核”除冰雪刷屏 科技创新为城市治理提速",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752437.shtml",
-        "publishedAt": "2026-12-21T18:44:20.000+08:00"
-      },
-      {
-        "title": "从安置点到展销会：一车农畜产品，载着板房里的年味",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752412.shtml",
-        "publishedAt": "2026-12-21T18:41:02.000+08:00"
-      },
-      {
-        "title": "稳菜价、保供给 多方合力守护百姓“菜篮子”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752395.shtml",
-        "publishedAt": "2026-12-21T18:38:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:00:03.426+08:00",
+    "fetchedAt": "2026-12-21T19:10:12.552+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:00:07.956+08:00",
+      "fetchedAt": "2026-12-21T19:10:16.525+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T19:00:07.965+08:00",
+      "fetchedAt": "2026-12-21T19:10:16.531+08:00",
       "error": null
     }
   }
