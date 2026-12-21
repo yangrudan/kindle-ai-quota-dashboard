@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T12:30:09.163+08:00",
+  "updatedAt": "2026-12-21T12:40:08.669+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-21T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T12:30:09.163+08:00",
+    "fetchedAt": "2026-12-21T12:40:08.669+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "智、人分别当选“汉语盘点2026”国内、国际字",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752301.shtml",
+        "publishedAt": "2026-12-21T12:36:41.000+08:00"
+      },
+      {
+        "title": "外媒：菲律宾总统马科斯提名参议员索托担任副总统",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752304.shtml",
+        "publishedAt": "2026-12-21T12:27:38.000+08:00"
+      },
       {
         "title": "严打医保诈骗 上海警方查获万余盒“回流药”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "第四届印尼—中国青年论坛在雅加达举办",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752265.shtml",
         "publishedAt": "2026-12-21T12:16:33.000+08:00"
-      },
-      {
-        "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752298.shtml",
-        "publishedAt": "2026-12-21T12:08:35.000+08:00"
-      },
-      {
-        "title": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml",
-        "publishedAt": "2026-12-21T12:07:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T12:30:03.107+08:00",
+    "fetchedAt": "2026-12-21T12:40:02.888+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T12:30:07.857+08:00",
+      "fetchedAt": "2026-12-21T12:40:07.415+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T12:30:07.866+08:00",
+      "fetchedAt": "2026-12-21T12:40:07.424+08:00",
       "error": null
     }
   }
