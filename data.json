@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:30:08.981+08:00",
+  "updatedAt": "2026-12-21T19:40:09.126+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:30:08.981+08:00",
+    "fetchedAt": "2026-12-21T19:40:09.126+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "浙江能源建设者侧记：一纸师徒约 千里援疆情",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752491.shtml",
-        "publishedAt": "2026-12-21T19:22:28.000+08:00"
+        "title": "中外运动员北京“雪游龙”竞技雪橇世界杯延庆站",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752464.shtml",
+        "publishedAt": "2026-12-21T19:33:09.000+08:00"
       },
       {
-        "title": "中国－中亚外长第七次会晤联合声明",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752445.shtml",
-        "publishedAt": "2026-12-21T19:19:36.000+08:00"
+        "title": "国家大剧院与中央戏剧学院联合制作原创舞剧《徐霞客》首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752486.shtml",
+        "publishedAt": "2026-12-21T19:31:23.000+08:00"
       },
       {
-        "title": "福建仙游：萌娃搓汤圆迎冬节",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752479.shtml",
-        "publishedAt": "2026-12-21T19:19:16.000+08:00"
+        "title": "西藏技能人才总量达54.35万人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752484.shtml",
+        "publishedAt": "2026-12-21T19:31:13.000+08:00"
       },
       {
-        "title": "8352吨！再度刷新全球单次绿醇加注量纪录，上海电气洮南项目已实现长周期连续稳定运行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752508.shtml",
-        "publishedAt": "2026-12-21T19:18:44.000+08:00"
+        "title": "兰科“新客”红花石仙桃落籍滇西 中国新记录物种再添一员",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752463.shtml",
+        "publishedAt": "2026-12-21T19:31:13.000+08:00"
       },
       {
-        "title": "上海电气参建世界首个350兆瓦压缩空气储能电站“能储一号”首次并网",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752505.shtml",
-        "publishedAt": "2026-12-21T19:18:12.000+08:00"
+        "title": "广东湛江遂溪火龙果首次出口俄罗斯",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752481.shtml",
+        "publishedAt": "2026-12-21T19:29:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:30:02.956+08:00",
+    "fetchedAt": "2026-12-21T19:40:03.397+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:30:07.711+08:00",
+      "fetchedAt": "2026-12-21T19:40:08.190+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T19:30:07.716+08:00",
+      "fetchedAt": "2026-12-21T19:40:08.195+08:00",
       "error": null
     }
   }
