@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T19:50:08.441+08:00",
+  "updatedAt": "2026-12-21T20:00:08.509+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.9,
-    "feelsLikeC": -2.7,
-    "humidity": 68,
-    "windKph": 6.1,
+    "tempC": 0.7,
+    "feelsLikeC": -2.9,
+    "humidity": 69,
+    "windKph": 6,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:50:08.441+08:00",
+    "observedAt": "2026-12-21T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T20:00:08.509+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "清华大学（统计系）—光启技术物理人工智能联合研究中心成立",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752500.shtml",
-        "publishedAt": "2026-12-21T19:43:20.000+08:00"
+        "title": "2026青葱青年影展（庐山）开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752494.shtml",
+        "publishedAt": "2026-12-21T19:49:48.000+08:00"
       },
       {
-        "title": "从“守海疆”到“守人气” 一座浙南小镇的千年转身",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752469.shtml",
-        "publishedAt": "2026-12-21T19:43:10.000+08:00"
+        "title": "沿黄九城聚首银川建科创协作机制 共促区域协同创新",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752492.shtml",
+        "publishedAt": "2026-12-21T19:48:30.000+08:00"
       },
       {
-        "title": "《中华考工记》讲述从偃师木偶到机器人智造的千年传奇",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752474.shtml",
-        "publishedAt": "2026-12-21T19:42:20.000+08:00"
+        "title": "首都大中小学师生共上廉洁大思政课",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752475.shtml",
+        "publishedAt": "2026-12-21T19:48:28.000+08:00"
       },
       {
-        "title": "安徽全力守住农民“种粮卖得出”底线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752498.shtml",
-        "publishedAt": "2026-12-21T19:42:13.000+08:00"
+        "title": "寒冬雪原，让蒙古马跑起来",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752473.shtml",
+        "publishedAt": "2026-12-21T19:47:14.000+08:00"
       },
       {
-        "title": "从西北到榕城 甘肃女乒首获全锦赛女团亚军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752495.shtml",
-        "publishedAt": "2026-12-21T19:41:47.000+08:00"
+        "title": "“为人民而舞” 纪念吴晓邦诞辰120周年学术研讨会在京举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752470.shtml",
+        "publishedAt": "2026-12-21T19:46:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:50:02.972+08:00",
+    "fetchedAt": "2026-12-21T20:00:03.268+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:50:07.114+08:00",
+      "fetchedAt": "2026-12-21T20:00:07.492+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T19:50:07.122+08:00",
+      "fetchedAt": "2026-12-21T20:00:07.498+08:00",
       "error": null
     }
   }
