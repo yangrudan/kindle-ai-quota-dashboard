@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T15:10:08.331+08:00",
+  "updatedAt": "2026-12-21T15:20:13.527+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.8,
-    "feelsLikeC": 1.6,
-    "humidity": 45,
-    "windKph": 2.1,
+    "tempC": 5.5,
+    "feelsLikeC": 2.2,
+    "humidity": 43,
+    "windKph": 2.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-21T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T15:10:08.331+08:00",
+    "observedAt": "2026-12-21T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T15:20:13.527+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "AI冲击下横店探索产业升级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752363.shtml",
+        "publishedAt": "2026-12-21T15:12:33.000+08:00"
+      },
+      {
+        "title": "今年11月份上合示范区中欧班列到发量同比增长超五成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752362.shtml",
+        "publishedAt": "2026-12-21T15:10:04.000+08:00"
+      },
+      {
+        "title": "A股收评：超4700只个股飘红，三大指数集体收涨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752358.shtml",
+        "publishedAt": "2026-12-21T15:06:16.000+08:00"
+      },
+      {
+        "title": "美国纽约一医院被曝给46名孕妇开风险药物：未经患者同意，涉事医生遭解雇",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752357.shtml",
+        "publishedAt": "2026-12-21T15:04:38.000+08:00"
+      },
+      {
         "title": "海军辽宁舰编队完成远海实战化训练",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752356.shtml",
         "publishedAt": "2026-12-21T15:02:46.000+08:00"
-      },
-      {
-        "title": "福建莆仙戏沿袭千年 田间地头出“好戏”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752352.shtml",
-        "publishedAt": "2026-12-21T15:01:36.000+08:00"
-      },
-      {
-        "title": "云南首次进口大西洋鲑鱼卵",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752354.shtml",
-        "publishedAt": "2026-12-21T14:58:52.000+08:00"
-      },
-      {
-        "title": "12月21日“农产品批发价格200指数”比上周五上升1.26个点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752350.shtml",
-        "publishedAt": "2026-12-21T14:47:15.000+08:00"
-      },
-      {
-        "title": "9000亿元！重庆外贸进出口创新高",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752351.shtml",
-        "publishedAt": "2026-12-21T14:46:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T15:10:02.987+08:00",
+    "fetchedAt": "2026-12-21T15:20:07.888+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 11,
+          "usedPct": 15,
           "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T15:10:07.306+08:00",
+      "fetchedAt": "2026-12-21T15:20:12.320+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T15:10:07.315+08:00",
+      "fetchedAt": "2026-12-21T15:20:12.323+08:00",
       "error": null
     }
   }
