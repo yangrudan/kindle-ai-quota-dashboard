@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T11:20:10.158+08:00",
+  "updatedAt": "2026-12-21T11:30:08.694+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.4,
-    "feelsLikeC": -0.8,
-    "humidity": 59,
-    "windKph": 3.4,
+    "tempC": 2.7,
+    "feelsLikeC": -0.6,
+    "humidity": 57,
+    "windKph": 3.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T11:20:10.159+08:00",
+    "observedAt": "2026-12-21T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T11:30:08.694+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新华述评丨中国大市场 潜力如何变势能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752266.shtml",
-        "publishedAt": "2026-12-21T11:04:19.000+08:00"
+        "title": "比利时历史文化名城布鲁日流光溢彩迎接圣诞节",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214522.shtml",
+        "publishedAt": "2026-12-21T11:24:31.000+08:00"
       },
       {
-        "title": "世界银行上调2026年中国经济增速预期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752269.shtml",
-        "publishedAt": "2026-12-21T11:03:03.000+08:00"
+        "title": "在冰天雪地中书写共同富裕新篇章",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752256.shtml",
+        "publishedAt": "2026-12-21T11:24:26.000+08:00"
       },
       {
-        "title": "11月中国绿证价格指数环比上涨21.8%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752263.shtml",
-        "publishedAt": "2026-12-21T10:59:18.000+08:00"
+        "title": "一人公司，不等于一个人的成功",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752281.shtml",
+        "publishedAt": "2026-12-21T11:23:32.000+08:00"
       },
       {
-        "title": "上海嘉定推出“五位一体”为侨服务体系 护航海归人才扎根创业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752257.shtml",
-        "publishedAt": "2026-12-21T10:55:30.000+08:00"
+        "title": "新华时评｜织密从田间到餐桌的监管网络",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752250.shtml",
+        "publishedAt": "2026-12-21T11:23:22.000+08:00"
       },
       {
-        "title": "美食文旅节目《三餐四季》带观众赴一场有滋有味的江南之约",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752261.shtml",
-        "publishedAt": "2026-12-21T10:54:38.000+08:00"
+        "title": "二〇二六，人民军队的铿锵足迹",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752246.shtml",
+        "publishedAt": "2026-12-21T11:22:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T11:20:02.832+08:00",
+    "fetchedAt": "2026-12-21T11:30:03.443+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 4,
           "resetAt": "2026-12-21T14:55:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
+          "usedPct": 1,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T11:20:08.934+08:00",
+      "fetchedAt": "2026-12-21T11:30:07.763+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T11:20:08.939+08:00",
+      "fetchedAt": "2026-12-21T11:30:07.770+08:00",
       "error": null
     }
   }
