@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T22:50:08.868+08:00",
+  "updatedAt": "2026-12-21T23:00:08.165+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": -0.7,
     "feelsLikeC": -3.6,
     "humidity": 75,
-    "windKph": 1.4,
+    "windKph": 1.5,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T22:50:08.868+08:00",
+    "observedAt": "2026-12-21T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T23:00:08.165+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中安时评 | “数”说丰收·2026新成就：百姓餐桌从“吃得饱”到“吃得好”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752644.shtml",
+        "publishedAt": "2026-12-21T22:51:37.000+08:00"
+      },
       {
         "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广东多举措做好今冬明春蓄水保供水",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752565.shtml",
         "publishedAt": "2026-12-21T22:35:18.000+08:00"
-      },
-      {
-        "title": "山西太原打造“4+4+3”产业支撑格局 因地制宜发展新质生产力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752564.shtml",
-        "publishedAt": "2026-12-21T22:33:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T22:50:03.330+08:00",
+    "fetchedAt": "2026-12-21T23:00:02.526+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T03:50:08.000+08:00"
+          "resetAt": "2026-12-22T04:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T22:50:07.511+08:00",
+      "fetchedAt": "2026-12-21T23:00:06.001+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T22:50:07.516+08:00",
+      "fetchedAt": "2026-12-21T23:00:06.007+08:00",
       "error": null
     }
   }
