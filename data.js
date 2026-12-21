@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T11:30:08.694+08:00",
+  "updatedAt": "2026-12-21T11:40:10.356+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-21T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T11:30:08.694+08:00",
+    "fetchedAt": "2026-12-21T11:40:10.356+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "比利时历史文化名城布鲁日流光溢彩迎接圣诞节",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-21/1214522.shtml",
-        "publishedAt": "2026-12-21T11:24:31.000+08:00"
+        "title": "澳门独居长者的床头，装了一个红色按钮",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-21/10752267.shtml",
+        "publishedAt": "2026-12-21T11:32:59.000+08:00"
       },
       {
-        "title": "在冰天雪地中书写共同富裕新篇章",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752256.shtml",
-        "publishedAt": "2026-12-21T11:24:26.000+08:00"
+        "title": "台胞“喜福汇” 共叙两岸情",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752287.shtml",
+        "publishedAt": "2026-12-21T11:32:47.000+08:00"
       },
       {
-        "title": "一人公司，不等于一个人的成功",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752281.shtml",
-        "publishedAt": "2026-12-21T11:23:32.000+08:00"
+        "title": "中外青年扬州展示大运河国际传播成果 2027“CANAL PARTNERS”启航",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752286.shtml",
+        "publishedAt": "2026-12-21T11:32:43.000+08:00"
       },
       {
-        "title": "新华时评｜织密从田间到餐桌的监管网络",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752250.shtml",
-        "publishedAt": "2026-12-21T11:23:22.000+08:00"
+        "title": "银川建成数据流通基础设施 “沉睡”公共数据实现合规交易",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752285.shtml",
+        "publishedAt": "2026-12-21T11:31:53.000+08:00"
       },
       {
-        "title": "二〇二六，人民军队的铿锵足迹",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752246.shtml",
-        "publishedAt": "2026-12-21T11:22:24.000+08:00"
+        "title": "当代学人聚焦“梁从诫的时代价值” 毫无保留躬身实践社会公益",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752284.shtml",
+        "publishedAt": "2026-12-21T11:31:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T11:30:03.443+08:00",
+    "fetchedAt": "2026-12-21T11:40:03.832+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T11:30:07.763+08:00",
+      "fetchedAt": "2026-12-21T11:40:09.397+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T11:30:07.770+08:00",
+      "fetchedAt": "2026-12-21T11:40:09.405+08:00",
       "error": null
     }
   }
