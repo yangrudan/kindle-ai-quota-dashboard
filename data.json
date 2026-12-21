@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:00:11.741+08:00",
+  "updatedAt": "2026-12-21T15:10:08.331+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-21T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T15:00:11.741+08:00",
+    "fetchedAt": "2026-12-21T15:10:08.331+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海军辽宁舰编队完成远海实战化训练",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752356.shtml",
+        "publishedAt": "2026-12-21T15:02:46.000+08:00"
+      },
+      {
+        "title": "福建莆仙戏沿袭千年 田间地头出“好戏”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752352.shtml",
+        "publishedAt": "2026-12-21T15:01:36.000+08:00"
+      },
+      {
+        "title": "云南首次进口大西洋鲑鱼卵",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752354.shtml",
+        "publishedAt": "2026-12-21T14:58:52.000+08:00"
+      },
       {
         "title": "12月21日“农产品批发价格200指数”比上周五上升1.26个点",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752350.shtml",
@@ -28,24 +43,9 @@
         "title": "9000亿元！重庆外贸进出口创新高",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752351.shtml",
         "publishedAt": "2026-12-21T14:46:13.000+08:00"
-      },
-      {
-        "title": "民革宜春市委会举办新党员培训班",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752349.shtml",
-        "publishedAt": "2026-12-21T14:43:13.000+08:00"
-      },
-      {
-        "title": "一杯下午茶，满满科创味",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752348.shtml",
-        "publishedAt": "2026-12-21T14:42:51.000+08:00"
-      },
-      {
-        "title": "通化市召开全市党外干部座谈会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752347.shtml",
-        "publishedAt": "2026-12-21T14:41:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T15:00:03.402+08:00",
+    "fetchedAt": "2026-12-21T15:10:02.987+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-21T20:00:11.000+08:00"
+          "usedPct": 11,
+          "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 4,
+          "usedPct": 6,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T15:00:10.575+08:00",
+      "fetchedAt": "2026-12-21T15:10:07.306+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T15:00:10.583+08:00",
+      "fetchedAt": "2026-12-21T15:10:07.315+08:00",
       "error": null
     }
   }
