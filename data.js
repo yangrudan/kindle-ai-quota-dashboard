@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T11:50:09.091+08:00",
+  "updatedAt": "2026-12-21T12:00:09.159+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.9,
-    "feelsLikeC": -0.4,
-    "humidity": 55,
-    "windKph": 3.6,
+    "tempC": 3.2,
+    "feelsLikeC": -0.2,
+    "humidity": 54,
+    "windKph": 3.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T11:50:09.091+08:00",
+    "observedAt": "2026-12-21T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T12:00:09.160+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国多地度过今冬来最冷清晨 本周中后期还将有寒潮来袭",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752294.shtml",
+        "publishedAt": "2026-12-21T11:48:20.000+08:00"
+      },
       {
         "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752293.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中外青年扬州展示大运河国际传播成果 2027“CANAL PARTNERS”启航",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752286.shtml",
         "publishedAt": "2026-12-21T11:32:43.000+08:00"
-      },
-      {
-        "title": "银川建成数据流通基础设施 “沉睡”公共数据实现合规交易",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752285.shtml",
-        "publishedAt": "2026-12-21T11:31:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T11:50:03.397+08:00",
+    "fetchedAt": "2026-12-21T12:00:02.924+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T11:50:07.510+08:00",
+      "fetchedAt": "2026-12-21T12:00:07.821+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T11:50:07.517+08:00",
+      "fetchedAt": "2026-12-21T12:00:07.830+08:00",
       "error": null
     }
   }
