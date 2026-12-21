@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T17:30:11.798+08:00",
+  "updatedAt": "2026-12-21T17:40:10.336+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T17:30:11.799+08:00",
+    "fetchedAt": "2026-12-21T17:40:10.337+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京发布专项指引推动京津冀共建协同创新联合体",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752434.shtml",
+        "publishedAt": "2026-12-21T17:27:11.000+08:00"
+      },
       {
         "title": "甘肃会宁地震次生地质灾害排查完成",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752438.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
         "publishedAt": "2026-12-21T17:14:34.000+08:00"
-      },
-      {
-        "title": "记者手记丨从“中国游”到“中国购”——韩国人的消费新选项",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752396.shtml",
-        "publishedAt": "2026-12-21T17:10:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T17:30:03.661+08:00",
+    "fetchedAt": "2026-12-21T17:40:03.551+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T17:30:10.222+08:00",
+      "fetchedAt": "2026-12-21T17:40:07.734+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T17:30:10.230+08:00",
+      "fetchedAt": "2026-12-21T17:40:07.739+08:00",
       "error": null
     }
   }
