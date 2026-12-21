@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T09:50:09.303+08:00",
+  "updatedAt": "2026-12-21T10:00:09.214+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -0.6,
-    "feelsLikeC": -3.9,
-    "humidity": 75,
-    "windKph": 3.7,
+    "tempC": 0,
+    "feelsLikeC": -3.3,
+    "humidity": 71,
+    "windKph": 4.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T09:50:09.304+08:00",
+    "observedAt": "2026-12-21T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T10:00:09.214+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI时代 高校艺术人才培养的破题路径",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-21/10752215.shtml",
-        "publishedAt": "2026-12-21T09:46:04.000+08:00"
+        "title": "“素人探店”免费吃却被诱导充值游戏账号 揭秘背后骗局",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752219.shtml",
+        "publishedAt": "2026-12-21T09:55:22.000+08:00"
       },
       {
-        "title": "中国古典四大名著交响音乐会导赏活动在福州举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752210.shtml",
-        "publishedAt": "2026-12-21T09:45:30.000+08:00"
+        "title": "利明光：以诚信共建行业生态，打造客户信赖寿险服务",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
+        "publishedAt": "2026-12-21T09:54:08.000+08:00"
       },
       {
-        "title": "卢冠廷现身张杰香港演唱会 同台合唱《一生所爱》",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752206.shtml",
-        "publishedAt": "2026-12-21T09:45:26.000+08:00"
+        "title": "浙江一座“有矿”的城市，正在低调爆发｜这座城市有点东西",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-21/10752218.shtml",
+        "publishedAt": "2026-12-21T09:53:44.000+08:00"
       },
       {
-        "title": "时政微周刊丨总书记的一周（12月14日—12月20日）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752203.shtml",
-        "publishedAt": "2026-12-21T09:45:00.000+08:00"
+        "title": "数据要素如何成为企业发展新资源？专家浙江绍兴对话",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752212.shtml",
+        "publishedAt": "2026-12-21T09:52:22.000+08:00"
       },
       {
-        "title": "2026中国青少年冠军锦标赛收官",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752185.shtml",
-        "publishedAt": "2026-12-21T09:44:54.000+08:00"
+        "title": "福建莆仙戏沿袭千年 田间地头出“好戏”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752216.shtml",
+        "publishedAt": "2026-12-21T09:51:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T09:50:03.350+08:00",
+    "fetchedAt": "2026-12-21T10:00:04.659+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-21T14:50:09.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-21T14:55:15.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T09:50:09.000+08:00"
+          "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T09:50:08.057+08:00",
+      "fetchedAt": "2026-12-21T10:00:08.074+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T09:50:08.066+08:00",
+      "fetchedAt": "2026-12-21T10:00:08.083+08:00",
       "error": null
     }
   }
