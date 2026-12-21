@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T12:20:08.547+08:00",
+  "updatedAt": "2026-12-21T12:30:09.163+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.4,
-    "feelsLikeC": 0.1,
-    "humidity": 52,
-    "windKph": 3.2,
+    "tempC": 3.7,
+    "feelsLikeC": 0.4,
+    "humidity": 50,
+    "windKph": 2.8,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T12:20:08.548+08:00",
+    "observedAt": "2026-12-21T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T12:30:09.163+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "严打医保诈骗 上海警方查获万余盒“回流药”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
+        "publishedAt": "2026-12-21T12:22:06.000+08:00"
+      },
+      {
+        "title": "A股午评：三大指数集体收涨，近4700只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752302.shtml",
+        "publishedAt": "2026-12-21T12:18:41.000+08:00"
+      },
+      {
+        "title": "第四届印尼—中国青年论坛在雅加达举办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752265.shtml",
+        "publishedAt": "2026-12-21T12:16:33.000+08:00"
+      },
       {
         "title": "两部门下达36.6亿元全力保障受灾群众安全温暖过冬",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752298.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml",
         "publishedAt": "2026-12-21T12:07:53.000+08:00"
-      },
-      {
-        "title": "中国成功发射卫星互联网低轨32组卫星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752295.shtml",
-        "publishedAt": "2026-12-21T12:03:41.000+08:00"
-      },
-      {
-        "title": "我国多地度过今冬来最冷清晨 本周中后期还将有寒潮来袭",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752294.shtml",
-        "publishedAt": "2026-12-21T11:48:20.000+08:00"
-      },
-      {
-        "title": "风雪之中 人民至上——甘肃会宁5.8级地震抗震救灾见闻",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752276.shtml",
-        "publishedAt": "2026-12-21T11:40:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T12:20:03.187+08:00",
+    "fetchedAt": "2026-12-21T12:30:03.107+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T12:20:07.155+08:00",
+      "fetchedAt": "2026-12-21T12:30:07.857+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T12:20:07.164+08:00",
+      "fetchedAt": "2026-12-21T12:30:07.866+08:00",
       "error": null
     }
   }
