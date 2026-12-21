@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T13:40:09.158+08:00",
+  "updatedAt": "2026-12-21T13:50:08.686+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.4,
-    "feelsLikeC": 1.3,
-    "humidity": 46,
-    "windKph": 1.4,
-    "windDir": "西南风",
+    "tempC": 4.6,
+    "feelsLikeC": 1.5,
+    "humidity": 45,
+    "windKph": 1.1,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T13:40:09.158+08:00",
+    "observedAt": "2026-12-21T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T13:50:08.686+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "黄河岸畔团结花 三治融合绘新景——同德县班多村民族团结进步创建见闻",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752327.shtml",
+        "publishedAt": "2026-12-21T13:43:17.000+08:00"
+      },
       {
         "title": "同心共筑团结情 携手奋进新海西",
         "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752326.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广西南宁紫花风铃木连片盛放 民众漫步赏花尽享冬日美好",
         "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752314.shtml",
         "publishedAt": "2026-12-21T13:17:37.000+08:00"
-      },
-      {
-        "title": "市场监管总局修订发布两项电子商务信用国家标准",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752311.shtml",
-        "publishedAt": "2026-12-21T13:13:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T13:40:03.628+08:00",
+    "fetchedAt": "2026-12-21T13:50:03.683+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T13:40:08.135+08:00",
+      "fetchedAt": "2026-12-21T13:50:07.587+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T13:40:08.145+08:00",
+      "fetchedAt": "2026-12-21T13:50:07.596+08:00",
       "error": null
     }
   }
