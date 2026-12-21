@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:50:08.479+08:00",
+  "updatedAt": "2026-12-21T19:00:09.934+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.6,
-    "feelsLikeC": -1.8,
+    "tempC": 1.4,
+    "feelsLikeC": -2,
     "humidity": 68,
-    "windKph": 5.3,
+    "windKph": 5.4,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:50:08.479+08:00",
+    "observedAt": "2026-12-21T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:00:09.935+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
+        "publishedAt": "2026-12-21T18:52:08.000+08:00"
+      },
+      {
+        "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
+        "publishedAt": "2026-12-21T18:48:50.000+08:00"
+      },
+      {
+        "title": "各地“硬核”除冰雪刷屏 科技创新为城市治理提速",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752437.shtml",
+        "publishedAt": "2026-12-21T18:44:20.000+08:00"
+      },
       {
         "title": "从安置点到展销会：一车农畜产品，载着板房里的年味",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752412.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "稳菜价、保供给 多方合力守护百姓“菜篮子”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752395.shtml",
         "publishedAt": "2026-12-21T18:38:39.000+08:00"
-      },
-      {
-        "title": "近悦远来 同心新乡侨",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752447.shtml",
-        "publishedAt": "2026-12-21T18:37:47.000+08:00"
-      },
-      {
-        "title": "江苏省党外知识分子联谊会五届一次会员代表大会在宁召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752446.shtml",
-        "publishedAt": "2026-12-21T18:34:49.000+08:00"
-      },
-      {
-        "title": "习近平听取岑浩辉述职报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752471.shtml",
-        "publishedAt": "2026-12-21T18:30:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:50:03.195+08:00",
+    "fetchedAt": "2026-12-21T19:00:03.426+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:50:07.274+08:00",
+      "fetchedAt": "2026-12-21T19:00:07.956+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T18:50:07.279+08:00",
+      "fetchedAt": "2026-12-21T19:00:07.965+08:00",
       "error": null
     }
   }
