@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T16:30:08.693+08:00",
+  "updatedAt": "2026-12-21T16:40:08.781+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-21T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T16:30:08.693+08:00",
+    "fetchedAt": "2026-12-21T16:40:08.781+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "羽绒服有鸭绒服、鹅绒服，为什么没有“鸡绒服”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752400.shtml",
-        "publishedAt": "2026-12-21T16:20:25.000+08:00"
+        "title": "纪念黄展云诞辰150周年 话剧剧本座谈会在福州举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752408.shtml",
+        "publishedAt": "2026-12-21T16:35:20.000+08:00"
       },
       {
-        "title": "从“卖算力”到“产词元” 四川雅安探索绿色算力产业发展新路径",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752393.shtml",
-        "publishedAt": "2026-12-21T16:19:35.000+08:00"
+        "title": "吉林训犬员携警犬雪地砺练 提升寒地实战能力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752404.shtml",
+        "publishedAt": "2026-12-21T16:34:20.000+08:00"
       },
       {
-        "title": "以色列新总理艾森科特将赴美会晤特朗普 寻求美国支持",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752397.shtml",
-        "publishedAt": "2026-12-21T16:15:56.000+08:00"
+        "title": "“我们的节日·雪域放歌”迎新年群众音乐会在西藏大剧院举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-21/10752403.shtml",
+        "publishedAt": "2026-12-21T16:34:14.000+08:00"
       },
       {
-        "title": "致公党中央助力健康社区建设工作推进会在广州召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752375.shtml",
-        "publishedAt": "2026-12-21T16:14:00.000+08:00"
+        "title": "东风奕派品牌升级 把AI写进整车架构",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752402.shtml",
+        "publishedAt": "2026-12-21T16:33:02.000+08:00"
       },
       {
-        "title": "河南新县：红薯粉条加工忙 特色产业促增收",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752369.shtml",
-        "publishedAt": "2026-12-21T16:13:40.000+08:00"
+        "title": "87款违法违规收集使用个人信息的移动应用被通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752407.shtml",
+        "publishedAt": "2026-12-21T16:32:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T16:30:03.433+08:00",
+    "fetchedAt": "2026-12-21T16:40:03.228+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 30,
+          "usedPct": 36,
           "resetAt": "2026-12-21T20:09:58.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 9,
+          "usedPct": 10,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T16:30:07.691+08:00",
+      "fetchedAt": "2026-12-21T16:40:07.728+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T16:30:07.700+08:00",
+      "fetchedAt": "2026-12-21T16:40:07.738+08:00",
       "error": null
     }
   }
