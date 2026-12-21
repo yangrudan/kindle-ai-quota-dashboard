@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T10:40:09.002+08:00",
+  "updatedAt": "2026-12-21T10:50:07.824+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.3,
-    "feelsLikeC": -1.9,
-    "humidity": 67,
-    "windKph": 3.6,
+    "tempC": 1.7,
+    "feelsLikeC": -1.5,
+    "humidity": 64,
+    "windKph": 3.4,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T10:40:09.002+08:00",
+    "observedAt": "2026-12-21T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T10:50:07.825+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“汉语盘点2026”揭晓年度字词",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752251.shtml",
-        "publishedAt": "2026-12-21T10:37:55.000+08:00"
+        "title": "“继续倡导开放贸易和包容发展”——访美国哥伦比亚大学教授杰弗里·萨克斯",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752236.shtml",
+        "publishedAt": "2026-12-21T10:47:54.000+08:00"
       },
       {
-        "title": "新质生产力等重点领域投资较快增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752223.shtml",
-        "publishedAt": "2026-12-21T10:37:43.000+08:00"
+        "title": "“既算经济账，更算文化账、人心账”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752248.shtml",
+        "publishedAt": "2026-12-21T10:47:52.000+08:00"
       },
       {
-        "title": "冰雪天气中，停不下来的外卖骑手",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752249.shtml",
-        "publishedAt": "2026-12-21T10:36:51.000+08:00"
+        "title": "让内需成为经济发展的主动力",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752245.shtml",
+        "publishedAt": "2026-12-21T10:47:46.000+08:00"
       },
       {
-        "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml",
-        "publishedAt": "2026-12-21T10:36:01.000+08:00"
+        "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛大理站举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752255.shtml",
+        "publishedAt": "2026-12-21T10:46:26.000+08:00"
       },
       {
-        "title": "黎真主党支持者集会抗议政府 其间发生枪击致1死多人伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752228.shtml",
-        "publishedAt": "2026-12-21T10:35:45.000+08:00"
+        "title": "内蒙古锡林郭勒：寒冬雪原 牧民马背炫技",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-21/10752254.shtml",
+        "publishedAt": "2026-12-21T10:43:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T10:40:02.785+08:00",
+    "fetchedAt": "2026-12-21T10:50:02.667+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T10:40:07.846+08:00",
+      "fetchedAt": "2026-12-21T10:50:06.737+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T10:40:07.855+08:00",
+      "fetchedAt": "2026-12-21T10:50:06.743+08:00",
       "error": null
     }
   }
