@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T23:20:09.583+08:00",
+  "updatedAt": "2026-12-21T23:30:08.280+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -0.7,
-    "feelsLikeC": -3.6,
-    "humidity": 75,
-    "windKph": 1.2,
-    "windDir": "东南风",
+    "tempC": -0.6,
+    "feelsLikeC": -3.5,
+    "humidity": 74,
+    "windKph": 1.1,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-21T23:20:09.583+08:00",
+    "observedAt": "2026-12-21T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-21T23:30:08.280+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "何以中国·长城脊梁丨嘉峪关的守护与新生",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752652.shtml",
+        "publishedAt": "2026-12-21T23:19:45.000+08:00"
+      },
       {
         "title": "各地用多彩民俗、熟悉味道迎接冬至 祈愿冬日安康、岁岁平安",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752651.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "日本长崎市民团体举行集会 反对安保政策转向",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752648.shtml",
         "publishedAt": "2026-12-21T23:03:00.000+08:00"
-      },
-      {
-        "title": "【世界说】日本军事扩张与历史修正暗流交织 专家警告：其动向正侵蚀亚洲互信",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752647.shtml",
-        "publishedAt": "2026-12-21T23:00:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T23:20:03.510+08:00",
+    "fetchedAt": "2026-12-21T23:30:02.637+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T04:20:09.000+08:00"
+          "resetAt": "2026-12-22T04:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T23:20:08.237+08:00",
+      "fetchedAt": "2026-12-21T23:30:07.193+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T23:20:08.246+08:00",
+      "fetchedAt": "2026-12-21T23:30:07.203+08:00",
       "error": null
     }
   }
