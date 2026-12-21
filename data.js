@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T13:10:08.615+08:00",
+  "updatedAt": "2026-12-21T13:20:09.557+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
-    "feelsLikeC": 0.9,
-    "humidity": 48,
-    "windKph": 2,
+    "tempC": 4.3,
+    "feelsLikeC": 1.1,
+    "humidity": 47,
+    "windKph": 1.7,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T13:10:08.615+08:00",
+    "observedAt": "2026-12-21T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T13:20:09.558+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "市场监管总局修订发布两项电子商务信用国家标准",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752311.shtml",
+        "publishedAt": "2026-12-21T13:13:17.000+08:00"
+      },
+      {
+        "title": "国家标准《安全与韧性 业务连续性管理体系 业务影响分析指南》发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752315.shtml",
+        "publishedAt": "2026-12-21T13:13:15.000+08:00"
+      },
+      {
+        "title": "银川海关前11月签发原产地证书超2700份 自贸协定红利惠及宁夏外贸企业",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-21/10752312.shtml",
+        "publishedAt": "2026-12-21T13:12:57.000+08:00"
+      },
+      {
+        "title": "2026年宁夏东西部科技成果转移转化与人才对接活动在银川启幕",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752309.shtml",
+        "publishedAt": "2026-12-21T13:06:59.000+08:00"
+      },
+      {
         "title": "多个跨省定制大巴“重启” 持续探索转型",
         "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752307.shtml",
         "publishedAt": "2026-12-21T12:49:07.000+08:00"
-      },
-      {
-        "title": "冬至进补 你补对了吗？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-21/10752306.shtml",
-        "publishedAt": "2026-12-21T12:42:47.000+08:00"
-      },
-      {
-        "title": "智、人分别当选“汉语盘点2026”国内、国际字",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752301.shtml",
-        "publishedAt": "2026-12-21T12:36:41.000+08:00"
-      },
-      {
-        "title": "外媒：菲律宾总统马科斯提名参议员索托担任副总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752304.shtml",
-        "publishedAt": "2026-12-21T12:27:38.000+08:00"
-      },
-      {
-        "title": "严打医保诈骗 上海警方查获万余盒“回流药”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752303.shtml",
-        "publishedAt": "2026-12-21T12:22:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T13:10:03.028+08:00",
+    "fetchedAt": "2026-12-21T13:20:03.454+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T13:10:07.445+08:00",
+      "fetchedAt": "2026-12-21T13:20:07.583+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T13:10:07.451+08:00",
+      "fetchedAt": "2026-12-21T13:20:07.593+08:00",
       "error": null
     }
   }
