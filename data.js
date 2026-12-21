@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T17:50:11.076+08:00",
+  "updatedAt": "2026-12-21T18:00:10.553+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.2,
-    "feelsLikeC": -0.9,
+    "tempC": 2,
+    "feelsLikeC": -1.2,
     "humidity": 68,
-    "windKph": 4,
+    "windKph": 4.6,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T17:50:11.076+08:00",
+    "observedAt": "2026-12-21T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T18:00:10.553+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "韩国12月前20天出口额创历史同期新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
+        "publishedAt": "2026-12-21T17:51:17.000+08:00"
+      },
+      {
+        "title": "福建永安天宝岩保护区首次记录到灰头麦鸡和反嘴鹬两种水鸟",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752433.shtml",
+        "publishedAt": "2026-12-21T17:49:52.000+08:00"
+      },
+      {
+        "title": "外媒：塞尔维亚前总理武切维奇被捕",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752442.shtml",
+        "publishedAt": "2026-12-21T17:47:54.000+08:00"
+      },
       {
         "title": "辽宁省沈阳市人力资源和社会保障局原二级巡视员张剑光被查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752440.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "北京发布专项指引推动京津冀共建协同创新联合体",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752434.shtml",
         "publishedAt": "2026-12-21T17:27:11.000+08:00"
-      },
-      {
-        "title": "甘肃会宁地震次生地质灾害排查完成",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752438.shtml",
-        "publishedAt": "2026-12-21T17:26:15.000+08:00"
-      },
-      {
-        "title": "群众的满意度感受度是一把尺子",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-21/10752409.shtml",
-        "publishedAt": "2026-12-21T17:24:17.000+08:00"
-      },
-      {
-        "title": "我国消费品品种总量超2.6亿 2026年新增2465.3万款",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752436.shtml",
-        "publishedAt": "2026-12-21T17:22:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T17:50:03.860+08:00",
+    "fetchedAt": "2026-12-21T18:00:03.806+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T17:50:09.643+08:00",
+      "fetchedAt": "2026-12-21T18:00:09.408+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T17:50:09.652+08:00",
+      "fetchedAt": "2026-12-21T18:00:09.417+08:00",
       "error": null
     }
   }
