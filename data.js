@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:00:10.553+08:00",
+  "updatedAt": "2026-12-21T18:10:08.438+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:00:10.553+08:00",
+    "fetchedAt": "2026-12-21T18:10:08.438+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法被开除党籍和公职",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752448.shtml",
+        "publishedAt": "2026-12-21T18:01:39.000+08:00"
+      },
+      {
+        "title": "钱大妈在东北新增多个源头基地，“辽农优品”“黑土优品”直连全国社区生鲜",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752439.shtml",
+        "publishedAt": "2026-12-21T17:51:35.000+08:00"
+      },
       {
         "title": "韩国12月前20天出口额创历史同期新高",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "外媒：塞尔维亚前总理武切维奇被捕",
         "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752442.shtml",
         "publishedAt": "2026-12-21T17:47:54.000+08:00"
-      },
-      {
-        "title": "辽宁省沈阳市人力资源和社会保障局原二级巡视员张剑光被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752440.shtml",
-        "publishedAt": "2026-12-21T17:36:42.000+08:00"
-      },
-      {
-        "title": "北京发布专项指引推动京津冀共建协同创新联合体",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752434.shtml",
-        "publishedAt": "2026-12-21T17:27:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:00:03.806+08:00",
+    "fetchedAt": "2026-12-21T18:10:02.961+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:00:09.408+08:00",
+      "fetchedAt": "2026-12-21T18:10:07.214+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T18:00:09.417+08:00",
+      "fetchedAt": "2026-12-21T18:10:07.218+08:00",
       "error": null
     }
   }
