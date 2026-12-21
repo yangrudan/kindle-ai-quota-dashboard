@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T07:30:09.073+08:00",
+  "updatedAt": "2026-12-22T07:40:17.999+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-22T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T07:30:09.073+08:00",
+    "fetchedAt": "2026-12-22T07:40:18.000+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752669.shtml",
+        "publishedAt": "2026-12-22T07:32:38.000+08:00"
+      },
+      {
+        "title": "严查人车不符、拒载议价！上海出租车网约车新规来了",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752668.shtml",
+        "publishedAt": "2026-12-22T07:29:20.000+08:00"
+      },
       {
         "title": "北京冬至日以晴为主最高温4℃ 明后天云量渐增气温先升后降",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752667.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
         "publishedAt": "2026-12-22T07:03:18.000+08:00"
-      },
-      {
-        "title": "12月22日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10752664.shtml",
-        "publishedAt": "2026-12-22T06:52:52.000+08:00"
-      },
-      {
-        "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
-        "publishedAt": "2026-12-22T06:42:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T07:30:03.379+08:00",
+    "fetchedAt": "2026-12-22T07:40:12.504+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T12:30:08.000+08:00"
+          "resetAt": "2026-12-22T12:40:17.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T07:30:07.742+08:00",
+      "fetchedAt": "2026-12-22T07:40:16.940+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T07:30:07.746+08:00",
+      "fetchedAt": "2026-12-22T07:40:16.949+08:00",
       "error": null
     }
   }
