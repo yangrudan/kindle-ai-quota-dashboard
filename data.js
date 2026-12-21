@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T08:50:09.401+08:00",
+  "updatedAt": "2026-12-21T09:00:09.356+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -3.4,
-    "feelsLikeC": -6.7,
-    "humidity": 89,
-    "windKph": 3.2,
+    "tempC": -2.7,
+    "feelsLikeC": -5.9,
+    "humidity": 86,
+    "windKph": 2.9,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-21T08:45:00.000+08:00",
-    "fetchedAt": "2026-12-21T08:50:09.401+08:00",
+    "observedAt": "2026-12-21T09:00:00.000+08:00",
+    "fetchedAt": "2026-12-21T09:00:09.356+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "电子公交站牌为何总“失灵”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752175.shtml",
+        "publishedAt": "2026-12-21T08:51:32.000+08:00"
+      },
+      {
+        "title": "今晨全国多地气温创下半年新低 气温何时回升？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752174.shtml",
+        "publishedAt": "2026-12-21T08:51:08.000+08:00"
+      },
+      {
+        "title": "我国大部未来三天以升温为主 中东部降水较少",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752173.shtml",
+        "publishedAt": "2026-12-21T08:46:44.000+08:00"
+      },
       {
         "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "西南证券公司原二级专务彭世斌被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752161.shtml",
         "publishedAt": "2026-12-21T08:32:03.000+08:00"
-      },
-      {
-        "title": "今年累计清理废止地方标准2.2万项——统一大市场建设纵深推进",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752172.shtml",
-        "publishedAt": "2026-12-21T08:31:37.000+08:00"
-      },
-      {
-        "title": "安徽省委巡视组原副厅级巡视专员刘云接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752160.shtml",
-        "publishedAt": "2026-12-21T08:31:25.000+08:00"
-      },
-      {
-        "title": "青岛邮政管理部门依法对虚假“海外直邮”涉事快递企业立案调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752171.shtml",
-        "publishedAt": "2026-12-21T08:26:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T08:50:03.460+08:00",
+    "fetchedAt": "2026-12-21T09:00:03.597+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T13:50:09.000+08:00"
+          "resetAt": "2026-12-21T14:00:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-28T08:50:09.000+08:00"
+          "resetAt": "2026-12-28T09:00:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T08:50:08.173+08:00",
+      "fetchedAt": "2026-12-21T09:00:08.412+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T08:50:08.181+08:00",
+      "fetchedAt": "2026-12-21T09:00:08.416+08:00",
       "error": null
     }
   }
