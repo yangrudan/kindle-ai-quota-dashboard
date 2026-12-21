@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T07:00:08.553+08:00",
+  "updatedAt": "2026-12-22T07:10:08.598+08:00",
   "weather": {
     "ok": true,
     "description": "雾",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-22T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T07:00:08.554+08:00",
+    "fetchedAt": "2026-12-22T07:10:08.599+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
+        "publishedAt": "2026-12-22T07:03:18.000+08:00"
+      },
       {
         "title": "12月22日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10752664.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "从“一个人”到“一群人” OPC创业者迎接新考题",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
         "publishedAt": "2026-12-22T06:33:42.000+08:00"
-      },
-      {
-        "title": "“一老一小”新方案落地——幼儿园来了两岁娃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752660.shtml",
-        "publishedAt": "2026-12-22T06:28:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T07:00:02.808+08:00",
+    "fetchedAt": "2026-12-22T07:10:02.688+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T12:00:08.000+08:00"
+          "resetAt": "2026-12-22T12:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T07:00:07.481+08:00",
+      "fetchedAt": "2026-12-22T07:10:07.500+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T07:00:07.486+08:00",
+      "fetchedAt": "2026-12-22T07:10:07.508+08:00",
       "error": null
     }
   }
