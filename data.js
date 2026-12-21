@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T18:30:09.886+08:00",
+  "updatedAt": "2026-12-21T18:40:09.947+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-21T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T18:30:09.886+08:00",
+    "fetchedAt": "2026-12-21T18:40:09.947+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "安博会给江苏徐州带来了什么？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752441.shtml",
+        "publishedAt": "2026-12-21T18:30:11.000+08:00"
+      },
       {
         "title": "习近平听取岑浩辉述职报告",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752452.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "钱大妈在东北新增多个源头基地，“辽农优品”“黑土优品”直连全国社区生鲜",
         "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752439.shtml",
         "publishedAt": "2026-12-21T17:51:35.000+08:00"
-      },
-      {
-        "title": "韩国12月前20天出口额创历史同期新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
-        "publishedAt": "2026-12-21T17:51:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T18:30:03.134+08:00",
+    "fetchedAt": "2026-12-21T18:40:04.129+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T18:30:08.258+08:00",
+      "fetchedAt": "2026-12-21T18:40:08.543+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T18:30:08.265+08:00",
+      "fetchedAt": "2026-12-21T18:40:08.552+08:00",
       "error": null
     }
   }
