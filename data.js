@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-21T15:40:11.974+08:00",
+  "updatedAt": "2026-12-21T15:50:31.300+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.4,
-    "feelsLikeC": 2.2,
-    "humidity": 49,
-    "windKph": 3.8,
+    "tempC": 5.3,
+    "feelsLikeC": 2,
+    "humidity": 50,
+    "windKph": 4.2,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-21T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-21T15:40:11.975+08:00",
+    "observedAt": "2026-12-21T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-21T15:50:31.301+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本2027防卫省预算规模创新高 中方：国际社会应共同遏制日本“再军事化”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752374.shtml",
+        "publishedAt": "2026-12-21T15:40:32.000+08:00"
+      },
+      {
+        "title": "针对销售连锁企业 市场监管总局发布食品安全风险管控清单",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752366.shtml",
+        "publishedAt": "2026-12-21T15:39:18.000+08:00"
+      },
       {
         "title": "外交部：中方坚决反对美方泛化国家安全 将采取坚决措施保护中国企业正当权益",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752368.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
         "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752367.shtml",
         "publishedAt": "2026-12-21T15:28:11.000+08:00"
-      },
-      {
-        "title": "一扫失利阴霾 陕西榆林天泽女篮主场大胜贵州三力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752364.shtml",
-        "publishedAt": "2026-12-21T15:18:53.000+08:00"
-      },
-      {
-        "title": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752353.shtml",
-        "publishedAt": "2026-12-21T15:17:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T15:40:04.084+08:00",
+    "fetchedAt": "2026-12-21T15:50:06.650+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T15:40:10.133+08:00",
+      "fetchedAt": "2026-12-21T15:50:30.158+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T15:40:10.138+08:00",
+      "fetchedAt": "2026-12-21T15:50:30.166+08:00",
       "error": null
     }
   }
