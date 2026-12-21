@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T19:10:17.894+08:00",
+  "updatedAt": "2026-12-21T19:20:09.665+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.4,
-    "feelsLikeC": -2,
-    "humidity": 68,
-    "windKph": 5.4,
+    "tempC": 1.2,
+    "feelsLikeC": -2.3,
+    "humidity": 69,
+    "windKph": 5.6,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-21T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-21T19:10:17.894+08:00",
+    "observedAt": "2026-12-21T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-21T19:20:09.665+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国LPR年内未调整 专家称货币政策支持力度并未减弱",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752459.shtml",
-        "publishedAt": "2026-12-21T19:07:09.000+08:00"
+        "title": "上海电气参建世界首个350兆瓦压缩空气储能电站“能储一号”首次并网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752505.shtml",
+        "publishedAt": "2026-12-21T19:18:12.000+08:00"
       },
       {
-        "title": "我国建立新药首发价格形成机制 新规将于明年1月1日起实施",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752512.shtml",
-        "publishedAt": "2026-12-21T19:04:27.000+08:00"
+        "title": "从“夏旺冬淡”到“四季皆景” 河北宽城一湖碧水兴文旅",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752482.shtml",
+        "publishedAt": "2026-12-21T19:17:40.000+08:00"
       },
       {
-        "title": "海南自贸港封关一年：政策落地 红利生长",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752414.shtml",
-        "publishedAt": "2026-12-21T18:57:13.000+08:00"
+        "title": "东西问丨吴弘：中国离岸金融如何走出一条不同于西方的新路？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-21/10752444.shtml",
+        "publishedAt": "2026-12-21T19:16:48.000+08:00"
       },
       {
-        "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
-        "publishedAt": "2026-12-21T18:52:08.000+08:00"
+        "title": "22名马来西亚华裔青少年在广东茂名“寻根”",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-21/10752480.shtml",
+        "publishedAt": "2026-12-21T19:15:58.000+08:00"
       },
       {
-        "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
-        "publishedAt": "2026-12-21T18:48:50.000+08:00"
+        "title": "今冬第四场寒潮要来了，还会有大范围雨雪冰冻吗？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752443.shtml",
+        "publishedAt": "2026-12-21T19:14:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-21T19:10:12.552+08:00",
+    "fetchedAt": "2026-12-21T19:20:03.418+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T19:10:16.525+08:00",
+      "fetchedAt": "2026-12-21T19:20:08.421+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-21T19:10:16.531+08:00",
+      "fetchedAt": "2026-12-21T19:20:08.426+08:00",
       "error": null
     }
   }
