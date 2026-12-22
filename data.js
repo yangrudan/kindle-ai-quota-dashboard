@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T12:10:10.180+08:00",
+  "updatedAt": "2026-12-22T12:20:07.992+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.1,
+    "tempC": 7.5,
+    "feelsLikeC": 4.5,
     "humidity": 51,
     "windKph": 4.3,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T12:10:10.181+08:00",
+    "observedAt": "2026-12-22T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T12:20:07.992+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家医保局优化创新药价格形成机制 好药更快惠及患者",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml",
+        "publishedAt": "2026-12-22T12:10:34.000+08:00"
+      },
       {
         "title": "我国加快完善生育支持政策体系 全面保障群众生育需求",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752758.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
         "publishedAt": "2026-12-22T11:44:52.000+08:00"
-      },
-      {
-        "title": "A股午评：超4200只个股下跌，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
-        "publishedAt": "2026-12-22T11:43:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T12:10:03.803+08:00",
+    "fetchedAt": "2026-12-22T12:20:03.139+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T12:10:09.047+08:00",
+      "fetchedAt": "2026-12-22T12:20:06.636+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T12:10:09.055+08:00",
+      "fetchedAt": "2026-12-22T12:20:06.641+08:00",
       "error": null
     }
   }
