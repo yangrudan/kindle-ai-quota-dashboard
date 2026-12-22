@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T08:20:08.592+08:00",
+  "updatedAt": "2026-12-22T08:30:10.073+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -0.3,
-    "feelsLikeC": -3,
-    "humidity": 81,
-    "windKph": 0.6,
-    "windDir": "西风",
+    "tempC": 0.4,
+    "feelsLikeC": -2.2,
+    "humidity": 76,
+    "windKph": 0.2,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T08:20:08.592+08:00",
+    "observedAt": "2026-12-22T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T08:30:10.074+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "高额抽成善款？大病筹款须守住救助底色",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752687.shtml",
+        "publishedAt": "2026-12-22T08:23:03.000+08:00"
+      },
+      {
+        "title": "中央气象台：12月23日起将有寒潮影响我国",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752684.shtml",
+        "publishedAt": "2026-12-22T08:22:01.000+08:00"
+      },
+      {
+        "title": "拿“领导回不来”挡巡查，安全生产跟谁“躲猫猫”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752686.shtml",
+        "publishedAt": "2026-12-22T08:19:31.000+08:00"
+      },
       {
         "title": "今明天我国大部短暂升温 新一股寒潮明起影响我国",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752685.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付",
         "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752680.shtml",
         "publishedAt": "2026-12-22T08:01:22.000+08:00"
-      },
-      {
-        "title": "【四时映画】江西南昌：夕阳映照梅岭雾凇 积雪点缀山景如画",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214581.shtml",
-        "publishedAt": "2026-12-22T08:00:49.000+08:00"
-      },
-      {
-        "title": "涨养老金 稳房地产 明年经济的确定性！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752677.shtml",
-        "publishedAt": "2026-12-22T07:54:38.000+08:00"
-      },
-      {
-        "title": "170万乘客护照信息外泄！隐患不容忽视",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752673.shtml",
-        "publishedAt": "2026-12-22T07:50:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T08:20:03.501+08:00",
+    "fetchedAt": "2026-12-22T08:30:03.607+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T13:20:08.000+08:00"
+          "resetAt": "2026-12-22T13:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T08:20:07.583+08:00",
+      "fetchedAt": "2026-12-22T08:30:08.812+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T08:20:07.592+08:00",
+      "fetchedAt": "2026-12-22T08:30:08.820+08:00",
       "error": null
     }
   }
