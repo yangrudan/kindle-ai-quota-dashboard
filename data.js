@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T22:10:09.204+08:00",
+  "updatedAt": "2026-12-22T22:20:08.858+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5,
-    "feelsLikeC": 3.1,
+    "tempC": 4.8,
+    "feelsLikeC": 2.9,
     "humidity": 83,
-    "windKph": 0.5,
+    "windKph": 0.7,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T22:10:09.205+08:00",
+    "observedAt": "2026-12-22T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T22:20:08.859+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026届清华毕业生赴西藏、青海、新疆就业人数同比增长24%",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753127.shtml",
-        "publishedAt": "2026-12-22T22:08:47.000+08:00"
+        "title": "山西一民企“冬助日”资助1962.57万元 惠及孤儿、残疾人等困难群体",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753147.shtml",
+        "publishedAt": "2026-12-22T22:18:48.000+08:00"
       },
       {
-        "title": "广东茂名前11个月外贸同比增长56.3% 领跑全省",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753179.shtml",
-        "publishedAt": "2026-12-22T22:08:29.000+08:00"
+        "title": "广西文博讲解员以文物讲述各民族交往交流交融故事",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10753144.shtml",
+        "publishedAt": "2026-12-22T22:18:46.000+08:00"
       },
       {
-        "title": "中国信通院专家：卫星互联网正处于迈向规模化商用的关键期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753122.shtml",
-        "publishedAt": "2026-12-22T22:07:29.000+08:00"
+        "title": "浙江“Z世代”新农人：用草莓IP重塑农业产业链",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753138.shtml",
+        "publishedAt": "2026-12-22T22:18:34.000+08:00"
       },
       {
-        "title": "一席程村蚝宴 品出粤西“中国蚝乡”的鲜甜",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753180.shtml",
-        "publishedAt": "2026-12-22T22:07:05.000+08:00"
+        "title": "2026年AAmA当代艺术展在浙江宁波启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753136.shtml",
+        "publishedAt": "2026-12-22T22:18:16.000+08:00"
       },
       {
-        "title": "广东阳西冬至蚝香四溢 海内外游客共品“中国蚝乡”鲜味",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753178.shtml",
-        "publishedAt": "2026-12-22T22:07:01.000+08:00"
+        "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛保山站举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-22/10753158.shtml",
+        "publishedAt": "2026-12-22T22:17:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T22:10:03.411+08:00",
+    "fetchedAt": "2026-12-22T22:20:03.615+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T03:10:09.000+08:00"
+          "resetAt": "2026-12-23T03:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T22:10:08.159+08:00",
+      "fetchedAt": "2026-12-22T22:20:07.494+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T22:10:08.165+08:00",
+      "fetchedAt": "2026-12-22T22:20:07.499+08:00",
       "error": null
     }
   }
