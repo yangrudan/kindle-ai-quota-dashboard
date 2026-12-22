@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T22:30:08.070+08:00",
+  "updatedAt": "2026-12-22T22:40:11.304+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-22T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T22:30:08.070+08:00",
+    "fetchedAt": "2026-12-22T22:40:11.305+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
+        "publishedAt": "2026-12-22T22:34:43.000+08:00"
+      },
+      {
+        "title": "只把童星当摇钱树，还会长出更多“荣某某”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753198.shtml",
+        "publishedAt": "2026-12-22T22:33:39.000+08:00"
+      },
+      {
+        "title": "流感高发期 同时检出多种病原体怎么办",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-22/10753200.shtml",
+        "publishedAt": "2026-12-22T22:33:21.000+08:00"
+      },
+      {
+        "title": "中新网评：脆皮捏捏变解压神器，情绪消费还需理性“捏一捏”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753197.shtml",
+        "publishedAt": "2026-12-22T22:32:49.000+08:00"
+      },
+      {
         "title": "经济日报评论员：下好融合转型这盘棋",
         "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753196.shtml",
         "publishedAt": "2026-12-22T22:27:16.000+08:00"
-      },
-      {
-        "title": "直击震后一线 | 风雪之中上千警力日夜坚守 为抗震救灾保驾护航",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753195.shtml",
-        "publishedAt": "2026-12-22T22:25:04.000+08:00"
-      },
-      {
-        "title": "广西爱店边检站智能查验畅通生鲜通道 助力进出口货值破2000亿元",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-22/10753141.shtml",
-        "publishedAt": "2026-12-22T22:23:14.000+08:00"
-      },
-      {
-        "title": "宁夏公布城市全域数字化转型标杆培育清单 15个场景入选",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753188.shtml",
-        "publishedAt": "2026-12-22T22:22:28.000+08:00"
-      },
-      {
-        "title": "王毅同欧盟外交与安全政策高级代表卡拉斯通电话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753194.shtml",
-        "publishedAt": "2026-12-22T22:21:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T22:30:02.750+08:00",
+    "fetchedAt": "2026-12-22T22:40:03.272+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T03:30:07.000+08:00"
+          "resetAt": "2026-12-23T03:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T22:30:06.882+08:00",
+      "fetchedAt": "2026-12-22T22:40:08.084+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T22:30:06.890+08:00",
+      "fetchedAt": "2026-12-22T22:40:08.089+08:00",
       "error": null
     }
   }
