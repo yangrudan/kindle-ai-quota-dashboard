@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T23:20:09.458+08:00",
+  "updatedAt": "2026-12-22T23:30:07.866+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
-    "feelsLikeC": 2,
+    "tempC": 3.9,
+    "feelsLikeC": 1.8,
     "humidity": 87,
-    "windKph": 2,
+    "windKph": 2.2,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T23:20:09.459+08:00",
+    "observedAt": "2026-12-22T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T23:30:07.866+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【国际3分钟】入境游为什么这么火？政策降门槛、产业强供给、文化留人心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753209.shtml",
+        "publishedAt": "2026-12-22T23:17:49.000+08:00"
+      },
       {
         "title": "日本民众集会 反对政府加速推进军事扩张",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "【理响中国】党性修养贵在“常省”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753203.shtml",
         "publishedAt": "2026-12-22T22:55:50.000+08:00"
-      },
-      {
-        "title": "大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml",
-        "publishedAt": "2026-12-22T22:49:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T23:20:03.040+08:00",
+    "fetchedAt": "2026-12-22T23:30:03.429+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T04:20:09.000+08:00"
+          "resetAt": "2026-12-23T04:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T23:20:08.305+08:00",
+      "fetchedAt": "2026-12-22T23:30:06.827+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T23:20:08.312+08:00",
+      "fetchedAt": "2026-12-22T23:30:06.832+08:00",
       "error": null
     }
   }
