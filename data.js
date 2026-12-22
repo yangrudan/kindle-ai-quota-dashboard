@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T00:10:09.557+08:00",
+  "updatedAt": "2026-12-23T00:20:07.825+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.5,
-    "feelsLikeC": 1.3,
-    "humidity": 88,
-    "windKph": 2.5,
+    "tempC": 3.4,
+    "feelsLikeC": 1.2,
+    "humidity": 89,
+    "windKph": 2.9,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-23T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T00:10:09.557+08:00",
+    "observedAt": "2026-12-23T00:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T00:20:07.826+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "治沟兴城补短板 强县富民增后劲——延安市城乡建设展现新面貌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753219.shtml",
+        "publishedAt": "2026-12-23T00:06:35.000+08:00"
+      },
       {
         "title": "我是家乡代言人丨李秋玩：花甲“拍客”日更古城故事",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753218.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "各地“特色活动+多彩民俗”喜迎冬至 古老节气更有“烟火气”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753215.shtml",
         "publishedAt": "2026-12-22T23:39:27.000+08:00"
-      },
-      {
-        "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
-        "publishedAt": "2026-12-22T23:36:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T00:10:03.692+08:00",
+    "fetchedAt": "2026-12-23T00:20:03.428+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T05:10:09.000+08:00"
+          "resetAt": "2026-12-23T05:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T00:10:08.352+08:00",
+      "fetchedAt": "2026-12-23T00:20:06.714+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T00:10:08.357+08:00",
+      "fetchedAt": "2026-12-23T00:20:06.719+08:00",
       "error": null
     }
   }
