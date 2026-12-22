@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T11:30:10.945+08:00",
+  "updatedAt": "2026-12-22T11:40:08.262+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-22T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T11:30:10.945+08:00",
+    "fetchedAt": "2026-12-22T11:40:08.262+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "筑牢基本盘！中央农村工作会议释放多重信号",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752808.shtml",
+        "publishedAt": "2026-12-22T11:31:29.000+08:00"
+      },
+      {
+        "title": "【学习贯彻党的二十届五中全会精神】面向基层宣讲 推动全会精神见行见效",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752791.shtml",
+        "publishedAt": "2026-12-22T11:29:51.000+08:00"
+      },
+      {
+        "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
+        "publishedAt": "2026-12-22T11:28:49.000+08:00"
+      },
       {
         "title": "绥芬河发布全新跨境冰雪游线路 经典“哈亚雪”链条向东延伸至俄罗斯",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752804.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰市启动",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752789.shtml",
         "publishedAt": "2026-12-22T11:25:31.000+08:00"
-      },
-      {
-        "title": "联影：把高端医疗装备的“命门”握在自己手中",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml",
-        "publishedAt": "2026-12-22T11:25:13.000+08:00"
-      },
-      {
-        "title": "今年以来逾3650万人次从上海浦东国际机场口岸出入境",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752798.shtml",
-        "publishedAt": "2026-12-22T11:24:05.000+08:00"
-      },
-      {
-        "title": "我国加快推进灌区现代化建设与改造",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752773.shtml",
-        "publishedAt": "2026-12-22T11:23:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T11:30:02.547+08:00",
+    "fetchedAt": "2026-12-22T11:40:03.372+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T11:30:07.149+08:00",
+      "fetchedAt": "2026-12-22T11:40:06.875+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T11:30:07.159+08:00",
+      "fetchedAt": "2026-12-22T11:40:06.883+08:00",
       "error": null
     }
   }
