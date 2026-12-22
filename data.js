@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T10:00:08.125+08:00",
+  "updatedAt": "2026-12-22T10:10:12.551+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-22T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T10:00:08.125+08:00",
+    "fetchedAt": "2026-12-22T10:10:12.552+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "下一股寒潮蓄势待发 23日率先影响新疆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752705.shtml",
-        "publishedAt": "2026-12-22T09:53:07.000+08:00"
+        "title": "歌剧《冷月无声》激荡两岸家国情",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752729.shtml",
+        "publishedAt": "2026-12-22T10:02:56.000+08:00"
       },
       {
-        "title": "12月22日人民币对美元中间价报6.7060 上调23个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752711.shtml",
-        "publishedAt": "2026-12-22T09:41:48.000+08:00"
+        "title": "陕西检察机关依法对李旭涉嫌受贿案提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752739.shtml",
+        "publishedAt": "2026-12-22T10:01:46.000+08:00"
       },
       {
-        "title": "凌晨突然起火 插线板千万别这样用",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752718.shtml",
-        "publishedAt": "2026-12-22T09:41:36.000+08:00"
+        "title": "冬至如何进补？哪些人不宜贴“三九贴”？中医专家解答",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752730.shtml",
+        "publishedAt": "2026-12-22T10:01:04.000+08:00"
       },
       {
-        "title": "12月22日央行开展2470亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752712.shtml",
-        "publishedAt": "2026-12-22T09:36:38.000+08:00"
+        "title": "WCBA联赛：广东奥普特队战胜江苏南钢队",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10752731.shtml",
+        "publishedAt": "2026-12-22T10:00:36.000+08:00"
       },
       {
-        "title": "大湾区世界级机场群正在“起飞”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752714.shtml",
-        "publishedAt": "2026-12-22T09:33:40.000+08:00"
+        "title": "白昼最短、暖意绵长！神州北极漠河寒日迎冬至",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752722.shtml",
+        "publishedAt": "2026-12-22T10:00:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T10:00:02.717+08:00",
+    "fetchedAt": "2026-12-22T10:10:03.276+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-22T15:00:07.000+08:00"
+          "usedPct": 28,
+          "resetAt": "2026-12-22T15:06:47.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 12,
+          "usedPct": 17,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T10:00:06.937+08:00",
+      "fetchedAt": "2026-12-22T10:10:08.479+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T10:00:06.941+08:00",
+      "fetchedAt": "2026-12-22T10:10:08.484+08:00",
       "error": null
     }
   }
