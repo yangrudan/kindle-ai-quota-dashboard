@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T16:20:08.030+08:00",
+  "updatedAt": "2026-12-22T16:30:14.196+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.6,
-    "feelsLikeC": 7.6,
-    "humidity": 64,
-    "windKph": 2.7,
+    "tempC": 9.1,
+    "feelsLikeC": 7.2,
+    "humidity": 66,
+    "windKph": 2.1,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-22T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T16:20:08.030+08:00",
+    "observedAt": "2026-12-22T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T16:30:14.197+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "河南老君山：冬至食俗暖山间",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10752960.shtml",
+        "publishedAt": "2026-12-22T16:19:27.000+08:00"
+      },
+      {
+        "title": "江苏凤凰出版传媒股份有限公司原副总经理刘健屏接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752958.shtml",
+        "publishedAt": "2026-12-22T16:19:09.000+08:00"
+      },
+      {
+        "title": "天津市蓟州区政协原副主席卢桂凤接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752954.shtml",
+        "publishedAt": "2026-12-22T16:17:27.000+08:00"
+      },
       {
         "title": "拉萨无声咖啡馆助残就业记",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752961.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "河南为龙门石窟塑法律“保护罩” 历史风貌和自然环境均受保护",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752959.shtml",
         "publishedAt": "2026-12-22T16:15:49.000+08:00"
-      },
-      {
-        "title": "心仪航线航班越搜索价越高 机票价格浮动为何总往高了浮？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752962.shtml",
-        "publishedAt": "2026-12-22T16:15:43.000+08:00"
-      },
-      {
-        "title": "一扇“武林窗口”，让中国功夫成为共同语言",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10752956.shtml",
-        "publishedAt": "2026-12-22T16:14:43.000+08:00"
-      },
-      {
-        "title": "全新梅赛德斯-奔驰VLE MPV获Euro NCAP最高五星安全评级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752955.shtml",
-        "publishedAt": "2026-12-22T16:13:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T16:20:03.563+08:00",
+    "fetchedAt": "2026-12-22T16:30:04.420+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 5,
           "resetAt": "2026-12-22T20:32:34.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T16:20:06.765+08:00",
+      "fetchedAt": "2026-12-22T16:30:13.010+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T16:20:06.774+08:00",
+      "fetchedAt": "2026-12-22T16:30:13.019+08:00",
       "error": null
     }
   }
