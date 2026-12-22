@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T13:50:09.279+08:00",
+  "updatedAt": "2026-12-22T14:00:17.496+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-22T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T13:50:09.279+08:00",
+    "fetchedAt": "2026-12-22T14:00:17.496+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "儿童腰腹痛、尿路感染，是肾积水吗？会影响生育吗？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-22/10752853.shtml",
-        "publishedAt": "2026-12-22T13:44:26.000+08:00"
+        "title": "上海电气助力印尼首座垃圾焚烧电厂投运",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752857.shtml",
+        "publishedAt": "2026-12-22T13:58:00.000+08:00"
       },
       {
-        "title": "书店会消失吗？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752852.shtml",
-        "publishedAt": "2026-12-22T13:43:58.000+08:00"
+        "title": "中共中央政治局常务委员会召开会议 研究部署甘肃会宁抗震救灾工作 中共中央总书记习近平主持会议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752856.shtml",
+        "publishedAt": "2026-12-22T13:53:08.000+08:00"
       },
       {
-        "title": "特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752849.shtml",
-        "publishedAt": "2026-12-22T13:39:07.000+08:00"
+        "title": "改编自1947年同名电影 话剧《假凤虚凰》在沪首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752855.shtml",
+        "publishedAt": "2026-12-22T13:52:38.000+08:00"
       },
       {
-        "title": "同心绘就“奋进图” 海南党外各界实干建功自贸港",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752844.shtml",
-        "publishedAt": "2026-12-22T13:37:45.000+08:00"
+        "title": "从“水脉”见中国 水脉生态影像传播高峰对话将在浙江诸暨举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752854.shtml",
+        "publishedAt": "2026-12-22T13:51:22.000+08:00"
       },
       {
-        "title": "辽宁省委统战部、省工商联、省老科协共同举办第十期民营经济大讲堂",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752839.shtml",
-        "publishedAt": "2026-12-22T13:36:23.000+08:00"
+        "title": "月租300元换来伪劣锂电池 上海警方查扣2000余个伪劣锂电池",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752850.shtml",
+        "publishedAt": "2026-12-22T13:49:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T13:50:03.499+08:00",
+    "fetchedAt": "2026-12-22T14:00:12.096+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T13:50:07.987+08:00",
+      "fetchedAt": "2026-12-22T14:00:16.266+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T13:50:07.996+08:00",
+      "fetchedAt": "2026-12-22T14:00:16.275+08:00",
       "error": null
     }
   }
