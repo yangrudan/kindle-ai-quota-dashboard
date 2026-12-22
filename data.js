@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T10:30:10.263+08:00",
+  "updatedAt": "2026-12-22T10:40:08.561+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-22T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T10:30:10.263+08:00",
+    "fetchedAt": "2026-12-22T10:40:08.562+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "【光明论坛】培育壮大新动能 推动经济转型发展",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10752751.shtml",
+        "publishedAt": "2026-12-22T10:32:08.000+08:00"
+      },
+      {
+        "title": "直播：解锁冬至南北“食差” 美味又“消寒”！",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10752770.shtml",
+        "publishedAt": "2026-12-22T10:31:11.000+08:00"
+      },
+      {
+        "title": "震区一线纪实：青龙村受灾群众搬进板房过冬",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752750.shtml",
+        "publishedAt": "2026-12-22T10:30:19.000+08:00"
+      },
+      {
+        "title": "王沪宁对越南进行正式友好访问",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752766.shtml",
+        "publishedAt": "2026-12-22T10:29:13.000+08:00"
+      },
+      {
         "title": "抓紧办！2027个税专项附加扣除信息确认即将截止",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752763.shtml",
         "publishedAt": "2026-12-22T10:24:25.000+08:00"
-      },
-      {
-        "title": "台胞在闽“烤”出甜蜜事业",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752755.shtml",
-        "publishedAt": "2026-12-22T10:21:31.000+08:00"
-      },
-      {
-        "title": "苏丹西南部无人机袭击已致43人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
-        "publishedAt": "2026-12-22T10:19:57.000+08:00"
-      },
-      {
-        "title": "一串甜、一室暖、一池汤，藏着冬日消费新形态",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml",
-        "publishedAt": "2026-12-22T10:19:25.000+08:00"
-      },
-      {
-        "title": "增长新引擎 转型如何蓄动能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
-        "publishedAt": "2026-12-22T10:13:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T10:30:03.338+08:00",
+    "fetchedAt": "2026-12-22T10:40:02.820+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 73,
+          "usedPct": 82,
           "resetAt": "2026-12-22T15:06:47.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 24,
+          "usedPct": 25,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T10:30:08.585+08:00",
+      "fetchedAt": "2026-12-22T10:40:07.461+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T10:30:08.594+08:00",
+      "fetchedAt": "2026-12-22T10:40:07.469+08:00",
       "error": null
     }
   }
