@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T23:40:08.466+08:00",
+  "updatedAt": "2026-12-22T23:50:09.236+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.9,
-    "feelsLikeC": 1.8,
-    "humidity": 87,
-    "windKph": 2.2,
+    "tempC": 3.7,
+    "feelsLikeC": 1.5,
+    "humidity": 88,
+    "windKph": 2.3,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T23:40:08.467+08:00",
+    "observedAt": "2026-12-22T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T23:50:09.237+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "各地“特色活动+多彩民俗”喜迎冬至 古老节气更有“烟火气”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753215.shtml",
+        "publishedAt": "2026-12-22T23:39:27.000+08:00"
+      },
       {
         "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "【好评中国】2026“数”说奋进：“好日子”里大国发展底气和信心扑面而来",
         "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753211.shtml",
         "publishedAt": "2026-12-22T23:25:44.000+08:00"
-      },
-      {
-        "title": "新版“安保三文件”遭日本国内各界强烈批评与反对",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml",
-        "publishedAt": "2026-12-22T23:21:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T23:40:03.182+08:00",
+    "fetchedAt": "2026-12-22T23:50:03.737+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T04:40:08.000+08:00"
+          "resetAt": "2026-12-23T04:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T23:40:07.501+08:00",
+      "fetchedAt": "2026-12-22T23:50:08.003+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T23:40:07.504+08:00",
+      "fetchedAt": "2026-12-22T23:50:08.009+08:00",
       "error": null
     }
   }
