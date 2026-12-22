@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T07:40:08.333+08:00",
+  "updatedAt": "2026-12-23T07:50:08.929+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.8,
-    "feelsLikeC": 3,
-    "humidity": 95,
-    "windKph": 2.9,
-    "windDir": "西风",
+    "tempC": 5,
+    "feelsLikeC": 3.2,
+    "humidity": 94,
+    "windKph": 2.7,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T07:40:08.334+08:00",
+    "observedAt": "2026-12-23T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T07:50:08.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "绿电怎么配绿算、新能源怎么稳电网？这个应用场景有新解",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753237.shtml",
+        "publishedAt": "2026-12-23T07:43:17.000+08:00"
+      },
+      {
+        "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml",
+        "publishedAt": "2026-12-23T07:39:07.000+08:00"
+      },
+      {
         "title": "能源、交通等多领域捷报频传，彰显中国底气！",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753235.shtml",
         "publishedAt": "2026-12-23T07:37:21.000+08:00"
       },
       {
+        "title": "《中国留学发展报告（2026）》蓝皮书新书发布会在西安举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753233.shtml",
+        "publishedAt": "2026-12-23T07:35:51.000+08:00"
+      },
+      {
         "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml",
         "publishedAt": "2026-12-23T07:35:19.000+08:00"
-      },
-      {
-        "title": "厄尔尼诺现象预计于明年1月达到峰值",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753232.shtml",
-        "publishedAt": "2026-12-23T07:24:08.000+08:00"
-      },
-      {
-        "title": "高精尖草莓价格腰斩 你安排上了吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753231.shtml",
-        "publishedAt": "2026-12-23T07:22:10.000+08:00"
-      },
-      {
-        "title": "12月23日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-23/10753229.shtml",
-        "publishedAt": "2026-12-23T06:37:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T07:40:02.728+08:00",
+    "fetchedAt": "2026-12-23T07:50:03.272+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T12:40:08.000+08:00"
+          "resetAt": "2026-12-23T12:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T07:40:07.233+08:00",
+      "fetchedAt": "2026-12-23T07:50:07.622+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T07:40:07.241+08:00",
+      "fetchedAt": "2026-12-23T07:50:07.626+08:00",
       "error": null
     }
   }
