@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T22:00:09.313+08:00",
+  "updatedAt": "2026-12-22T22:10:09.204+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-22T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T22:00:09.314+08:00",
+    "fetchedAt": "2026-12-22T22:10:09.205+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“东方之旅·霞客号”旅游列车从北京站首发",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214651.shtml",
-        "publishedAt": "2026-12-22T21:58:20.000+08:00"
+        "title": "2026届清华毕业生赴西藏、青海、新疆就业人数同比增长24%",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10753127.shtml",
+        "publishedAt": "2026-12-22T22:08:47.000+08:00"
       },
       {
-        "title": "华侨大学境内外学子体验非遗共度冬至",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10753115.shtml",
-        "publishedAt": "2026-12-22T21:57:44.000+08:00"
+        "title": "广东茂名前11个月外贸同比增长56.3% 领跑全省",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753179.shtml",
+        "publishedAt": "2026-12-22T22:08:29.000+08:00"
       },
       {
-        "title": "面积放宽 常州2027年购房资助新政出炉",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753161.shtml",
-        "publishedAt": "2026-12-22T21:56:58.000+08:00"
+        "title": "中国信通院专家：卫星互联网正处于迈向规模化商用的关键期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753122.shtml",
+        "publishedAt": "2026-12-22T22:07:29.000+08:00"
       },
       {
-        "title": "八十余幅台胞书画“寄”两岸乡情",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753167.shtml",
-        "publishedAt": "2026-12-22T21:56:14.000+08:00"
+        "title": "一席程村蚝宴 品出粤西“中国蚝乡”的鲜甜",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753180.shtml",
+        "publishedAt": "2026-12-22T22:07:05.000+08:00"
       },
       {
-        "title": "海外客商提前备货 浙江慈溪寒冬赶制消暑家电",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753114.shtml",
-        "publishedAt": "2026-12-22T21:56:06.000+08:00"
+        "title": "广东阳西冬至蚝香四溢 海内外游客共品“中国蚝乡”鲜味",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753178.shtml",
+        "publishedAt": "2026-12-22T22:07:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T22:00:03.045+08:00",
+    "fetchedAt": "2026-12-22T22:10:03.411+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T03:00:08.000+08:00"
+          "resetAt": "2026-12-23T03:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T22:00:07.926+08:00",
+      "fetchedAt": "2026-12-22T22:10:08.159+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T22:00:07.935+08:00",
+      "fetchedAt": "2026-12-22T22:10:08.165+08:00",
       "error": null
     }
   }
