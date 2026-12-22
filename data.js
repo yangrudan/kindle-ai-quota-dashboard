@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T19:30:09.344+08:00",
+  "updatedAt": "2026-12-22T19:40:08.955+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-22T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T19:30:09.345+08:00",
+    "fetchedAt": "2026-12-22T19:40:08.956+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026中国福文化节暨第77届神农赐福大典在山东举办",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753043.shtml",
+        "publishedAt": "2026-12-22T19:36:30.000+08:00"
+      },
+      {
+        "title": "报告称中国科创科普研学旅游从“开放迎客”走向“精耕细作”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753026.shtml",
+        "publishedAt": "2026-12-22T19:35:36.000+08:00"
+      },
+      {
+        "title": "近四千无人陪伴的未成年非法移民滞留西班牙“飞地”休达",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753025.shtml",
+        "publishedAt": "2026-12-22T19:33:37.000+08:00"
+      },
+      {
+        "title": "合肥市民冬至中医养生忙",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753035.shtml",
+        "publishedAt": "2026-12-22T19:29:39.000+08:00"
+      },
+      {
         "title": "（年终特稿）从“登顶”到“远行” 安徽汽车产业实现跃迁",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753024.shtml",
         "publishedAt": "2026-12-22T19:27:47.000+08:00"
-      },
-      {
-        "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
-        "publishedAt": "2026-12-22T19:23:39.000+08:00"
-      },
-      {
-        "title": "朱昌日被推荐为朝鲜最高人民会议常任委员会委员长",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753040.shtml",
-        "publishedAt": "2026-12-22T19:22:07.000+08:00"
-      },
-      {
-        "title": "直播：“一湾山海·岁岁团圆”2026大湾区冬至晚会",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10753037.shtml",
-        "publishedAt": "2026-12-22T19:19:45.000+08:00"
-      },
-      {
-        "title": "东西问丨范恩实：所谓“突厥民族”只是语言学分类催生的想象共同体",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-22/10753010.shtml",
-        "publishedAt": "2026-12-22T19:09:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T19:30:03.598+08:00",
+    "fetchedAt": "2026-12-22T19:40:03.511+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T19:30:08.286+08:00",
+      "fetchedAt": "2026-12-22T19:40:07.871+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T19:30:08.293+08:00",
+      "fetchedAt": "2026-12-22T19:40:07.875+08:00",
       "error": null
     }
   }
