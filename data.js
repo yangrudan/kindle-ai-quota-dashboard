@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T18:20:08.553+08:00",
+  "updatedAt": "2026-12-22T18:30:07.684+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 5,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 6.9,
+    "feelsLikeC": 4.8,
     "humidity": 75,
-    "windKph": 3.2,
+    "windKph": 3.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-22T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T18:20:08.554+08:00",
+    "observedAt": "2026-12-22T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T18:30:07.684+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "架起豫品产销直通桥 河南举办双节产销对接活动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752996.shtml",
+        "publishedAt": "2026-12-22T18:26:13.000+08:00"
+      },
+      {
+        "title": "北京亦庄打造创新文化之城 规划到2030年文化产业规模突破1000亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752994.shtml",
+        "publishedAt": "2026-12-22T18:24:09.000+08:00"
+      },
+      {
+        "title": "广西桂林启动中医药传承创新文化节",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752993.shtml",
+        "publishedAt": "2026-12-22T18:21:19.000+08:00"
+      },
+      {
+        "title": "辽宁入境消费服务升级 助老字号新国潮产品走向海外",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752992.shtml",
+        "publishedAt": "2026-12-22T18:19:47.000+08:00"
+      },
+      {
         "title": "福建漳州持续推动石化产业向价值链中高端延伸",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752991.shtml",
         "publishedAt": "2026-12-22T18:16:33.000+08:00"
-      },
-      {
-        "title": "“太原—海口—金边”国际航线开通 太原机场东盟通航城市达8个",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-22/10752989.shtml",
-        "publishedAt": "2026-12-22T18:14:37.000+08:00"
-      },
-      {
-        "title": "中国海拔最高超超临界火电项目实现全容量投产发电",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752988.shtml",
-        "publishedAt": "2026-12-22T18:10:52.000+08:00"
-      },
-      {
-        "title": "从子弹库帛书到圆明园石柱，近400件（套）回归文物讲述“回家”之路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753004.shtml",
-        "publishedAt": "2026-12-22T18:09:22.000+08:00"
-      },
-      {
-        "title": "多项政策举措出台 鼓励民营企业参与国家重大项目建设",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753002.shtml",
-        "publishedAt": "2026-12-22T18:04:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T18:20:02.903+08:00",
+    "fetchedAt": "2026-12-22T18:30:02.708+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T18:20:07.415+08:00",
+      "fetchedAt": "2026-12-22T18:30:06.602+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T18:20:07.423+08:00",
+      "fetchedAt": "2026-12-22T18:30:06.609+08:00",
       "error": null
     }
   }
