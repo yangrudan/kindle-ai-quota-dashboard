@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T13:10:12.704+08:00",
+  "updatedAt": "2026-12-22T13:20:09.114+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.6,
-    "feelsLikeC": 5.7,
+    "tempC": 8.9,
+    "feelsLikeC": 6.1,
     "humidity": 52,
-    "windKph": 4.4,
+    "windKph": 4.3,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T13:10:12.704+08:00",
+    "observedAt": "2026-12-22T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T13:20:09.114+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（年终特稿）中国微短剧不“微” 千亿产业启新篇",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752834.shtml",
+        "publishedAt": "2026-12-22T13:14:44.000+08:00"
+      },
       {
         "title": "“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214608.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "纪录片｜柯柯牙账本",
         "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752828.shtml",
         "publishedAt": "2026-12-22T12:26:13.000+08:00"
-      },
-      {
-        "title": "国家医保局优化创新药价格形成机制 好药更快惠及患者",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml",
-        "publishedAt": "2026-12-22T12:10:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T13:10:06.713+08:00",
+    "fetchedAt": "2026-12-22T13:20:03.015+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T13:10:11.611+08:00",
+      "fetchedAt": "2026-12-22T13:20:08.107+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T13:10:11.620+08:00",
+      "fetchedAt": "2026-12-22T13:20:08.112+08:00",
       "error": null
     }
   }
