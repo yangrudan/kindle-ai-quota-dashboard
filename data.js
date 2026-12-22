@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T21:50:07.984+08:00",
+  "updatedAt": "2026-12-22T22:00:09.313+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 5.1,
-    "feelsLikeC": 3.2,
-    "humidity": 82,
-    "windKph": 0.6,
-    "windDir": "西北风",
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 5,
+    "feelsLikeC": 3.1,
+    "humidity": 83,
+    "windKph": 0.5,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T21:50:07.984+08:00",
+    "observedAt": "2026-12-22T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T22:00:09.314+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "封关一年 海南自贸港企业“信用越好，便利越多”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753099.shtml",
-        "publishedAt": "2026-12-22T21:40:07.000+08:00"
+        "title": "“东方之旅·霞客号”旅游列车从北京站首发",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214651.shtml",
+        "publishedAt": "2026-12-22T21:58:20.000+08:00"
       },
       {
-        "title": "12月22日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-22/10753172.shtml",
-        "publishedAt": "2026-12-22T21:35:35.000+08:00"
+        "title": "华侨大学境内外学子体验非遗共度冬至",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10753115.shtml",
+        "publishedAt": "2026-12-22T21:57:44.000+08:00"
       },
       {
-        "title": "青海德令哈：12处补饲点助野生动物越冬",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753098.shtml",
-        "publishedAt": "2026-12-22T21:31:27.000+08:00"
+        "title": "面积放宽 常州2027年购房资助新政出炉",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753161.shtml",
+        "publishedAt": "2026-12-22T21:56:58.000+08:00"
       },
       {
-        "title": "鲁渝农业科技联盟在重庆成立",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753096.shtml",
-        "publishedAt": "2026-12-22T21:31:21.000+08:00"
+        "title": "八十余幅台胞书画“寄”两岸乡情",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753167.shtml",
+        "publishedAt": "2026-12-22T21:56:14.000+08:00"
       },
       {
-        "title": "广西崇左：港区装卸忙 内河货物“抄近路”出海",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753164.shtml",
-        "publishedAt": "2026-12-22T21:27:41.000+08:00"
+        "title": "海外客商提前备货 浙江慈溪寒冬赶制消暑家电",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753114.shtml",
+        "publishedAt": "2026-12-22T21:56:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T21:50:02.805+08:00",
+    "fetchedAt": "2026-12-22T22:00:03.045+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T02:50:07.000+08:00"
+          "resetAt": "2026-12-23T03:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T21:50:06.899+08:00",
+      "fetchedAt": "2026-12-22T22:00:07.926+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T21:50:06.907+08:00",
+      "fetchedAt": "2026-12-22T22:00:07.935+08:00",
       "error": null
     }
   }
