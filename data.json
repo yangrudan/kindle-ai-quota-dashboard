@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T10:50:10.730+08:00",
+  "updatedAt": "2026-12-22T11:00:08.903+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.2,
-    "feelsLikeC": 2.1,
+    "tempC": 5.6,
+    "feelsLikeC": 2.5,
     "humidity": 54,
-    "windKph": 3,
+    "windKph": 3.2,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-22T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T10:50:10.730+08:00",
+    "observedAt": "2026-12-22T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T11:00:08.903+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国河南国际合作集团有限公司国际协作中心原主任郭志坚被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752757.shtml",
-        "publishedAt": "2026-12-22T10:44:02.000+08:00"
+        "title": "16国华裔青少年冰城开启“诗词寻根之旅”",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10752783.shtml",
+        "publishedAt": "2026-12-22T10:52:21.000+08:00"
       },
       {
-        "title": "看到了中国保障人权的具体实践",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752762.shtml",
-        "publishedAt": "2026-12-22T10:41:50.000+08:00"
+        "title": "从旗舰类群看雨林健康 海南发布野生兰科植物图鉴",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752769.shtml",
+        "publishedAt": "2026-12-22T10:51:43.000+08:00"
       },
       {
-        "title": "2026年度热词，为何偏偏是“人”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752776.shtml",
-        "publishedAt": "2026-12-22T10:39:24.000+08:00"
+        "title": "高雅艺术进校园交流活动暨二十周年成果展演举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752778.shtml",
+        "publishedAt": "2026-12-22T10:50:55.000+08:00"
       },
       {
-        "title": "宏观政策保持力度更重效能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml",
-        "publishedAt": "2026-12-22T10:37:42.000+08:00"
+        "title": "兰州韭黄开镰季启幕：传承百年古法 畅通冷链销路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752777.shtml",
+        "publishedAt": "2026-12-22T10:49:55.000+08:00"
       },
       {
-        "title": "黑龙江年度天气盘点出炉：塔河居年度“雪窝”之城榜首",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752772.shtml",
-        "publishedAt": "2026-12-22T10:37:34.000+08:00"
+        "title": "江苏无锡一高校冬鱼开捕 湖畔食育课鲜活“开讲”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752775.shtml",
+        "publishedAt": "2026-12-22T10:48:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T10:50:04.885+08:00",
+    "fetchedAt": "2026-12-22T11:00:03.041+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T10:50:09.619+08:00",
+      "fetchedAt": "2026-12-22T11:00:07.728+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T10:50:09.629+08:00",
+      "fetchedAt": "2026-12-22T11:00:07.738+08:00",
       "error": null
     }
   }
