@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T13:20:09.114+08:00",
+  "updatedAt": "2026-12-22T13:30:18.736+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-22T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T13:20:09.114+08:00",
+    "fetchedAt": "2026-12-22T13:30:18.736+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752843.shtml",
+        "publishedAt": "2026-12-22T13:25:46.000+08:00"
+      },
       {
         "title": "（年终特稿）中国微短剧不“微” 千亿产业启新篇",
         "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752834.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "（年终特稿）一纸邀约，敞开全球人才赴港新大门",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752831.shtml",
         "publishedAt": "2026-12-22T12:52:24.000+08:00"
-      },
-      {
-        "title": "纪录片｜柯柯牙账本",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752828.shtml",
-        "publishedAt": "2026-12-22T12:26:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T13:20:03.015+08:00",
+    "fetchedAt": "2026-12-22T13:30:12.622+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T13:20:08.107+08:00",
+      "fetchedAt": "2026-12-22T13:30:17.570+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T13:20:08.112+08:00",
+      "fetchedAt": "2026-12-22T13:30:17.578+08:00",
       "error": null
     }
   }
