@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T18:10:08.920+08:00",
+  "updatedAt": "2026-12-22T18:20:08.553+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.3,
-    "feelsLikeC": 5.2,
-    "humidity": 74,
+    "tempC": 7.1,
+    "feelsLikeC": 5,
+    "humidity": 75,
     "windKph": 3.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-22T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T18:10:08.921+08:00",
+    "observedAt": "2026-12-22T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T18:20:08.554+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "福建漳州持续推动石化产业向价值链中高端延伸",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752991.shtml",
+        "publishedAt": "2026-12-22T18:16:33.000+08:00"
+      },
+      {
+        "title": "“太原—海口—金边”国际航线开通 太原机场东盟通航城市达8个",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-22/10752989.shtml",
+        "publishedAt": "2026-12-22T18:14:37.000+08:00"
+      },
+      {
+        "title": "中国海拔最高超超临界火电项目实现全容量投产发电",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752988.shtml",
+        "publishedAt": "2026-12-22T18:10:52.000+08:00"
+      },
+      {
+        "title": "从子弹库帛书到圆明园石柱，近400件（套）回归文物讲述“回家”之路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753004.shtml",
+        "publishedAt": "2026-12-22T18:09:22.000+08:00"
+      },
+      {
         "title": "多项政策举措出台 鼓励民营企业参与国家重大项目建设",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753002.shtml",
         "publishedAt": "2026-12-22T18:04:08.000+08:00"
-      },
-      {
-        "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
-        "publishedAt": "2026-12-22T17:49:31.000+08:00"
-      },
-      {
-        "title": "3名中管干部因华盛烟花公司特别重大生产安全责任事故被问责",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752997.shtml",
-        "publishedAt": "2026-12-22T17:25:11.000+08:00"
-      },
-      {
-        "title": "中国人民银行定于12月25日发行2027年贺岁金银纪念币一套",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752975.shtml",
-        "publishedAt": "2026-12-22T17:16:07.000+08:00"
-      },
-      {
-        "title": "完善民企参与国家重大项目建设长效机制 方案来了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752985.shtml",
-        "publishedAt": "2026-12-22T17:07:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T18:10:02.902+08:00",
+    "fetchedAt": "2026-12-22T18:20:02.903+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T18:10:07.887+08:00",
+      "fetchedAt": "2026-12-22T18:20:07.415+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T18:10:07.895+08:00",
+      "fetchedAt": "2026-12-22T18:20:07.423+08:00",
       "error": null
     }
   }
