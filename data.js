@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T07:30:08.909+08:00",
+  "updatedAt": "2026-12-23T07:40:08.333+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-23T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T07:30:08.909+08:00",
+    "fetchedAt": "2026-12-23T07:40:08.334+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "能源、交通等多领域捷报频传，彰显中国底气！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753235.shtml",
+        "publishedAt": "2026-12-23T07:37:21.000+08:00"
+      },
+      {
+        "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml",
+        "publishedAt": "2026-12-23T07:35:19.000+08:00"
+      },
       {
         "title": "厄尔尼诺现象预计于明年1月达到峰值",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753232.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "12月23日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-23/10753229.shtml",
         "publishedAt": "2026-12-23T06:37:37.000+08:00"
-      },
-      {
-        "title": "AI客服难转人工 消费者的诉求如何解决？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753228.shtml",
-        "publishedAt": "2026-12-23T06:31:25.000+08:00"
-      },
-      {
-        "title": "探寻中国好物的“出海密码”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
-        "publishedAt": "2026-12-23T06:20:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T07:30:03.337+08:00",
+    "fetchedAt": "2026-12-23T07:40:02.728+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T12:30:08.000+08:00"
+          "resetAt": "2026-12-23T12:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T07:30:07.872+08:00",
+      "fetchedAt": "2026-12-23T07:40:07.233+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T07:30:07.880+08:00",
+      "fetchedAt": "2026-12-23T07:40:07.241+08:00",
       "error": null
     }
   }
