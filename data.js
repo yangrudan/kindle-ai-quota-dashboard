@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T21:00:08.830+08:00",
+  "updatedAt": "2026-12-22T21:10:08.631+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-22T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T21:00:08.830+08:00",
+    "fetchedAt": "2026-12-22T21:10:08.632+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "今年前11月新疆进出口总值超5000亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753109.shtml",
-        "publishedAt": "2026-12-22T20:54:59.000+08:00"
+        "title": "水色归乡：无锡籍水彩大家程及 以彩墨架起中西审美之桥",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753079.shtml",
+        "publishedAt": "2026-12-22T21:06:29.000+08:00"
       },
       {
-        "title": "今年以来，北京已累计开行中欧（亚）班列100列",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753075.shtml",
-        "publishedAt": "2026-12-22T20:54:13.000+08:00"
+        "title": "11月末中国存续私募基金规模达25.18万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753111.shtml",
+        "publishedAt": "2026-12-22T21:05:43.000+08:00"
       },
       {
-        "title": "聚焦创作动念与行业变革 董润年等导演制片纵论电影“新方向”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753074.shtml",
-        "publishedAt": "2026-12-22T20:52:02.000+08:00"
+        "title": "中国参与搭建具身智能“考场” 全球AI大模型同场竞技",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753112.shtml",
+        "publishedAt": "2026-12-22T21:05:33.000+08:00"
       },
       {
-        "title": "截至11月底，北京新设企业25.7万户",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753073.shtml",
-        "publishedAt": "2026-12-22T20:50:12.000+08:00"
+        "title": "东海之滨涌新“潮” 浙江苍南传统制造“玩”出新增量",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753125.shtml",
+        "publishedAt": "2026-12-22T21:05:01.000+08:00"
       },
       {
-        "title": "推进科技创新与产业创新深度融合 中国科学院探索“长三角答卷”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753071.shtml",
-        "publishedAt": "2026-12-22T20:49:36.000+08:00"
+        "title": "古人类百万年来何以长期栖居秦岭？中国科学家最新研究揭秘",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753142.shtml",
+        "publishedAt": "2026-12-22T21:03:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T21:00:03.267+08:00",
+    "fetchedAt": "2026-12-22T21:10:03.417+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T02:00:08.000+08:00"
+          "resetAt": "2026-12-23T02:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T21:00:07.670+08:00",
+      "fetchedAt": "2026-12-22T21:10:07.516+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T21:00:07.679+08:00",
+      "fetchedAt": "2026-12-22T21:10:07.523+08:00",
       "error": null
     }
   }
