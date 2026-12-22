@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T11:00:08.903+08:00",
+  "updatedAt": "2026-12-22T11:10:09.569+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-22T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T11:00:08.903+08:00",
+    "fetchedAt": "2026-12-22T11:10:09.569+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冰雪微笑曲线丨长白山：山上有风景，山下有烟火",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752781.shtml",
+        "publishedAt": "2026-12-22T10:59:41.000+08:00"
+      },
       {
         "title": "16国华裔青少年冰城开启“诗词寻根之旅”",
         "url": "https://www.chinanews.com.cn/hr/2026/12-22/10752783.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "兰州韭黄开镰季启幕：传承百年古法 畅通冷链销路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752777.shtml",
         "publishedAt": "2026-12-22T10:49:55.000+08:00"
-      },
-      {
-        "title": "江苏无锡一高校冬鱼开捕 湖畔食育课鲜活“开讲”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752775.shtml",
-        "publishedAt": "2026-12-22T10:48:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T11:00:03.041+08:00",
+    "fetchedAt": "2026-12-22T11:10:02.793+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T11:00:07.728+08:00",
+      "fetchedAt": "2026-12-22T11:10:08.309+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T11:00:07.738+08:00",
+      "fetchedAt": "2026-12-22T11:10:08.314+08:00",
       "error": null
     }
   }
