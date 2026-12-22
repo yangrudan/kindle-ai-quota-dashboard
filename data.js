@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T17:00:08.971+08:00",
+  "updatedAt": "2026-12-22T17:10:09.302+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-22T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T17:00:08.972+08:00",
+    "fetchedAt": "2026-12-22T17:10:09.303+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "军营观察丨一场巡回报告的“磁场效应”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752983.shtml",
+        "publishedAt": "2026-12-22T16:58:14.000+08:00"
+      },
+      {
+        "title": "我国商业雷达遥感卫星取得技术新突破",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752982.shtml",
+        "publishedAt": "2026-12-22T16:56:48.000+08:00"
+      },
       {
         "title": "“榜一大哥”打赏几万 利用假工程反手骗走主播百万元",
         "url": "https://www.chinanews.com.cn/fz/2026/12-22/10752981.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "沙特反对苏丹“平行政府” 呼吁实现永久停火",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752895.shtml",
         "publishedAt": "2026-12-22T16:44:53.000+08:00"
-      },
-      {
-        "title": "伊朗媒体公开穆杰塔巴罕见少年照片",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752979.shtml",
-        "publishedAt": "2026-12-22T16:44:13.000+08:00"
-      },
-      {
-        "title": "王沪宁对越南进行正式友好访问",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214639.shtml",
-        "publishedAt": "2026-12-22T16:43:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T17:00:02.890+08:00",
+    "fetchedAt": "2026-12-22T17:10:03.710+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T17:00:07.894+08:00",
+      "fetchedAt": "2026-12-22T17:10:08.273+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T17:00:07.899+08:00",
+      "fetchedAt": "2026-12-22T17:10:08.278+08:00",
       "error": null
     }
   }
