@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T22:40:11.304+08:00",
+  "updatedAt": "2026-12-22T22:50:07.938+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.7,
-    "feelsLikeC": 2.9,
-    "humidity": 85,
-    "windKph": 0.6,
-    "windDir": "西南风",
+    "tempC": 4.5,
+    "feelsLikeC": 2.6,
+    "humidity": 86,
+    "windKph": 1.1,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T22:40:11.305+08:00",
+    "observedAt": "2026-12-22T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T22:50:07.938+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml",
+        "publishedAt": "2026-12-22T22:49:14.000+08:00"
+      },
+      {
+        "title": "留学生雪天网购青菜，花了15.6元！",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753201.shtml",
+        "publishedAt": "2026-12-22T22:41:03.000+08:00"
+      },
       {
         "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
         "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "流感高发期 同时检出多种病原体怎么办",
         "url": "https://www.chinanews.com.cn/jk/2026/12-22/10753200.shtml",
         "publishedAt": "2026-12-22T22:33:21.000+08:00"
-      },
-      {
-        "title": "中新网评：脆皮捏捏变解压神器，情绪消费还需理性“捏一捏”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753197.shtml",
-        "publishedAt": "2026-12-22T22:32:49.000+08:00"
-      },
-      {
-        "title": "经济日报评论员：下好融合转型这盘棋",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753196.shtml",
-        "publishedAt": "2026-12-22T22:27:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T22:40:03.272+08:00",
+    "fetchedAt": "2026-12-22T22:50:02.680+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T03:40:09.000+08:00"
+          "resetAt": "2026-12-23T03:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T22:40:08.084+08:00",
+      "fetchedAt": "2026-12-22T22:50:06.885+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T22:40:08.089+08:00",
+      "fetchedAt": "2026-12-22T22:50:06.892+08:00",
       "error": null
     }
   }
