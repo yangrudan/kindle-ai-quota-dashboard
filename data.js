@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T15:30:08.401+08:00",
+  "updatedAt": "2026-12-22T15:40:10.039+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-22T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T15:30:08.401+08:00",
+    "fetchedAt": "2026-12-22T15:40:10.039+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "外交部：中方坚决反对美方借国家安全问题无端指责中国和中国共产党",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752904.shtml",
-        "publishedAt": "2026-12-22T15:24:36.000+08:00"
+        "title": "“努力稳住”！中央定调2027年楼市：现房销售、主办银行、项目公司制全面进入落地年",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-22/10752911.shtml",
+        "publishedAt": "2026-12-22T15:32:56.000+08:00"
       },
       {
-        "title": "中国电动汽车充电枪总数超2600万个",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752893.shtml",
-        "publishedAt": "2026-12-22T15:21:00.000+08:00"
+        "title": "中方：坚决反对美方借国家安全问题无端指责中国和中国共产党",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752910.shtml",
+        "publishedAt": "2026-12-22T15:30:36.000+08:00"
       },
       {
-        "title": "“冰超”·2026 第八届中俄冬泳公开赛在东宁开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-22/10752896.shtml",
-        "publishedAt": "2026-12-22T15:20:20.000+08:00"
+        "title": "欧盟将中国对欧盟乳制品反补贴措施诉至世贸争端解决机制 外交部回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752909.shtml",
+        "publishedAt": "2026-12-22T15:28:50.000+08:00"
       },
       {
-        "title": "2026年北京居民健康素养水平45.5% 居全国前列",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752897.shtml",
-        "publishedAt": "2026-12-22T15:19:03.000+08:00"
+        "title": "外交部：中欧双方应通过对话协商妥善处理分歧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752907.shtml",
+        "publishedAt": "2026-12-22T15:27:02.000+08:00"
       },
       {
-        "title": "两岸青年循《小城良方》镜头感受锦州烟火",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752899.shtml",
-        "publishedAt": "2026-12-22T15:17:49.000+08:00"
+        "title": "外交部：中俄双边贸易额预计再创历史新高",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752905.shtml",
+        "publishedAt": "2026-12-22T15:25:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T15:30:03.106+08:00",
+    "fetchedAt": "2026-12-22T15:40:03.873+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-22T20:30:08.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-22T20:32:34.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T15:30:07.147+08:00",
+      "fetchedAt": "2026-12-22T15:40:08.814+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T15:30:07.156+08:00",
+      "fetchedAt": "2026-12-22T15:40:08.823+08:00",
       "error": null
     }
   }
