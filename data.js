@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T09:30:08.209+08:00",
+  "updatedAt": "2026-12-22T09:40:09.310+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-22T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T09:30:08.209+08:00",
+    "fetchedAt": "2026-12-22T09:40:09.310+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大湾区世界级机场群正在“起飞”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752714.shtml",
+        "publishedAt": "2026-12-22T09:33:40.000+08:00"
+      },
+      {
+        "title": "探访马尼拉中国城：百年华人糕饼店迎来圣诞消费热潮",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214596.shtml",
+        "publishedAt": "2026-12-22T09:31:13.000+08:00"
+      },
+      {
+        "title": "北京：颐和园十七孔桥现“金光穿洞”景观",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214592.shtml",
+        "publishedAt": "2026-12-22T09:24:46.000+08:00"
+      },
       {
         "title": "转型关键期，中国经济“向新向优向好”的底气何来",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "大模型付费能解决盈利难题吗",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752702.shtml",
         "publishedAt": "2026-12-22T09:05:48.000+08:00"
-      },
-      {
-        "title": "超强厄尔尼诺与低温雨雪同框 这个冬天到底是暖冬还是冷冬？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752701.shtml",
-        "publishedAt": "2026-12-22T09:04:22.000+08:00"
-      },
-      {
-        "title": "我国快递年业务量首次突破2000亿件",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752700.shtml",
-        "publishedAt": "2026-12-22T09:02:18.000+08:00"
-      },
-      {
-        "title": "减肥太快当心“惹疹上身”",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-22/10752699.shtml",
-        "publishedAt": "2026-12-22T08:57:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T09:30:02.857+08:00",
+    "fetchedAt": "2026-12-22T09:40:03.432+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T14:30:08.000+08:00"
+          "resetAt": "2026-12-22T14:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T09:30:07.000+08:00",
+      "fetchedAt": "2026-12-22T09:40:07.899+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T09:30:07.009+08:00",
+      "fetchedAt": "2026-12-22T09:40:07.908+08:00",
       "error": null
     }
   }
