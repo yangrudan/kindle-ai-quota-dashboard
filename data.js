@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T11:20:07.838+08:00",
+  "updatedAt": "2026-12-22T11:30:10.945+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6,
-    "feelsLikeC": 2.9,
-    "humidity": 53,
-    "windKph": 3.5,
+    "tempC": 6.4,
+    "feelsLikeC": 3.3,
+    "humidity": 52,
+    "windKph": 3.9,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T11:20:07.839+08:00",
+    "observedAt": "2026-12-22T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T11:30:10.945+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国快递年业务量首次突破2000亿件",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml",
-        "publishedAt": "2026-12-22T11:15:24.000+08:00"
+        "title": "绥芬河发布全新跨境冰雪游线路 经典“哈亚雪”链条向东延伸至俄罗斯",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752804.shtml",
+        "publishedAt": "2026-12-22T11:26:17.000+08:00"
       },
       {
-        "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml",
-        "publishedAt": "2026-12-22T11:14:00.000+08:00"
+        "title": "“热雪新疆e起来·冰雪丝路向未来”网络主题活动在阿勒泰市启动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752789.shtml",
+        "publishedAt": "2026-12-22T11:25:31.000+08:00"
       },
       {
-        "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml",
-        "publishedAt": "2026-12-22T11:13:16.000+08:00"
+        "title": "联影：把高端医疗装备的“命门”握在自己手中",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml",
+        "publishedAt": "2026-12-22T11:25:13.000+08:00"
       },
       {
-        "title": "王沪宁对越南进行正式友好访问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml",
-        "publishedAt": "2026-12-22T11:05:46.000+08:00"
+        "title": "今年以来逾3650万人次从上海浦东国际机场口岸出入境",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752798.shtml",
+        "publishedAt": "2026-12-22T11:24:05.000+08:00"
       },
       {
-        "title": "“让善意成为美中关系中的暖流”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752754.shtml",
-        "publishedAt": "2026-12-22T11:02:47.000+08:00"
+        "title": "我国加快推进灌区现代化建设与改造",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752773.shtml",
+        "publishedAt": "2026-12-22T11:23:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T11:20:03.069+08:00",
+    "fetchedAt": "2026-12-22T11:30:02.547+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 83,
+          "usedPct": 86,
           "resetAt": "2026-12-22T15:06:47.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 25,
+          "usedPct": 26,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T11:20:06.530+08:00",
+      "fetchedAt": "2026-12-22T11:30:07.149+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T11:20:06.537+08:00",
+      "fetchedAt": "2026-12-22T11:30:07.159+08:00",
       "error": null
     }
   }
