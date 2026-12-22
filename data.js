@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T23:50:09.236+08:00",
+  "updatedAt": "2026-12-23T00:00:10.236+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.7,
-    "feelsLikeC": 1.5,
+    "tempC": 3.5,
+    "feelsLikeC": 1.3,
     "humidity": 88,
-    "windKph": 2.3,
+    "windKph": 2.5,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T23:50:09.237+08:00",
+    "observedAt": "2026-12-23T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T00:00:10.236+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "雪线南压 12月中旬两轮雨雪冰冻天气有何特点",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753216.shtml",
+        "publishedAt": "2026-12-22T23:48:25.000+08:00"
+      },
       {
         "title": "各地“特色活动+多彩民俗”喜迎冬至 古老节气更有“烟火气”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753215.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "东观军情 | 先装“垂发”再“谋核” 日本潜艇扩军野心浮现",
         "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753212.shtml",
         "publishedAt": "2026-12-22T23:30:12.000+08:00"
-      },
-      {
-        "title": "【好评中国】2026“数”说奋进：“好日子”里大国发展底气和信心扑面而来",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753211.shtml",
-        "publishedAt": "2026-12-22T23:25:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T23:50:03.737+08:00",
+    "fetchedAt": "2026-12-23T00:00:03.193+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T04:50:09.000+08:00"
+          "resetAt": "2026-12-23T05:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T23:50:08.003+08:00",
+      "fetchedAt": "2026-12-23T00:00:08.425+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T23:50:08.009+08:00",
+      "fetchedAt": "2026-12-23T00:00:08.433+08:00",
       "error": null
     }
   }
