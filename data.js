@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T06:20:10.273+08:00",
+  "updatedAt": "2026-12-23T06:30:07.946+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.2,
-    "feelsLikeC": 2.1,
+    "tempC": 4.3,
+    "feelsLikeC": 2.3,
     "humidity": 95,
-    "windKph": 3.3,
+    "windKph": 3.5,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-23T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T06:20:10.273+08:00",
+    "observedAt": "2026-12-23T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T06:30:07.946+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "探寻中国好物的“出海密码”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753227.shtml",
+        "publishedAt": "2026-12-23T06:20:20.000+08:00"
+      },
+      {
+        "title": "纷纷上调中国经济增速预期 国际机构缘何看好中国经济？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753226.shtml",
+        "publishedAt": "2026-12-23T06:15:10.000+08:00"
+      },
       {
         "title": "2000亿件，中国快递跑量又提质",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753225.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "巴西年末狂欢将至 多举措严防猴痘疫情",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753222.shtml",
         "publishedAt": "2026-12-23T05:53:36.000+08:00"
-      },
-      {
-        "title": "美国12月消费者信心指数环比降至92.2",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753223.shtml",
-        "publishedAt": "2026-12-23T05:52:24.000+08:00"
-      },
-      {
-        "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml",
-        "publishedAt": "2026-12-23T05:50:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T06:20:03.378+08:00",
+    "fetchedAt": "2026-12-23T06:30:03.229+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T11:20:10.000+08:00"
+          "resetAt": "2026-12-23T11:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T06:20:09.265+08:00",
+      "fetchedAt": "2026-12-23T06:30:06.996+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T06:20:09.271+08:00",
+      "fetchedAt": "2026-12-23T06:30:07.004+08:00",
       "error": null
     }
   }
