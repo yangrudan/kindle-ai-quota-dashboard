@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T10:20:09.982+08:00",
+  "updatedAt": "2026-12-22T10:30:10.263+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.3,
-    "feelsLikeC": 1.2,
-    "humidity": 56,
-    "windKph": 2.6,
+    "tempC": 4.7,
+    "feelsLikeC": 1.7,
+    "humidity": 55,
+    "windKph": 2.8,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-22T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T10:20:09.982+08:00",
+    "observedAt": "2026-12-22T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T10:30:10.263+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "抓紧办！2027个税专项附加扣除信息确认即将截止",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752763.shtml",
+        "publishedAt": "2026-12-22T10:24:25.000+08:00"
+      },
+      {
+        "title": "台胞在闽“烤”出甜蜜事业",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752755.shtml",
+        "publishedAt": "2026-12-22T10:21:31.000+08:00"
+      },
+      {
+        "title": "苏丹西南部无人机袭击已致43人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+        "publishedAt": "2026-12-22T10:19:57.000+08:00"
+      },
+      {
+        "title": "一串甜、一室暖、一池汤，藏着冬日消费新形态",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml",
+        "publishedAt": "2026-12-22T10:19:25.000+08:00"
+      },
+      {
         "title": "增长新引擎 转型如何蓄动能",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
         "publishedAt": "2026-12-22T10:13:20.000+08:00"
-      },
-      {
-        "title": "网信部门从严整治短视频虚假人设乱象",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752748.shtml",
-        "publishedAt": "2026-12-22T10:11:30.000+08:00"
-      },
-      {
-        "title": "AI短剧浪潮下影视产业园如何转型",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752747.shtml",
-        "publishedAt": "2026-12-22T10:10:10.000+08:00"
-      },
-      {
-        "title": "中国成功发射微厘空间低轨卫星系统07组01星、02星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752742.shtml",
-        "publishedAt": "2026-12-22T10:07:52.000+08:00"
-      },
-      {
-        "title": "工业挑大梁、扩内需促投资：广东明确2027年经济工作重点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752723.shtml",
-        "publishedAt": "2026-12-22T10:06:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T10:20:03.633+08:00",
+    "fetchedAt": "2026-12-22T10:30:03.338+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 66,
+          "usedPct": 73,
           "resetAt": "2026-12-22T15:06:47.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 23,
+          "usedPct": 24,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T10:20:08.674+08:00",
+      "fetchedAt": "2026-12-22T10:30:08.585+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T10:20:08.683+08:00",
+      "fetchedAt": "2026-12-22T10:30:08.594+08:00",
       "error": null
     }
   }
