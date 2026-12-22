@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T20:10:08.383+08:00",
+  "updatedAt": "2026-12-22T20:20:08.781+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 5.9,
-    "feelsLikeC": 4,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 5.7,
+    "feelsLikeC": 3.8,
     "humidity": 80,
-    "windKph": 1.1,
-    "windDir": "北风",
+    "windKph": 1.3,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-22T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T20:10:08.383+08:00",
+    "observedAt": "2026-12-22T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T20:20:08.782+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（文化新纪行）新疆“文物医生”：巧手“医”千年文物 匠心续丝路文脉",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753088.shtml",
-        "publishedAt": "2026-12-22T20:04:37.000+08:00"
+        "title": "粤北继续出现大范围5℃以下低温 全省最低气温仅0.4℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753039.shtml",
+        "publishedAt": "2026-12-22T20:13:50.000+08:00"
       },
       {
-        "title": "专家：中国脑机接口产业在全球整体进入并跑阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753089.shtml",
-        "publishedAt": "2026-12-22T20:03:19.000+08:00"
+        "title": "西藏拉萨宗角禄康公园大批候鸟嬉戏觅食",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753097.shtml",
+        "publishedAt": "2026-12-22T20:09:36.000+08:00"
       },
       {
-        "title": "2026丙午年冬至日纪念亚圣孟子活动在山东邹城举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753069.shtml",
-        "publishedAt": "2026-12-22T20:02:57.000+08:00"
+        "title": "探访江都千年邵伯古镇：解码大运河畔的“古、水、文、食”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753036.shtml",
+        "publishedAt": "2026-12-22T20:09:22.000+08:00"
       },
       {
-        "title": "中国“两高”等联合发布打击跨境电商走私犯罪典型案例",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753028.shtml",
-        "publishedAt": "2026-12-22T20:01:03.000+08:00"
+        "title": "宁夏：“银发族”迎冬至",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753085.shtml",
+        "publishedAt": "2026-12-22T20:08:16.000+08:00"
       },
       {
-        "title": "冬至大如年 昆明市民采购忙",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753068.shtml",
-        "publishedAt": "2026-12-22T20:00:57.000+08:00"
+        "title": "四川旺苍：雪落米仓山 雾凇云海入画来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753084.shtml",
+        "publishedAt": "2026-12-22T20:05:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T20:10:02.925+08:00",
+    "fetchedAt": "2026-12-22T20:20:02.999+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T20:10:07.319+08:00",
+      "fetchedAt": "2026-12-22T20:20:07.186+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T20:10:07.326+08:00",
+      "fetchedAt": "2026-12-22T20:20:07.195+08:00",
       "error": null
     }
   }
