@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T18:00:08.805+08:00",
+  "updatedAt": "2026-12-22T18:10:08.920+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-22T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T18:00:08.805+08:00",
+    "fetchedAt": "2026-12-22T18:10:08.921+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多项政策举措出台 鼓励民营企业参与国家重大项目建设",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753002.shtml",
+        "publishedAt": "2026-12-22T18:04:08.000+08:00"
+      },
       {
         "title": "华盛烟花公司特别重大生产安全责任事故相关责任人被严肃查处 公安机关对37名涉案人员立案侦查 纪检监察机关",
         "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753003.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "完善民企参与国家重大项目建设长效机制 方案来了",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752985.shtml",
         "publishedAt": "2026-12-22T17:07:12.000+08:00"
-      },
-      {
-        "title": "湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告公布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752984.shtml",
-        "publishedAt": "2026-12-22T17:07:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T18:00:02.586+08:00",
+    "fetchedAt": "2026-12-22T18:10:02.902+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T18:00:07.341+08:00",
+      "fetchedAt": "2026-12-22T18:10:07.887+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T18:00:07.348+08:00",
+      "fetchedAt": "2026-12-22T18:10:07.895+08:00",
       "error": null
     }
   }
