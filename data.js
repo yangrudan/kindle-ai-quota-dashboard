@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T22:50:07.938+08:00",
+  "updatedAt": "2026-12-22T23:00:08.579+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.5,
-    "feelsLikeC": 2.6,
+    "tempC": 4.3,
+    "feelsLikeC": 2.3,
     "humidity": 86,
-    "windKph": 1.1,
+    "windKph": 1.6,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T22:50:07.938+08:00",
+    "observedAt": "2026-12-22T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T23:00:08.579+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【理响中国】党性修养贵在“常省”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753203.shtml",
+        "publishedAt": "2026-12-22T22:55:50.000+08:00"
+      },
       {
         "title": "大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "只把童星当摇钱树，还会长出更多“荣某某”",
         "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753198.shtml",
         "publishedAt": "2026-12-22T22:33:39.000+08:00"
-      },
-      {
-        "title": "流感高发期 同时检出多种病原体怎么办",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-22/10753200.shtml",
-        "publishedAt": "2026-12-22T22:33:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T22:50:02.680+08:00",
+    "fetchedAt": "2026-12-22T23:00:03.041+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T03:50:07.000+08:00"
+          "resetAt": "2026-12-23T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T22:50:06.885+08:00",
+      "fetchedAt": "2026-12-22T23:00:07.456+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T22:50:06.892+08:00",
+      "fetchedAt": "2026-12-22T23:00:07.465+08:00",
       "error": null
     }
   }
