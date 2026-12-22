@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T18:40:08.949+08:00",
+  "updatedAt": "2026-12-22T18:50:08.301+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.9,
-    "feelsLikeC": 4.8,
-    "humidity": 75,
-    "windKph": 3.5,
+    "tempC": 6.7,
+    "feelsLikeC": 4.6,
+    "humidity": 76,
+    "windKph": 3.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-22T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T18:40:08.949+08:00",
+    "observedAt": "2026-12-22T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-22T18:50:08.301+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冷上加冷！年末寒潮即将登场 全国降温进程图看你家何时降温最猛",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753013.shtml",
+        "publishedAt": "2026-12-22T18:41:08.000+08:00"
+      },
       {
         "title": "《特种设备安全与节能事业发展“十五五”规划》发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753012.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "架起豫品产销直通桥 河南举办双节产销对接活动",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752996.shtml",
         "publishedAt": "2026-12-22T18:26:13.000+08:00"
-      },
-      {
-        "title": "北京亦庄打造创新文化之城 规划到2030年文化产业规模突破1000亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752994.shtml",
-        "publishedAt": "2026-12-22T18:24:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T18:40:02.720+08:00",
+    "fetchedAt": "2026-12-22T18:50:03.009+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T18:40:07.378+08:00",
+      "fetchedAt": "2026-12-22T18:50:07.014+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T18:40:07.386+08:00",
+      "fetchedAt": "2026-12-22T18:50:07.019+08:00",
       "error": null
     }
   }
