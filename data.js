@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T13:30:18.736+08:00",
+  "updatedAt": "2026-12-22T13:40:08.164+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.9,
-    "feelsLikeC": 6.1,
-    "humidity": 52,
-    "windKph": 4.3,
+    "tempC": 9.2,
+    "feelsLikeC": 6.4,
+    "humidity": 53,
+    "windKph": 4.4,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-22T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T13:30:18.736+08:00",
+    "observedAt": "2026-12-22T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T13:40:08.164+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "商务部新闻发言人就美国会审议通过《2026年出口管制现代化法案》答记者问",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752843.shtml",
-        "publishedAt": "2026-12-22T13:25:46.000+08:00"
+        "title": "辽宁省委统战部、省工商联、省老科协共同举办第十期民营经济大讲堂",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752839.shtml",
+        "publishedAt": "2026-12-22T13:36:23.000+08:00"
       },
       {
-        "title": "（年终特稿）中国微短剧不“微” 千亿产业启新篇",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752834.shtml",
-        "publishedAt": "2026-12-22T13:14:44.000+08:00"
+        "title": "创新潮涌，浙江以法之名“托举”逐梦者",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752848.shtml",
+        "publishedAt": "2026-12-22T13:36:23.000+08:00"
       },
       {
-        "title": "“万里同归——新时代文物追索返还成果展”在中国国家博物馆开幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214608.shtml",
-        "publishedAt": "2026-12-22T13:03:48.000+08:00"
+        "title": "AI“阳谋”落子有声 杭州加速争“第一城”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752847.shtml",
+        "publishedAt": "2026-12-22T13:34:55.000+08:00"
       },
       {
-        "title": "雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml",
-        "publishedAt": "2026-12-22T13:01:17.000+08:00"
+        "title": "汇聚金融活水 赋能江苏侨企——金融惠侨银企对接专场活动在南京举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752838.shtml",
+        "publishedAt": "2026-12-22T13:34:49.000+08:00"
       },
       {
-        "title": "（年终特稿）一纸邀约，敞开全球人才赴港新大门",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752831.shtml",
-        "publishedAt": "2026-12-22T12:52:24.000+08:00"
+        "title": "李元敏：湘菜出海如何跳出“辣”味标签，实现文明对话？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752842.shtml",
+        "publishedAt": "2026-12-22T13:34:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T13:30:12.622+08:00",
+    "fetchedAt": "2026-12-22T13:40:02.907+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T13:30:17.570+08:00",
+      "fetchedAt": "2026-12-22T13:40:06.985+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T13:30:17.578+08:00",
+      "fetchedAt": "2026-12-22T13:40:06.992+08:00",
       "error": null
     }
   }
