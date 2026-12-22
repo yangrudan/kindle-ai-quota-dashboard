@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T20:30:08.716+08:00",
+  "updatedAt": "2026-12-22T20:40:09.545+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-22T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T20:30:08.716+08:00",
+    "fetchedAt": "2026-12-22T20:40:09.545+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“十五五”甘肃法治护航民族团结进步三向发力",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10753034.shtml",
+        "publishedAt": "2026-12-22T20:33:01.000+08:00"
+      },
+      {
+        "title": "浙江诸暨：一江清水串起城乡新景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753065.shtml",
+        "publishedAt": "2026-12-22T20:32:33.000+08:00"
+      },
+      {
+        "title": "“2026韩国华商之夜”活动在韩国首尔举办",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-22/10753033.shtml",
+        "publishedAt": "2026-12-22T20:30:17.000+08:00"
+      },
+      {
+        "title": "锡林郭勒草原连办4年“马超” 为蒙古马找未来",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753032.shtml",
+        "publishedAt": "2026-12-22T20:30:03.000+08:00"
+      },
+      {
         "title": "场景更多元、业态更丰富 北京将室内室外联动办庙会",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753031.shtml",
         "publishedAt": "2026-12-22T20:24:01.000+08:00"
-      },
-      {
-        "title": "12月28日起全国铁路调图 银巴铁路计划开行动车组列车3对",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753030.shtml",
-        "publishedAt": "2026-12-22T20:23:49.000+08:00"
-      },
-      {
-        "title": "甘肃临夏：牛羊产业“链”出多重价值",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753029.shtml",
-        "publishedAt": "2026-12-22T20:21:34.000+08:00"
-      },
-      {
-        "title": "从产业发展到文明乡风：浙西南多民族社区的共富新路",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753047.shtml",
-        "publishedAt": "2026-12-22T20:20:28.000+08:00"
-      },
-      {
-        "title": "2026年广州市穗港澳足球嘉年华在穗举行",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10753045.shtml",
-        "publishedAt": "2026-12-22T20:17:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T20:30:02.693+08:00",
+    "fetchedAt": "2026-12-22T20:40:02.803+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 5,
-          "resetAt": "2026-12-22T20:32:34.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-23T01:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T20:30:07.728+08:00",
+      "fetchedAt": "2026-12-22T20:40:08.035+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T20:30:07.737+08:00",
+      "fetchedAt": "2026-12-22T20:40:08.040+08:00",
       "error": null
     }
   }
