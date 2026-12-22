@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T12:00:07.642+08:00",
+  "updatedAt": "2026-12-22T12:10:10.180+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-22T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T12:00:07.642+08:00",
+    "fetchedAt": "2026-12-22T12:10:10.181+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国加快完善生育支持政策体系 全面保障群众生育需求",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752758.shtml",
+        "publishedAt": "2026-12-22T12:07:13.000+08:00"
+      },
+      {
+        "title": "新疆生产建设兵团原副司令员李旭被公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752827.shtml",
+        "publishedAt": "2026-12-22T12:00:23.000+08:00"
+      },
       {
         "title": "南疆新貌|沙止步绿延伸 南疆书写绿富同兴答卷",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752784.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "A股午评：超4200只个股下跌，三大指数集体收跌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
         "publishedAt": "2026-12-22T11:43:08.000+08:00"
-      },
-      {
-        "title": "云岭动态第六十七期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-22/10752817.shtml",
-        "publishedAt": "2026-12-22T11:41:36.000+08:00"
-      },
-      {
-        "title": "截至11月底我国电动汽车充电基础设施（枪）总数达2606.6万个",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752799.shtml",
-        "publishedAt": "2026-12-22T11:41:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T12:00:02.798+08:00",
+    "fetchedAt": "2026-12-22T12:10:03.803+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T12:00:06.297+08:00",
+      "fetchedAt": "2026-12-22T12:10:09.047+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T12:00:06.305+08:00",
+      "fetchedAt": "2026-12-22T12:10:09.055+08:00",
       "error": null
     }
   }
