@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T20:20:08.781+08:00",
+  "updatedAt": "2026-12-22T20:30:08.716+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.7,
-    "feelsLikeC": 3.8,
-    "humidity": 80,
-    "windKph": 1.3,
+    "tempC": 5.5,
+    "feelsLikeC": 3.6,
+    "humidity": 81,
+    "windKph": 1.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-22T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-22T20:20:08.782+08:00",
+    "observedAt": "2026-12-22T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-22T20:30:08.716+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤北继续出现大范围5℃以下低温 全省最低气温仅0.4℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753039.shtml",
-        "publishedAt": "2026-12-22T20:13:50.000+08:00"
+        "title": "场景更多元、业态更丰富 北京将室内室外联动办庙会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753031.shtml",
+        "publishedAt": "2026-12-22T20:24:01.000+08:00"
       },
       {
-        "title": "西藏拉萨宗角禄康公园大批候鸟嬉戏觅食",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753097.shtml",
-        "publishedAt": "2026-12-22T20:09:36.000+08:00"
+        "title": "12月28日起全国铁路调图 银巴铁路计划开行动车组列车3对",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753030.shtml",
+        "publishedAt": "2026-12-22T20:23:49.000+08:00"
       },
       {
-        "title": "探访江都千年邵伯古镇：解码大运河畔的“古、水、文、食”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753036.shtml",
-        "publishedAt": "2026-12-22T20:09:22.000+08:00"
+        "title": "甘肃临夏：牛羊产业“链”出多重价值",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753029.shtml",
+        "publishedAt": "2026-12-22T20:21:34.000+08:00"
       },
       {
-        "title": "宁夏：“银发族”迎冬至",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753085.shtml",
-        "publishedAt": "2026-12-22T20:08:16.000+08:00"
+        "title": "从产业发展到文明乡风：浙西南多民族社区的共富新路",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753047.shtml",
+        "publishedAt": "2026-12-22T20:20:28.000+08:00"
       },
       {
-        "title": "四川旺苍：雪落米仓山 雾凇云海入画来",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-22/10753084.shtml",
-        "publishedAt": "2026-12-22T20:05:51.000+08:00"
+        "title": "2026年广州市穗港澳足球嘉年华在穗举行",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10753045.shtml",
+        "publishedAt": "2026-12-22T20:17:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T20:20:02.999+08:00",
+    "fetchedAt": "2026-12-22T20:30:02.693+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T20:20:07.186+08:00",
+      "fetchedAt": "2026-12-22T20:30:07.728+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T20:20:07.195+08:00",
+      "fetchedAt": "2026-12-22T20:30:07.737+08:00",
       "error": null
     }
   }
