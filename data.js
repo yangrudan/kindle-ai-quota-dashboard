@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T08:30:10.073+08:00",
+  "updatedAt": "2026-12-22T08:40:09.000+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-22T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-22T08:30:10.074+08:00",
+    "fetchedAt": "2026-12-22T08:40:09.000+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "高额抽成善款？大病筹款须守住救助底色",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752687.shtml",
-        "publishedAt": "2026-12-22T08:23:03.000+08:00"
+        "title": "美明尼苏达州候任州长克洛布彻宣布参议院席位继任人选",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752688.shtml",
+        "publishedAt": "2026-12-22T08:35:08.000+08:00"
       },
       {
-        "title": "中央气象台：12月23日起将有寒潮影响我国",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752684.shtml",
-        "publishedAt": "2026-12-22T08:22:01.000+08:00"
+        "title": "新能源汽车，增量从哪来",
+        "url": "https://www.chinanews.com.cn/kong/2026/12-22/10752693.shtml",
+        "publishedAt": "2026-12-22T08:34:58.000+08:00"
       },
       {
-        "title": "拿“领导回不来”挡巡查，安全生产跟谁“躲猫猫”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752686.shtml",
-        "publishedAt": "2026-12-22T08:19:31.000+08:00"
+        "title": "今年前11个月 浦东新区进出口总值首次突破3万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752691.shtml",
+        "publishedAt": "2026-12-22T08:30:34.000+08:00"
       },
       {
-        "title": "今明天我国大部短暂升温 新一股寒潮明起影响我国",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752685.shtml",
-        "publishedAt": "2026-12-22T08:15:03.000+08:00"
+        "title": "港珠澳大桥珠海公路口岸今年以来进出境客车突破600万辆次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752690.shtml",
+        "publishedAt": "2026-12-22T08:29:18.000+08:00"
       },
       {
-        "title": "事关肿瘤治疗 CAR-T医疗服务费用纳入医保支付",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752680.shtml",
-        "publishedAt": "2026-12-22T08:01:22.000+08:00"
+        "title": "明年“国补”继续 专家建议把“换新”扩展到“换服务”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752689.shtml",
+        "publishedAt": "2026-12-22T08:27:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T08:30:03.607+08:00",
+    "fetchedAt": "2026-12-22T08:40:03.098+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T13:30:09.000+08:00"
+          "resetAt": "2026-12-22T13:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T08:30:08.812+08:00",
+      "fetchedAt": "2026-12-22T08:40:07.589+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T08:30:08.820+08:00",
+      "fetchedAt": "2026-12-22T08:40:07.596+08:00",
       "error": null
     }
   }
