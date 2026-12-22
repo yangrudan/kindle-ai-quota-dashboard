@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T09:50:10.469+08:00",
+  "updatedAt": "2026-12-22T10:00:08.125+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.6,
-    "feelsLikeC": 0.6,
-    "humidity": 58,
-    "windKph": 2.2,
-    "windDir": "东南风",
+    "tempC": 4.1,
+    "feelsLikeC": 1,
+    "humidity": 56,
+    "windKph": 2.5,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-22T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-22T09:50:10.469+08:00",
+    "observedAt": "2026-12-22T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-22T10:00:08.125+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "下一股寒潮蓄势待发 23日率先影响新疆",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10752705.shtml",
+        "publishedAt": "2026-12-22T09:53:07.000+08:00"
+      },
       {
         "title": "12月22日人民币对美元中间价报6.7060 上调23个基点",
         "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752711.shtml",
@@ -38,14 +43,9 @@
         "title": "大湾区世界级机场群正在“起飞”",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-22/10752714.shtml",
         "publishedAt": "2026-12-22T09:33:40.000+08:00"
-      },
-      {
-        "title": "探访马尼拉中国城：百年华人糕饼店迎来圣诞消费热潮",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-22/1214596.shtml",
-        "publishedAt": "2026-12-22T09:31:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T09:50:03.192+08:00",
+    "fetchedAt": "2026-12-22T10:00:02.717+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T14:50:10.000+08:00"
+          "resetAt": "2026-12-22T15:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T09:50:09.443+08:00",
+      "fetchedAt": "2026-12-22T10:00:06.937+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T09:50:09.446+08:00",
+      "fetchedAt": "2026-12-22T10:00:06.941+08:00",
       "error": null
     }
   }
