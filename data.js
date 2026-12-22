@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-22T23:10:09.219+08:00",
+  "updatedAt": "2026-12-22T23:20:09.458+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 4.3,
-    "feelsLikeC": 2.3,
-    "humidity": 86,
-    "windKph": 1.6,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 4.1,
+    "feelsLikeC": 2,
+    "humidity": 87,
+    "windKph": 2,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-22T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-22T23:10:09.219+08:00",
+    "observedAt": "2026-12-22T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-22T23:20:09.459+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本民众集会 反对政府加速推进军事扩张",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml",
+        "publishedAt": "2026-12-22T23:15:15.000+08:00"
+      },
+      {
+        "title": "美国“数字游民”为何把中国排第一？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753207.shtml",
+        "publishedAt": "2026-12-22T23:12:23.000+08:00"
+      },
+      {
+        "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753204.shtml",
+        "publishedAt": "2026-12-22T23:06:37.000+08:00"
+      },
       {
         "title": "【理响中国】党性修养贵在“常省”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753203.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "大战略牵引新开局丨从单点突破到全域联动 文商旅“融”出城市新活力",
         "url": "https://www.chinanews.com.cn/sh/2026/12-22/10753202.shtml",
         "publishedAt": "2026-12-22T22:49:14.000+08:00"
-      },
-      {
-        "title": "留学生雪天网购青菜，花了15.6元！",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-22/10753201.shtml",
-        "publishedAt": "2026-12-22T22:41:03.000+08:00"
-      },
-      {
-        "title": "“立春除夕春节三连下次在2084年”冲上热搜 专家回应",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753199.shtml",
-        "publishedAt": "2026-12-22T22:34:43.000+08:00"
-      },
-      {
-        "title": "只把童星当摇钱树，还会长出更多“荣某某”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753198.shtml",
-        "publishedAt": "2026-12-22T22:33:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-22T23:10:03.355+08:00",
+    "fetchedAt": "2026-12-22T23:20:03.040+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T04:10:09.000+08:00"
+          "resetAt": "2026-12-23T04:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-22T23:10:08.142+08:00",
+      "fetchedAt": "2026-12-22T23:20:08.305+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-22T23:10:08.149+08:00",
+      "fetchedAt": "2026-12-22T23:20:08.312+08:00",
       "error": null
     }
   }
