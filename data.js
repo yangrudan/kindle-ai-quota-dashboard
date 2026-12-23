@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T13:40:10.120+08:00",
+  "updatedAt": "2026-12-23T13:50:08.722+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.8,
-    "feelsLikeC": 8.3,
-    "humidity": 69,
+    "tempC": 10.6,
+    "feelsLikeC": 8,
+    "humidity": 67,
     "windKph": 8.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T13:40:10.120+08:00",
+    "observedAt": "2026-12-23T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T13:50:08.722+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤港澳大湾区首个！肇庆广宁浪江抽蓄工程首批机组投产",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753422.shtml",
-        "publishedAt": "2026-12-23T13:35:34.000+08:00"
+        "title": "WCBA：陕西榆林天泽女篮84:58再胜贵州三力",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753420.shtml",
+        "publishedAt": "2026-12-23T13:45:31.000+08:00"
       },
       {
-        "title": "美军称在加勒比海打击“贩毒船” 已致2人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753419.shtml",
-        "publishedAt": "2026-12-23T13:32:26.000+08:00"
+        "title": "十年间广州跨境电商进出口规模增长近14倍",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753427.shtml",
+        "publishedAt": "2026-12-23T13:43:46.000+08:00"
       },
       {
-        "title": "电诈“送现车队”分工取现 投资诈骗花样翻新怎么防",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-23/10753415.shtml",
-        "publishedAt": "2026-12-23T13:30:44.000+08:00"
+        "title": "广东率先启动老旧水库改造提升建设工作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753418.shtml",
+        "publishedAt": "2026-12-23T13:40:16.000+08:00"
       },
       {
-        "title": "习近平对全国老干部工作作出重要指示",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753414.shtml",
-        "publishedAt": "2026-12-23T13:26:11.000+08:00"
+        "title": "大湾区首个全产业链榴莲深加工集聚区落地南沙",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753426.shtml",
+        "publishedAt": "2026-12-23T13:39:16.000+08:00"
       },
       {
-        "title": "巴西就1964年军政府时期9名中国公民遭迫害正式道歉",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml",
-        "publishedAt": "2026-12-23T13:26:07.000+08:00"
+        "title": "面向小学生发布寒假书目 专家学者探讨破解AI时代“阅读难”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753417.shtml",
+        "publishedAt": "2026-12-23T13:37:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T13:40:03.953+08:00",
+    "fetchedAt": "2026-12-23T13:50:03.119+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T13:40:08.963+08:00",
+      "fetchedAt": "2026-12-23T13:50:07.702+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T13:40:08.967+08:00",
+      "fetchedAt": "2026-12-23T13:50:07.711+08:00",
       "error": null
     }
   }
