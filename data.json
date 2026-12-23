@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T17:50:08.821+08:00",
+  "updatedAt": "2026-12-23T18:00:09.447+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
-    "feelsLikeC": 5.5,
+    "tempC": 7.7,
+    "feelsLikeC": 5.6,
     "humidity": 83,
-    "windKph": 7,
+    "windKph": 6.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T17:50:08.821+08:00",
+    "observedAt": "2026-12-23T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T18:00:09.447+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
+        "publishedAt": "2026-12-23T17:54:47.000+08:00"
+      },
+      {
+        "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
+        "publishedAt": "2026-12-23T17:50:44.000+08:00"
+      },
+      {
+        "title": "同心烹出“靖安官庄味” ——靖安县委统战部以食为媒探索“统战+中餐文化”融合新路",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
+        "publishedAt": "2026-12-23T17:48:32.000+08:00"
+      },
+      {
+        "title": "云南：“新阶层·建设力” 何以在边疆基层回响（六）",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
+        "publishedAt": "2026-12-23T17:45:38.000+08:00"
+      },
+      {
         "title": "标普上调上海电气发行人评级至A- 展望为稳定",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
         "publishedAt": "2026-12-23T17:42:32.000+08:00"
-      },
-      {
-        "title": "《两京十五日》在台带动“历史热”升温 国台办：体现传统文化吸引力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753633.shtml",
-        "publishedAt": "2026-12-23T17:41:22.000+08:00"
-      },
-      {
-        "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml",
-        "publishedAt": "2026-12-23T17:33:27.000+08:00"
-      },
-      {
-        "title": "截至今年9月中国网民规模达11.34亿人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753634.shtml",
-        "publishedAt": "2026-12-23T17:30:45.000+08:00"
-      },
-      {
-        "title": "台艺人主持“双城论坛”遭攻击 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753632.shtml",
-        "publishedAt": "2026-12-23T17:29:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T17:50:03.333+08:00",
+    "fetchedAt": "2026-12-23T18:00:02.970+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T17:50:07.704+08:00",
+      "fetchedAt": "2026-12-23T18:00:07.878+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T17:50:07.712+08:00",
+      "fetchedAt": "2026-12-23T18:00:07.887+08:00",
       "error": null
     }
   }
