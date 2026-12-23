@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T18:40:07.957+08:00",
+  "updatedAt": "2026-12-23T18:50:09.023+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.6,
-    "feelsLikeC": 5.8,
-    "humidity": 85,
-    "windKph": 4,
+    "tempC": 7.5,
+    "feelsLikeC": 5.9,
+    "humidity": 86,
+    "windKph": 2.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T18:40:07.957+08:00",
+    "observedAt": "2026-12-23T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T18:50:09.023+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国数学家王虹再获国际大奖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753651.shtml",
+        "publishedAt": "2026-12-23T18:45:44.000+08:00"
+      },
       {
         "title": "中国银行西藏区分行原副行长谢尔京被“双开”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753648.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
         "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
         "publishedAt": "2026-12-23T17:54:47.000+08:00"
-      },
-      {
-        "title": "靖安县委统战部：探索“统战+民宿”融合发展新模式 激活乡村振兴新动能",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753644.shtml",
-        "publishedAt": "2026-12-23T17:50:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T18:40:02.682+08:00",
+    "fetchedAt": "2026-12-23T18:50:02.945+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T18:40:06.844+08:00",
+      "fetchedAt": "2026-12-23T18:50:07.448+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T18:40:06.853+08:00",
+      "fetchedAt": "2026-12-23T18:50:07.455+08:00",
       "error": null
     }
   }
