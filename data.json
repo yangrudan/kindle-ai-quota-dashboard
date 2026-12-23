@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:00:09.447+08:00",
+  "updatedAt": "2026-12-23T18:10:08.657+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T18:00:09.447+08:00",
+    "fetchedAt": "2026-12-23T18:10:08.658+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753646.shtml",
+        "publishedAt": "2026-12-23T18:02:43.000+08:00"
+      },
       {
         "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
         "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753645.shtml",
@@ -38,14 +43,9 @@
         "title": "云南：“新阶层·建设力” 何以在边疆基层回响（六）",
         "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
         "publishedAt": "2026-12-23T17:45:38.000+08:00"
-      },
-      {
-        "title": "标普上调上海电气发行人评级至A- 展望为稳定",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753641.shtml",
-        "publishedAt": "2026-12-23T17:42:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T18:00:02.970+08:00",
+    "fetchedAt": "2026-12-23T18:10:03.333+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T18:00:07.878+08:00",
+      "fetchedAt": "2026-12-23T18:10:07.641+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T18:00:07.887+08:00",
+      "fetchedAt": "2026-12-23T18:10:07.650+08:00",
       "error": null
     }
   }
