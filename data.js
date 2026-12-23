@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T12:50:08.050+08:00",
+  "updatedAt": "2026-12-23T13:00:07.398+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.2,
-    "feelsLikeC": 9.3,
+    "tempC": 11.1,
+    "feelsLikeC": 9,
     "humidity": 72,
-    "windKph": 6.9,
+    "windKph": 7.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T12:50:08.051+08:00",
+    "observedAt": "2026-12-23T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T13:00:07.399+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "《城市可持续发展目标本地化评估指南》国家标准化指导性技术文件发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753402.shtml",
+        "publishedAt": "2026-12-23T12:46:23.000+08:00"
+      },
+      {
+        "title": "天天学习丨美美与共",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753395.shtml",
+        "publishedAt": "2026-12-23T12:38:16.000+08:00"
+      },
       {
         "title": "（年终特稿）一对书作，见证澳门前行新足迹",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753401.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "青海省信用担保集团有限公司总经理林博接受审查调查",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753393.shtml",
         "publishedAt": "2026-12-23T11:46:47.000+08:00"
-      },
-      {
-        "title": "王沪宁对柬埔寨进行正式友好访问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753394.shtml",
-        "publishedAt": "2026-12-23T11:43:29.000+08:00"
-      },
-      {
-        "title": "6项智能化医疗器械国家标准发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
-        "publishedAt": "2026-12-23T11:42:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T12:50:02.800+08:00",
+    "fetchedAt": "2026-12-23T13:00:03.094+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T12:50:06.857+08:00",
+      "fetchedAt": "2026-12-23T13:00:06.424+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T12:50:06.864+08:00",
+      "fetchedAt": "2026-12-23T13:00:06.429+08:00",
       "error": null
     }
   }
