@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T15:00:11.568+08:00",
+  "updatedAt": "2026-12-23T15:10:08.390+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T15:00:11.568+08:00",
+    "fetchedAt": "2026-12-23T15:10:08.390+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753475.shtml",
-        "publishedAt": "2026-12-23T14:51:11.000+08:00"
+        "title": "秦岭专列破冰冬文旅：铁轨激活秦巴冰雪经济新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753484.shtml",
+        "publishedAt": "2026-12-23T15:05:12.000+08:00"
       },
       {
-        "title": "世界气象组织：厄尔尼诺现象预计明年1月达峰",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753435.shtml",
-        "publishedAt": "2026-12-23T14:49:03.000+08:00"
+        "title": "广西贺州打造“交通+”新格局 路衍经济矩阵初步成型",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753474.shtml",
+        "publishedAt": "2026-12-23T15:04:24.000+08:00"
       },
       {
-        "title": "王沪宁对柬埔寨进行正式友好访问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753453.shtml",
-        "publishedAt": "2026-12-23T14:47:16.000+08:00"
+        "title": "中国致公党十六届五中全会在京召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753489.shtml",
+        "publishedAt": "2026-12-23T15:04:04.000+08:00"
       },
       {
-        "title": "国家发展改革委原地区经济司巡视员陈宣庆受贿案一审公开宣判",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753467.shtml",
-        "publishedAt": "2026-12-23T14:47:06.000+08:00"
+        "title": "快改！这些办公姿势，中招一个就要警惕",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753496.shtml",
+        "publishedAt": "2026-12-23T15:03:38.000+08:00"
       },
       {
-        "title": "泽连斯基公布乌克兰驻美英法三国大使拟任人选",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml",
-        "publishedAt": "2026-12-23T14:45:36.000+08:00"
+        "title": "国台办：两岸的事是家里事，应由家里人商量着办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753472.shtml",
+        "publishedAt": "2026-12-23T15:02:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T15:00:02.711+08:00",
+    "fetchedAt": "2026-12-23T15:10:02.791+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 27,
+          "usedPct": 28,
           "resetAt": "2026-12-23T19:34:33.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T15:00:10.566+08:00",
+      "fetchedAt": "2026-12-23T15:10:07.203+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T15:00:10.574+08:00",
+      "fetchedAt": "2026-12-23T15:10:07.211+08:00",
       "error": null
     }
   }
