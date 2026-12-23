@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T08:30:09.269+08:00",
+  "updatedAt": "2026-12-23T08:40:12.416+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.9,
-    "feelsLikeC": 4.1,
-    "humidity": 91,
-    "windKph": 3.9,
+    "tempC": 6.3,
+    "feelsLikeC": 4.4,
+    "humidity": 89,
+    "windKph": 4.1,
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-23T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T08:30:09.269+08:00",
+    "fetchedAt": "2026-12-23T08:40:12.416+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "辞职并非“说走就走” 涉及商业秘密还要过“脱密关”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753252.shtml",
+        "publishedAt": "2026-12-23T08:26:06.000+08:00"
+      },
       {
         "title": "中新网评：5元就能买假“海外直邮”，谁在给假轨迹放行？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753248.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中央气象台：12月23日起将有寒潮影响我国",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753244.shtml",
         "publishedAt": "2026-12-23T08:15:29.000+08:00"
-      },
-      {
-        "title": "百万元“抗癌针”诊疗进医保 怎么做到的？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753246.shtml",
-        "publishedAt": "2026-12-23T08:11:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T08:30:03.119+08:00",
+    "fetchedAt": "2026-12-23T08:40:07.086+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T13:30:09.000+08:00"
+          "resetAt": "2026-12-23T13:40:12.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T08:30:08.183+08:00",
+      "fetchedAt": "2026-12-23T08:40:11.187+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T08:30:08.191+08:00",
+      "fetchedAt": "2026-12-23T08:40:11.192+08:00",
       "error": null
     }
   }
