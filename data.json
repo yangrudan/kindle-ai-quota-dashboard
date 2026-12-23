@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T09:20:20.779+08:00",
+  "updatedAt": "2026-12-23T09:30:12.467+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.1,
-    "feelsLikeC": 5.4,
+    "feelsLikeC": 5.5,
     "humidity": 91,
-    "windKph": 4.6,
+    "windKph": 3.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T09:20:20.779+08:00",
+    "observedAt": "2026-12-23T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T09:30:12.467+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "宁夏小麦新品种“宁春73号”拍出102万元 刷新宁夏粮食作物品种转化纪录",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753264.shtml",
-        "publishedAt": "2026-12-23T09:06:18.000+08:00"
+        "title": "西湖大学天文系天文台启用 浙江高校最大口径望远镜冬至“上岗”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753276.shtml",
+        "publishedAt": "2026-12-23T09:23:08.000+08:00"
       },
       {
-        "title": "今年以来水上交通运输多项指标稳步增长 2.7亿人次旅客出行出游",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753267.shtml",
-        "publishedAt": "2026-12-23T09:05:00.000+08:00"
+        "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753273.shtml",
+        "publishedAt": "2026-12-23T09:22:30.000+08:00"
       },
       {
-        "title": "从“人山人海”到“Duanju（短剧）”，看中国表达的国际化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753266.shtml",
-        "publishedAt": "2026-12-23T09:03:22.000+08:00"
+        "title": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753285.shtml",
+        "publishedAt": "2026-12-23T09:22:04.000+08:00"
       },
       {
-        "title": "医保局直播间骂人事件：一次失言，多重警示",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753263.shtml",
-        "publishedAt": "2026-12-23T08:56:32.000+08:00"
+        "title": "朝鲜外务省：日本再次暴露危险侵略意图",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753268.shtml",
+        "publishedAt": "2026-12-23T09:19:53.000+08:00"
       },
       {
-        "title": "新一股寒潮来袭多地气温将创新低 北方部分地区有降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753261.shtml",
-        "publishedAt": "2026-12-23T08:50:13.000+08:00"
+        "title": "新疆维吾尔自治区公安厅原一级巡视员和进强被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753271.shtml",
+        "publishedAt": "2026-12-23T09:18:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T09:20:08.320+08:00",
+    "fetchedAt": "2026-12-23T09:30:04.424+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T14:20:20.000+08:00"
+          "resetAt": "2026-12-23T14:30:12.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T09:20:19.108+08:00",
+      "fetchedAt": "2026-12-23T09:30:11.148+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T09:20:19.117+08:00",
+      "fetchedAt": "2026-12-23T09:30:11.153+08:00",
       "error": null
     }
   }
