@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T14:50:08.510+08:00",
+  "updatedAt": "2026-12-23T15:00:11.568+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.3,
-    "feelsLikeC": 7.5,
+    "tempC": 10.2,
+    "feelsLikeC": 7.4,
     "humidity": 65,
     "windKph": 9.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T14:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:50:08.511+08:00",
+    "observedAt": "2026-12-23T15:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T15:00:11.568+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753475.shtml",
+        "publishedAt": "2026-12-23T14:51:11.000+08:00"
+      },
       {
         "title": "世界气象组织：厄尔尼诺现象预计明年1月达峰",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753435.shtml",
@@ -38,14 +43,9 @@
         "title": "泽连斯基公布乌克兰驻美英法三国大使拟任人选",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml",
         "publishedAt": "2026-12-23T14:45:36.000+08:00"
-      },
-      {
-        "title": "大理州剑川县：以体育为媒 促进各民族交往交流交融",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753469.shtml",
-        "publishedAt": "2026-12-23T14:43:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:50:02.696+08:00",
+    "fetchedAt": "2026-12-23T15:00:02.711+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 12,
+          "usedPct": 27,
           "resetAt": "2026-12-23T19:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 40,
+          "usedPct": 43,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:50:07.275+08:00",
+      "fetchedAt": "2026-12-23T15:00:10.566+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T14:50:07.285+08:00",
+      "fetchedAt": "2026-12-23T15:00:10.574+08:00",
       "error": null
     }
   }
