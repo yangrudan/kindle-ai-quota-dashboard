@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T02:00:08.703+08:00",
+  "updatedAt": "2026-12-24T02:10:08.690+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T02:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T02:00:08.703+08:00",
+    "fetchedAt": "2026-12-24T02:10:08.690+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西新绛化工厂爆炸 目前已救出9人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
+        "publishedAt": "2026-12-24T02:00:01.000+08:00"
+      },
       {
         "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "山西新绛一化工企业发生爆炸 处置正在进行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
         "publishedAt": "2026-12-24T00:27:29.000+08:00"
-      },
-      {
-        "title": "山西新绛一化工厂发生爆炸 救援正在进行中",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753842.shtml",
-        "publishedAt": "2026-12-23T23:58:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T02:00:03.145+08:00",
+    "fetchedAt": "2026-12-24T02:10:02.699+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T07:00:08.000+08:00"
+          "resetAt": "2026-12-24T07:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T02:00:07.589+08:00",
+      "fetchedAt": "2026-12-24T02:10:07.323+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T02:00:07.594+08:00",
+      "fetchedAt": "2026-12-24T02:10:07.333+08:00",
       "error": null
     }
   }
