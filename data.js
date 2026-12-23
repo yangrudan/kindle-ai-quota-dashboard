@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T10:40:12.293+08:00",
+  "updatedAt": "2026-12-23T10:50:08.529+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
-    "feelsLikeC": 6.6,
-    "humidity": 88,
+    "tempC": 8.5,
+    "feelsLikeC": 7.2,
+    "humidity": 85,
     "windKph": 2.4,
-    "windDir": "西风",
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-23T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T10:40:12.293+08:00",
+    "observedAt": "2026-12-23T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T10:50:08.529+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“数”说身边新变化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753318.shtml",
-        "publishedAt": "2026-12-23T10:34:23.000+08:00"
+        "title": "中消协提醒：当心“傍名牌”陷阱 警惕三类仿冒套路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753344.shtml",
+        "publishedAt": "2026-12-23T10:45:27.000+08:00"
       },
       {
-        "title": "台湾艺人主持“双城论坛”遭绿营侧翼攻击 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753342.shtml",
-        "publishedAt": "2026-12-23T10:33:28.000+08:00"
+        "title": "用“小资金”办好“大民生”（贯彻五中全会精神一线见闻）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753330.shtml",
+        "publishedAt": "2026-12-23T10:44:21.000+08:00"
       },
       {
-        "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753339.shtml",
-        "publishedAt": "2026-12-23T10:27:24.000+08:00"
+        "title": "新国标充电宝上飞机将留合理过渡期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753349.shtml",
+        "publishedAt": "2026-12-23T10:42:21.000+08:00"
       },
       {
-        "title": "贵州省市场监督管理局原党组成员徐刘蔚被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753325.shtml",
-        "publishedAt": "2026-12-23T10:22:56.000+08:00"
+        "title": "幸福生活“圈内”享 宁夏建成129个一刻钟便民生活圈",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753321.shtml",
+        "publishedAt": "2026-12-23T10:41:47.000+08:00"
       },
       {
-        "title": "国台办回应民进党有关两岸交流言论：颠倒黑白、歪曲事实",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753333.shtml",
-        "publishedAt": "2026-12-23T10:21:58.000+08:00"
+        "title": "发生事故签协议9700元“私了” 伤者事后查出十级伤残，损失合计17万",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-23/10753346.shtml",
+        "publishedAt": "2026-12-23T10:38:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T10:40:03.036+08:00",
+    "fetchedAt": "2026-12-23T10:50:02.992+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T10:40:07.013+08:00",
+      "fetchedAt": "2026-12-23T10:50:07.518+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T10:40:07.016+08:00",
+      "fetchedAt": "2026-12-23T10:50:07.526+08:00",
       "error": null
     }
   }
