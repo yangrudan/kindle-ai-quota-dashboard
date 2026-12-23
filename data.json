@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:00:08.363+08:00",
+  "updatedAt": "2026-12-23T17:10:09.186+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T17:00:08.363+08:00",
+    "fetchedAt": "2026-12-23T17:10:09.186+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“最暖”长春冬，静待大冬会",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753546.shtml",
-        "publishedAt": "2026-12-23T16:52:07.000+08:00"
+        "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
+        "publishedAt": "2026-12-23T17:02:35.000+08:00"
       },
       {
-        "title": "乘组为外籍航天员编制专业词汇表 收录术语上千个",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753615.shtml",
-        "publishedAt": "2026-12-23T16:51:59.000+08:00"
+        "title": "6国华裔青少年“侨”见海南 开启“中国寻根之旅”",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753625.shtml",
+        "publishedAt": "2026-12-23T17:02:29.000+08:00"
       },
       {
-        "title": "日本新“安保三文件”，为扩军备战猛踩油门",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml",
-        "publishedAt": "2026-12-23T16:48:34.000+08:00"
+        "title": "海南披露商事仲裁与调解阶段性数据",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753624.shtml",
+        "publishedAt": "2026-12-23T17:02:07.000+08:00"
       },
       {
-        "title": "“雾凇之都”吉林推出系列冰雪活动迎元旦",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753604.shtml",
-        "publishedAt": "2026-12-23T16:47:20.000+08:00"
+        "title": "大幕落下，种子发芽：昆仑山下的美育留下了什么",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753626.shtml",
+        "publishedAt": "2026-12-23T17:01:47.000+08:00"
       },
       {
-        "title": "国务院学位委员会印发《博士硕士学位授予点合格评估办法》 新增即时合格评估方式",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753611.shtml",
-        "publishedAt": "2026-12-23T16:47:06.000+08:00"
+        "title": "“就在苏州·校企合作”产才对接系列活动在苏州启动",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753622.shtml",
+        "publishedAt": "2026-12-23T17:00:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T17:00:02.993+08:00",
+    "fetchedAt": "2026-12-23T17:10:03.497+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 86,
-          "resetAt": "2026-12-23T19:34:33.000+08:00"
+          "usedPct": 3,
+          "resetAt": "2026-12-23T22:08:38.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 52,
-          "resetAt": "2026-12-28T09:55:15.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T17:00:07.199+08:00",
+      "fetchedAt": "2026-12-23T17:10:08.099+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T17:00:07.216+08:00",
+      "fetchedAt": "2026-12-23T17:10:08.108+08:00",
       "error": null
     }
   }
