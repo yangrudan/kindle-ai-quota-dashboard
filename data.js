@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T12:30:09.700+08:00",
+  "updatedAt": "2026-12-23T12:40:08.630+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T12:30:09.701+08:00",
+    "fetchedAt": "2026-12-23T12:40:08.630+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（年终特稿）一对书作，见证澳门前行新足迹",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753401.shtml",
+        "publishedAt": "2026-12-23T12:24:52.000+08:00"
+      },
       {
         "title": "A股午评：超4500只个股飘绿，三大指数集体下跌",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753396.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "6项智能化医疗器械国家标准发布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
         "publishedAt": "2026-12-23T11:42:33.000+08:00"
-      },
-      {
-        "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753390.shtml",
-        "publishedAt": "2026-12-23T11:40:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T12:30:03.280+08:00",
+    "fetchedAt": "2026-12-23T12:40:02.843+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T12:30:08.552+08:00",
+      "fetchedAt": "2026-12-23T12:40:07.402+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T12:30:08.560+08:00",
+      "fetchedAt": "2026-12-23T12:40:07.407+08:00",
       "error": null
     }
   }
