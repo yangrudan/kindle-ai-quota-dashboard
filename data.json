@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T16:40:08.094+08:00",
+  "updatedAt": "2026-12-23T16:50:08.287+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.4,
-    "feelsLikeC": 5.8,
-    "humidity": 79,
-    "windKph": 9.5,
+    "tempC": 8.2,
+    "feelsLikeC": 5.6,
+    "humidity": 80,
+    "windKph": 9.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:40:08.094+08:00",
+    "observedAt": "2026-12-23T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T16:50:08.288+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新疆新源县：健康治理不是卫生部门唱独角戏",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753598.shtml",
-        "publishedAt": "2026-12-23T16:38:22.000+08:00"
+        "title": "日本新“安保三文件”，为扩军备战猛踩油门",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml",
+        "publishedAt": "2026-12-23T16:48:34.000+08:00"
       },
       {
-        "title": "多项政策举措鼓励民营企业参与国家重大项目建设",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753569.shtml",
-        "publishedAt": "2026-12-23T16:37:14.000+08:00"
+        "title": "“雾凇之都”吉林推出系列冰雪活动迎元旦",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753604.shtml",
+        "publishedAt": "2026-12-23T16:47:20.000+08:00"
       },
       {
-        "title": "上海出租汽车新规落地 记者探访虹桥枢纽打车情况",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753593.shtml",
-        "publishedAt": "2026-12-23T16:36:38.000+08:00"
+        "title": "国务院学位委员会印发《博士硕士学位授予点合格评估办法》 新增即时合格评估方式",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753611.shtml",
+        "publishedAt": "2026-12-23T16:47:06.000+08:00"
       },
       {
-        "title": "走进美洲首家鲁班工坊 尼加拉瓜的年轻人在这里学什么？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753579.shtml",
-        "publishedAt": "2026-12-23T16:35:34.000+08:00"
+        "title": "马拉多纳死亡案宣判：6名医护人员获刑 最高被判10年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753607.shtml",
+        "publishedAt": "2026-12-23T16:44:46.000+08:00"
       },
       {
-        "title": "湄洲妈祖巡安泰国吸引超50万人次参与",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753578.shtml",
-        "publishedAt": "2026-12-23T16:33:53.000+08:00"
+        "title": "维森特·索托出任菲律宾副总统",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753558.shtml",
+        "publishedAt": "2026-12-23T16:44:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:40:02.948+08:00",
+    "fetchedAt": "2026-12-23T16:50:02.782+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:40:07.107+08:00",
+      "fetchedAt": "2026-12-23T16:50:07.286+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T16:40:07.116+08:00",
+      "fetchedAt": "2026-12-23T16:50:07.296+08:00",
       "error": null
     }
   }
