@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T23:50:07.538+08:00",
+  "updatedAt": "2026-12-24T00:00:09.018+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.3,
-    "feelsLikeC": 4.9,
-    "humidity": 92,
-    "windKph": 1.1,
+    "tempC": 6.2,
+    "feelsLikeC": 4.8,
+    "humidity": 91,
+    "windKph": 0.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T23:50:07.539+08:00",
+    "observedAt": "2026-12-24T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T00:00:09.018+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "李家超为“香港女儿”黎家盈自豪 盼其经历鼓舞青年追梦",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753835.shtml",
+        "publishedAt": "2026-12-23T23:48:17.000+08:00"
+      },
       {
         "title": "马上评｜让世界看见“我们的节日”",
         "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象",
         "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
         "publishedAt": "2026-12-23T23:25:01.000+08:00"
-      },
-      {
-        "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
-        "publishedAt": "2026-12-23T23:20:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T23:50:02.609+08:00",
+    "fetchedAt": "2026-12-24T00:00:03.630+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T04:50:07.000+08:00"
+          "resetAt": "2026-12-24T05:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T23:50:06.456+08:00",
+      "fetchedAt": "2026-12-24T00:00:07.629+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T23:50:06.462+08:00",
+      "fetchedAt": "2026-12-24T00:00:07.634+08:00",
       "error": null
     }
   }
