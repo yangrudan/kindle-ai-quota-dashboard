@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:30:08.440+08:00",
+  "updatedAt": "2026-12-23T19:40:08.606+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T19:30:08.440+08:00",
+    "fetchedAt": "2026-12-23T19:40:08.606+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "6国华裔青少年“侨”见海南 开启“中国寻根之旅”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753673.shtml",
-        "publishedAt": "2026-12-23T19:27:48.000+08:00"
+        "title": "日均交易量超万吨！新疆大型农产品批发市场货足价稳交易旺",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753664.shtml",
+        "publishedAt": "2026-12-23T19:36:11.000+08:00"
       },
       {
-        "title": "西藏那曲10名家长代表赴浙实地探访 见证组团式就业帮扶成效",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753659.shtml",
-        "publishedAt": "2026-12-23T19:25:26.000+08:00"
+        "title": "安徽拥有871个省级以上传统村落",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753663.shtml",
+        "publishedAt": "2026-12-23T19:34:37.000+08:00"
       },
       {
-        "title": "进一步规范网络餐饮服务经营行为 五起“幽灵外卖”典型案例公布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753671.shtml",
-        "publishedAt": "2026-12-23T19:22:04.000+08:00"
+        "title": "全球首台多场景通用型岩石隧道掘进机在长沙下线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753662.shtml",
+        "publishedAt": "2026-12-23T19:34:23.000+08:00"
       },
       {
-        "title": "青海：数量、质量、生态“三位一体”严守耕地保护红线",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753658.shtml",
-        "publishedAt": "2026-12-23T19:17:56.000+08:00"
+        "title": "科创板ETF年内净流入超2310亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753661.shtml",
+        "publishedAt": "2026-12-23T19:30:41.000+08:00"
       },
       {
-        "title": "饺子大揭秘：“煎角子”或是煎饺远源",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753654.shtml",
-        "publishedAt": "2026-12-23T19:06:49.000+08:00"
+        "title": "驶往哥斯达黎加利蒙港 江苏镇江港首次出口新能源汽车",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753660.shtml",
+        "publishedAt": "2026-12-23T19:28:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T19:30:03.204+08:00",
+    "fetchedAt": "2026-12-23T19:40:03.118+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T19:30:07.430+08:00",
+      "fetchedAt": "2026-12-23T19:40:07.646+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T19:30:07.439+08:00",
+      "fetchedAt": "2026-12-23T19:40:07.649+08:00",
       "error": null
     }
   }
