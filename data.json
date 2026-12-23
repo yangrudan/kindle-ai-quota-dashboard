@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:30:09.204+08:00",
+  "updatedAt": "2026-12-23T15:40:09.082+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T15:30:09.204+08:00",
+    "fetchedAt": "2026-12-23T15:40:09.082+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "外企惊叹“深圳周期” 外交部：中国创新惠及全球的缩影",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753513.shtml",
+        "publishedAt": "2026-12-23T15:33:24.000+08:00"
+      },
+      {
+        "title": "中方谈黑海局势：支持通过谈判达成一份各方都能接受的和平协议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753512.shtml",
+        "publishedAt": "2026-12-23T15:33:16.000+08:00"
+      },
+      {
+        "title": "“老树”何以抽“新芽”？——岳阳产业援藏赋能桑日高质量发展观察",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753509.shtml",
+        "publishedAt": "2026-12-23T15:27:31.000+08:00"
+      },
+      {
+        "title": "特朗普称仍在考虑是否否决美国输华芯片法案 中方回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753508.shtml",
+        "publishedAt": "2026-12-23T15:26:39.000+08:00"
+      },
+      {
         "title": "我国首个预包装食品数字标签国家标准发布",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753507.shtml",
         "publishedAt": "2026-12-23T15:25:07.000+08:00"
-      },
-      {
-        "title": "我国网络基础设施建设稳步推进",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753506.shtml",
-        "publishedAt": "2026-12-23T15:18:37.000+08:00"
-      },
-      {
-        "title": "【这个城市有点潮】内蒙古呼伦贝尔：山河留白 闯入辽阔北疆雪原",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214680.shtml",
-        "publishedAt": "2026-12-23T15:12:35.000+08:00"
-      },
-      {
-        "title": "2026年韩国前10个月出生人口同比增长13.9%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753483.shtml",
-        "publishedAt": "2026-12-23T15:12:30.000+08:00"
-      },
-      {
-        "title": "2027年全韩中国学人学者迎新年文艺联欢会在首尔举办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753452.shtml",
-        "publishedAt": "2026-12-23T15:11:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T15:30:03.522+08:00",
+    "fetchedAt": "2026-12-23T15:40:03.770+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T15:30:08.030+08:00",
+      "fetchedAt": "2026-12-23T15:40:07.763+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T15:30:08.040+08:00",
+      "fetchedAt": "2026-12-23T15:40:07.772+08:00",
       "error": null
     }
   }
