@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T14:40:08.801+08:00",
+  "updatedAt": "2026-12-23T14:50:08.510+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.3,
-    "feelsLikeC": 7.6,
+    "feelsLikeC": 7.5,
     "humidity": 65,
-    "windKph": 9,
+    "windKph": 9.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:40:08.801+08:00",
+    "observedAt": "2026-12-23T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T14:50:08.511+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国高能同步辐射光源通过国家验收面向全球开放运行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753463.shtml",
-        "publishedAt": "2026-12-23T14:32:40.000+08:00"
+        "title": "世界气象组织：厄尔尼诺现象预计明年1月达峰",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753435.shtml",
+        "publishedAt": "2026-12-23T14:49:03.000+08:00"
       },
       {
-        "title": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml",
-        "publishedAt": "2026-12-23T14:31:31.000+08:00"
+        "title": "王沪宁对柬埔寨进行正式友好访问",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753453.shtml",
+        "publishedAt": "2026-12-23T14:47:16.000+08:00"
       },
       {
-        "title": "上海票根联动平台“随申GO”正式上线 打造城市级智能化消费新基建",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753447.shtml",
-        "publishedAt": "2026-12-23T14:30:33.000+08:00"
+        "title": "国家发展改革委原地区经济司巡视员陈宣庆受贿案一审公开宣判",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753467.shtml",
+        "publishedAt": "2026-12-23T14:47:06.000+08:00"
       },
       {
-        "title": "兼顾公益保护与企业生存 西安法院探索分期履行新模式",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753443.shtml",
-        "publishedAt": "2026-12-23T14:29:43.000+08:00"
+        "title": "泽连斯基公布乌克兰驻美英法三国大使拟任人选",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml",
+        "publishedAt": "2026-12-23T14:45:36.000+08:00"
       },
       {
-        "title": "以军宣布：打死一名哈马斯军事指挥人员",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753462.shtml",
-        "publishedAt": "2026-12-23T14:27:49.000+08:00"
+        "title": "大理州剑川县：以体育为媒 促进各民族交往交流交融",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753469.shtml",
+        "publishedAt": "2026-12-23T14:43:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:40:02.994+08:00",
+    "fetchedAt": "2026-12-23T14:50:02.696+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 8,
+          "usedPct": 12,
           "resetAt": "2026-12-23T19:34:33.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:40:07.735+08:00",
+      "fetchedAt": "2026-12-23T14:50:07.275+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T14:40:07.741+08:00",
+      "fetchedAt": "2026-12-23T14:50:07.285+08:00",
       "error": null
     }
   }
