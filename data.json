@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T15:20:09.833+08:00",
+  "updatedAt": "2026-12-23T15:30:09.204+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.9,
-    "feelsLikeC": 7,
-    "humidity": 66,
-    "windKph": 9.6,
+    "tempC": 9.4,
+    "feelsLikeC": 6.9,
+    "humidity": 77,
+    "windKph": 9.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T15:20:09.833+08:00",
+    "observedAt": "2026-12-23T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T15:30:09.204+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国首个预包装食品数字标签国家标准发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753507.shtml",
+        "publishedAt": "2026-12-23T15:25:07.000+08:00"
+      },
+      {
+        "title": "我国网络基础设施建设稳步推进",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753506.shtml",
+        "publishedAt": "2026-12-23T15:18:37.000+08:00"
+      },
       {
         "title": "【这个城市有点潮】内蒙古呼伦贝尔：山河留白 闯入辽阔北疆雪原",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214680.shtml",
@@ -33,19 +43,9 @@
         "title": "2027年全韩中国学人学者迎新年文艺联欢会在首尔举办",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753452.shtml",
         "publishedAt": "2026-12-23T15:11:40.000+08:00"
-      },
-      {
-        "title": "霸王茶姬发布2025年度ESG报告：从产业到文化多重价值并举",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753487.shtml",
-        "publishedAt": "2026-12-23T15:10:48.000+08:00"
-      },
-      {
-        "title": "A股收评：超4800只个股飘绿，三大指数集体收跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753500.shtml",
-        "publishedAt": "2026-12-23T15:09:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T15:20:04.674+08:00",
+    "fetchedAt": "2026-12-23T15:30:03.522+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T15:20:08.693+08:00",
+      "fetchedAt": "2026-12-23T15:30:08.030+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T15:20:08.697+08:00",
+      "fetchedAt": "2026-12-23T15:30:08.040+08:00",
       "error": null
     }
   }
