@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T22:50:08.500+08:00",
+  "updatedAt": "2026-12-23T23:00:08.209+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.7,
-    "feelsLikeC": 5.2,
+    "tempC": 6.6,
+    "feelsLikeC": 5.1,
     "humidity": 92,
-    "windKph": 3,
+    "windKph": 2.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:50:08.500+08:00",
+    "observedAt": "2026-12-23T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T23:00:08.209+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“义乌”不扫，何以扫天下？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
+        "publishedAt": "2026-12-23T22:50:07.000+08:00"
+      },
       {
         "title": "记者世界·2026丨危险的油门",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "侨心聚力兴酒旅 宁夏举杯邀世界",
         "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml",
         "publishedAt": "2026-12-23T22:21:35.000+08:00"
-      },
-      {
-        "title": "中国发起并举办首次余震预测技术国际大赛",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
-        "publishedAt": "2026-12-23T22:20:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:50:02.942+08:00",
+    "fetchedAt": "2026-12-23T23:00:03.235+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T03:50:08.000+08:00"
+          "resetAt": "2026-12-24T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:50:07.435+08:00",
+      "fetchedAt": "2026-12-23T23:00:07.007+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T22:50:07.444+08:00",
+      "fetchedAt": "2026-12-23T23:00:07.012+08:00",
       "error": null
     }
   }
