@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T18:20:09.678+08:00",
+  "updatedAt": "2026-12-23T18:30:08.852+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 7.6,
-    "feelsLikeC": 5.7,
-    "humidity": 84,
-    "windKph": 5.2,
+    "feelsLikeC": 5.8,
+    "humidity": 85,
+    "windKph": 4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T18:20:09.678+08:00",
+    "observedAt": "2026-12-23T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T18:30:08.853+08:00",
     "error": null
   },
   "news": {
@@ -21,8 +21,13 @@ window.DASH_DATA = {
     "items": [
       {
         "title": "重庆市委原副书记、市政府原市长胡衡华被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753646.shtml",
-        "publishedAt": "2026-12-23T18:02:43.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753631.shtml",
+        "publishedAt": "2026-12-23T18:25:40.000+08:00"
+      },
+      {
+        "title": "国务院食安办部署做好元旦、春节期间食品安全工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753647.shtml",
+        "publishedAt": "2026-12-23T18:18:52.000+08:00"
       },
       {
         "title": "法治护航团结路 同心共筑共同体 ——康平县举办民族团结进步促进法普法讲堂",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "同心烹出“靖安官庄味” ——靖安县委统战部以食为媒探索“统战+中餐文化”融合新路",
         "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753643.shtml",
         "publishedAt": "2026-12-23T17:48:32.000+08:00"
-      },
-      {
-        "title": "云南：“新阶层·建设力” 何以在边疆基层回响（六）",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753642.shtml",
-        "publishedAt": "2026-12-23T17:45:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T18:20:03.511+08:00",
+    "fetchedAt": "2026-12-23T18:30:02.786+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T18:20:08.437+08:00",
+      "fetchedAt": "2026-12-23T18:30:07.760+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T18:20:08.446+08:00",
+      "fetchedAt": "2026-12-23T18:30:07.770+08:00",
       "error": null
     }
   }
