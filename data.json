@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T13:50:08.722+08:00",
+  "updatedAt": "2026-12-23T14:00:10.523+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.6,
-    "feelsLikeC": 8,
-    "humidity": 67,
-    "windKph": 8.8,
+    "tempC": 10.4,
+    "feelsLikeC": 7.7,
+    "humidity": 66,
+    "windKph": 9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T13:50:08.722+08:00",
+    "observedAt": "2026-12-23T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T14:00:10.523+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "WCBA：陕西榆林天泽女篮84:58再胜贵州三力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753420.shtml",
-        "publishedAt": "2026-12-23T13:45:31.000+08:00"
+        "title": "中国最长海底公路隧道服务隧道实现贯通",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753432.shtml",
+        "publishedAt": "2026-12-23T13:56:45.000+08:00"
       },
       {
-        "title": "十年间广州跨境电商进出口规模增长近14倍",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753427.shtml",
-        "publishedAt": "2026-12-23T13:43:46.000+08:00"
+        "title": "日本东京一列车突发脱轨事故 已致4人受伤",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214670.shtml",
+        "publishedAt": "2026-12-23T13:55:24.000+08:00"
       },
       {
-        "title": "广东率先启动老旧水库改造提升建设工作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753418.shtml",
-        "publishedAt": "2026-12-23T13:40:16.000+08:00"
+        "title": "调查显示人工智能在中国内地企业的贸易部署中已广泛普及",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753431.shtml",
+        "publishedAt": "2026-12-23T13:49:29.000+08:00"
       },
       {
-        "title": "大湾区首个全产业链榴莲深加工集聚区落地南沙",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753426.shtml",
-        "publishedAt": "2026-12-23T13:39:16.000+08:00"
+        "title": "两部门：开展数据赋能服务业扩能提质行动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753423.shtml",
+        "publishedAt": "2026-12-23T13:49:15.000+08:00"
       },
       {
-        "title": "面向小学生发布寒假书目 专家学者探讨破解AI时代“阅读难”",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753417.shtml",
-        "publishedAt": "2026-12-23T13:37:00.000+08:00"
+        "title": "多药联用时代的守护者：药师织就“医院—社区—家庭”用药安全网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753425.shtml",
+        "publishedAt": "2026-12-23T13:48:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T13:50:03.119+08:00",
+    "fetchedAt": "2026-12-23T14:00:03.087+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 16,
+          "usedPct": 27,
           "resetAt": "2026-12-23T14:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 31,
+          "usedPct": 33,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T13:50:07.702+08:00",
+      "fetchedAt": "2026-12-23T14:00:09.540+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T13:50:07.711+08:00",
+      "fetchedAt": "2026-12-23T14:00:09.543+08:00",
       "error": null
     }
   }
