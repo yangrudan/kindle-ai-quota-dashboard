@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T14:10:08.579+08:00",
+  "updatedAt": "2026-12-23T14:20:10.700+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 10.4,
-    "feelsLikeC": 7.7,
-    "humidity": 66,
+    "feelsLikeC": 7.6,
+    "humidity": 65,
     "windKph": 9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:10:08.579+08:00",
+    "observedAt": "2026-12-23T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T14:20:10.700+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年度中国职业教育十大学术热点发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753429.shtml",
+        "publishedAt": "2026-12-23T14:07:26.000+08:00"
+      },
       {
         "title": "中老缅泰四国在云南举行联合打击湄公河流域违法犯罪演练",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753444.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "滇中引水工程昆明段全线贯通",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753445.shtml",
         "publishedAt": "2026-12-23T14:04:22.000+08:00"
-      },
-      {
-        "title": "桂林海关关于开展2027年1月份“关领导接待日” 的公告",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-23/10753442.shtml",
-        "publishedAt": "2026-12-23T14:01:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:10:03.338+08:00",
+    "fetchedAt": "2026-12-23T14:20:03.246+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 41,
+          "usedPct": 50,
           "resetAt": "2026-12-23T14:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 35,
+          "usedPct": 36,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:10:07.315+08:00",
+      "fetchedAt": "2026-12-23T14:20:09.383+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T14:10:07.319+08:00",
+      "fetchedAt": "2026-12-23T14:20:09.388+08:00",
       "error": null
     }
   }
