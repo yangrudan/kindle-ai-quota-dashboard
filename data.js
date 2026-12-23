@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T21:10:08.517+08:00",
+  "updatedAt": "2026-12-23T21:20:08.584+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.2,
+    "tempC": 7.1,
     "feelsLikeC": 5.1,
-    "humidity": 89,
-    "windKph": 6.6,
+    "humidity": 90,
+    "windKph": 6.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T21:10:08.518+08:00",
+    "observedAt": "2026-12-23T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T21:20:08.585+08:00",
     "error": null
   },
   "news": {
@@ -25,6 +25,11 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-23T21:03:38.000+08:00"
       },
       {
+        "title": "作答｜把眼镜变“魔镜”，这群青年“望”向世界",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753741.shtml",
+        "publishedAt": "2026-12-23T21:03:34.000+08:00"
+      },
+      {
         "title": "惠州以“一册通”服务港澳居民旅居",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753685.shtml",
         "publishedAt": "2026-12-23T21:01:34.000+08:00"
@@ -35,17 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-23T21:00:24.000+08:00"
       },
       {
-        "title": "“超级月亮”即将上演 视亮度为九年来之冠",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214745.shtml",
-        "publishedAt": "2026-12-23T20:58:55.000+08:00"
-      },
-      {
-        "title": "水脉生态影像传播高峰对话在浙江诸暨举办",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753683.shtml",
-        "publishedAt": "2026-12-23T20:58:36.000+08:00"
+        "title": "习近平主席重要讲话为澳门发展指明方向",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753737.shtml",
+        "publishedAt": "2026-12-23T20:59:34.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T21:10:02.932+08:00",
+    "fetchedAt": "2026-12-23T21:20:03.487+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T21:10:07.138+08:00",
+      "fetchedAt": "2026-12-23T21:20:07.596+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T21:10:07.147+08:00",
+      "fetchedAt": "2026-12-23T21:20:07.603+08:00",
       "error": null
     }
   }
