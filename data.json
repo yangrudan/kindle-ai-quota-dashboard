@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:00:10.523+08:00",
+  "updatedAt": "2026-12-23T14:10:08.579+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T14:00:10.523+08:00",
+    "fetchedAt": "2026-12-23T14:10:08.579+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国最长海底公路隧道服务隧道实现贯通",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753432.shtml",
-        "publishedAt": "2026-12-23T13:56:45.000+08:00"
+        "title": "中老缅泰四国在云南举行联合打击湄公河流域违法犯罪演练",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753444.shtml",
+        "publishedAt": "2026-12-23T14:06:22.000+08:00"
       },
       {
-        "title": "日本东京一列车突发脱轨事故 已致4人受伤",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214670.shtml",
-        "publishedAt": "2026-12-23T13:55:24.000+08:00"
+        "title": "城楼为幕彝绣为裳 云南楚雄上演非遗展演",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753440.shtml",
+        "publishedAt": "2026-12-23T14:06:02.000+08:00"
       },
       {
-        "title": "调查显示人工智能在中国内地企业的贸易部署中已广泛普及",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753431.shtml",
-        "publishedAt": "2026-12-23T13:49:29.000+08:00"
+        "title": "新一轮寒潮影响中国大部 局地气温下降超14℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753438.shtml",
+        "publishedAt": "2026-12-23T14:05:28.000+08:00"
       },
       {
-        "title": "两部门：开展数据赋能服务业扩能提质行动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753423.shtml",
-        "publishedAt": "2026-12-23T13:49:15.000+08:00"
+        "title": "滇中引水工程昆明段全线贯通",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753445.shtml",
+        "publishedAt": "2026-12-23T14:04:22.000+08:00"
       },
       {
-        "title": "多药联用时代的守护者：药师织就“医院—社区—家庭”用药安全网",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753425.shtml",
-        "publishedAt": "2026-12-23T13:48:49.000+08:00"
+        "title": "桂林海关关于开展2027年1月份“关领导接待日” 的公告",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-23/10753442.shtml",
+        "publishedAt": "2026-12-23T14:01:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T14:00:03.087+08:00",
+    "fetchedAt": "2026-12-23T14:10:03.338+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 27,
+          "usedPct": 41,
           "resetAt": "2026-12-23T14:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 33,
+          "usedPct": 35,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T14:00:09.540+08:00",
+      "fetchedAt": "2026-12-23T14:10:07.315+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T14:00:09.543+08:00",
+      "fetchedAt": "2026-12-23T14:10:07.319+08:00",
       "error": null
     }
   }
