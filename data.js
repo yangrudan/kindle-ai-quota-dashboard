@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T23:30:08.271+08:00",
+  "updatedAt": "2026-12-23T23:40:08.221+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T23:30:08.271+08:00",
+    "fetchedAt": "2026-12-23T23:40:08.221+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一“码”一“单”见证金融高水平开放步伐加快",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
+        "publishedAt": "2026-12-23T23:32:58.000+08:00"
+      },
+      {
+        "title": "山海为证 遗珍归来——“万里同归——新时代文物追索返还成果展”印象",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753834.shtml",
+        "publishedAt": "2026-12-23T23:25:01.000+08:00"
+      },
       {
         "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753832.shtml",
         "publishedAt": "2026-12-23T23:17:09.000+08:00"
-      },
-      {
-        "title": "赏花、选橘、喝茶 双节临近花市“热”气腾腾",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753831.shtml",
-        "publishedAt": "2026-12-23T23:14:37.000+08:00"
-      },
-      {
-        "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
-        "publishedAt": "2026-12-23T23:04:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T23:30:02.682+08:00",
+    "fetchedAt": "2026-12-23T23:40:03.399+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T04:30:08.000+08:00"
+          "resetAt": "2026-12-24T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T23:30:07.342+08:00",
+      "fetchedAt": "2026-12-23T23:40:07.069+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T23:30:07.345+08:00",
+      "fetchedAt": "2026-12-23T23:40:07.076+08:00",
       "error": null
     }
   }
