@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T11:20:09.694+08:00",
+  "updatedAt": "2026-12-23T11:30:14.188+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.6,
-    "feelsLikeC": 8.3,
-    "humidity": 80,
+    "tempC": 10.2,
+    "feelsLikeC": 9,
+    "humidity": 77,
     "windKph": 2.2,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-23T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T11:20:09.694+08:00",
+    "observedAt": "2026-12-23T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T11:30:14.189+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办批日本新版安保三文件",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753388.shtml",
-        "publishedAt": "2026-12-23T11:16:15.000+08:00"
+        "title": "国台办：为台企通过大陆资本市场参与高质量发展营造良好环境",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753375.shtml",
+        "publishedAt": "2026-12-23T11:23:20.000+08:00"
       },
       {
-        "title": "铁岭市举办民营企业家大讲堂",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753371.shtml",
-        "publishedAt": "2026-12-23T11:16:13.000+08:00"
+        "title": "马尾船政数字骑行公开赛收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753389.shtml",
+        "publishedAt": "2026-12-23T11:21:58.000+08:00"
       },
       {
-        "title": "宁夏首个CAR-T细胞治疗中心揭牌",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753382.shtml",
-        "publishedAt": "2026-12-23T11:15:49.000+08:00"
+        "title": "国台办：“2026上海台北城市论坛”取得新成果",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753356.shtml",
+        "publishedAt": "2026-12-23T11:20:51.000+08:00"
       },
       {
-        "title": "国台办：民进党出卖台湾产业利益损台胞福祉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753387.shtml",
-        "publishedAt": "2026-12-23T11:14:09.000+08:00"
+        "title": "广西苍梧：南果北运 砂糖橘俏销北方市场",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753381.shtml",
+        "publishedAt": "2026-12-23T11:18:45.000+08:00"
       },
       {
-        "title": "36亿美元的市场，九成被中国拿下，“duanju”在海外闯出自己的名字｜经观中国",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-23/10753384.shtml",
-        "publishedAt": "2026-12-23T11:13:15.000+08:00"
+        "title": "农工党大连市委会开展第二期参政议政“名师带徒”活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753377.shtml",
+        "publishedAt": "2026-12-23T11:18:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T11:20:03.030+08:00",
+    "fetchedAt": "2026-12-23T11:30:08.513+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T11:20:08.735+08:00",
+      "fetchedAt": "2026-12-23T11:30:13.087+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T11:20:08.744+08:00",
+      "fetchedAt": "2026-12-23T11:30:13.096+08:00",
       "error": null
     }
   }
