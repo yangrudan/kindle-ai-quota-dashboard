@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T22:10:08.380+08:00",
+  "updatedAt": "2026-12-23T22:20:08.781+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.9,
+    "tempC": 6.8,
     "feelsLikeC": 5.1,
     "humidity": 91,
-    "windKph": 4.2,
+    "windKph": 3.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:10:08.381+08:00",
+    "observedAt": "2026-12-23T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T22:20:08.782+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国环境记协主席刘友宾：深度融入国际环境主流叙事",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753706.shtml",
-        "publishedAt": "2026-12-23T22:03:02.000+08:00"
+        "title": "海南以旅琼作家为纽带汇聚全国文学力量",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753772.shtml",
+        "publishedAt": "2026-12-23T22:18:07.000+08:00"
       },
       {
-        "title": "上海出租汽车新规实施初期运行平稳 三项合规指标连续三日保持在90%以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753792.shtml",
-        "publishedAt": "2026-12-23T22:02:58.000+08:00"
+        "title": "清远长隆金毛羚牛种群实现“五代同堂” 幼崽23日亮相",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753778.shtml",
+        "publishedAt": "2026-12-23T22:17:41.000+08:00"
       },
       {
-        "title": "2026人工智能赋能产业发展暨龙粤产业合作交流大会在哈尔滨开幕",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753711.shtml",
-        "publishedAt": "2026-12-23T22:02:30.000+08:00"
+        "title": "崖州湾国家实验室广州粮油作物创新平台揭牌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753780.shtml",
+        "publishedAt": "2026-12-23T22:17:37.000+08:00"
       },
       {
-        "title": "以影像探源中华文明 纪录片《伏羲》研讨会举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753710.shtml",
-        "publishedAt": "2026-12-23T22:02:18.000+08:00"
+        "title": "浙江巾帼共富工坊牵手200个相对薄弱村 将订单送到家门口",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753767.shtml",
+        "publishedAt": "2026-12-23T22:17:09.000+08:00"
       },
       {
-        "title": "首届长沙世界青年影像艺术季在长沙启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753812.shtml",
-        "publishedAt": "2026-12-23T22:01:50.000+08:00"
+        "title": "贵州罗甸诚邀游客赴北纬25度暖冬之约",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753769.shtml",
+        "publishedAt": "2026-12-23T22:16:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:10:02.945+08:00",
+    "fetchedAt": "2026-12-23T22:20:03.261+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T03:10:08.000+08:00"
+          "resetAt": "2026-12-24T03:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:10:07.321+08:00",
+      "fetchedAt": "2026-12-23T22:20:07.516+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T22:10:07.328+08:00",
+      "fetchedAt": "2026-12-23T22:20:07.525+08:00",
       "error": null
     }
   }
