@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T21:50:08.045+08:00",
+  "updatedAt": "2026-12-23T22:00:08.842+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.9,
     "feelsLikeC": 5.1,
-    "humidity": 90,
-    "windKph": 4.8,
+    "humidity": 91,
+    "windKph": 4.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T21:50:08.046+08:00",
+    "observedAt": "2026-12-23T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T22:00:08.843+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中日“粉丝”相聚广西 冒雨为旅日归国大熊猫“明浜”庆生",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214748.shtml",
-        "publishedAt": "2026-12-23T21:47:59.000+08:00"
+        "title": "安徽推出新春文旅大餐 邀海内外游客过大年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753703.shtml",
+        "publishedAt": "2026-12-23T21:58:14.000+08:00"
       },
       {
-        "title": "中国载人航天工程首位外籍航天员谈首飞感受：亲历这段历史是毕生无上荣光",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753775.shtml",
-        "publishedAt": "2026-12-23T21:47:17.000+08:00"
+        "title": "广西监管部门出实招 守护“舌尖”与“药箱”安全防线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753695.shtml",
+        "publishedAt": "2026-12-23T21:57:26.000+08:00"
       },
       {
-        "title": "12月23日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-23/10753785.shtml",
-        "publishedAt": "2026-12-23T21:44:47.000+08:00"
+        "title": "4家公司融资4700余万元经营网约车 背后竟是同一伙人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753692.shtml",
+        "publishedAt": "2026-12-23T21:55:44.000+08:00"
       },
       {
-        "title": "从太空首次落泪到最珍贵的生日礼物，航天员黎家盈谈到这些信",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753750.shtml",
-        "publishedAt": "2026-12-23T21:43:05.000+08:00"
+        "title": "好水育好蚝 广东阳西程村蚝美食周开启产销对接新通道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753694.shtml",
+        "publishedAt": "2026-12-23T21:54:22.000+08:00"
       },
       {
-        "title": "成都兴城投资集团有限公司原党委副书记、总经理张俊涛严重违纪违法被开除党籍",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753690.shtml",
-        "publishedAt": "2026-12-23T21:37:08.000+08:00"
+        "title": "成都铁路运输中级法院审判委员会委员、执行局副局长、审判员孙红宇接受纪律审查和监察调查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753691.shtml",
+        "publishedAt": "2026-12-23T21:54:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T21:50:02.930+08:00",
+    "fetchedAt": "2026-12-23T22:00:03.938+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T21:50:06.933+08:00",
+      "fetchedAt": "2026-12-23T22:00:07.542+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T21:50:06.941+08:00",
+      "fetchedAt": "2026-12-23T22:00:07.547+08:00",
       "error": null
     }
   }
