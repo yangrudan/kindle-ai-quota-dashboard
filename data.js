@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T23:40:08.221+08:00",
+  "updatedAt": "2026-12-23T23:50:07.538+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.4,
-    "feelsLikeC": 5,
+    "tempC": 6.3,
+    "feelsLikeC": 4.9,
     "humidity": 92,
-    "windKph": 1.6,
+    "windKph": 1.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T23:40:08.221+08:00",
+    "observedAt": "2026-12-23T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T23:50:07.539+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "马上评｜让世界看见“我们的节日”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753839.shtml",
+        "publishedAt": "2026-12-23T23:42:08.000+08:00"
+      },
+      {
+        "title": "接得住、管得细、随访实 让优质医疗资源在基层扎下根",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753838.shtml",
+        "publishedAt": "2026-12-23T23:39:04.000+08:00"
+      },
       {
         "title": "一“码”一“单”见证金融高水平开放步伐加快",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753836.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "活力、转型、共赢！“数”看前11个月电子商务稳定创新发展",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753833.shtml",
         "publishedAt": "2026-12-23T23:20:57.000+08:00"
-      },
-      {
-        "title": "唱了18年才找到曲作者 律师解读李健翻唱《再别康桥》是否合法",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753830.shtml",
-        "publishedAt": "2026-12-23T23:18:57.000+08:00"
-      },
-      {
-        "title": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753832.shtml",
-        "publishedAt": "2026-12-23T23:17:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T23:40:03.399+08:00",
+    "fetchedAt": "2026-12-23T23:50:02.609+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T04:40:08.000+08:00"
+          "resetAt": "2026-12-24T04:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T23:40:07.069+08:00",
+      "fetchedAt": "2026-12-23T23:50:06.456+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T23:40:07.076+08:00",
+      "fetchedAt": "2026-12-23T23:50:06.462+08:00",
       "error": null
     }
   }
