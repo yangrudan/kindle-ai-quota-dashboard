@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T11:30:14.188+08:00",
+  "updatedAt": "2026-12-23T11:40:08.424+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-23T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T11:30:14.189+08:00",
+    "fetchedAt": "2026-12-23T11:40:08.424+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "安全生产治本攻坚三年行动累计发现重大事故隐患302万项",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753372.shtml",
+        "publishedAt": "2026-12-23T11:28:50.000+08:00"
+      },
       {
         "title": "国台办：为台企通过大陆资本市场参与高质量发展营造良好环境",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753375.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广西苍梧：南果北运 砂糖橘俏销北方市场",
         "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753381.shtml",
         "publishedAt": "2026-12-23T11:18:45.000+08:00"
-      },
-      {
-        "title": "农工党大连市委会开展第二期参政议政“名师带徒”活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753377.shtml",
-        "publishedAt": "2026-12-23T11:18:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T11:30:08.513+08:00",
+    "fetchedAt": "2026-12-23T11:40:03.121+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T11:30:13.087+08:00",
+      "fetchedAt": "2026-12-23T11:40:07.093+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T11:30:13.096+08:00",
+      "fetchedAt": "2026-12-23T11:40:07.098+08:00",
       "error": null
     }
   }
