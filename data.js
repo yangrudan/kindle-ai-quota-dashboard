@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T11:10:08.552+08:00",
+  "updatedAt": "2026-12-23T11:20:09.694+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9,
-    "feelsLikeC": 7.7,
-    "humidity": 83,
-    "windKph": 2.4,
-    "windDir": "西南风",
+    "tempC": 9.6,
+    "feelsLikeC": 8.3,
+    "humidity": 80,
+    "windKph": 2.2,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-23T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T11:10:08.552+08:00",
+    "observedAt": "2026-12-23T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T11:20:09.694+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安徽探索“保银供收”模式 农民凭一张保单“无忧种粮”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753362.shtml",
-        "publishedAt": "2026-12-23T11:05:42.000+08:00"
+        "title": "国台办批日本新版安保三文件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753388.shtml",
+        "publishedAt": "2026-12-23T11:16:15.000+08:00"
       },
       {
-        "title": "当“AI生成”遇上“手搓” 年轻人乐享“小需求的春天”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753360.shtml",
-        "publishedAt": "2026-12-23T11:04:54.000+08:00"
+        "title": "铁岭市举办民营企业家大讲堂",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753371.shtml",
+        "publishedAt": "2026-12-23T11:16:13.000+08:00"
       },
       {
-        "title": "上海2027跨年迎新季揭幕 逾600场演出将上演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753359.shtml",
-        "publishedAt": "2026-12-23T11:04:02.000+08:00"
+        "title": "宁夏首个CAR-T细胞治疗中心揭牌",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753382.shtml",
+        "publishedAt": "2026-12-23T11:15:49.000+08:00"
       },
       {
-        "title": "《两京十五日》带动岛内“历史热”升温 国台办：乐见 欢迎",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753353.shtml",
-        "publishedAt": "2026-12-23T11:03:18.000+08:00"
+        "title": "国台办：民进党出卖台湾产业利益损台胞福祉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753387.shtml",
+        "publishedAt": "2026-12-23T11:14:09.000+08:00"
       },
       {
-        "title": "伊拉克总理就境内袭击事件会见美临时代办",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753324.shtml",
-        "publishedAt": "2026-12-23T11:01:56.000+08:00"
+        "title": "36亿美元的市场，九成被中国拿下，“duanju”在海外闯出自己的名字｜经观中国",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-23/10753384.shtml",
+        "publishedAt": "2026-12-23T11:13:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T11:10:03.371+08:00",
+    "fetchedAt": "2026-12-23T11:20:03.030+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T11:10:07.555+08:00",
+      "fetchedAt": "2026-12-23T11:20:08.735+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T11:10:07.564+08:00",
+      "fetchedAt": "2026-12-23T11:20:08.744+08:00",
       "error": null
     }
   }
