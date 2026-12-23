@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:50:08.287+08:00",
+  "updatedAt": "2026-12-23T17:00:08.363+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.2,
-    "feelsLikeC": 5.6,
-    "humidity": 80,
-    "windKph": 9.2,
+    "tempC": 8,
+    "feelsLikeC": 5.5,
+    "humidity": 81,
+    "windKph": 8.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:50:08.288+08:00",
+    "observedAt": "2026-12-23T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T17:00:08.363+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“最暖”长春冬，静待大冬会",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753546.shtml",
+        "publishedAt": "2026-12-23T16:52:07.000+08:00"
+      },
+      {
+        "title": "乘组为外籍航天员编制专业词汇表 收录术语上千个",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753615.shtml",
+        "publishedAt": "2026-12-23T16:51:59.000+08:00"
+      },
       {
         "title": "日本新“安保三文件”，为扩军备战猛踩油门",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "国务院学位委员会印发《博士硕士学位授予点合格评估办法》 新增即时合格评估方式",
         "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753611.shtml",
         "publishedAt": "2026-12-23T16:47:06.000+08:00"
-      },
-      {
-        "title": "马拉多纳死亡案宣判：6名医护人员获刑 最高被判10年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753607.shtml",
-        "publishedAt": "2026-12-23T16:44:46.000+08:00"
-      },
-      {
-        "title": "维森特·索托出任菲律宾副总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753558.shtml",
-        "publishedAt": "2026-12-23T16:44:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:50:02.782+08:00",
+    "fetchedAt": "2026-12-23T17:00:02.993+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 67,
+          "usedPct": 86,
           "resetAt": "2026-12-23T19:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 49,
+          "usedPct": 52,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:50:07.286+08:00",
+      "fetchedAt": "2026-12-23T17:00:07.199+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T16:50:07.296+08:00",
+      "fetchedAt": "2026-12-23T17:00:07.216+08:00",
       "error": null
     }
   }
