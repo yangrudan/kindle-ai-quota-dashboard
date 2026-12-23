@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T11:40:08.424+08:00",
+  "updatedAt": "2026-12-23T11:50:13.144+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.2,
-    "feelsLikeC": 9,
-    "humidity": 77,
-    "windKph": 2.2,
-    "windDir": "西风",
+    "tempC": 10.9,
+    "feelsLikeC": 9.6,
+    "humidity": 74,
+    "windKph": 2.7,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T11:40:08.424+08:00",
+    "observedAt": "2026-12-23T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T11:50:13.145+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安全生产治本攻坚三年行动累计发现重大事故隐患302万项",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753372.shtml",
-        "publishedAt": "2026-12-23T11:28:50.000+08:00"
+        "title": "青海省信用担保集团有限公司总经理林博接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753393.shtml",
+        "publishedAt": "2026-12-23T11:46:47.000+08:00"
       },
       {
-        "title": "国台办：为台企通过大陆资本市场参与高质量发展营造良好环境",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753375.shtml",
-        "publishedAt": "2026-12-23T11:23:20.000+08:00"
+        "title": "6项智能化医疗器械国家标准发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
+        "publishedAt": "2026-12-23T11:42:33.000+08:00"
       },
       {
-        "title": "马尾船政数字骑行公开赛收官",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753389.shtml",
-        "publishedAt": "2026-12-23T11:21:58.000+08:00"
+        "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753390.shtml",
+        "publishedAt": "2026-12-23T11:40:55.000+08:00"
       },
       {
-        "title": "国台办：“2026上海台北城市论坛”取得新成果",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753356.shtml",
-        "publishedAt": "2026-12-23T11:20:51.000+08:00"
+        "title": "世界遗产保护引入无人机航测技术：哈尼梯田建“数字档案”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753391.shtml",
+        "publishedAt": "2026-12-23T11:38:47.000+08:00"
       },
       {
-        "title": "广西苍梧：南果北运 砂糖橘俏销北方市场",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753381.shtml",
-        "publishedAt": "2026-12-23T11:18:45.000+08:00"
+        "title": "雪落江南，读懂一水一烟火",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753230.shtml",
+        "publishedAt": "2026-12-23T11:38:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T11:40:03.121+08:00",
+    "fetchedAt": "2026-12-23T11:50:03.018+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T11:40:07.093+08:00",
+      "fetchedAt": "2026-12-23T11:50:08.004+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T11:40:07.098+08:00",
+      "fetchedAt": "2026-12-23T11:50:08.013+08:00",
       "error": null
     }
   }
