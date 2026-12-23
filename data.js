@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T12:10:08.787+08:00",
+  "updatedAt": "2026-12-23T12:20:07.983+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.3,
+    "tempC": 11.4,
     "feelsLikeC": 9.9,
     "humidity": 72,
-    "windKph": 3.5,
+    "windKph": 4.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T12:10:08.787+08:00",
+    "observedAt": "2026-12-23T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T12:20:07.983+08:00",
     "error": null
   },
   "news": {
@@ -30,6 +30,11 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-23T11:46:47.000+08:00"
       },
       {
+        "title": "王沪宁对柬埔寨进行正式友好访问",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753394.shtml",
+        "publishedAt": "2026-12-23T11:43:29.000+08:00"
+      },
+      {
         "title": "6项智能化医疗器械国家标准发布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
         "publishedAt": "2026-12-23T11:42:33.000+08:00"
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "以全面绿色转型培育绿色贸易发展新动能——解读《中国绿色贸易发展实践》",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753390.shtml",
         "publishedAt": "2026-12-23T11:40:55.000+08:00"
-      },
-      {
-        "title": "世界遗产保护引入无人机航测技术：哈尼梯田建“数字档案”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753391.shtml",
-        "publishedAt": "2026-12-23T11:38:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T12:10:03.356+08:00",
+    "fetchedAt": "2026-12-23T12:20:03.028+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T12:10:07.793+08:00",
+      "fetchedAt": "2026-12-23T12:20:06.970+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T12:10:07.802+08:00",
+      "fetchedAt": "2026-12-23T12:20:06.979+08:00",
       "error": null
     }
   }
