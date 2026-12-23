@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T11:00:07.910+08:00",
+  "updatedAt": "2026-12-23T11:10:08.552+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-23T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T11:00:07.911+08:00",
+    "fetchedAt": "2026-12-23T11:10:08.552+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "今年以来我国交通固定资产投资保持高位",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753337.shtml",
-        "publishedAt": "2026-12-23T10:55:02.000+08:00"
+        "title": "安徽探索“保银供收”模式 农民凭一张保单“无忧种粮”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753362.shtml",
+        "publishedAt": "2026-12-23T11:05:42.000+08:00"
       },
       {
-        "title": "民进党称其从未排斥两岸交流 国台办：颠倒黑白 歪曲事实",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753350.shtml",
-        "publishedAt": "2026-12-23T10:54:50.000+08:00"
+        "title": "当“AI生成”遇上“手搓” 年轻人乐享“小需求的春天”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753360.shtml",
+        "publishedAt": "2026-12-23T11:04:54.000+08:00"
       },
       {
-        "title": "新旧动能转换的压力，为何也是中国经济前行的动力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753343.shtml",
-        "publishedAt": "2026-12-23T10:54:08.000+08:00"
+        "title": "上海2027跨年迎新季揭幕 逾600场演出将上演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753359.shtml",
+        "publishedAt": "2026-12-23T11:04:02.000+08:00"
       },
       {
-        "title": "会宁地震灾区：雪后放晴，爱让这片土地生生不息",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753320.shtml",
-        "publishedAt": "2026-12-23T10:50:09.000+08:00"
+        "title": "《两京十五日》带动岛内“历史热”升温 国台办：乐见 欢迎",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753353.shtml",
+        "publishedAt": "2026-12-23T11:03:18.000+08:00"
       },
       {
-        "title": "国台办：两岸服务业优势互补 理应合作共赢",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753348.shtml",
-        "publishedAt": "2026-12-23T10:49:17.000+08:00"
+        "title": "伊拉克总理就境内袭击事件会见美临时代办",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753324.shtml",
+        "publishedAt": "2026-12-23T11:01:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T11:00:03.092+08:00",
+    "fetchedAt": "2026-12-23T11:10:03.371+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T11:00:06.720+08:00",
+      "fetchedAt": "2026-12-23T11:10:07.555+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T11:00:06.727+08:00",
+      "fetchedAt": "2026-12-23T11:10:07.564+08:00",
       "error": null
     }
   }
