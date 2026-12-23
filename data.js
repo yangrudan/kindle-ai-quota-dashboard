@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T08:00:08.118+08:00",
+  "updatedAt": "2026-12-23T08:10:08.671+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-23T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T08:00:08.118+08:00",
+    "fetchedAt": "2026-12-23T08:10:08.671+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "开机广告离场 两规章立硬规矩推动行业竞争转向服务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753243.shtml",
+        "publishedAt": "2026-12-23T08:01:57.000+08:00"
+      },
       {
         "title": "创新药首发价格，由哪些因素决定？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753242.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "北京今天气温回升最高6℃ 明起冷空气来袭全天冰冻模式将开启",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753239.shtml",
         "publishedAt": "2026-12-23T07:47:12.000+08:00"
-      },
-      {
-        "title": "“三星堆与金沙的宝藏”特展亮相巴黎",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753238.shtml",
-        "publishedAt": "2026-12-23T07:46:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T08:00:02.812+08:00",
+    "fetchedAt": "2026-12-23T08:10:03.119+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T13:00:07.000+08:00"
+          "resetAt": "2026-12-23T13:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T08:00:07.012+08:00",
+      "fetchedAt": "2026-12-23T08:10:07.412+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T08:00:07.017+08:00",
+      "fetchedAt": "2026-12-23T08:10:07.419+08:00",
       "error": null
     }
   }
