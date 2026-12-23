@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:00:08.855+08:00",
+  "updatedAt": "2026-12-23T16:10:08.910+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:00:08.855+08:00",
+    "fetchedAt": "2026-12-23T16:10:08.910+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中共中央批准 汤勇同志任重庆市委委员、常委",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753523.shtml",
-        "publishedAt": "2026-12-23T15:49:01.000+08:00"
+        "title": "数说我们的2026",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753528.shtml",
+        "publishedAt": "2026-12-23T16:04:58.000+08:00"
       },
       {
-        "title": "外媒：维森特·索托成为菲律宾副总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753519.shtml",
-        "publishedAt": "2026-12-23T15:42:50.000+08:00"
+        "title": "2026年“全民反诈 一生守护”系列公益宣传活动收官",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753524.shtml",
+        "publishedAt": "2026-12-23T16:03:30.000+08:00"
       },
       {
-        "title": "李强将出席澜沧江—湄公河合作第五次领导人会议 外交部介绍会议期待",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753518.shtml",
-        "publishedAt": "2026-12-23T15:40:22.000+08:00"
+        "title": "亮度超太阳万亿倍 中国高能同步辐射光源正式运行向全球开放",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753525.shtml",
+        "publishedAt": "2026-12-23T16:03:10.000+08:00"
       },
       {
-        "title": "云南：手足相亲，同心同行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753516.shtml",
-        "publishedAt": "2026-12-23T15:40:18.000+08:00"
+        "title": "吉林市冰雪季好戏连台：趣味赛事扎堆 大众乐享冰雪",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753521.shtml",
+        "publishedAt": "2026-12-23T16:02:19.000+08:00"
       },
       {
-        "title": "外企惊叹“深圳周期” 外交部：中国创新惠及全球的缩影",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753513.shtml",
-        "publishedAt": "2026-12-23T15:33:24.000+08:00"
+        "title": "从记忆归档到光子入脑，阿尔茨海默病研究在温州侧记",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753520.shtml",
+        "publishedAt": "2026-12-23T16:02:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:00:03.292+08:00",
+    "fetchedAt": "2026-12-23T16:10:02.926+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 45,
+          "usedPct": 63,
           "resetAt": "2026-12-23T19:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 45,
+          "usedPct": 48,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:00:07.820+08:00",
+      "fetchedAt": "2026-12-23T16:10:07.810+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T16:00:07.823+08:00",
+      "fetchedAt": "2026-12-23T16:10:07.818+08:00",
       "error": null
     }
   }
