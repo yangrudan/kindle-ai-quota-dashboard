@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T20:20:08.769+08:00",
+  "updatedAt": "2026-12-23T20:30:09.277+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.3,
-    "feelsLikeC": 5.7,
+    "feelsLikeC": 5.6,
     "humidity": 88,
-    "windKph": 3.4,
-    "windDir": "西北风",
+    "windKph": 4,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T20:20:08.769+08:00",
+    "observedAt": "2026-12-23T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T20:30:09.277+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问丨程耀东：一座“会移动”的关，何以写进两千年的诗与史？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-23/10753716.shtml",
+        "publishedAt": "2026-12-23T20:18:50.000+08:00"
+      },
       {
         "title": "当AI接管了“怎么做”，设计教育要“怎么教”？",
         "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753713.shtml",
@@ -38,14 +43,9 @@
         "title": "东西问丨郑春颖：中国东北古代民族服饰“混搭风”从何而来？",
         "url": "https://www.chinanews.com.cn/dxw/2026/12-23/10753715.shtml",
         "publishedAt": "2026-12-23T20:06:31.000+08:00"
-      },
-      {
-        "title": "李九红任西安市委书记",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753725.shtml",
-        "publishedAt": "2026-12-23T20:04:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T20:20:03.136+08:00",
+    "fetchedAt": "2026-12-23T20:30:02.851+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T20:20:07.796+08:00",
+      "fetchedAt": "2026-12-23T20:30:08.055+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T20:20:07.803+08:00",
+      "fetchedAt": "2026-12-23T20:30:08.063+08:00",
       "error": null
     }
   }
