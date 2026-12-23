@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T19:40:08.606+08:00",
+  "updatedAt": "2026-12-23T19:50:08.170+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.4,
-    "feelsLikeC": 6,
+    "feelsLikeC": 5.9,
     "humidity": 87,
-    "windKph": 1.9,
-    "windDir": "北风",
+    "windKph": 2.4,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T19:40:08.606+08:00",
+    "observedAt": "2026-12-23T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-23T19:50:08.170+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026中国企业全球形象高峰论坛在京举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753665.shtml",
+        "publishedAt": "2026-12-23T19:41:33.000+08:00"
+      },
       {
         "title": "日均交易量超万吨！新疆大型农产品批发市场货足价稳交易旺",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753664.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "科创板ETF年内净流入超2310亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753661.shtml",
         "publishedAt": "2026-12-23T19:30:41.000+08:00"
-      },
-      {
-        "title": "驶往哥斯达黎加利蒙港 江苏镇江港首次出口新能源汽车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753660.shtml",
-        "publishedAt": "2026-12-23T19:28:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T19:40:03.118+08:00",
+    "fetchedAt": "2026-12-23T19:50:02.597+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T19:40:07.646+08:00",
+      "fetchedAt": "2026-12-23T19:50:06.918+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T19:40:07.649+08:00",
+      "fetchedAt": "2026-12-23T19:50:06.924+08:00",
       "error": null
     }
   }
