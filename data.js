@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T23:00:08.209+08:00",
+  "updatedAt": "2026-12-23T23:10:09.023+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T23:00:08.209+08:00",
+    "fetchedAt": "2026-12-23T23:10:09.023+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "二点六亿里，藏着超大规模市场潜力（经济时评）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753829.shtml",
+        "publishedAt": "2026-12-23T23:04:26.000+08:00"
+      },
+      {
+        "title": "热雪新疆e起来·冰雪丝路向未来｜从万年岩画到宝石入画 探访团踏雪探寻“中国雪都”的文脉底蕴",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753828.shtml",
+        "publishedAt": "2026-12-23T23:00:52.000+08:00"
+      },
+      {
+        "title": "认知工作室 | 筑墙设垒阻挡不了中国创新的脚步",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753827.shtml",
+        "publishedAt": "2026-12-23T22:57:56.000+08:00"
+      },
       {
         "title": "“义乌”不扫，何以扫天下？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753826.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "记者世界·2026丨危险的油门",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml",
         "publishedAt": "2026-12-23T22:40:40.000+08:00"
-      },
-      {
-        "title": "2025年香港本地创新活动总开支达540.57亿港元 同比上升5%",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
-        "publishedAt": "2026-12-23T22:23:01.000+08:00"
-      },
-      {
-        "title": "黑龙江省光彩事业促进会第五次会员代表大会在哈尔滨召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml",
-        "publishedAt": "2026-12-23T22:21:47.000+08:00"
-      },
-      {
-        "title": "侨心聚力兴酒旅 宁夏举杯邀世界",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml",
-        "publishedAt": "2026-12-23T22:21:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T23:00:03.235+08:00",
+    "fetchedAt": "2026-12-23T23:10:03.379+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T04:00:08.000+08:00"
+          "resetAt": "2026-12-24T04:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T23:00:07.007+08:00",
+      "fetchedAt": "2026-12-23T23:10:07.692+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T23:00:07.012+08:00",
+      "fetchedAt": "2026-12-23T23:10:07.695+08:00",
       "error": null
     }
   }
