@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T06:20:10.022+08:00",
+  "updatedAt": "2026-12-24T06:30:08.637+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.9,
-    "feelsLikeC": 4.2,
+    "feelsLikeC": 4.4,
     "humidity": 94,
-    "windKph": 3.1,
+    "windKph": 2.3,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-24T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T06:20:10.022+08:00",
+    "observedAt": "2026-12-24T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T06:30:08.637+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml",
+        "publishedAt": "2026-12-24T06:17:01.000+08:00"
+      },
+      {
+        "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
+        "publishedAt": "2026-12-24T06:14:13.000+08:00"
+      },
+      {
+        "title": "法国官方将2027年总统选举投票日期提前一周",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml",
+        "publishedAt": "2026-12-24T06:13:09.000+08:00"
+      },
       {
         "title": "山西新绛化工厂爆炸 目前已救出9人",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
         "publishedAt": "2026-12-24T01:07:24.000+08:00"
-      },
-      {
-        "title": "最新调查显示：柬埔寨全国人口约1780万",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753847.shtml",
-        "publishedAt": "2026-12-24T01:04:26.000+08:00"
-      },
-      {
-        "title": "山西运城新绛县一厂区发生爆炸 已致2人死亡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753844.shtml",
-        "publishedAt": "2026-12-24T00:40:48.000+08:00"
-      },
-      {
-        "title": "山西新绛一化工企业发生爆炸 处置正在进行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753843.shtml",
-        "publishedAt": "2026-12-24T00:27:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T06:20:03.314+08:00",
+    "fetchedAt": "2026-12-24T06:30:03.256+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T11:20:09.000+08:00"
+          "resetAt": "2026-12-24T11:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T06:20:07.654+08:00",
+      "fetchedAt": "2026-12-24T06:30:07.716+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T06:20:07.659+08:00",
+      "fetchedAt": "2026-12-24T06:30:07.721+08:00",
       "error": null
     }
   }
