@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T19:50:08.170+08:00",
+  "updatedAt": "2026-12-23T20:00:08.848+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.4,
-    "feelsLikeC": 5.9,
+    "feelsLikeC": 5.8,
     "humidity": 87,
-    "windKph": 2.4,
+    "windKph": 3.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-23T19:50:08.170+08:00",
+    "observedAt": "2026-12-23T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-23T20:00:08.848+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026中国企业全球形象高峰论坛在京举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753665.shtml",
-        "publishedAt": "2026-12-23T19:41:33.000+08:00"
+        "title": "（经济观察）中国割草机器人“种草”全球 智能技术助企业出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753721.shtml",
+        "publishedAt": "2026-12-23T19:54:18.000+08:00"
       },
       {
-        "title": "日均交易量超万吨！新疆大型农产品批发市场货足价稳交易旺",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753664.shtml",
-        "publishedAt": "2026-12-23T19:36:11.000+08:00"
+        "title": "广州市人大常委会原副主任彭高峰接受纪律审查和监察调查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753669.shtml",
+        "publishedAt": "2026-12-23T19:52:46.000+08:00"
       },
       {
-        "title": "安徽拥有871个省级以上传统村落",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753663.shtml",
-        "publishedAt": "2026-12-23T19:34:37.000+08:00"
+        "title": "浙江松阳：一只煨盐鸡“飞出”亿元产业",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753702.shtml",
+        "publishedAt": "2026-12-23T19:51:36.000+08:00"
       },
       {
-        "title": "全球首台多场景通用型岩石隧道掘进机在长沙下线",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753662.shtml",
-        "publishedAt": "2026-12-23T19:34:23.000+08:00"
+        "title": "“智鉴文明 文通四海”文化出海系列成果发布活动举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753668.shtml",
+        "publishedAt": "2026-12-23T19:50:58.000+08:00"
       },
       {
-        "title": "科创板ETF年内净流入超2310亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753661.shtml",
-        "publishedAt": "2026-12-23T19:30:41.000+08:00"
+        "title": "河北南皮：超百种五金机电产品赋能京津冀协同发展",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753704.shtml",
+        "publishedAt": "2026-12-23T19:50:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T19:50:02.597+08:00",
+    "fetchedAt": "2026-12-23T20:00:03.086+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T19:50:06.918+08:00",
+      "fetchedAt": "2026-12-23T20:00:07.843+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T19:50:06.924+08:00",
+      "fetchedAt": "2026-12-23T20:00:07.849+08:00",
       "error": null
     }
   }
