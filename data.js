@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T10:00:10.250+08:00",
+  "updatedAt": "2026-12-23T10:10:09.531+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-23T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T10:00:10.251+08:00",
+    "fetchedAt": "2026-12-23T10:10:09.531+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "23日至26日寒潮来袭 大部地区气温下跌雨雪总体较弱",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753270.shtml",
-        "publishedAt": "2026-12-23T09:54:10.000+08:00"
+        "title": "台湾青年慢品福州：寻两岸同源",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753290.shtml",
+        "publishedAt": "2026-12-23T10:00:54.000+08:00"
       },
       {
-        "title": "凝聚海内外爱国友好力量 上海中国和平统一促进会召开二届五次理事会",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753299.shtml",
-        "publishedAt": "2026-12-23T09:54:06.000+08:00"
+        "title": "商务部：1-11月智能助行外骨骼网上零售额增长281.4%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753303.shtml",
+        "publishedAt": "2026-12-23T10:00:46.000+08:00"
       },
       {
-        "title": "冻雾天气致哈尔滨机场8架次航班延误",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753298.shtml",
-        "publishedAt": "2026-12-23T09:52:18.000+08:00"
+        "title": "新华述评｜安全是发展的前提 发展是安全的保障",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753304.shtml",
+        "publishedAt": "2026-12-23T09:59:42.000+08:00"
       },
       {
-        "title": "这组数字，藏着西藏冬天的热度丨真相",
-        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-23/10753260.shtml",
-        "publishedAt": "2026-12-23T09:51:22.000+08:00"
+        "title": "吃播网红不是“比谁吃得多”而是“比谁懂美食”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753312.shtml",
+        "publishedAt": "2026-12-23T09:58:20.000+08:00"
       },
       {
-        "title": "哪一样盘活了，都比送一笔钱管用——徐州市委驻铜山区乡村振兴工作队帮扶纪实",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753295.shtml",
-        "publishedAt": "2026-12-23T09:50:16.000+08:00"
+        "title": "台湾音乐人郭沛青：两岸民歌里唱着同一段旋律",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753301.shtml",
+        "publishedAt": "2026-12-23T09:57:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T10:00:03.330+08:00",
+    "fetchedAt": "2026-12-23T10:10:03.309+08:00",
     "error": null
   },
   "sources": {
@@ -75,11 +75,11 @@ window.DASH_DATA = {
         },
         {
           "name": "周",
-          "usedPct": 30,
+          "usedPct": 31,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T10:00:09.100+08:00",
+      "fetchedAt": "2026-12-23T10:10:08.513+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T10:00:09.105+08:00",
+      "fetchedAt": "2026-12-23T10:10:08.518+08:00",
       "error": null
     }
   }
