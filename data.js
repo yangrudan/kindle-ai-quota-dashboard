@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T16:10:08.910+08:00",
+  "updatedAt": "2026-12-23T16:20:07.942+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.9,
-    "feelsLikeC": 6.2,
-    "humidity": 77,
-    "windKph": 10.1,
+    "tempC": 8.6,
+    "feelsLikeC": 6,
+    "humidity": 78,
+    "windKph": 9.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T16:10:08.910+08:00",
+    "observedAt": "2026-12-23T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T16:20:07.942+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "数说我们的2026",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753528.shtml",
-        "publishedAt": "2026-12-23T16:04:58.000+08:00"
+        "title": "黑龙江今年前11月外贸规模超去年全年",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753560.shtml",
+        "publishedAt": "2026-12-23T16:18:06.000+08:00"
       },
       {
-        "title": "2026年“全民反诈 一生守护”系列公益宣传活动收官",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753524.shtml",
-        "publishedAt": "2026-12-23T16:03:30.000+08:00"
+        "title": "旅游平台：2027年春节欧洲客赴华游升温",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753561.shtml",
+        "publishedAt": "2026-12-23T16:17:12.000+08:00"
       },
       {
-        "title": "亮度超太阳万亿倍 中国高能同步辐射光源正式运行向全球开放",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753525.shtml",
-        "publishedAt": "2026-12-23T16:03:10.000+08:00"
+        "title": "智识千年文字 吉林大学“说文·古文字智慧平台”发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753543.shtml",
+        "publishedAt": "2026-12-23T16:16:30.000+08:00"
       },
       {
-        "title": "吉林市冰雪季好戏连台：趣味赛事扎堆 大众乐享冰雪",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753521.shtml",
-        "publishedAt": "2026-12-23T16:02:19.000+08:00"
+        "title": "广西河池轻资产直播基地两月助农销售387万元",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753542.shtml",
+        "publishedAt": "2026-12-23T16:15:32.000+08:00"
       },
       {
-        "title": "从记忆归档到光子入脑，阿尔茨海默病研究在温州侧记",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-23/10753520.shtml",
-        "publishedAt": "2026-12-23T16:02:15.000+08:00"
+        "title": "能源、交通等多领域捷报频传，彰显中国底气！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753534.shtml",
+        "publishedAt": "2026-12-23T16:15:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T16:10:02.926+08:00",
+    "fetchedAt": "2026-12-23T16:20:02.927+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 63,
+          "usedPct": 67,
           "resetAt": "2026-12-23T19:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 48,
+          "usedPct": 49,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T16:10:07.810+08:00",
+      "fetchedAt": "2026-12-23T16:20:06.859+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T16:10:07.818+08:00",
+      "fetchedAt": "2026-12-23T16:20:06.868+08:00",
       "error": null
     }
   }
