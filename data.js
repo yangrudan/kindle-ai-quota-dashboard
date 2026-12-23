@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T20:00:08.848+08:00",
+  "updatedAt": "2026-12-23T20:10:08.901+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-23T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T20:00:08.848+08:00",
+    "fetchedAt": "2026-12-23T20:10:08.901+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "财政部出台指导意见加快推进会计数智化工作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753699.shtml",
+        "publishedAt": "2026-12-23T19:59:02.000+08:00"
+      },
+      {
+        "title": "大熊猫“明浜”迎20岁生日 中日“粉丝”相聚庆生",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753719.shtml",
+        "publishedAt": "2026-12-23T19:56:46.000+08:00"
+      },
+      {
+        "title": "《复联5》观影活动玩出“运动感” 影院变“多元宇宙”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753670.shtml",
+        "publishedAt": "2026-12-23T19:54:54.000+08:00"
+      },
       {
         "title": "（经济观察）中国割草机器人“种草”全球 智能技术助企业出海",
         "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753721.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "广州市人大常委会原副主任彭高峰接受纪律审查和监察调查",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753669.shtml",
         "publishedAt": "2026-12-23T19:52:46.000+08:00"
-      },
-      {
-        "title": "浙江松阳：一只煨盐鸡“飞出”亿元产业",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753702.shtml",
-        "publishedAt": "2026-12-23T19:51:36.000+08:00"
-      },
-      {
-        "title": "“智鉴文明 文通四海”文化出海系列成果发布活动举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753668.shtml",
-        "publishedAt": "2026-12-23T19:50:58.000+08:00"
-      },
-      {
-        "title": "河北南皮：超百种五金机电产品赋能京津冀协同发展",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-23/10753704.shtml",
-        "publishedAt": "2026-12-23T19:50:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T20:00:03.086+08:00",
+    "fetchedAt": "2026-12-23T20:10:02.913+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T20:00:07.843+08:00",
+      "fetchedAt": "2026-12-23T20:10:07.738+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T20:00:07.849+08:00",
+      "fetchedAt": "2026-12-23T20:10:07.745+08:00",
       "error": null
     }
   }
