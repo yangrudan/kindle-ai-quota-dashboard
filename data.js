@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T09:00:11.521+08:00",
+  "updatedAt": "2026-12-23T09:10:08.054+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-23T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T09:00:11.521+08:00",
+    "fetchedAt": "2026-12-23T09:10:08.055+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“人山人海”到“Duanju（短剧）”，看中国表达的国际化",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753266.shtml",
+        "publishedAt": "2026-12-23T09:03:22.000+08:00"
+      },
       {
         "title": "医保局直播间骂人事件：一次失言，多重警示",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753263.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "低价“机动车商业电子单”非保险 发生事故车主仍需自行担责",
         "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753259.shtml",
         "publishedAt": "2026-12-23T08:43:39.000+08:00"
-      },
-      {
-        "title": "【理响中国】现代化产业体系的基本特征是什么",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-23/10753251.shtml",
-        "publishedAt": "2026-12-23T08:42:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T09:00:03.907+08:00",
+    "fetchedAt": "2026-12-23T09:10:02.646+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T14:00:11.000+08:00"
+          "resetAt": "2026-12-23T14:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T09:00:10.485+08:00",
+      "fetchedAt": "2026-12-23T09:10:06.972+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T09:00:10.488+08:00",
+      "fetchedAt": "2026-12-23T09:10:06.978+08:00",
       "error": null
     }
   }
