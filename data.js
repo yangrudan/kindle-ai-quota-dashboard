@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T22:20:08.781+08:00",
+  "updatedAt": "2026-12-23T22:30:10.318+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.8,
-    "feelsLikeC": 5.1,
-    "humidity": 91,
-    "windKph": 3.8,
+    "feelsLikeC": 5.2,
+    "humidity": 92,
+    "windKph": 3.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-23T22:20:08.782+08:00",
+    "observedAt": "2026-12-23T22:30:00.000+08:00",
+    "fetchedAt": "2026-12-23T22:30:10.318+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南以旅琼作家为纽带汇聚全国文学力量",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753772.shtml",
-        "publishedAt": "2026-12-23T22:18:07.000+08:00"
+        "title": "2025年香港本地创新活动总开支达540.57亿港元 同比上升5%",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753787.shtml",
+        "publishedAt": "2026-12-23T22:23:01.000+08:00"
       },
       {
-        "title": "清远长隆金毛羚牛种群实现“五代同堂” 幼崽23日亮相",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753778.shtml",
-        "publishedAt": "2026-12-23T22:17:41.000+08:00"
+        "title": "黑龙江省光彩事业促进会第五次会员代表大会在哈尔滨召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753794.shtml",
+        "publishedAt": "2026-12-23T22:21:47.000+08:00"
       },
       {
-        "title": "崖州湾国家实验室广州粮油作物创新平台揭牌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753780.shtml",
-        "publishedAt": "2026-12-23T22:17:37.000+08:00"
+        "title": "侨心聚力兴酒旅 宁夏举杯邀世界",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-23/10753795.shtml",
+        "publishedAt": "2026-12-23T22:21:35.000+08:00"
       },
       {
-        "title": "浙江巾帼共富工坊牵手200个相对薄弱村 将订单送到家门口",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753767.shtml",
-        "publishedAt": "2026-12-23T22:17:09.000+08:00"
+        "title": "中国发起并举办首次余震预测技术国际大赛",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753793.shtml",
+        "publishedAt": "2026-12-23T22:20:15.000+08:00"
       },
       {
-        "title": "贵州罗甸诚邀游客赴北纬25度暖冬之约",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753769.shtml",
-        "publishedAt": "2026-12-23T22:16:55.000+08:00"
+        "title": "中国高等教育学会设计教育专业委员会2026学术年会举办",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753799.shtml",
+        "publishedAt": "2026-12-23T22:19:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T22:20:03.261+08:00",
+    "fetchedAt": "2026-12-23T22:30:05.570+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T03:20:08.000+08:00"
+          "resetAt": "2026-12-24T03:30:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T22:20:07.516+08:00",
+      "fetchedAt": "2026-12-23T22:30:09.234+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T22:20:07.525+08:00",
+      "fetchedAt": "2026-12-23T22:30:09.240+08:00",
       "error": null
     }
   }
