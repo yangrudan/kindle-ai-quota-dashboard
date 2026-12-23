@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:30:12.467+08:00",
+  "updatedAt": "2026-12-23T09:40:22.544+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-23T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-23T09:30:12.467+08:00",
+    "fetchedAt": "2026-12-23T09:40:22.544+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "西湖大学天文系天文台启用 浙江高校最大口径望远镜冬至“上岗”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753276.shtml",
-        "publishedAt": "2026-12-23T09:23:08.000+08:00"
+        "title": "12月23日央行开展1170亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753293.shtml",
+        "publishedAt": "2026-12-23T09:33:44.000+08:00"
       },
       {
-        "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753273.shtml",
-        "publishedAt": "2026-12-23T09:22:30.000+08:00"
+        "title": "“日本应立即停止威胁地区和平稳定的行动”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml",
+        "publishedAt": "2026-12-23T09:31:02.000+08:00"
       },
       {
-        "title": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753285.shtml",
-        "publishedAt": "2026-12-23T09:22:04.000+08:00"
+        "title": "12月23日人民币对美元中间价报6.7081 下调21个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753286.shtml",
+        "publishedAt": "2026-12-23T09:30:38.000+08:00"
       },
       {
-        "title": "朝鲜外务省：日本再次暴露危险侵略意图",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753268.shtml",
-        "publishedAt": "2026-12-23T09:19:53.000+08:00"
+        "title": "商务部消费促进司负责人谈2026年1-11月我国消费市场情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753291.shtml",
+        "publishedAt": "2026-12-23T09:30:36.000+08:00"
       },
       {
-        "title": "新疆维吾尔自治区公安厅原一级巡视员和进强被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753271.shtml",
-        "publishedAt": "2026-12-23T09:18:47.000+08:00"
+        "title": "一餐一饭里的中国“侨”味",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753289.shtml",
+        "publishedAt": "2026-12-23T09:28:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T09:30:04.424+08:00",
+    "fetchedAt": "2026-12-23T09:40:05.277+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-23T14:30:12.000+08:00"
+          "usedPct": 13,
+          "resetAt": "2026-12-23T14:34:33.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 28,
+          "usedPct": 30,
           "resetAt": "2026-12-28T09:55:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T09:30:11.148+08:00",
+      "fetchedAt": "2026-12-23T09:40:21.611+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T09:30:11.153+08:00",
+      "fetchedAt": "2026-12-23T09:40:21.616+08:00",
       "error": null
     }
   }
