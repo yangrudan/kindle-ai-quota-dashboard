@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:00:09.653+08:00",
+  "updatedAt": "2026-12-23T21:10:08.517+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-23T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T21:00:09.653+08:00",
+    "fetchedAt": "2026-12-23T21:10:08.518+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "上海首家银发商店迎开业一周年 “银发族”乐享AI新体验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753681.shtml",
-        "publishedAt": "2026-12-23T20:55:26.000+08:00"
+        "title": "哈尔滨太阳岛雪博会首次携手泡泡玛特 潮流IP将“化身”大型雪雕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753696.shtml",
+        "publishedAt": "2026-12-23T21:03:38.000+08:00"
       },
       {
-        "title": "香港推出AI音乐创作室 可供用户零门槛写歌编曲",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753680.shtml",
-        "publishedAt": "2026-12-23T20:54:22.000+08:00"
+        "title": "惠州以“一册通”服务港澳居民旅居",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-23/10753685.shtml",
+        "publishedAt": "2026-12-23T21:01:34.000+08:00"
       },
       {
-        "title": "中国最高法30年来审理涉外知识产权案件7000余件",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753739.shtml",
-        "publishedAt": "2026-12-23T20:53:46.000+08:00"
+        "title": "中国音乐学院将以两场高品质音乐会奏响2027“中国音·中国乐·中国年”序章",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753684.shtml",
+        "publishedAt": "2026-12-23T21:00:24.000+08:00"
       },
       {
-        "title": "新国标发布：汽车转向灯等关键功能必须保留实体操纵件",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753736.shtml",
-        "publishedAt": "2026-12-23T20:50:10.000+08:00"
+        "title": "“超级月亮”即将上演 视亮度为九年来之冠",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-23/1214745.shtml",
+        "publishedAt": "2026-12-23T20:58:55.000+08:00"
       },
       {
-        "title": "上海博物馆举办新展“明月清风” 纪念赵朴初诞辰120周年",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753679.shtml",
-        "publishedAt": "2026-12-23T20:45:07.000+08:00"
+        "title": "水脉生态影像传播高峰对话在浙江诸暨举办",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753683.shtml",
+        "publishedAt": "2026-12-23T20:58:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T21:00:04.241+08:00",
+    "fetchedAt": "2026-12-23T21:10:02.932+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T21:00:08.429+08:00",
+      "fetchedAt": "2026-12-23T21:10:07.138+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T21:00:08.438+08:00",
+      "fetchedAt": "2026-12-23T21:10:07.147+08:00",
       "error": null
     }
   }
