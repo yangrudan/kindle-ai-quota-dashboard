@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T06:40:08.538+08:00",
+  "updatedAt": "2026-12-24T06:50:11.717+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 5.9,
-    "feelsLikeC": 4.4,
+    "feelsLikeC": 4.5,
     "humidity": 94,
-    "windKph": 2.3,
-    "windDir": "西风",
+    "windKph": 1.6,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-24T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T06:40:08.538+08:00",
+    "observedAt": "2026-12-24T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T06:50:11.717+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026，你的时间都去哪儿了",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753855.shtml",
+        "publishedAt": "2026-12-24T06:38:11.000+08:00"
+      },
+      {
+        "title": "新能源汽车出海，这些城市是“隐性搭子”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753854.shtml",
+        "publishedAt": "2026-12-24T06:32:22.000+08:00"
+      },
       {
         "title": "“AI+消费”多点开花，打开市场增长新空间",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
         "publishedAt": "2026-12-24T06:14:13.000+08:00"
-      },
-      {
-        "title": "法国官方将2027年总统选举投票日期提前一周",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml",
-        "publishedAt": "2026-12-24T06:13:09.000+08:00"
-      },
-      {
-        "title": "山西新绛化工厂爆炸 目前已救出9人",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753849.shtml",
-        "publishedAt": "2026-12-24T02:00:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T06:40:03.171+08:00",
+    "fetchedAt": "2026-12-24T06:50:03.401+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T11:40:08.000+08:00"
+          "resetAt": "2026-12-24T11:50:11.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T06:40:07.301+08:00",
+      "fetchedAt": "2026-12-24T06:50:09.126+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T06:40:07.307+08:00",
+      "fetchedAt": "2026-12-24T06:50:09.133+08:00",
       "error": null
     }
   }
