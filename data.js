@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-23T17:10:09.186+08:00",
+  "updatedAt": "2026-12-23T17:20:10.083+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
+    "tempC": 7.9,
     "feelsLikeC": 5.5,
-    "humidity": 81,
-    "windKph": 8.6,
+    "humidity": 82,
+    "windKph": 8.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-23T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-23T17:10:09.186+08:00",
+    "observedAt": "2026-12-23T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-23T17:20:10.084+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广东省广州市人大常委会原副主任彭高峰接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753630.shtml",
+        "publishedAt": "2026-12-23T17:08:34.000+08:00"
+      },
       {
         "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
         "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "大幕落下，种子发芽：昆仑山下的美育留下了什么",
         "url": "https://www.chinanews.com.cn/txy/2026/12-23/10753626.shtml",
         "publishedAt": "2026-12-23T17:01:47.000+08:00"
-      },
-      {
-        "title": "“就在苏州·校企合作”产才对接系列活动在苏州启动",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-23/10753622.shtml",
-        "publishedAt": "2026-12-23T17:00:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-23T17:10:03.497+08:00",
+    "fetchedAt": "2026-12-23T17:20:03.961+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 3,
+          "usedPct": 11,
           "resetAt": "2026-12-23T22:08:38.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
+          "usedPct": 2,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T17:10:08.099+08:00",
+      "fetchedAt": "2026-12-23T17:20:09.030+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-23T17:10:08.108+08:00",
+      "fetchedAt": "2026-12-23T17:20:09.041+08:00",
       "error": null
     }
   }
