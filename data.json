@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T19:10:09.051+08:00",
+  "updatedAt": "2026-12-24T19:20:09.046+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.3,
-    "feelsLikeC": 5,
+    "tempC": 7.2,
+    "feelsLikeC": 4.9,
     "humidity": 96,
-    "windKph": 9.4,
+    "windKph": 10.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:10:09.051+08:00",
+    "observedAt": "2026-12-24T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T19:20:09.046+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中新网评：员工自掏腰包凑单，撑不起品牌真正增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754290.shtml",
-        "publishedAt": "2026-12-24T19:06:41.000+08:00"
+        "title": "2026川菜产业交流及川菜烹饪技能展示交流系列活动在四川内江启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754321.shtml",
+        "publishedAt": "2026-12-24T19:16:58.000+08:00"
       },
       {
-        "title": "中国成品油价迎年内“第八降” 2026年调价收官",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754261.shtml",
-        "publishedAt": "2026-12-24T19:06:01.000+08:00"
+        "title": "万开达高速公路五福特长隧道双洞贯通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754313.shtml",
+        "publishedAt": "2026-12-24T19:16:28.000+08:00"
       },
       {
-        "title": "2027年中央企业将进一步深化战略性专业化重组整合",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754262.shtml",
-        "publishedAt": "2026-12-24T19:05:17.000+08:00"
+        "title": "吉林“发储输用”全链条发力 构建绿色能源产业高地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754320.shtml",
+        "publishedAt": "2026-12-24T19:15:54.000+08:00"
       },
       {
-        "title": "新疆国际医疗中心（新疆国际医院）正式开业 采用智能化综合物流传输系统",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754246.shtml",
-        "publishedAt": "2026-12-24T19:03:47.000+08:00"
+        "title": "黑龙江开行冰雪环线旅游专列",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754298.shtml",
+        "publishedAt": "2026-12-24T19:15:50.000+08:00"
       },
       {
-        "title": "杭州机场西垂滑正式启用 航班滑行将缩短3分钟",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754250.shtml",
-        "publishedAt": "2026-12-24T19:02:43.000+08:00"
+        "title": "云南力争2030年森林覆盖率达到59.19%",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754295.shtml",
+        "publishedAt": "2026-12-24T19:14:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:10:03.535+08:00",
+    "fetchedAt": "2026-12-24T19:20:03.333+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-24T19:12:55.000+08:00"
+          "usedPct": 5,
+          "resetAt": "2026-12-25T00:15:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 31,
+          "usedPct": 32,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:10:08.008+08:00",
+      "fetchedAt": "2026-12-24T19:20:07.518+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T19:10:08.013+08:00",
+      "fetchedAt": "2026-12-24T19:20:07.523+08:00",
       "error": null
     }
   }
