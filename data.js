@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T20:40:09.155+08:00",
+  "updatedAt": "2026-12-24T20:50:08.223+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.7,
-    "feelsLikeC": 3.7,
+    "feelsLikeC": 3.6,
     "humidity": 95,
-    "windKph": 13.5,
+    "windKph": 14.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T20:40:09.155+08:00",
+    "observedAt": "2026-12-24T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T20:50:08.224+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东西问丨高尔基眼中的中国何以拥有跨越时代的分量？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-24/10754348.shtml",
-        "publishedAt": "2026-12-24T20:31:43.000+08:00"
+        "title": "重庆发现命名华彩江州龙 系恐龙新属种",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754333.shtml",
+        "publishedAt": "2026-12-24T20:44:00.000+08:00"
       },
       {
-        "title": "中亚媒体新疆行参访团走进塔城 了解当地手风琴文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754325.shtml",
-        "publishedAt": "2026-12-24T20:28:57.000+08:00"
+        "title": "广东力争2027年推动超9000家工业企业开展技术改造",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754300.shtml",
+        "publishedAt": "2026-12-24T20:43:38.000+08:00"
       },
       {
-        "title": "川菜名厨四川内江秀绝活",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754317.shtml",
-        "publishedAt": "2026-12-24T20:28:05.000+08:00"
+        "title": "中国国家医保局谈CAR-T进医保：为后续先进疗法探索经验",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754329.shtml",
+        "publishedAt": "2026-12-24T20:42:27.000+08:00"
       },
       {
-        "title": "第62届国际野生生物摄影年赛获奖作品亮相上海",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754310.shtml",
-        "publishedAt": "2026-12-24T20:23:32.000+08:00"
+        "title": "海南社保医保经办提质：自贸港民生保障网越织越密",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754299.shtml",
+        "publishedAt": "2026-12-24T20:41:57.000+08:00"
       },
       {
-        "title": "山东淄博：鲁派内画三代人的“壶中乾坤”",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754302.shtml",
-        "publishedAt": "2026-12-24T20:22:52.000+08:00"
+        "title": "广东：遏制“内卷式”竞争 让好产品卖出好价格",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754297.shtml",
+        "publishedAt": "2026-12-24T20:40:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T20:40:03.384+08:00",
+    "fetchedAt": "2026-12-24T20:50:02.996+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T20:40:07.841+08:00",
+      "fetchedAt": "2026-12-24T20:50:07.297+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T20:40:07.849+08:00",
+      "fetchedAt": "2026-12-24T20:50:07.306+08:00",
       "error": null
     }
   }
