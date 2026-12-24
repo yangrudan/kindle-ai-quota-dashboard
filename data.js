@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T19:50:08.769+08:00",
+  "updatedAt": "2026-12-24T20:00:09.565+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.1,
-    "feelsLikeC": 4.6,
+    "feelsLikeC": 4.4,
     "humidity": 95,
-    "windKph": 11,
+    "windKph": 11.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:50:08.769+08:00",
+    "observedAt": "2026-12-24T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T20:00:09.565+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中亚媒体参访新疆巴克图口岸 见证塔城开放发展新活力",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-24/10754324.shtml",
-        "publishedAt": "2026-12-24T19:41:18.000+08:00"
+        "title": "智利国际关系学者：应警惕日本加速军事化",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754350.shtml",
+        "publishedAt": "2026-12-24T19:50:40.000+08:00"
       },
       {
-        "title": "青海贵德黄河岸边的冬日大集：上刘屯村飘出“文明年味”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754323.shtml",
-        "publishedAt": "2026-12-24T19:41:04.000+08:00"
+        "title": "董军会见沙特国防大臣",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754257.shtml",
+        "publishedAt": "2026-12-24T19:49:44.000+08:00"
       },
       {
-        "title": "商务部谈中美吉隆坡经贸磋商联合安排延期：符合两国人民期待",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754259.shtml",
-        "publishedAt": "2026-12-24T19:40:54.000+08:00"
+        "title": "怒江大峡谷各族少年“飞”出群山",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754326.shtml",
+        "publishedAt": "2026-12-24T19:46:52.000+08:00"
       },
       {
-        "title": "北京地铁22号线配套接驳体系将随开通投用 新开、调整公交线路48条",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754318.shtml",
-        "publishedAt": "2026-12-24T19:40:40.000+08:00"
+        "title": "“当干部就应该能吃亏” 报告文学《答卷》聚焦“七一勋章”获得者李连成",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754315.shtml",
+        "publishedAt": "2026-12-24T19:46:20.000+08:00"
       },
       {
-        "title": "从 China Travel 到 Chinamaxxing：2026，中国吸引力如何走进世界的四季日常",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754345.shtml",
-        "publishedAt": "2026-12-24T19:38:49.000+08:00"
+        "title": "第十四届洞庭湖国际观鸟节开幕 发布“十四五”越冬候鸟监测成果",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754304.shtml",
+        "publishedAt": "2026-12-24T19:46:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:50:03.691+08:00",
+    "fetchedAt": "2026-12-24T20:00:03.658+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:50:07.736+08:00",
+      "fetchedAt": "2026-12-24T20:00:08.525+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T19:50:07.741+08:00",
+      "fetchedAt": "2026-12-24T20:00:08.532+08:00",
       "error": null
     }
   }
