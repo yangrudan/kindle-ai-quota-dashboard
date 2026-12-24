@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T12:50:08.534+08:00",
+  "updatedAt": "2026-12-24T13:00:08.291+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.6,
-    "feelsLikeC": 5.2,
+    "tempC": 7.7,
+    "feelsLikeC": 5.3,
     "humidity": 91,
-    "windKph": 9.7,
+    "windKph": 9.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T12:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T12:50:08.534+08:00",
+    "observedAt": "2026-12-24T13:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T13:00:08.291+08:00",
     "error": null
   },
   "news": {
@@ -21,8 +21,8 @@
     "items": [
       {
         "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754031.shtml",
-        "publishedAt": "2026-12-24T12:35:59.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754035.shtml",
+        "publishedAt": "2026-12-24T12:54:18.000+08:00"
       },
       {
         "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长",
@@ -45,7 +45,7 @@
         "publishedAt": "2026-12-24T11:56:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T12:50:02.840+08:00",
+    "fetchedAt": "2026-12-24T13:00:03.412+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T12:50:07.586+08:00",
+      "fetchedAt": "2026-12-24T13:00:07.243+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T12:50:07.594+08:00",
+      "fetchedAt": "2026-12-24T13:00:07.251+08:00",
       "error": null
     }
   }
