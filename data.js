@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T17:30:08.801+08:00",
+  "updatedAt": "2026-12-24T17:40:10.407+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T17:30:08.801+08:00",
+    "fetchedAt": "2026-12-24T17:40:10.407+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "驻日本大使馆发言人就日方公布村田晃大判决结果答记者问",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754213.shtml",
+        "publishedAt": "2026-12-24T17:31:44.000+08:00"
+      },
+      {
+        "title": "中国首型粮食专业化运输船首批13艘船舶建造完成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754206.shtml",
+        "publishedAt": "2026-12-24T17:30:25.000+08:00"
+      },
+      {
+        "title": "何以中国·长城脊梁丨“春风不度”处，汉关正新生",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754212.shtml",
+        "publishedAt": "2026-12-24T17:29:59.000+08:00"
+      },
+      {
+        "title": "12月28日起全国铁路调图 长三角客货列车开行对数将创新高",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754205.shtml",
+        "publishedAt": "2026-12-24T17:26:47.000+08:00"
+      },
+      {
         "title": "新冷空气将致广东部分地区出现0℃以下低温天气",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754198.shtml",
         "publishedAt": "2026-12-24T17:13:18.000+08:00"
-      },
-      {
-        "title": "笔墨不枯燥 吉林大学共创式书法课圈粉学生",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754093.shtml",
-        "publishedAt": "2026-12-24T17:10:52.000+08:00"
-      },
-      {
-        "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754202.shtml",
-        "publishedAt": "2026-12-24T17:07:12.000+08:00"
-      },
-      {
-        "title": "香江观澜：“香港女儿”黎家盈，为香港青年种下新的种子",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10754197.shtml",
-        "publishedAt": "2026-12-24T17:03:52.000+08:00"
-      },
-      {
-        "title": "医学专家：创新药物广泛应用推动中国肿瘤整体治疗水平跃升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754194.shtml",
-        "publishedAt": "2026-12-24T17:03:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T17:30:02.739+08:00",
+    "fetchedAt": "2026-12-24T17:40:02.887+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T17:30:07.478+08:00",
+      "fetchedAt": "2026-12-24T17:40:07.788+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T17:30:07.487+08:00",
+      "fetchedAt": "2026-12-24T17:40:07.796+08:00",
       "error": null
     }
   }
