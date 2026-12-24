@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T23:40:09.021+08:00",
+  "updatedAt": "2026-12-24T23:50:08.691+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.4,
-    "feelsLikeC": 3,
+    "feelsLikeC": 2.9,
     "humidity": 94,
-    "windKph": 15.8,
+    "windKph": 16.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T23:40:09.022+08:00",
+    "observedAt": "2026-12-24T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T23:50:08.691+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
+        "publishedAt": "2026-12-24T23:40:31.000+08:00"
+      },
+      {
+        "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
+        "publishedAt": "2026-12-24T23:37:26.000+08:00"
+      },
+      {
+        "title": "全球媒体聚焦 | 外媒关注中国人工智能加速普及 创新成果惠及更多民众",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754468.shtml",
+        "publishedAt": "2026-12-24T23:34:06.000+08:00"
+      },
       {
         "title": "中柬考古团队首次携手探寻史前文明",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "【好评中国】2026医保账本，装着13.31亿人的踏实与暖意",
         "url": "https://www.chinanews.com.cn/ll/2026/12-24/10754466.shtml",
         "publishedAt": "2026-12-24T23:28:56.000+08:00"
-      },
-      {
-        "title": "【好评中国】中安时评 | 数说2026：从2.6亿款消费品品种看供需双向成就之道",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-24/10754465.shtml",
-        "publishedAt": "2026-12-24T23:26:32.000+08:00"
-      },
-      {
-        "title": "我是家乡代言人丨一城藏山海 一眼越千年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754464.shtml",
-        "publishedAt": "2026-12-24T23:24:08.000+08:00"
-      },
-      {
-        "title": "顺着大河流向海｜江河尽处是潮头——海南自贸港封关一年看海口",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754463.shtml",
-        "publishedAt": "2026-12-24T23:20:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T23:40:02.936+08:00",
+    "fetchedAt": "2026-12-24T23:50:02.868+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T23:40:07.889+08:00",
+      "fetchedAt": "2026-12-24T23:50:07.496+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T23:40:07.896+08:00",
+      "fetchedAt": "2026-12-24T23:50:07.504+08:00",
       "error": null
     }
   }
