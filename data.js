@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T16:00:12.525+08:00",
+  "updatedAt": "2026-12-24T16:10:09.277+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T16:00:12.525+08:00",
+    "fetchedAt": "2026-12-24T16:10:09.277+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "商务部：中国不是欧洲面临问题的制造者，而是解决问题的同路人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754116.shtml",
-        "publishedAt": "2026-12-24T15:53:25.000+08:00"
+        "title": "商务部：明年将进一步优化消费品以旧换新政策实施机制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754136.shtml",
+        "publishedAt": "2026-12-24T16:03:20.000+08:00"
       },
       {
-        "title": "警惕！所谓“经济寒冬论”是流感病毒",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754130.shtml",
-        "publishedAt": "2026-12-24T15:50:05.000+08:00"
+        "title": "我国将开展数据赋能服务业扩能提质行动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754135.shtml",
+        "publishedAt": "2026-12-24T16:02:48.000+08:00"
       },
       {
-        "title": "前十月城镇新增就业超千万 “产业树”长出更多“就业果”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754125.shtml",
-        "publishedAt": "2026-12-24T15:47:21.000+08:00"
+        "title": "从成都到巴黎 一家中国电竞俱乐部何以聚集各国青年？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754101.shtml",
+        "publishedAt": "2026-12-24T16:02:32.000+08:00"
       },
       {
-        "title": "全国绿色食品销售中心开馆 六省区市绿色食品亮相北京",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754102.shtml",
-        "publishedAt": "2026-12-24T15:45:53.000+08:00"
+        "title": "货运量超500万吨 平陆运河交出通航百日答卷",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754134.shtml",
+        "publishedAt": "2026-12-24T16:01:20.000+08:00"
       },
       {
-        "title": "中国外交部：中俄关系坚持不结盟、不对抗、不针对第三方",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754123.shtml",
-        "publishedAt": "2026-12-24T15:45:01.000+08:00"
+        "title": "“小白杨”扎根甘肃的五年",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754092.shtml",
+        "publishedAt": "2026-12-24T16:00:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T16:00:05.281+08:00",
+    "fetchedAt": "2026-12-24T16:10:03.349+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 45,
+          "usedPct": 53,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 23,
+          "usedPct": 24,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T16:00:11.271+08:00",
+      "fetchedAt": "2026-12-24T16:10:07.852+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T16:00:11.278+08:00",
+      "fetchedAt": "2026-12-24T16:10:07.863+08:00",
       "error": null
     }
   }
