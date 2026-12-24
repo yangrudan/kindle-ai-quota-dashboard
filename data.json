@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T14:40:08.907+08:00",
+  "updatedAt": "2026-12-24T14:50:09.929+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.1,
-    "feelsLikeC": 6.1,
-    "humidity": 92,
+    "tempC": 8.2,
+    "feelsLikeC": 6.2,
+    "humidity": 89,
     "windKph": 7.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T14:40:08.908+08:00",
+    "observedAt": "2026-12-24T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T14:50:09.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从制造到研发 外企加码投资浙江拥抱新机遇",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754069.shtml",
-        "publishedAt": "2026-12-24T14:30:12.000+08:00"
+        "title": "西藏偏远又封闭？巴基斯坦记者：假消息！ | 新闻会客厅",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754047.shtml",
+        "publishedAt": "2026-12-24T14:40:51.000+08:00"
       },
       {
-        "title": "云岭动态第六十九期",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754065.shtml",
-        "publishedAt": "2026-12-24T14:26:30.000+08:00"
+        "title": "也门政府军与胡塞武装在塔伊兹省持续激战",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754039.shtml",
+        "publishedAt": "2026-12-24T14:40:13.000+08:00"
       },
       {
-        "title": "广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754066.shtml",
-        "publishedAt": "2026-12-24T14:24:08.000+08:00"
+        "title": "民进长春市委会开展会员企业调研",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754068.shtml",
+        "publishedAt": "2026-12-24T14:38:25.000+08:00"
       },
       {
-        "title": "最新调查显示：超七成韩国赴华游客对中国旅游表示满意",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml",
-        "publishedAt": "2026-12-24T14:21:34.000+08:00"
+        "title": "广西多部门联合拆解销毁海洋“三无”船舶",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754067.shtml",
+        "publishedAt": "2026-12-24T14:38:05.000+08:00"
       },
       {
-        "title": "如何绿色安全生产己二酸？中国团队研发新技术从实验室走向产业化",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754060.shtml",
-        "publishedAt": "2026-12-24T14:18:27.000+08:00"
+        "title": "民建大连市委会赴合肥开展专题调研",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754072.shtml",
+        "publishedAt": "2026-12-24T14:35:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T14:40:03.027+08:00",
+    "fetchedAt": "2026-12-24T14:50:04.107+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T14:40:07.693+08:00",
+      "fetchedAt": "2026-12-24T14:50:08.768+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T14:40:07.702+08:00",
+      "fetchedAt": "2026-12-24T14:50:08.776+08:00",
       "error": null
     }
   }
