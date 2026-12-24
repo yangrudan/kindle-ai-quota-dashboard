@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T13:30:08.871+08:00",
+  "updatedAt": "2026-12-24T13:40:09.813+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-24T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T13:30:08.872+08:00",
+    "fetchedAt": "2026-12-24T13:40:09.813+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "日媒：美军驻留经费日方负担全貌曝光 总额约1.66万亿日元",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754043.shtml",
+        "publishedAt": "2026-12-24T13:38:23.000+08:00"
+      },
+      {
+        "title": "孙颖莎连续五年登顶女单年终世界第一",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
+        "publishedAt": "2026-12-24T13:31:12.000+08:00"
+      },
+      {
+        "title": "宁夏发布寒潮蓝色预警 最低气温将降至-22℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754041.shtml",
+        "publishedAt": "2026-12-24T13:30:24.000+08:00"
+      },
+      {
+        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754040.shtml",
+        "publishedAt": "2026-12-24T13:29:20.000+08:00"
+      },
+      {
         "title": "（年终特稿）2600万个充电枪算出中国能源安全账",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
         "publishedAt": "2026-12-24T13:21:00.000+08:00"
-      },
-      {
-        "title": "巴西外交部谴责美国威胁对古巴动武言论",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml",
-        "publishedAt": "2026-12-24T13:16:41.000+08:00"
-      },
-      {
-        "title": "阿富汗称对巴基斯坦发动报复性空袭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml",
-        "publishedAt": "2026-12-24T13:16:05.000+08:00"
-      },
-      {
-        "title": "朝鲜发布备忘录揭露日本新军国主义危险意图",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754034.shtml",
-        "publishedAt": "2026-12-24T13:15:33.000+08:00"
-      },
-      {
-        "title": "筑墙设卡，暴露霸权焦虑 | 新漫评",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754025.shtml",
-        "publishedAt": "2026-12-24T13:14:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T13:30:03.394+08:00",
+    "fetchedAt": "2026-12-24T13:40:02.873+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 61,
-          "resetAt": "2026-12-24T14:09:28.000+08:00"
+          "resetAt": "2026-12-24T14:09:29.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 13,
-          "resetAt": "2026-12-30T17:08:38.000+08:00"
+          "resetAt": "2026-12-30T17:08:39.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T13:30:07.921+08:00",
+      "fetchedAt": "2026-12-24T13:40:07.996+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T13:30:07.930+08:00",
+      "fetchedAt": "2026-12-24T13:40:08.002+08:00",
       "error": null
     }
   }
