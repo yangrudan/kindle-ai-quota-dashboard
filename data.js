@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T20:30:08.386+08:00",
+  "updatedAt": "2026-12-24T20:40:09.155+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T20:30:08.386+08:00",
+    "fetchedAt": "2026-12-24T20:40:09.155+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问丨高尔基眼中的中国何以拥有跨越时代的分量？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-24/10754348.shtml",
+        "publishedAt": "2026-12-24T20:31:43.000+08:00"
+      },
+      {
+        "title": "中亚媒体新疆行参访团走进塔城 了解当地手风琴文化",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754325.shtml",
+        "publishedAt": "2026-12-24T20:28:57.000+08:00"
+      },
+      {
+        "title": "川菜名厨四川内江秀绝活",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754317.shtml",
+        "publishedAt": "2026-12-24T20:28:05.000+08:00"
+      },
       {
         "title": "第62届国际野生生物摄影年赛获奖作品亮相上海",
         "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754310.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "山东淄博：鲁派内画三代人的“壶中乾坤”",
         "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754302.shtml",
         "publishedAt": "2026-12-24T20:22:52.000+08:00"
-      },
-      {
-        "title": "99 组（件）丝路文物在兰州引观众沉浸式窥见盛唐万象",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754252.shtml",
-        "publishedAt": "2026-12-24T20:22:02.000+08:00"
-      },
-      {
-        "title": "“打起手鼓舞起龙”第三届乌鲁木齐社火展演启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754237.shtml",
-        "publishedAt": "2026-12-24T20:20:52.000+08:00"
-      },
-      {
-        "title": "第五届钟南山青年科技创新奖发布及成果展示活动举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754187.shtml",
-        "publishedAt": "2026-12-24T20:20:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T20:30:03.188+08:00",
+    "fetchedAt": "2026-12-24T20:40:03.384+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T20:30:07.368+08:00",
+      "fetchedAt": "2026-12-24T20:40:07.841+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T20:30:07.376+08:00",
+      "fetchedAt": "2026-12-24T20:40:07.849+08:00",
       "error": null
     }
   }
