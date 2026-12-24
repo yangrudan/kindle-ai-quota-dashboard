@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:00:09.565+08:00",
+  "updatedAt": "2026-12-24T20:10:09.209+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T20:00:09.565+08:00",
+    "fetchedAt": "2026-12-24T20:10:09.209+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "智利国际关系学者：应警惕日本加速军事化",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754350.shtml",
-        "publishedAt": "2026-12-24T19:50:40.000+08:00"
+        "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛怒江站收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754307.shtml",
+        "publishedAt": "2026-12-24T20:02:07.000+08:00"
       },
       {
-        "title": "董军会见沙特国防大臣",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754257.shtml",
-        "publishedAt": "2026-12-24T19:49:44.000+08:00"
+        "title": "新疆博州：“十四五”GDP连跨两个百亿台阶",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754327.shtml",
+        "publishedAt": "2026-12-24T20:01:29.000+08:00"
       },
       {
-        "title": "怒江大峡谷各族少年“飞”出群山",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754326.shtml",
-        "publishedAt": "2026-12-24T19:46:52.000+08:00"
+        "title": "加快实现“病有良医” 深圳将实施“100+30”专科建设计划",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10754316.shtml",
+        "publishedAt": "2026-12-24T20:01:25.000+08:00"
       },
       {
-        "title": "“当干部就应该能吃亏” 报告文学《答卷》聚焦“七一勋章”获得者李连成",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754315.shtml",
-        "publishedAt": "2026-12-24T19:46:20.000+08:00"
+        "title": "上冰场、进雪场 新疆北屯万名中小学生乐享雪假",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754353.shtml",
+        "publishedAt": "2026-12-24T20:00:19.000+08:00"
       },
       {
-        "title": "第十四届洞庭湖国际观鸟节开幕 发布“十四五”越冬候鸟监测成果",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754304.shtml",
-        "publishedAt": "2026-12-24T19:46:12.000+08:00"
+        "title": "（经济观察）中国推出“一揽子”政策包回应民企核心关切",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754351.shtml",
+        "publishedAt": "2026-12-24T19:58:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T20:00:03.658+08:00",
+    "fetchedAt": "2026-12-24T20:10:03.404+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T20:00:08.525+08:00",
+      "fetchedAt": "2026-12-24T20:10:07.785+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T20:00:08.532+08:00",
+      "fetchedAt": "2026-12-24T20:10:07.790+08:00",
       "error": null
     }
   }
