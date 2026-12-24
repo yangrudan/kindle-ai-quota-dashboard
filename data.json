@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T19:20:09.046+08:00",
+  "updatedAt": "2026-12-24T19:30:08.296+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.2,
-    "feelsLikeC": 4.9,
-    "humidity": 96,
-    "windKph": 10.1,
+    "feelsLikeC": 4.7,
+    "humidity": 95,
+    "windKph": 10.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:20:09.046+08:00",
+    "observedAt": "2026-12-24T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T19:30:08.297+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026川菜产业交流及川菜烹饪技能展示交流系列活动在四川内江启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754321.shtml",
-        "publishedAt": "2026-12-24T19:16:58.000+08:00"
+        "title": "厦门深化外汇领域改革释放跨境贸易投融资便利化红利",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754244.shtml",
+        "publishedAt": "2026-12-24T19:20:10.000+08:00"
       },
       {
-        "title": "万开达高速公路五福特长隧道双洞贯通",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754313.shtml",
-        "publishedAt": "2026-12-24T19:16:28.000+08:00"
+        "title": "45亿人次的奔赴，见证流动中国的活力与温度",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754338.shtml",
+        "publishedAt": "2026-12-24T19:18:56.000+08:00"
       },
       {
-        "title": "吉林“发储输用”全链条发力 构建绿色能源产业高地",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754320.shtml",
-        "publishedAt": "2026-12-24T19:15:54.000+08:00"
+        "title": "国家粮食和物资储备局：国内市场粮价波幅小于国际市场",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754258.shtml",
+        "publishedAt": "2026-12-24T19:18:54.000+08:00"
       },
       {
-        "title": "黑龙江开行冰雪环线旅游专列",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754298.shtml",
-        "publishedAt": "2026-12-24T19:15:50.000+08:00"
+        "title": "擦亮“南方黄帝文化标识” 浙江缙云绘就共富新图景",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754293.shtml",
+        "publishedAt": "2026-12-24T19:18:46.000+08:00"
       },
       {
-        "title": "云南力争2030年森林覆盖率达到59.19%",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754295.shtml",
-        "publishedAt": "2026-12-24T19:14:58.000+08:00"
+        "title": "新疆推动优质普惠学前教育资源更多更公平惠及各族儿童",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10754322.shtml",
+        "publishedAt": "2026-12-24T19:17:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:20:03.333+08:00",
+    "fetchedAt": "2026-12-24T19:30:03.124+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:20:07.518+08:00",
+      "fetchedAt": "2026-12-24T19:30:07.204+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T19:20:07.523+08:00",
+      "fetchedAt": "2026-12-24T19:30:07.211+08:00",
       "error": null
     }
   }
