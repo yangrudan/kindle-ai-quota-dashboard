@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T10:00:09.384+08:00",
+  "updatedAt": "2026-12-24T10:10:08.016+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T10:00:09.384+08:00",
+    "fetchedAt": "2026-12-24T10:10:08.016+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "职教报考升温，热度中看变化",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
-        "publishedAt": "2026-12-24T09:54:55.000+08:00"
+        "title": "冬日暖阳走西藏｜“日光城”里“追太阳的人”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753926.shtml",
+        "publishedAt": "2026-12-24T10:02:33.000+08:00"
       },
       {
-        "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
-        "publishedAt": "2026-12-24T09:53:35.000+08:00"
+        "title": "交通运输部再启台湾岛以东海域海上执法",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753959.shtml",
+        "publishedAt": "2026-12-24T10:01:33.000+08:00"
       },
       {
-        "title": "AI时代，教育要跳出单纯的知识传递",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753946.shtml",
-        "publishedAt": "2026-12-24T09:50:16.000+08:00"
+        "title": "“美好安徽智汇行”活动累计对接170多个产学研项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753948.shtml",
+        "publishedAt": "2026-12-24T10:01:21.000+08:00"
       },
       {
-        "title": "美收紧芯片出口管制得不偿失",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-        "publishedAt": "2026-12-24T09:49:12.000+08:00"
+        "title": "青冈“好物”走进大湾区 寒地黑土农产品加速对接粤港澳市场",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10753945.shtml",
+        "publishedAt": "2026-12-24T10:00:21.000+08:00"
       },
       {
-        "title": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
-        "publishedAt": "2026-12-24T09:47:52.000+08:00"
+        "title": "武汉明确六项重点任务 绘就“十五五”生态新图景",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753944.shtml",
+        "publishedAt": "2026-12-24T10:00:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T10:00:03.521+08:00",
+    "fetchedAt": "2026-12-24T10:10:03.224+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 13,
+          "usedPct": 15,
           "resetAt": "2026-12-24T14:09:28.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T10:00:08.091+08:00",
+      "fetchedAt": "2026-12-24T10:10:06.885+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T10:00:08.101+08:00",
+      "fetchedAt": "2026-12-24T10:10:06.895+08:00",
       "error": null
     }
   }
