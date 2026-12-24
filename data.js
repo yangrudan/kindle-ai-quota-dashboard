@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T23:10:08.373+08:00",
+  "updatedAt": "2026-12-24T23:20:09.015+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.4,
     "feelsLikeC": 3.1,
-    "humidity": 95,
-    "windKph": 15.1,
+    "humidity": 94,
+    "windKph": 15.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T23:10:08.373+08:00",
+    "observedAt": "2026-12-24T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T23:20:09.016+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国成功发射遥感五十一号01-03星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754461.shtml",
+        "publishedAt": "2026-12-24T23:07:51.000+08:00"
+      },
+      {
+        "title": "把内需潜力变为发展势能 这些赛道增长可期",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml",
+        "publishedAt": "2026-12-24T23:04:34.000+08:00"
+      },
       {
         "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754452.shtml",
         "publishedAt": "2026-12-24T22:34:48.000+08:00"
-      },
-      {
-        "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-        "publishedAt": "2026-12-24T22:24:14.000+08:00"
-      },
-      {
-        "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
-        "publishedAt": "2026-12-24T22:24:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T23:10:03.228+08:00",
+    "fetchedAt": "2026-12-24T23:20:03.221+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T23:10:07.314+08:00",
+      "fetchedAt": "2026-12-24T23:20:07.947+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T23:10:07.320+08:00",
+      "fetchedAt": "2026-12-24T23:20:07.953+08:00",
       "error": null
     }
   }
