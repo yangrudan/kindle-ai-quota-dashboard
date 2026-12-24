@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T13:50:07.093+08:00",
+  "updatedAt": "2026-12-24T14:00:11.919+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.8,
-    "feelsLikeC": 5.8,
+    "feelsLikeC": 5.9,
     "humidity": 94,
-    "windKph": 8.1,
+    "windKph": 7.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T13:50:07.093+08:00",
+    "observedAt": "2026-12-24T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T14:00:11.919+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "我国今年实施城市更新项目近4.8万个",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754049.shtml",
+        "publishedAt": "2026-12-24T13:52:00.000+08:00"
+      },
       {
         "title": "广西为林木种质资源装上“数字大脑”",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-24/10754046.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "孙颖莎连续五年登顶女单年终世界第一",
         "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754042.shtml",
         "publishedAt": "2026-12-24T13:31:12.000+08:00"
-      },
-      {
-        "title": "宁夏发布寒潮蓝色预警 最低气温将降至-22℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754041.shtml",
-        "publishedAt": "2026-12-24T13:30:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T13:50:02.700+08:00",
+    "fetchedAt": "2026-12-24T14:00:02.650+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 61,
+          "usedPct": 73,
           "resetAt": "2026-12-24T14:09:28.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 13,
+          "usedPct": 14,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T13:50:05.925+08:00",
+      "fetchedAt": "2026-12-24T14:00:10.899+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T13:50:05.933+08:00",
+      "fetchedAt": "2026-12-24T14:00:10.908+08:00",
       "error": null
     }
   }
