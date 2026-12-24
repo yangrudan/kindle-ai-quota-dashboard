@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T17:10:08.477+08:00",
+  "updatedAt": "2026-12-24T17:20:08.674+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.7,
     "feelsLikeC": 5.8,
-    "humidity": 92,
+    "humidity": 93,
     "windKph": 6.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T17:10:08.477+08:00",
+    "observedAt": "2026-12-24T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T17:20:08.674+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新冷空气将致广东部分地区出现0℃以下低温天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754198.shtml",
+        "publishedAt": "2026-12-24T17:13:18.000+08:00"
+      },
+      {
+        "title": "笔墨不枯燥 吉林大学共创式书法课圈粉学生",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754093.shtml",
+        "publishedAt": "2026-12-24T17:10:52.000+08:00"
+      },
+      {
+        "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754202.shtml",
+        "publishedAt": "2026-12-24T17:07:12.000+08:00"
+      },
       {
         "title": "香江观澜：“香港女儿”黎家盈，为香港青年种下新的种子",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-24/10754197.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "医学专家：创新药物广泛应用推动中国肿瘤整体治疗水平跃升",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754194.shtml",
         "publishedAt": "2026-12-24T17:03:48.000+08:00"
-      },
-      {
-        "title": "维森特·索托宣誓就任菲律宾第16任副总统",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754176.shtml",
-        "publishedAt": "2026-12-24T17:03:48.000+08:00"
-      },
-      {
-        "title": "银川数字经济积蓄发展新动能 规上企业151家",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754193.shtml",
-        "publishedAt": "2026-12-24T17:02:42.000+08:00"
-      },
-      {
-        "title": "北京向民间资本推介102个项目 总投资超1080亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754192.shtml",
-        "publishedAt": "2026-12-24T17:02:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T17:10:03.191+08:00",
+    "fetchedAt": "2026-12-24T17:20:03.372+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T17:10:07.165+08:00",
+      "fetchedAt": "2026-12-24T17:20:07.581+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T17:10:07.175+08:00",
+      "fetchedAt": "2026-12-24T17:20:07.589+08:00",
       "error": null
     }
   }
