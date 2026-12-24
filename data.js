@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T19:00:08.506+08:00",
+  "updatedAt": "2026-12-24T19:10:09.051+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:00:08.506+08:00",
+    "fetchedAt": "2026-12-24T19:10:09.051+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "山东企业研发盲人助理机器人：无需扫图即可自主引路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754266.shtml",
-        "publishedAt": "2026-12-24T18:57:07.000+08:00"
+        "title": "中新网评：员工自掏腰包凑单，撑不起品牌真正增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754290.shtml",
+        "publishedAt": "2026-12-24T19:06:41.000+08:00"
       },
       {
-        "title": "重庆发布营商环境发展报告 企业群众办事环节平均减少71.9%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754249.shtml",
-        "publishedAt": "2026-12-24T18:56:59.000+08:00"
+        "title": "中国成品油价迎年内“第八降” 2026年调价收官",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754261.shtml",
+        "publishedAt": "2026-12-24T19:06:01.000+08:00"
       },
       {
-        "title": "浙江南湖：主理人空间画好“同心圆”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754253.shtml",
-        "publishedAt": "2026-12-24T18:55:31.000+08:00"
+        "title": "2027年中央企业将进一步深化战略性专业化重组整合",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754262.shtml",
+        "publishedAt": "2026-12-24T19:05:17.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）画笔生金 吉林桦甸农民画赋能乡村振兴",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754251.shtml",
-        "publishedAt": "2026-12-24T18:55:25.000+08:00"
+        "title": "新疆国际医疗中心（新疆国际医院）正式开业 采用智能化综合物流传输系统",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754246.shtml",
+        "publishedAt": "2026-12-24T19:03:47.000+08:00"
       },
       {
-        "title": "北京南中轴博物馆群一期公共空间启动建设",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754229.shtml",
-        "publishedAt": "2026-12-24T18:54:39.000+08:00"
+        "title": "杭州机场西垂滑正式启用 航班滑行将缩短3分钟",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754250.shtml",
+        "publishedAt": "2026-12-24T19:02:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:00:03.001+08:00",
+    "fetchedAt": "2026-12-24T19:10:03.535+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:00:07.241+08:00",
+      "fetchedAt": "2026-12-24T19:10:08.008+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T19:00:07.246+08:00",
+      "fetchedAt": "2026-12-24T19:10:08.013+08:00",
       "error": null
     }
   }
