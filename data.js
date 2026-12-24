@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T21:00:09.337+08:00",
+  "updatedAt": "2026-12-24T21:10:08.876+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T21:00:09.337+08:00",
+    "fetchedAt": "2026-12-24T21:10:08.876+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "总书记的人民情怀 | “以高品质生态环境支撑高质量发展”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754354.shtml",
+        "publishedAt": "2026-12-24T20:58:48.000+08:00"
+      },
+      {
+        "title": "天天学习｜大食物观 让中国餐桌更丰盛",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754361.shtml",
+        "publishedAt": "2026-12-24T20:54:34.000+08:00"
+      },
       {
         "title": "巴西就1964年军政府时期迫害9名中国公民正式道歉",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754362.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "河南“十五五”将新增灌溉面积384万亩",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754358.shtml",
         "publishedAt": "2026-12-24T20:48:52.000+08:00"
-      },
-      {
-        "title": "2027年度中国载人航天飞行任务公布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754331.shtml",
-        "publishedAt": "2026-12-24T20:47:08.000+08:00"
-      },
-      {
-        "title": "中国七部门发文：以统一规范柔性执法稳定企业经营预期",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754330.shtml",
-        "publishedAt": "2026-12-24T20:46:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T21:00:03.439+08:00",
+    "fetchedAt": "2026-12-24T21:10:02.621+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 14,
+          "usedPct": 25,
           "resetAt": "2026-12-25T00:15:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 33,
+          "usedPct": 35,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T21:00:07.356+08:00",
+      "fetchedAt": "2026-12-24T21:10:07.756+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T21:00:07.365+08:00",
+      "fetchedAt": "2026-12-24T21:10:07.760+08:00",
       "error": null
     }
   }
