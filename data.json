@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:30:12.725+08:00",
+  "updatedAt": "2026-12-24T10:40:08.164+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T10:30:12.725+08:00",
+    "fetchedAt": "2026-12-24T10:40:08.164+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年，世界都在流行什么词？全球年度字词盘点来了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753977.shtml",
-        "publishedAt": "2026-12-24T10:20:38.000+08:00"
+        "title": "3.4万亿元、2000亿件、2.6亿款，这组数据太提气！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753976.shtml",
+        "publishedAt": "2026-12-24T10:27:49.000+08:00"
       },
       {
-        "title": "商务部：1-11月我国企业在共建“一带一路”国家非金融类直接投资2243.6亿元人民币",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-24/10753967.shtml",
-        "publishedAt": "2026-12-24T10:19:32.000+08:00"
+        "title": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
+        "publishedAt": "2026-12-24T10:25:55.000+08:00"
       },
       {
-        "title": "【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神落地落实",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753964.shtml",
-        "publishedAt": "2026-12-24T10:18:54.000+08:00"
+        "title": "商务部：1-11月我国企业共向境外派出各类劳务人员46万人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753971.shtml",
+        "publishedAt": "2026-12-24T10:22:21.000+08:00"
       },
       {
-        "title": "人工智能与就业，不是非此即彼的选择题",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-24/10753969.shtml",
-        "publishedAt": "2026-12-24T10:17:30.000+08:00"
+        "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753981.shtml",
+        "publishedAt": "2026-12-24T10:22:01.000+08:00"
       },
       {
-        "title": "多地省委书记把同一件事摆上案头",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753966.shtml",
-        "publishedAt": "2026-12-24T10:15:54.000+08:00"
+        "title": "年终报道｜词说·我们的2026",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753972.shtml",
+        "publishedAt": "2026-12-24T10:21:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T10:30:03.010+08:00",
+    "fetchedAt": "2026-12-24T10:40:02.776+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 29,
+          "usedPct": 38,
           "resetAt": "2026-12-24T14:09:28.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 8,
+          "usedPct": 9,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T10:30:11.539+08:00",
+      "fetchedAt": "2026-12-24T10:40:06.582+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T10:30:11.549+08:00",
+      "fetchedAt": "2026-12-24T10:40:06.588+08:00",
       "error": null
     }
   }
