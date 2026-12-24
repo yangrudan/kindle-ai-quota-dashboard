@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T08:30:08.189+08:00",
+  "updatedAt": "2026-12-24T08:40:09.477+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 6.3,
-    "feelsLikeC": 4.6,
+    "feelsLikeC": 4.5,
     "humidity": 92,
-    "windKph": 3.1,
+    "windKph": 4,
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-24T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T08:30:08.189+08:00",
+    "fetchedAt": "2026-12-24T08:40:09.478+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753885.shtml",
+        "publishedAt": "2026-12-24T08:34:36.000+08:00"
+      },
+      {
+        "title": "善待求职者也是长期投资",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753884.shtml",
+        "publishedAt": "2026-12-24T08:29:29.000+08:00"
+      },
       {
         "title": "补贴退潮后，词元生意怎么做",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753883.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "山西新绛化工厂有二次爆炸风险 当地已转移千人 救援进行中",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753879.shtml",
         "publishedAt": "2026-12-24T08:22:07.000+08:00"
-      },
-      {
-        "title": "寒潮发力！中东部气温将陆续降至低点 南方有大范围阴雨",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753878.shtml",
-        "publishedAt": "2026-12-24T08:19:41.000+08:00"
-      },
-      {
-        "title": "美国第三季度经济增速终值保持在4.3%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753872.shtml",
-        "publishedAt": "2026-12-24T08:17:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T08:30:02.933+08:00",
+    "fetchedAt": "2026-12-24T08:40:03.638+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T13:30:08.000+08:00"
+          "resetAt": "2026-12-24T13:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T08:30:07.073+08:00",
+      "fetchedAt": "2026-12-24T08:40:08.521+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T08:30:07.082+08:00",
+      "fetchedAt": "2026-12-24T08:40:08.529+08:00",
       "error": null
     }
   }
