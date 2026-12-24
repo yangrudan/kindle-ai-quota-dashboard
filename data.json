@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T15:50:09.366+08:00",
+  "updatedAt": "2026-12-24T16:00:12.525+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8,
+    "tempC": 7.9,
     "feelsLikeC": 6.3,
     "humidity": 90,
-    "windKph": 4.8,
+    "windKph": 4.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T15:50:09.366+08:00",
+    "observedAt": "2026-12-24T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T16:00:12.525+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "商务部：中国不是欧洲面临问题的制造者，而是解决问题的同路人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754116.shtml",
+        "publishedAt": "2026-12-24T15:53:25.000+08:00"
+      },
+      {
+        "title": "警惕！所谓“经济寒冬论”是流感病毒",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754130.shtml",
+        "publishedAt": "2026-12-24T15:50:05.000+08:00"
+      },
+      {
+        "title": "前十月城镇新增就业超千万 “产业树”长出更多“就业果”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754125.shtml",
+        "publishedAt": "2026-12-24T15:47:21.000+08:00"
+      },
       {
         "title": "全国绿色食品销售中心开馆 六省区市绿色食品亮相北京",
         "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754102.shtml",
@@ -28,24 +43,9 @@
         "title": "中国外交部：中俄关系坚持不结盟、不对抗、不针对第三方",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754123.shtml",
         "publishedAt": "2026-12-24T15:45:01.000+08:00"
-      },
-      {
-        "title": "请记住，“平安夜”是这么来的！",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754121.shtml",
-        "publishedAt": "2026-12-24T15:41:27.000+08:00"
-      },
-      {
-        "title": "报道称在伊朗无人机中发现的芯片与中国有关 中方：反对没有根据的恶意关联",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754120.shtml",
-        "publishedAt": "2026-12-24T15:40:22.000+08:00"
-      },
-      {
-        "title": "十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754118.shtml",
-        "publishedAt": "2026-12-24T15:39:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T15:50:03.199+08:00",
+    "fetchedAt": "2026-12-24T16:00:05.281+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 44,
+          "usedPct": 45,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 22,
+          "usedPct": 23,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T15:50:07.778+08:00",
+      "fetchedAt": "2026-12-24T16:00:11.271+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T15:50:07.782+08:00",
+      "fetchedAt": "2026-12-24T16:00:11.278+08:00",
       "error": null
     }
   }
