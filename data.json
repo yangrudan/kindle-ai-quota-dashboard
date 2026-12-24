@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T15:40:09.439+08:00",
+  "updatedAt": "2026-12-24T15:50:09.366+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.2,
-    "feelsLikeC": 6.2,
-    "humidity": 88,
-    "windKph": 7,
+    "tempC": 8,
+    "feelsLikeC": 6.3,
+    "humidity": 90,
+    "windKph": 4.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T15:40:09.439+08:00",
+    "observedAt": "2026-12-24T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T15:50:09.366+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "招标投标法修订草案将二审 拟防范拖欠企业账款",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754111.shtml",
-        "publishedAt": "2026-12-24T15:33:00.000+08:00"
+        "title": "全国绿色食品销售中心开馆 六省区市绿色食品亮相北京",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754102.shtml",
+        "publishedAt": "2026-12-24T15:45:53.000+08:00"
       },
       {
-        "title": "2026台湾青年京津冀冰雪季活动在北京开幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754096.shtml",
-        "publishedAt": "2026-12-24T15:30:54.000+08:00"
+        "title": "中国外交部：中俄关系坚持不结盟、不对抗、不针对第三方",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754123.shtml",
+        "publishedAt": "2026-12-24T15:45:01.000+08:00"
       },
       {
-        "title": "国家医保局：2027年1月1日后回输CAR-T即可报销",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754109.shtml",
-        "publishedAt": "2026-12-24T15:30:50.000+08:00"
+        "title": "请记住，“平安夜”是这么来的！",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754121.shtml",
+        "publishedAt": "2026-12-24T15:41:27.000+08:00"
       },
       {
-        "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁 中方对判决强烈不满",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754108.shtml",
-        "publishedAt": "2026-12-24T15:30:42.000+08:00"
+        "title": "报道称在伊朗无人机中发现的芯片与中国有关 中方：反对没有根据的恶意关联",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754120.shtml",
+        "publishedAt": "2026-12-24T15:40:22.000+08:00"
       },
       {
-        "title": "外交部：欢迎南非重返二十国集团合作并继续发挥建设性作用",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754107.shtml",
-        "publishedAt": "2026-12-24T15:30:00.000+08:00"
+        "title": "十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754118.shtml",
+        "publishedAt": "2026-12-24T15:39:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T15:40:03.044+08:00",
+    "fetchedAt": "2026-12-24T15:50:03.199+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 36,
+          "usedPct": 44,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 21,
+          "usedPct": 22,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T15:40:07.837+08:00",
+      "fetchedAt": "2026-12-24T15:50:07.778+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T15:40:07.842+08:00",
+      "fetchedAt": "2026-12-24T15:50:07.782+08:00",
       "error": null
     }
   }
