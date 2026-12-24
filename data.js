@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T07:50:07.867+08:00",
+  "updatedAt": "2026-12-24T08:00:07.915+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6,
-    "feelsLikeC": 4.4,
+    "tempC": 6.1,
+    "feelsLikeC": 4.5,
     "humidity": 94,
-    "windKph": 2.8,
+    "windKph": 3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-24T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T07:50:07.868+08:00",
+    "observedAt": "2026-12-24T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T08:00:07.916+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "感冒药和退烧药别盲目同服 流感出现这3个信号快就医",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-24/10753868.shtml",
+        "publishedAt": "2026-12-24T07:54:35.000+08:00"
+      },
+      {
+        "title": "CAR-T医疗服务费用纳入医保，意味着什么？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml",
+        "publishedAt": "2026-12-24T07:53:37.000+08:00"
+      },
+      {
+        "title": "转正前被通知“加时考察” 劳动者有权对延长试用期说不",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml",
+        "publishedAt": "2026-12-24T07:47:47.000+08:00"
+      },
+      {
+        "title": "全国公物仓应用服务平台累计盘活资产64.6万件次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753865.shtml",
+        "publishedAt": "2026-12-24T07:45:47.000+08:00"
+      },
+      {
         "title": "大风蓝色预警：10省区市部分地区有大风 局地阵风可达10级以上",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753864.shtml",
         "publishedAt": "2026-12-24T07:43:47.000+08:00"
-      },
-      {
-        "title": "寒潮蓝色预警：东北华北江南等地降温8至10℃ 局地降幅超14℃",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753863.shtml",
-        "publishedAt": "2026-12-24T07:41:47.000+08:00"
-      },
-      {
-        "title": "事关你的钱袋子！快到年底了，这些事没做的抓紧",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753862.shtml",
-        "publishedAt": "2026-12-24T07:38:44.000+08:00"
-      },
-      {
-        "title": "高架飙车189km/h？一男子AI合成视频博流量被查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753861.shtml",
-        "publishedAt": "2026-12-24T07:35:20.000+08:00"
-      },
-      {
-        "title": "北京今天有弱降雪气温下降 明后天将全天冰冻",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753860.shtml",
-        "publishedAt": "2026-12-24T07:33:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T07:50:02.764+08:00",
+    "fetchedAt": "2026-12-24T08:00:02.849+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T12:50:07.000+08:00"
+          "resetAt": "2026-12-24T13:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T07:50:06.694+08:00",
+      "fetchedAt": "2026-12-24T08:00:06.872+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T07:50:06.703+08:00",
+      "fetchedAt": "2026-12-24T08:00:06.879+08:00",
       "error": null
     }
   }
