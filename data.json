@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:30:08.820+08:00",
+  "updatedAt": "2026-12-25T07:40:10.077+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T07:30:08.820+08:00",
+    "fetchedAt": "2026-12-25T07:40:10.077+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "12月25日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-25/10754479.shtml",
-        "publishedAt": "2026-12-25T06:41:53.000+08:00"
+        "title": "当电力装备遇上算力浪潮 如何把传统优势转化为“新动能”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754485.shtml",
+        "publishedAt": "2026-12-25T07:34:06.000+08:00"
       },
       {
-        "title": "2026，教育直面重构",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
-        "publishedAt": "2026-12-25T06:30:52.000+08:00"
+        "title": "中国成功发射遥感五十一号01-03星",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-25/1214829.shtml",
+        "publishedAt": "2026-12-25T07:32:37.000+08:00"
       },
       {
-        "title": "先合规再上路，骑手用车如何兼顾速度与安全？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754477.shtml",
-        "publishedAt": "2026-12-25T06:25:40.000+08:00"
+        "title": "北京今明天将全天冰冻最低气温-11℃ 北风劲吹阵风可达七级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754483.shtml",
+        "publishedAt": "2026-12-25T07:31:24.000+08:00"
       },
       {
-        "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
-        "publishedAt": "2026-12-25T06:20:58.000+08:00"
+        "title": "刑事诉讼法修正草案、托育服务法草案将二审 这些修改值得关注",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754482.shtml",
+        "publishedAt": "2026-12-25T07:29:08.000+08:00"
       },
       {
-        "title": "秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754475.shtml",
-        "publishedAt": "2026-12-25T06:19:08.000+08:00"
+        "title": "涉水利、交通等多领域 一系列重大工程项目迎关键节点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754481.shtml",
+        "publishedAt": "2026-12-25T07:26:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T07:30:02.653+08:00",
+    "fetchedAt": "2026-12-25T07:40:03.676+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-25T12:30:08.000+08:00"
+          "resetAt": "2026-12-25T12:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T07:30:07.272+08:00",
+      "fetchedAt": "2026-12-25T07:40:09.059+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T07:30:07.281+08:00",
+      "fetchedAt": "2026-12-25T07:40:09.065+08:00",
       "error": null
     }
   }
