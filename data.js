@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T00:00:10.584+08:00",
+  "updatedAt": "2026-12-25T00:10:10.426+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T00:00:10.585+08:00",
+    "fetchedAt": "2026-12-25T00:10:10.426+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国成功发射遥感五十一号01-03星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
+        "publishedAt": "2026-12-25T00:03:04.000+08:00"
+      },
       {
         "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中柬考古团队首次携手探寻史前文明",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754467.shtml",
         "publishedAt": "2026-12-24T23:30:32.000+08:00"
-      },
-      {
-        "title": "【好评中国】2026医保账本，装着13.31亿人的踏实与暖意",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-24/10754466.shtml",
-        "publishedAt": "2026-12-24T23:28:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T00:00:03.458+08:00",
+    "fetchedAt": "2026-12-25T00:10:03.672+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T00:00:09.514+08:00",
+      "fetchedAt": "2026-12-25T00:10:09.046+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T00:00:09.520+08:00",
+      "fetchedAt": "2026-12-25T00:10:09.053+08:00",
       "error": null
     }
   }
