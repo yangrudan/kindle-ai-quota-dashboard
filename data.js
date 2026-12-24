@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T14:30:08.283+08:00",
+  "updatedAt": "2026-12-24T14:40:08.907+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-24T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T14:30:08.283+08:00",
+    "fetchedAt": "2026-12-24T14:40:08.908+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从制造到研发 外企加码投资浙江拥抱新机遇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754069.shtml",
+        "publishedAt": "2026-12-24T14:30:12.000+08:00"
+      },
+      {
+        "title": "云岭动态第六十九期",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754065.shtml",
+        "publishedAt": "2026-12-24T14:26:30.000+08:00"
+      },
       {
         "title": "广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754066.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "如何绿色安全生产己二酸？中国团队研发新技术从实验室走向产业化",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754060.shtml",
         "publishedAt": "2026-12-24T14:18:27.000+08:00"
-      },
-      {
-        "title": "《辽宁省未成年人保护条例》2027年2月1日起施行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754055.shtml",
-        "publishedAt": "2026-12-24T14:17:47.000+08:00"
-      },
-      {
-        "title": "惠州LNG接收站二期项目主体工程全面动工",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754056.shtml",
-        "publishedAt": "2026-12-24T14:16:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T14:30:02.526+08:00",
+    "fetchedAt": "2026-12-24T14:40:03.027+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T14:30:07.167+08:00",
+      "fetchedAt": "2026-12-24T14:40:07.693+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T14:30:07.177+08:00",
+      "fetchedAt": "2026-12-24T14:40:07.702+08:00",
       "error": null
     }
   }
