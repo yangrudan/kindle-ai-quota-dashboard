@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T22:00:08.118+08:00",
+  "updatedAt": "2026-12-24T22:10:08.845+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T22:00:08.119+08:00",
+    "fetchedAt": "2026-12-24T22:10:08.845+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "百余个艺术品牌汇聚 第12届BIGGER艺术节（重庆站）启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754372.shtml",
-        "publishedAt": "2026-12-24T21:54:36.000+08:00"
+        "title": "50台机器人“入职”重庆解放碑商场",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754387.shtml",
+        "publishedAt": "2026-12-24T22:04:59.000+08:00"
       },
       {
-        "title": "到2030年湖南国土空间格局更加优化 自然资源现代化治理体系基本建成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754371.shtml",
-        "publishedAt": "2026-12-24T21:54:10.000+08:00"
+        "title": "广州当前“入冬失败” 气象学上仍然是秋季",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754383.shtml",
+        "publishedAt": "2026-12-24T22:04:49.000+08:00"
       },
       {
-        "title": "5位“中国好人”代表在国新办与中外记者见面交流",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754430.shtml",
-        "publishedAt": "2026-12-24T21:53:56.000+08:00"
+        "title": "海南“六水共治”五年收官：劣Ⅴ类断面清零，城市黑臭水体消除",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754382.shtml",
+        "publishedAt": "2026-12-24T22:04:45.000+08:00"
       },
       {
-        "title": "当代陶瓷与纸本艺术展开幕 呈现林学明跨媒介艺术探索",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754370.shtml",
-        "publishedAt": "2026-12-24T21:53:16.000+08:00"
+        "title": "天津加快打造国家种业自主创新策源地 多类优势种源辐射全国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754378.shtml",
+        "publishedAt": "2026-12-24T22:03:45.000+08:00"
       },
       {
-        "title": "12月24日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-24/10754438.shtml",
-        "publishedAt": "2026-12-24T21:53:06.000+08:00"
+        "title": "我国首部循环金融认定标准在穗发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754434.shtml",
+        "publishedAt": "2026-12-24T22:03:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T22:00:02.451+08:00",
+    "fetchedAt": "2026-12-24T22:10:02.467+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 48,
+          "usedPct": 60,
           "resetAt": "2026-12-25T00:15:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 39,
+          "usedPct": 41,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T22:00:07.045+08:00",
+      "fetchedAt": "2026-12-24T22:10:07.938+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T22:00:07.052+08:00",
+      "fetchedAt": "2026-12-24T22:10:07.942+08:00",
       "error": null
     }
   }
