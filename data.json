@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T10:40:08.164+08:00",
+  "updatedAt": "2026-12-24T10:50:09.308+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.8,
-    "feelsLikeC": 4.7,
+    "tempC": 6.9,
+    "feelsLikeC": 5,
     "humidity": 93,
-    "windKph": 6.9,
+    "windKph": 6.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T10:40:08.164+08:00",
+    "observedAt": "2026-12-24T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T10:50:09.308+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "3.4万亿元、2000亿件、2.6亿款，这组数据太提气！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753976.shtml",
-        "publishedAt": "2026-12-24T10:27:49.000+08:00"
+        "title": "秘鲁泥石流冲击公路造成54人死亡 现场车辆倾翻泥浆遍地",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214767.shtml",
+        "publishedAt": "2026-12-24T10:39:56.000+08:00"
       },
       {
-        "title": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-        "publishedAt": "2026-12-24T10:25:55.000+08:00"
+        "title": "国家消防救援局披露：太原“11·8”重大火灾暴露多业态管理乱象",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753998.shtml",
+        "publishedAt": "2026-12-24T10:36:37.000+08:00"
       },
       {
-        "title": "商务部：1-11月我国企业共向境外派出各类劳务人员46万人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753971.shtml",
-        "publishedAt": "2026-12-24T10:22:21.000+08:00"
+        "title": "中国商务部发布《2026年美国履行世贸组织规则义务情况报告》",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753991.shtml",
+        "publishedAt": "2026-12-24T10:35:35.000+08:00"
       },
       {
-        "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753981.shtml",
-        "publishedAt": "2026-12-24T10:22:01.000+08:00"
+        "title": "时隔24年再扩军，NBA第31支球队为何落户拉斯维加斯？",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
+        "publishedAt": "2026-12-24T10:33:49.000+08:00"
       },
       {
-        "title": "年终报道｜词说·我们的2026",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753972.shtml",
-        "publishedAt": "2026-12-24T10:21:30.000+08:00"
+        "title": "“等等党”等了一年，却等来“涨”声一片",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753994.shtml",
+        "publishedAt": "2026-12-24T10:33:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T10:40:02.776+08:00",
+    "fetchedAt": "2026-12-24T10:50:03.974+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 38,
+          "usedPct": 48,
           "resetAt": "2026-12-24T14:09:28.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 9,
+          "usedPct": 10,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T10:40:06.582+08:00",
+      "fetchedAt": "2026-12-24T10:50:08.065+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T10:40:06.588+08:00",
+      "fetchedAt": "2026-12-24T10:50:08.074+08:00",
       "error": null
     }
   }
