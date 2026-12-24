@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T17:40:10.407+08:00",
+  "updatedAt": "2026-12-24T17:50:08.208+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.6,
-    "feelsLikeC": 5.8,
-    "humidity": 93,
-    "windKph": 6.8,
+    "tempC": 7.5,
+    "feelsLikeC": 5.7,
+    "humidity": 94,
+    "windKph": 6.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T17:40:10.407+08:00",
+    "observedAt": "2026-12-24T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T17:50:08.208+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "驻日本大使馆发言人就日方公布村田晃大判决结果答记者问",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754213.shtml",
-        "publishedAt": "2026-12-24T17:31:44.000+08:00"
+        "title": "筑巢引凤栖 “红石榴”下聚英才",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754224.shtml",
+        "publishedAt": "2026-12-24T17:42:46.000+08:00"
       },
       {
-        "title": "中国首型粮食专业化运输船首批13艘船舶建造完成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754206.shtml",
-        "publishedAt": "2026-12-24T17:30:25.000+08:00"
+        "title": "把“一家亲”的故事，讲给更多人听",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754221.shtml",
+        "publishedAt": "2026-12-24T17:42:14.000+08:00"
       },
       {
-        "title": "何以中国·长城脊梁丨“春风不度”处，汉关正新生",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754212.shtml",
-        "publishedAt": "2026-12-24T17:29:59.000+08:00"
+        "title": "连环画中的统战历史",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754219.shtml",
+        "publishedAt": "2026-12-24T17:40:38.000+08:00"
       },
       {
-        "title": "12月28日起全国铁路调图 长三角客货列车开行对数将创新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754205.shtml",
-        "publishedAt": "2026-12-24T17:26:47.000+08:00"
+        "title": "明年中国将进一步优化消费品以旧换新政策实施机制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754207.shtml",
+        "publishedAt": "2026-12-24T17:39:58.000+08:00"
       },
       {
-        "title": "新冷空气将致广东部分地区出现0℃以下低温天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754198.shtml",
-        "publishedAt": "2026-12-24T17:13:18.000+08:00"
+        "title": "比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml",
+        "publishedAt": "2026-12-24T17:38:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T17:40:02.887+08:00",
+    "fetchedAt": "2026-12-24T17:50:03.194+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T17:40:07.788+08:00",
+      "fetchedAt": "2026-12-24T17:50:07.137+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T17:40:07.796+08:00",
+      "fetchedAt": "2026-12-24T17:50:07.141+08:00",
       "error": null
     }
   }
