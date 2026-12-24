@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T06:30:18.689+08:00",
+  "updatedAt": "2026-12-25T06:40:08.520+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5.7,
     "feelsLikeC": 2,
     "humidity": 90,
-    "windKph": 15.8,
+    "windKph": 15.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T06:30:18.689+08:00",
+    "observedAt": "2026-12-25T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T06:40:08.521+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026，教育直面重构",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754478.shtml",
+        "publishedAt": "2026-12-25T06:30:52.000+08:00"
+      },
       {
         "title": "先合规再上路，骑手用车如何兼顾速度与安全？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754477.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "情绪消费如何撬动大市场？记者多地探访",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
         "publishedAt": "2026-12-25T06:16:03.000+08:00"
-      },
-      {
-        "title": "美国30年期贷款利率升至7.21%",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
-        "publishedAt": "2026-12-25T05:56:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T06:30:12.764+08:00",
+    "fetchedAt": "2026-12-25T06:40:02.789+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-25T11:30:18.000+08:00"
+          "resetAt": "2026-12-25T11:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T06:30:17.606+08:00",
+      "fetchedAt": "2026-12-25T06:40:06.731+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T06:30:17.613+08:00",
+      "fetchedAt": "2026-12-25T06:40:06.739+08:00",
       "error": null
     }
   }
