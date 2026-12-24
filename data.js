@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T14:10:09.037+08:00",
+  "updatedAt": "2026-12-24T14:20:08.840+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.8,
-    "feelsLikeC": 5.9,
-    "humidity": 94,
-    "windKph": 7.7,
+    "tempC": 7.9,
+    "feelsLikeC": 6,
+    "humidity": 93,
+    "windKph": 7.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T14:10:09.037+08:00",
+    "observedAt": "2026-12-24T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T14:20:08.840+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中央企业资产总额首次突破百万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754052.shtml",
-        "publishedAt": "2026-12-24T14:02:50.000+08:00"
+        "title": "如何绿色安全生产己二酸？中国团队研发新技术从实验室走向产业化",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754060.shtml",
+        "publishedAt": "2026-12-24T14:18:27.000+08:00"
       },
       {
-        "title": "AI味儿，到底是什么味儿？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754051.shtml",
-        "publishedAt": "2026-12-24T13:59:36.000+08:00"
+        "title": "《辽宁省未成年人保护条例》2027年2月1日起施行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754055.shtml",
+        "publishedAt": "2026-12-24T14:17:47.000+08:00"
       },
       {
-        "title": "（年终特稿）中国重塑长江航运格局",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754048.shtml",
-        "publishedAt": "2026-12-24T13:54:16.000+08:00"
+        "title": "惠州LNG接收站二期项目主体工程全面动工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754056.shtml",
+        "publishedAt": "2026-12-24T14:16:57.000+08:00"
       },
       {
-        "title": "用AI写总结，是偷懒还是提效？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754050.shtml",
-        "publishedAt": "2026-12-24T13:54:06.000+08:00"
+        "title": "广州南北快速通道迎新节点 沙湾水道特大桥主墩开钻",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754054.shtml",
+        "publishedAt": "2026-12-24T14:16:41.000+08:00"
       },
       {
-        "title": "我国今年实施城市更新项目近4.8万个",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754049.shtml",
-        "publishedAt": "2026-12-24T13:52:00.000+08:00"
+        "title": "特朗普：俄乌圣诞停火已生效 期待双方全面履行承诺",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml",
+        "publishedAt": "2026-12-24T14:15:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T14:10:03.399+08:00",
+    "fetchedAt": "2026-12-24T14:20:02.719+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-24T19:10:09.000+08:00"
+          "usedPct": 9,
+          "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 16,
+          "usedPct": 17,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T14:10:07.925+08:00",
+      "fetchedAt": "2026-12-24T14:20:07.448+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T14:10:07.934+08:00",
+      "fetchedAt": "2026-12-24T14:20:07.458+08:00",
       "error": null
     }
   }
