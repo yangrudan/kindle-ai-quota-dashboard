@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T19:30:08.296+08:00",
+  "updatedAt": "2026-12-24T19:40:08.684+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T19:30:08.297+08:00",
+    "fetchedAt": "2026-12-24T19:40:08.685+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "厦门深化外汇领域改革释放跨境贸易投融资便利化红利",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754244.shtml",
-        "publishedAt": "2026-12-24T19:20:10.000+08:00"
+        "title": "建好资源“一本账” 江西绘就赣鄱生态治理新图景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754314.shtml",
+        "publishedAt": "2026-12-24T19:32:35.000+08:00"
       },
       {
-        "title": "45亿人次的奔赴，见证流动中国的活力与温度",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754338.shtml",
-        "publishedAt": "2026-12-24T19:18:56.000+08:00"
+        "title": "从季节限定到全年供应 云南人工培育见手青落地成链",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754312.shtml",
+        "publishedAt": "2026-12-24T19:32:29.000+08:00"
       },
       {
-        "title": "国家粮食和物资储备局：国内市场粮价波幅小于国际市场",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754258.shtml",
-        "publishedAt": "2026-12-24T19:18:54.000+08:00"
+        "title": "绍台两岸书画联展：百余件精品再聚“书法之乡”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754306.shtml",
+        "publishedAt": "2026-12-24T19:31:55.000+08:00"
       },
       {
-        "title": "擦亮“南方黄帝文化标识” 浙江缙云绘就共富新图景",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754293.shtml",
-        "publishedAt": "2026-12-24T19:18:46.000+08:00"
+        "title": "从三重坐标，瞩望金砖“中国年”（望海楼）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754341.shtml",
+        "publishedAt": "2026-12-24T19:31:11.000+08:00"
       },
       {
-        "title": "新疆推动优质普惠学前教育资源更多更公平惠及各族儿童",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10754322.shtml",
-        "publishedAt": "2026-12-24T19:17:48.000+08:00"
+        "title": "医保账户“跨省走亲戚” 海南打通医保钱包双向共济通道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754308.shtml",
+        "publishedAt": "2026-12-24T19:25:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T19:30:03.124+08:00",
+    "fetchedAt": "2026-12-24T19:40:03.332+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T19:30:07.204+08:00",
+      "fetchedAt": "2026-12-24T19:40:07.538+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T19:30:07.211+08:00",
+      "fetchedAt": "2026-12-24T19:40:07.542+08:00",
       "error": null
     }
   }
