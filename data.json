@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:30:07.799+08:00",
+  "updatedAt": "2026-12-24T12:40:08.666+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-24T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T12:30:07.799+08:00",
+    "fetchedAt": "2026-12-24T12:40:08.667+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214779.shtml",
+        "publishedAt": "2026-12-24T12:33:23.000+08:00"
+      },
+      {
+        "title": "4291.3万人次！上海口岸出入境人员总量已超去年全年",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754028.shtml",
+        "publishedAt": "2026-12-24T12:28:06.000+08:00"
+      },
+      {
+        "title": "中国海警局部署开展“两节”期间打击海上走私专项行动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754027.shtml",
+        "publishedAt": "2026-12-24T12:26:54.000+08:00"
+      },
       {
         "title": "1.6万亿增量市场来了 这6个城市先行落地",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
@@ -28,24 +43,9 @@
         "title": "2026年全年粮食收购量达4亿吨",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754024.shtml",
         "publishedAt": "2026-12-24T11:52:34.000+08:00"
-      },
-      {
-        "title": "2027年元旦假期北京口岸出入境客流预计19.1万人次",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754023.shtml",
-        "publishedAt": "2026-12-24T11:50:22.000+08:00"
-      },
-      {
-        "title": "从宋城古韵到产业新景 中外网络达人探寻江西赣州“魅力密码”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754019.shtml",
-        "publishedAt": "2026-12-24T11:48:02.000+08:00"
-      },
-      {
-        "title": "山西新绛一化工厂爆炸 造成5人失联1人轻伤",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214774.shtml",
-        "publishedAt": "2026-12-24T11:47:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T12:30:02.810+08:00",
+    "fetchedAt": "2026-12-24T12:40:03.640+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T12:30:06.847+08:00",
+      "fetchedAt": "2026-12-24T12:40:07.624+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T12:30:06.852+08:00",
+      "fetchedAt": "2026-12-24T12:40:07.632+08:00",
       "error": null
     }
   }
