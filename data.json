@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T15:20:09.595+08:00",
+  "updatedAt": "2026-12-24T15:30:09.222+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.3,
-    "feelsLikeC": 6.3,
+    "tempC": 8.2,
+    "feelsLikeC": 6.2,
     "humidity": 88,
-    "windKph": 7.4,
-    "windDir": "北风",
+    "windKph": 7,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T15:20:09.595+08:00",
+    "observedAt": "2026-12-24T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T15:30:09.222+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "A股收评：超2900只个股飘红，三大指数集体收涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754084.shtml",
-        "publishedAt": "2026-12-24T15:12:15.000+08:00"
+        "title": "外交部：欢迎南非重返G20合作并继续发挥建设性作用",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754103.shtml",
+        "publishedAt": "2026-12-24T15:24:50.000+08:00"
       },
       {
-        "title": "绍什基奇被提名为塞尔维亚总理候选人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754082.shtml",
-        "publishedAt": "2026-12-24T15:07:48.000+08:00"
+        "title": "遇到火灾如何科学逃生？国家消防救援局：两大误区要警惕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754079.shtml",
+        "publishedAt": "2026-12-24T15:24:13.000+08:00"
       },
       {
-        "title": "自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
-        "publishedAt": "2026-12-24T15:02:18.000+08:00"
+        "title": "托育服务法草案将二审 拟优化小微型托育机构管理",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754100.shtml",
+        "publishedAt": "2026-12-24T15:23:37.000+08:00"
       },
       {
-        "title": "沈阳城市学院欧美同学会（留学人员联谊会）成立大会暨第一次会员代表大会召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754077.shtml",
-        "publishedAt": "2026-12-24T14:47:07.000+08:00"
+        "title": "刑事诉讼法修正草案将二审 完善对查封、扣押、冻结的检察监督",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754098.shtml",
+        "publishedAt": "2026-12-24T15:23:31.000+08:00"
       },
       {
-        "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754076.shtml",
-        "publishedAt": "2026-12-24T14:45:49.000+08:00"
+        "title": "中美就吉隆坡经贸磋商联合安排延期达成共识 中国外交部回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754094.shtml",
+        "publishedAt": "2026-12-24T15:22:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T15:20:02.838+08:00",
+    "fetchedAt": "2026-12-24T15:30:03.478+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 22,
+          "usedPct": 29,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 19,
+          "usedPct": 20,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T15:20:06.929+08:00",
+      "fetchedAt": "2026-12-24T15:30:07.927+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T15:20:06.935+08:00",
+      "fetchedAt": "2026-12-24T15:30:07.937+08:00",
       "error": null
     }
   }
