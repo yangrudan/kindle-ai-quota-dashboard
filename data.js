@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T13:20:08.488+08:00",
+  "updatedAt": "2026-12-24T13:30:08.871+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.7,
-    "feelsLikeC": 5.5,
-    "humidity": 91,
-    "windKph": 9.3,
+    "tempC": 7.8,
+    "feelsLikeC": 5.7,
+    "humidity": 93,
+    "windKph": 8.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T13:20:08.488+08:00",
+    "observedAt": "2026-12-24T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T13:30:08.872+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（年终特稿）2600万个充电枪算出中国能源安全账",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
+        "publishedAt": "2026-12-24T13:21:00.000+08:00"
+      },
       {
         "title": "巴西外交部谴责美国威胁对古巴动武言论",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "筑墙设卡，暴露霸权焦虑 | 新漫评",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754025.shtml",
         "publishedAt": "2026-12-24T13:14:23.000+08:00"
-      },
-      {
-        "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754037.shtml",
-        "publishedAt": "2026-12-24T13:05:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T13:20:03.178+08:00",
+    "fetchedAt": "2026-12-24T13:30:03.394+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T13:20:07.515+08:00",
+      "fetchedAt": "2026-12-24T13:30:07.921+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T13:20:07.524+08:00",
+      "fetchedAt": "2026-12-24T13:30:07.930+08:00",
       "error": null
     }
   }
