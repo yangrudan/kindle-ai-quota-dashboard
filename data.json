@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:00:10.096+08:00",
+  "updatedAt": "2026-12-24T15:10:08.640+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-24T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T15:00:10.096+08:00",
+    "fetchedAt": "2026-12-24T15:10:08.641+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年12月24日国内成品油价格调整",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
+        "publishedAt": "2026-12-24T15:02:18.000+08:00"
+      },
       {
         "title": "沈阳城市学院欧美同学会（留学人员联谊会）成立大会暨第一次会员代表大会召开",
         "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754077.shtml",
@@ -38,14 +43,9 @@
         "title": "也门政府军与胡塞武装在塔伊兹省持续激战",
         "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754039.shtml",
         "publishedAt": "2026-12-24T14:40:13.000+08:00"
-      },
-      {
-        "title": "民进长春市委会开展会员企业调研",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754068.shtml",
-        "publishedAt": "2026-12-24T14:38:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T15:00:03.177+08:00",
+    "fetchedAt": "2026-12-24T15:10:02.958+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 17,
+          "usedPct": 21,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 18,
+          "usedPct": 19,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T15:00:06.695+08:00",
+      "fetchedAt": "2026-12-24T15:10:07.249+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T15:00:06.704+08:00",
+      "fetchedAt": "2026-12-24T15:10:07.259+08:00",
       "error": null
     }
   }
