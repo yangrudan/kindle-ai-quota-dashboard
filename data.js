@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T08:10:08.311+08:00",
+  "updatedAt": "2026-12-24T08:20:07.861+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 6.1,
-    "feelsLikeC": 4.5,
-    "humidity": 94,
-    "windKph": 3,
-    "windDir": "西南风",
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 6.2,
+    "feelsLikeC": 4.6,
+    "humidity": 93,
+    "windKph": 2.9,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-24T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T08:10:08.311+08:00",
+    "observedAt": "2026-12-24T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-24T08:20:07.861+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "年终回望 超六成受访青年建议对无法改变的人和事“翻篇”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753876.shtml",
+        "publishedAt": "2026-12-24T08:16:19.000+08:00"
+      },
+      {
+        "title": "寒潮将影响我国中东部地区 我国东部和南部海区有大风",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753871.shtml",
+        "publishedAt": "2026-12-24T08:12:46.000+08:00"
+      },
+      {
+        "title": "自媒体原创遭恶意投诉后被封号 法院判定平台应担责",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753873.shtml",
+        "publishedAt": "2026-12-24T08:09:26.000+08:00"
+      },
       {
         "title": "今年育儿补贴已发放超过2900万人 明年1月4日开启新一年度申请",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753869.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "感冒药和退烧药别盲目同服 流感出现这3个信号快就医",
         "url": "https://www.chinanews.com.cn/jk/2026/12-24/10753868.shtml",
         "publishedAt": "2026-12-24T07:54:35.000+08:00"
-      },
-      {
-        "title": "CAR-T医疗服务费用纳入医保，意味着什么？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753867.shtml",
-        "publishedAt": "2026-12-24T07:53:37.000+08:00"
-      },
-      {
-        "title": "转正前被通知“加时考察” 劳动者有权对延长试用期说不",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753866.shtml",
-        "publishedAt": "2026-12-24T07:47:47.000+08:00"
-      },
-      {
-        "title": "全国公物仓应用服务平台累计盘活资产64.6万件次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753865.shtml",
-        "publishedAt": "2026-12-24T07:45:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T08:10:02.660+08:00",
+    "fetchedAt": "2026-12-24T08:20:02.988+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T13:10:08.000+08:00"
+          "resetAt": "2026-12-24T13:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T08:10:06.939+08:00",
+      "fetchedAt": "2026-12-24T08:20:06.882+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T08:10:06.944+08:00",
+      "fetchedAt": "2026-12-24T08:20:06.890+08:00",
       "error": null
     }
   }
