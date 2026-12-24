@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T23:00:08.543+08:00",
+  "updatedAt": "2026-12-24T23:10:08.373+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-24T23:00:08.543+08:00",
+    "fetchedAt": "2026-12-24T23:10:08.373+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
+        "publishedAt": "2026-12-24T22:53:28.000+08:00"
+      },
       {
         "title": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
         "publishedAt": "2026-12-24T22:24:14.000+08:00"
-      },
-      {
-        "title": "广东争取到2028年底能效基准水平以下产能基本清零",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
-        "publishedAt": "2026-12-24T22:22:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T23:00:03.411+08:00",
+    "fetchedAt": "2026-12-24T23:10:03.228+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T23:00:07.185+08:00",
+      "fetchedAt": "2026-12-24T23:10:07.314+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T23:00:07.190+08:00",
+      "fetchedAt": "2026-12-24T23:10:07.320+08:00",
       "error": null
     }
   }
