@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T14:20:08.840+08:00",
+  "updatedAt": "2026-12-24T14:30:08.283+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.9,
-    "feelsLikeC": 6,
-    "humidity": 93,
+    "tempC": 8.1,
+    "feelsLikeC": 6.1,
+    "humidity": 92,
     "windKph": 7.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T14:20:08.840+08:00",
+    "observedAt": "2026-12-24T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T14:30:08.283+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "广西已发布五批生态产品价值实现典型案例 拓宽“两山”转化路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754066.shtml",
+        "publishedAt": "2026-12-24T14:24:08.000+08:00"
+      },
+      {
+        "title": "最新调查显示：超七成韩国赴华游客对中国旅游表示满意",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml",
+        "publishedAt": "2026-12-24T14:21:34.000+08:00"
+      },
       {
         "title": "如何绿色安全生产己二酸？中国团队研发新技术从实验室走向产业化",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754060.shtml",
@@ -33,19 +43,9 @@
         "title": "惠州LNG接收站二期项目主体工程全面动工",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754056.shtml",
         "publishedAt": "2026-12-24T14:16:57.000+08:00"
-      },
-      {
-        "title": "广州南北快速通道迎新节点 沙湾水道特大桥主墩开钻",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754054.shtml",
-        "publishedAt": "2026-12-24T14:16:41.000+08:00"
-      },
-      {
-        "title": "特朗普：俄乌圣诞停火已生效 期待双方全面履行承诺",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml",
-        "publishedAt": "2026-12-24T14:15:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T14:20:02.719+08:00",
+    "fetchedAt": "2026-12-24T14:30:02.526+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 9,
+          "usedPct": 13,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 17,
+          "usedPct": 18,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T14:20:07.448+08:00",
+      "fetchedAt": "2026-12-24T14:30:07.167+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T14:20:07.458+08:00",
+      "fetchedAt": "2026-12-24T14:30:07.177+08:00",
       "error": null
     }
   }
