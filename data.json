@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T09:50:08.834+08:00",
+  "updatedAt": "2026-12-24T10:00:09.384+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 6.6,
     "feelsLikeC": 4.3,
-    "humidity": 91,
+    "humidity": 92,
     "windKph": 7.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T09:50:08.835+08:00",
+    "observedAt": "2026-12-24T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T10:00:09.384+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "数字游民“下乡”之路该咋走",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753937.shtml",
-        "publishedAt": "2026-12-24T09:42:48.000+08:00"
+        "title": "职教报考升温，热度中看变化",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-24/10753950.shtml",
+        "publishedAt": "2026-12-24T09:54:55.000+08:00"
       },
       {
-        "title": "员工入职先买“推广套餐”，“短剧投资”梦醒钱空",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753932.shtml",
-        "publishedAt": "2026-12-24T09:39:18.000+08:00"
+        "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
+        "publishedAt": "2026-12-24T09:53:35.000+08:00"
       },
       {
-        "title": "12月24日央行开展585亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753927.shtml",
-        "publishedAt": "2026-12-24T09:37:50.000+08:00"
+        "title": "AI时代，教育要跳出单纯的知识传递",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753946.shtml",
+        "publishedAt": "2026-12-24T09:50:16.000+08:00"
       },
       {
-        "title": "寒潮将逐步影响中东部地区 气温下降注意防寒保暖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753915.shtml",
-        "publishedAt": "2026-12-24T09:37:10.000+08:00"
+        "title": "美收紧芯片出口管制得不偿失",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
+        "publishedAt": "2026-12-24T09:49:12.000+08:00"
       },
       {
-        "title": "12月24日人民币对美元中间价报6.7040 上调41个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753909.shtml",
-        "publishedAt": "2026-12-24T09:36:14.000+08:00"
+        "title": "A股开盘：超3200只个股飘红，沪指微跌，深指、创业板指高开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753941.shtml",
+        "publishedAt": "2026-12-24T09:47:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T09:50:02.547+08:00",
+    "fetchedAt": "2026-12-24T10:00:03.521+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T09:50:07.552+08:00",
+      "fetchedAt": "2026-12-24T10:00:08.091+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T09:50:07.562+08:00",
+      "fetchedAt": "2026-12-24T10:00:08.101+08:00",
       "error": null
     }
   }
