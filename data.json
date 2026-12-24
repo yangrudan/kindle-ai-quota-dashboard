@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T09:20:08.039+08:00",
+  "updatedAt": "2026-12-24T09:30:13.325+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 6.9,
-    "feelsLikeC": 4.7,
-    "humidity": 88,
-    "windKph": 7.3,
+    "tempC": 6.8,
+    "feelsLikeC": 4.5,
+    "humidity": 90,
+    "windKph": 7.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T09:20:08.039+08:00",
+    "observedAt": "2026-12-24T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-24T09:30:13.325+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753899.shtml",
-        "publishedAt": "2026-12-24T09:10:36.000+08:00"
+        "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753913.shtml",
+        "publishedAt": "2026-12-24T09:23:59.000+08:00"
       },
       {
-        "title": "田轩：宏大政策要落进生活的褶皱里",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753896.shtml",
-        "publishedAt": "2026-12-24T09:08:42.000+08:00"
+        "title": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753908.shtml",
+        "publishedAt": "2026-12-24T09:19:47.000+08:00"
       },
       {
-        "title": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753895.shtml",
-        "publishedAt": "2026-12-24T09:06:36.000+08:00"
+        "title": "看中国大工程，够“硬核”也够“暖”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753907.shtml",
+        "publishedAt": "2026-12-24T09:19:43.000+08:00"
       },
       {
-        "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长，波拉德成为“首位领导联合国的女性”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753894.shtml",
-        "publishedAt": "2026-12-24T09:05:24.000+08:00"
+        "title": "山东文旅赴广州发出“冬游齐鲁”邀约",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753900.shtml",
+        "publishedAt": "2026-12-24T09:15:20.000+08:00"
       },
       {
-        "title": "俄罗斯国防部宣布：24日至26日在特别军事行动全线临时停火",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml",
-        "publishedAt": "2026-12-24T09:04:00.000+08:00"
+        "title": "樊崇义：让刑诉法从“治罪”走向“治理”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753904.shtml",
+        "publishedAt": "2026-12-24T09:15:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T09:20:03.657+08:00",
+    "fetchedAt": "2026-12-24T09:30:03.011+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T09:20:07.028+08:00",
+      "fetchedAt": "2026-12-24T09:30:08.134+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T09:20:07.038+08:00",
+      "fetchedAt": "2026-12-24T09:30:08.145+08:00",
       "error": null
     }
   }
