@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T11:40:08.559+08:00",
+  "updatedAt": "2026-12-24T11:50:10.052+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.1,
-    "feelsLikeC": 5.1,
+    "tempC": 7.2,
+    "feelsLikeC": 5,
     "humidity": 93,
-    "windKph": 7.2,
+    "windKph": 8.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T11:40:08.559+08:00",
+    "observedAt": "2026-12-24T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T11:50:10.052+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家消防救援局通报五类严重火灾隐患整治进展：发现并处理隐患8.6万处",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754012.shtml",
-        "publishedAt": "2026-12-24T11:38:23.000+08:00"
+        "title": "从宋城古韵到产业新景 中外网络达人探寻江西赣州“魅力密码”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754019.shtml",
+        "publishedAt": "2026-12-24T11:48:02.000+08:00"
       },
       {
-        "title": "呼和浩特海关一级巡视员陆杨接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754013.shtml",
-        "publishedAt": "2026-12-24T11:36:11.000+08:00"
+        "title": "山西新绛一化工厂爆炸 造成5人失联1人轻伤",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214774.shtml",
+        "publishedAt": "2026-12-24T11:47:43.000+08:00"
       },
       {
-        "title": "“广州过年 花城看花”2027新春文旅盛情邀约活动上演剧目《广秀—鳌·狮》",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-24/10754001.shtml",
-        "publishedAt": "2026-12-24T11:34:39.000+08:00"
+        "title": "从“老手艺”到“新动能” 江苏扬州发布历史经典产业高质量发展“路线图”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754021.shtml",
+        "publishedAt": "2026-12-24T11:45:16.000+08:00"
       },
       {
-        "title": "国家消防救援局：今年重大火灾均有堵塞生命通道问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754011.shtml",
-        "publishedAt": "2026-12-24T11:28:15.000+08:00"
+        "title": "安徽对安全生产工作明查暗访并“点名道姓”披露问题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754020.shtml",
+        "publishedAt": "2026-12-24T11:44:08.000+08:00"
       },
       {
-        "title": "截至11月底全国累计发电装机容量42亿千瓦 同比增长10.8%",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754009.shtml",
-        "publishedAt": "2026-12-24T11:20:20.000+08:00"
+        "title": "CBA常规赛第17轮：库珀砍下47分率队取胜 辽宁队终结三连败",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754018.shtml",
+        "publishedAt": "2026-12-24T11:43:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T11:40:03.081+08:00",
+    "fetchedAt": "2026-12-24T11:50:03.363+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T11:40:07.377+08:00",
+      "fetchedAt": "2026-12-24T11:50:08.940+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T11:40:07.386+08:00",
+      "fetchedAt": "2026-12-24T11:50:08.946+08:00",
       "error": null
     }
   }
