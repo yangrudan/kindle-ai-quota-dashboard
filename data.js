@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T16:30:10.107+08:00",
+  "updatedAt": "2026-12-24T16:40:12.097+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T16:30:10.108+08:00",
+    "fetchedAt": "2026-12-24T16:40:12.097+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "东方雨虹董事长李卫国的“四个尽可能”，说透了穿越周期的底层逻辑",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754083.shtml",
+        "publishedAt": "2026-12-24T16:36:22.000+08:00"
+      },
+      {
+        "title": "检察机关依法分别对刘升勤、高尚、段庆、张爱红提起公诉",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754156.shtml",
+        "publishedAt": "2026-12-24T16:32:52.000+08:00"
+      },
+      {
+        "title": "宁夏西吉县6名地震伤员已全部出院",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754158.shtml",
+        "publishedAt": "2026-12-24T16:31:18.000+08:00"
+      },
+      {
+        "title": "从神舟、天舟到梦舟、轻舟、揽月，2027年度中国载人航天飞行任务公布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754157.shtml",
+        "publishedAt": "2026-12-24T16:31:02.000+08:00"
+      },
+      {
         "title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
         "publishedAt": "2026-12-24T16:26:25.000+08:00"
-      },
-      {
-        "title": "2027年度载人航天飞行任务标识征集活动启动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754141.shtml",
-        "publishedAt": "2026-12-24T16:25:29.000+08:00"
-      },
-      {
-        "title": "油价迎年内最后一次调整 加满一箱油预计省10.5元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754138.shtml",
-        "publishedAt": "2026-12-24T16:24:37.000+08:00"
-      },
-      {
-        "title": "2027年度载人航天飞行任务清单来了",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754150.shtml",
-        "publishedAt": "2026-12-24T16:22:35.000+08:00"
-      },
-      {
-        "title": "坚决反对！中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754149.shtml",
-        "publishedAt": "2026-12-24T16:19:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T16:30:03.267+08:00",
+    "fetchedAt": "2026-12-24T16:40:03.413+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 65,
+          "usedPct": 71,
           "resetAt": "2026-12-24T19:12:55.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 26,
+          "usedPct": 27,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T16:30:08.652+08:00",
+      "fetchedAt": "2026-12-24T16:40:10.774+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T16:30:08.658+08:00",
+      "fetchedAt": "2026-12-24T16:40:10.783+08:00",
       "error": null
     }
   }
