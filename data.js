@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T17:50:08.208+08:00",
+  "updatedAt": "2026-12-24T18:00:09.392+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
     "tempC": 7.5,
     "feelsLikeC": 5.7,
-    "humidity": 94,
-    "windKph": 6.5,
+    "humidity": 95,
+    "windKph": 6.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-24T17:50:08.208+08:00",
+    "observedAt": "2026-12-24T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-24T18:00:09.393+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "辽宁推进20项重点任务打造“五个一流”市场环境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754220.shtml",
+        "publishedAt": "2026-12-24T17:48:15.000+08:00"
+      },
+      {
+        "title": "湾区特殊资产投资基金在穗启动设立 首期规模拟超20亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754211.shtml",
+        "publishedAt": "2026-12-24T17:47:28.000+08:00"
+      },
+      {
+        "title": "产业铺路 就业托底 增收富民",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754238.shtml",
+        "publishedAt": "2026-12-24T17:45:34.000+08:00"
+      },
+      {
+        "title": "民革认真践行“四新”、“三好”重要要求书写参政党履职答卷",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754216.shtml",
+        "publishedAt": "2026-12-24T17:43:46.000+08:00"
+      },
+      {
         "title": "筑巢引凤栖 “红石榴”下聚英才",
         "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754224.shtml",
         "publishedAt": "2026-12-24T17:42:46.000+08:00"
-      },
-      {
-        "title": "把“一家亲”的故事，讲给更多人听",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754221.shtml",
-        "publishedAt": "2026-12-24T17:42:14.000+08:00"
-      },
-      {
-        "title": "连环画中的统战历史",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754219.shtml",
-        "publishedAt": "2026-12-24T17:40:38.000+08:00"
-      },
-      {
-        "title": "明年中国将进一步优化消费品以旧换新政策实施机制",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754207.shtml",
-        "publishedAt": "2026-12-24T17:39:58.000+08:00"
-      },
-      {
-        "title": "比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml",
-        "publishedAt": "2026-12-24T17:38:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T17:50:03.194+08:00",
+    "fetchedAt": "2026-12-24T18:00:03.478+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T17:50:07.137+08:00",
+      "fetchedAt": "2026-12-24T18:00:08.125+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T17:50:07.141+08:00",
+      "fetchedAt": "2026-12-24T18:00:08.131+08:00",
       "error": null
     }
   }
