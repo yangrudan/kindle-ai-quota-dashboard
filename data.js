@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T06:10:07.180+08:00",
+  "updatedAt": "2026-12-25T06:20:08.649+08:00",
   "weather": {
     "ok": true,
-    "description": "雨",
-    "iconKey": "rain",
-    "tempC": 5.8,
-    "feelsLikeC": 2.1,
-    "humidity": 91,
-    "windKph": 16.1,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 5.7,
+    "feelsLikeC": 2,
+    "humidity": 90,
+    "windKph": 15.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T06:10:07.180+08:00",
+    "observedAt": "2026-12-25T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T06:20:08.649+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "情绪消费如何撬动大市场？记者多地探访",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
+        "publishedAt": "2026-12-25T06:16:03.000+08:00"
+      },
       {
         "title": "美国30年期贷款利率升至7.21%",
         "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "热雪新疆e起来·冰雪丝路向未来丨冰天雪地里的这座博物馆，藏有700多种高寒药材展品",
         "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754470.shtml",
         "publishedAt": "2026-12-24T23:40:31.000+08:00"
-      },
-      {
-        "title": "全球“吸引力版图”正在改写：Z世代眼中的中国，变了",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754469.shtml",
-        "publishedAt": "2026-12-24T23:37:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T06:10:02.870+08:00",
+    "fetchedAt": "2026-12-25T06:20:02.851+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-25T11:10:07.000+08:00"
+          "resetAt": "2026-12-25T11:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T06:10:06.180+08:00",
+      "fetchedAt": "2026-12-25T06:20:07.474+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T06:10:06.189+08:00",
+      "fetchedAt": "2026-12-25T06:20:07.480+08:00",
       "error": null
     }
   }
