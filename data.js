@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T18:40:09.078+08:00",
+  "updatedAt": "2026-12-24T18:50:08.340+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 7.4,
-    "feelsLikeC": 5.4,
+    "tempC": 7.3,
+    "feelsLikeC": 5.2,
     "humidity": 96,
-    "windKph": 7.9,
+    "windKph": 8.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-24T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T18:40:09.079+08:00",
+    "observedAt": "2026-12-24T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-24T18:50:08.340+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中办 国办印发《关于做好2027年元旦春节期间有关工作的通知》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754277.shtml",
-        "publishedAt": "2026-12-24T18:14:30.000+08:00"
+        "title": "原创舞剧《徐霞客》：在舞台赓续知行求索之力",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754228.shtml",
+        "publishedAt": "2026-12-24T18:46:48.000+08:00"
       },
       {
-        "title": "京冀首条跨省域地铁开通在即",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-24/1214790.shtml",
-        "publishedAt": "2026-12-24T18:11:42.000+08:00"
+        "title": "中外网络达人探访“世界橙乡”江西赣州 用镜头讲述“甜蜜故事”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754225.shtml",
+        "publishedAt": "2026-12-24T18:46:08.000+08:00"
       },
       {
-        "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
-        "publishedAt": "2026-12-24T18:09:54.000+08:00"
+        "title": "“十五五”期间浙江山水工程治理面积将超160万亩",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754223.shtml",
+        "publishedAt": "2026-12-24T18:45:30.000+08:00"
       },
       {
-        "title": "文化润边聚合力 构筑边境中华民族共有精神家园",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754106.shtml",
-        "publishedAt": "2026-12-24T18:07:48.000+08:00"
+        "title": "河南新乡，何以“向新”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754222.shtml",
+        "publishedAt": "2026-12-24T18:44:32.000+08:00"
       },
       {
-        "title": "写好“人” 文学才能抵达时代深处",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-24/10754095.shtml",
-        "publishedAt": "2026-12-24T18:06:44.000+08:00"
+        "title": "中国粮食仓储技术达到世界先进水平",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754210.shtml",
+        "publishedAt": "2026-12-24T18:43:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T18:40:03.021+08:00",
+    "fetchedAt": "2026-12-24T18:50:03.272+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T18:40:07.761+08:00",
+      "fetchedAt": "2026-12-24T18:50:06.694+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T18:40:07.769+08:00",
+      "fetchedAt": "2026-12-24T18:50:06.699+08:00",
       "error": null
     }
   }
