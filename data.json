@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:30:13.325+08:00",
+  "updatedAt": "2026-12-24T09:40:18.428+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-24T09:30:13.325+08:00",
+    "fetchedAt": "2026-12-24T09:40:18.429+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "生活按下倍速键 87.2%受访者深感要更加珍惜眼前人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753921.shtml",
+        "publishedAt": "2026-12-24T09:30:55.000+08:00"
+      },
+      {
+        "title": "美“最全”出口管制法案因何不得人心？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753918.shtml",
+        "publishedAt": "2026-12-24T09:28:05.000+08:00"
+      },
       {
         "title": "商务部世贸司负责人解读《2026年美国履行世贸组织规则义务情况报告》",
         "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753913.shtml",
@@ -33,19 +43,9 @@
         "title": "看中国大工程，够“硬核”也够“暖”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753907.shtml",
         "publishedAt": "2026-12-24T09:19:43.000+08:00"
-      },
-      {
-        "title": "山东文旅赴广州发出“冬游齐鲁”邀约",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10753900.shtml",
-        "publishedAt": "2026-12-24T09:15:20.000+08:00"
-      },
-      {
-        "title": "樊崇义：让刑诉法从“治罪”走向“治理”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10753904.shtml",
-        "publishedAt": "2026-12-24T09:15:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T09:30:03.011+08:00",
+    "fetchedAt": "2026-12-24T09:40:12.770+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T09:30:08.134+08:00",
+      "fetchedAt": "2026-12-24T09:40:17.464+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T09:30:08.145+08:00",
+      "fetchedAt": "2026-12-24T09:40:17.471+08:00",
       "error": null
     }
   }
