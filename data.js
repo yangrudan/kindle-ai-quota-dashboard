@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T22:20:08.741+08:00",
+  "updatedAt": "2026-12-24T22:30:17.723+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-24T22:15:00.000+08:00",
-    "fetchedAt": "2026-12-24T22:20:08.741+08:00",
+    "fetchedAt": "2026-12-24T22:30:17.724+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "以切实举措共同推动中美经贸关系稳定发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754386.shtml",
-        "publishedAt": "2026-12-24T22:15:39.000+08:00"
+        "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
+        "publishedAt": "2026-12-24T22:24:14.000+08:00"
       },
       {
-        "title": "中国海警在黄岩岛附近海域紧急救援4名马来西亚籍船员",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754451.shtml",
-        "publishedAt": "2026-12-24T22:15:15.000+08:00"
+        "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
+        "publishedAt": "2026-12-24T22:24:14.000+08:00"
       },
       {
-        "title": "从“小散乱”到领跑全省 绥芬河跨境电商实现跨越发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754419.shtml",
-        "publishedAt": "2026-12-24T22:14:35.000+08:00"
+        "title": "广东争取到2028年底能效基准水平以下产能基本清零",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754390.shtml",
+        "publishedAt": "2026-12-24T22:22:14.000+08:00"
       },
       {
-        "title": "广台高速开台段全面开工 将打通广州至台山“断头路”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754385.shtml",
-        "publishedAt": "2026-12-24T22:13:43.000+08:00"
+        "title": "四川应急管理“十五五”期间将着眼“防”字做文章",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754396.shtml",
+        "publishedAt": "2026-12-24T22:21:58.000+08:00"
       },
       {
-        "title": "黑龙江宝清县：公益金“浇红”黑土地 密营烽火照亮振兴路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-24/10754423.shtml",
-        "publishedAt": "2026-12-24T22:13:41.000+08:00"
+        "title": "40亿元投资落户 重庆巴南招商工作实现“季季有签约”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754415.shtml",
+        "publishedAt": "2026-12-24T22:21:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-24T22:20:03.292+08:00",
+    "fetchedAt": "2026-12-24T22:30:12.483+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T22:20:07.537+08:00",
+      "fetchedAt": "2026-12-24T22:30:16.729+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-24T22:20:07.545+08:00",
+      "fetchedAt": "2026-12-24T22:30:16.734+08:00",
       "error": null
     }
   }
