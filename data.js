@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T13:21:44.207+08:00",
+  "updatedAt": "2026-12-25T13:30:57.018+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.3,
+    "tempC": 9.9,
     "feelsLikeC": 4.3,
-    "humidity": 49,
-    "windKph": 19.5,
+    "humidity": 40,
+    "windKph": 20.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T13:21:44.207+08:00",
+    "observedAt": "2026-12-25T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T13:30:57.018+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "这种宣称“更健康”的东西，很多人每天不离手，危害巨大！",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754654.shtml",
-        "publishedAt": "2026-12-25T11:41:44.000+08:00"
+        "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754703.shtml",
+        "publishedAt": "2026-12-25T13:24:54.000+08:00"
       },
       {
-        "title": "“一码通办”，关键在做好“通”的文章",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754646.shtml",
-        "publishedAt": "2026-12-25T11:40:24.000+08:00"
+        "title": "日本正在撕下“和平国家”假面",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754677.shtml",
+        "publishedAt": "2026-12-25T13:22:34.000+08:00"
       },
       {
-        "title": "金观平：更加注重政策与改革一体谋划",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754627.shtml",
-        "publishedAt": "2026-12-25T11:39:18.000+08:00"
+        "title": "日本民众在首相官邸前举行集会 反对修宪扩军",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754673.shtml",
+        "publishedAt": "2026-12-25T13:20:56.000+08:00"
       },
       {
-        "title": "新华社权威快报｜全国检察机关共办理公益诉讼案件136.8万件",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754664.shtml",
-        "publishedAt": "2026-12-25T11:38:12.000+08:00"
+        "title": "日本政府大幅增加防卫费遭批：加重国民负担 极不负责",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
+        "publishedAt": "2026-12-25T13:20:12.000+08:00"
       },
       {
-        "title": "歌剧《冷月无声》总导演分享创作理念：“去光环化”诠释英雄故事",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754660.shtml",
-        "publishedAt": "2026-12-25T11:36:00.000+08:00"
+        "title": "2027年抓好粮食保供稳价 全国粮食和物资储备工作会议召开",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754698.shtml",
+        "publishedAt": "2026-12-25T13:19:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T11:50:02.780+08:00",
+    "fetchedAt": "2026-12-25T13:30:03.840+08:00",
     "error": null
   },
   "sources": {
@@ -82,7 +82,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-25T10:20:07.151+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T13:21:33.666+08:00"
+      "lastAttemptAt": "2026-12-25T13:30:46.495+08:00"
     },
     "mimo": {
       "ok": true,
@@ -100,10 +100,8 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T12:11:48.735+08:00",
-      "error": "fetch failed",
-      "stale": true,
-      "lastAttemptAt": "2026-12-25T13:21:33.671+08:00"
+      "fetchedAt": "2026-12-25T13:30:46.505+08:00",
+      "error": null
     }
   }
 };
