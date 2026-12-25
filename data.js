@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:00:07.962+08:00",
+  "updatedAt": "2026-12-25T18:10:10.410+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:00:07.962+08:00",
+    "fetchedAt": "2026-12-25T18:10:10.410+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃民勤：沙地“捂”出软黄金",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
+        "publishedAt": "2026-12-25T17:56:14.000+08:00"
+      },
+      {
+        "title": "台胞捐赠侵华日军史料地图 入藏东宁要塞博物馆",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754880.shtml",
+        "publishedAt": "2026-12-25T17:53:38.000+08:00"
+      },
       {
         "title": "重庆端出年末“产业+年货”大餐",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "报告：中国2025年制造强国发展指数位居全球第三",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
         "publishedAt": "2026-12-25T17:44:13.000+08:00"
-      },
-      {
-        "title": "韩国上调寒潮灾害预警级别",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754737.shtml",
-        "publishedAt": "2026-12-25T17:39:21.000+08:00"
-      },
-      {
-        "title": "韩国西南部海域两船相撞致重油泄漏",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
-        "publishedAt": "2026-12-25T17:38:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:00:02.843+08:00",
+    "fetchedAt": "2026-12-25T18:10:03.500+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:00:07.054+08:00",
+      "fetchedAt": "2026-12-25T18:10:08.560+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T18:00:07.063+08:00",
+      "fetchedAt": "2026-12-25T18:10:08.566+08:00",
       "error": null
     }
   }
