@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T06:10:10.120+08:00",
+  "updatedAt": "2026-12-26T06:20:10.472+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.6,
-    "feelsLikeC": -6.4,
-    "humidity": 65,
-    "windKph": 11.9,
+    "tempC": -1.8,
+    "feelsLikeC": -6.5,
+    "humidity": 64,
+    "windKph": 11.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T06:10:10.120+08:00",
+    "observedAt": "2026-12-26T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T06:20:10.472+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "金价今年跌超16% 明年或将怎么走？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
+        "publishedAt": "2026-12-26T06:07:40.000+08:00"
+      },
       {
         "title": "普京签署总统令征召28.6万人入伍",
         "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
         "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
         "publishedAt": "2026-12-26T00:22:34.000+08:00"
-      },
-      {
-        "title": "一图读懂·公益诉讼检察工作情况",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml",
-        "publishedAt": "2026-12-25T23:45:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T06:10:02.864+08:00",
+    "fetchedAt": "2026-12-26T06:20:03.118+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T11:10:10.000+08:00"
+          "resetAt": "2026-12-26T11:20:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T06:10:08.660+08:00",
+      "fetchedAt": "2026-12-26T06:20:09.134+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T06:10:08.664+08:00",
+      "fetchedAt": "2026-12-26T06:20:09.137+08:00",
       "error": null
     }
   }
