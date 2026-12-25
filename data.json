@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T16:50:09.098+08:00",
+  "updatedAt": "2026-12-25T17:00:08.950+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.2,
-    "feelsLikeC": 2.4,
-    "humidity": 45,
-    "windKph": 14.8,
+    "tempC": 6.8,
+    "feelsLikeC": 2.1,
+    "humidity": 47,
+    "windKph": 14,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:50:09.098+08:00",
+    "observedAt": "2026-12-25T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:00:08.950+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年医疗民生“成绩单”，这些变化与你我都有关",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754820.shtml",
-        "publishedAt": "2026-12-25T16:43:29.000+08:00"
+        "title": "全国摄影艺术展览精品展湖南桃江巡展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754807.shtml",
+        "publishedAt": "2026-12-25T16:53:42.000+08:00"
       },
       {
-        "title": "给科研人员更大自由！广东将试点专家实名推荐非共识项目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
-        "publishedAt": "2026-12-25T16:42:35.000+08:00"
+        "title": "报告：支持自由贸易、维护多边贸易体制符合中德共同关切",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754809.shtml",
+        "publishedAt": "2026-12-25T16:52:24.000+08:00"
       },
       {
-        "title": "想不到的中国经济 | 草原上的Token工厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754817.shtml",
-        "publishedAt": "2026-12-25T16:42:29.000+08:00"
+        "title": "从断流到安澜 甘肃河湖十年之变",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754799.shtml",
+        "publishedAt": "2026-12-25T16:49:30.000+08:00"
       },
       {
-        "title": "为“星星的孩子”点亮前路",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754830.shtml",
-        "publishedAt": "2026-12-25T16:42:15.000+08:00"
+        "title": "广西梧州银发力量活跃城乡一线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754798.shtml",
+        "publishedAt": "2026-12-25T16:48:02.000+08:00"
       },
       {
-        "title": "国家统计局：2026年全国棉花总产量达658.4万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754825.shtml",
-        "publishedAt": "2026-12-25T16:39:43.000+08:00"
+        "title": "国家统计局：2026年全国棉花生产总体稳定",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754834.shtml",
+        "publishedAt": "2026-12-25T16:46:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:50:03.529+08:00",
+    "fetchedAt": "2026-12-25T17:00:02.854+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:50:07.731+08:00",
+      "fetchedAt": "2026-12-25T17:00:07.517+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T16:50:07.741+08:00",
+      "fetchedAt": "2026-12-25T17:00:07.524+08:00",
       "error": null
     }
   }
