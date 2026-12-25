@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T11:42:33.499+08:00",
+  "updatedAt": "2026-12-25T11:51:28.781+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.6,
-    "feelsLikeC": 3.7,
-    "humidity": 54,
-    "windKph": 18.3,
+    "tempC": 9,
+    "feelsLikeC": 4.1,
+    "humidity": 52,
+    "windKph": 18.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T11:42:33.499+08:00",
+    "observedAt": "2026-12-25T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T11:51:28.781+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "原创主题沙画亮相世界羽坛赛事 青年沙画艺术家分享创作故事",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754622.shtml",
-        "publishedAt": "2026-12-25T11:17:00.000+08:00"
+        "title": "这种宣称“更健康”的东西，很多人每天不离手，危害巨大！",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754654.shtml",
+        "publishedAt": "2026-12-25T11:41:44.000+08:00"
       },
       {
-        "title": "长三角铁路2027年元旦假期预计发送旅客超1650万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754621.shtml",
-        "publishedAt": "2026-12-25T11:15:52.000+08:00"
+        "title": "“一码通办”，关键在做好“通”的文章",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754646.shtml",
+        "publishedAt": "2026-12-25T11:40:24.000+08:00"
       },
       {
-        "title": "农业银行成功向特定对象发行A股股票",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
-        "publishedAt": "2026-12-25T11:13:00.000+08:00"
+        "title": "金观平：更加注重政策与改革一体谋划",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754627.shtml",
+        "publishedAt": "2026-12-25T11:39:18.000+08:00"
       },
       {
-        "title": "国防大学军事管理学院某教研室主任范汉杰——“科研就要服务最急需”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754634.shtml",
-        "publishedAt": "2026-12-25T11:10:02.000+08:00"
+        "title": "新华社权威快报｜全国检察机关共办理公益诉讼案件136.8万件",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754664.shtml",
+        "publishedAt": "2026-12-25T11:38:12.000+08:00"
       },
       {
-        "title": "元旦假期机票预订进入冲刺阶段 这些热门航线仍有“捡漏”机会",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754630.shtml",
-        "publishedAt": "2026-12-25T11:06:02.000+08:00"
+        "title": "歌剧《冷月无声》总导演分享创作理念：“去光环化”诠释英雄故事",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754660.shtml",
+        "publishedAt": "2026-12-25T11:36:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T11:20:03.002+08:00",
+    "fetchedAt": "2026-12-25T11:50:02.780+08:00",
     "error": null
   },
   "sources": {
@@ -82,7 +82,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-25T10:20:07.151+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T11:42:22.948+08:00"
+      "lastAttemptAt": "2026-12-25T11:51:18.242+08:00"
     },
     "mimo": {
       "ok": true,
@@ -103,7 +103,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-25T11:01:38.004+08:00",
       "error": "fetch failed",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T11:42:22.956+08:00"
+      "lastAttemptAt": "2026-12-25T11:51:18.247+08:00"
     }
   }
 };
