@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T16:40:09.522+08:00",
+  "updatedAt": "2026-12-25T16:50:09.098+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.6,
-    "feelsLikeC": 2.7,
-    "humidity": 43,
-    "windKph": 15.7,
+    "tempC": 7.2,
+    "feelsLikeC": 2.4,
+    "humidity": 45,
+    "windKph": 14.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:40:09.522+08:00",
+    "observedAt": "2026-12-25T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T16:50:09.098+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
-        "publishedAt": "2026-12-25T16:33:13.000+08:00"
+        "title": "2026年医疗民生“成绩单”，这些变化与你我都有关",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754820.shtml",
+        "publishedAt": "2026-12-25T16:43:29.000+08:00"
       },
       {
-        "title": "（年终特稿）中国成为全球“超级买家”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754826.shtml",
-        "publishedAt": "2026-12-25T16:32:39.000+08:00"
+        "title": "给科研人员更大自由！广东将试点专家实名推荐非共识项目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754794.shtml",
+        "publishedAt": "2026-12-25T16:42:35.000+08:00"
       },
       {
-        "title": "2026，中国篮球的阵痛与突围",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754824.shtml",
-        "publishedAt": "2026-12-25T16:28:34.000+08:00"
+        "title": "想不到的中国经济 | 草原上的Token工厂",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754817.shtml",
+        "publishedAt": "2026-12-25T16:42:29.000+08:00"
       },
       {
-        "title": "“新东方·霞客号”列车首发 在冰雪与人文之间读懂东北",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754786.shtml",
-        "publishedAt": "2026-12-25T16:23:57.000+08:00"
+        "title": "为“星星的孩子”点亮前路",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754830.shtml",
+        "publishedAt": "2026-12-25T16:42:15.000+08:00"
       },
       {
-        "title": "甘肃会宁安置点里的“安全课”：科普服务接续暖心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754796.shtml",
-        "publishedAt": "2026-12-25T16:22:41.000+08:00"
+        "title": "国家统计局：2026年全国棉花总产量达658.4万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754825.shtml",
+        "publishedAt": "2026-12-25T16:39:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:40:03.493+08:00",
+    "fetchedAt": "2026-12-25T16:50:03.529+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 10,
+          "usedPct": 20,
           "resetAt": "2026-12-25T20:04:22.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 48,
+          "usedPct": 49,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:40:08.240+08:00",
+      "fetchedAt": "2026-12-25T16:50:07.731+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T16:40:08.258+08:00",
+      "fetchedAt": "2026-12-25T16:50:07.741+08:00",
       "error": null
     }
   }
