@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:30:13.650+08:00",
+  "updatedAt": "2026-12-25T09:40:10.322+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T09:30:13.650+08:00",
+    "fetchedAt": "2026-12-25T09:40:10.322+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "春节出境游预订连续9周上涨 正月初二到初六的机票最划算",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754528.shtml",
-        "publishedAt": "2026-12-25T09:21:37.000+08:00"
+        "title": "12月25日人民币对美元中间价报6.7004 上调36个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754537.shtml",
+        "publishedAt": "2026-12-25T09:31:22.000+08:00"
       },
       {
-        "title": "江西高安：丁某某已被免职 正在依规依纪依法处置中",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754521.shtml",
-        "publishedAt": "2026-12-25T09:20:17.000+08:00"
+        "title": "一边热卖一边赶工：羊年文创带旺年货消费",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754534.shtml",
+        "publishedAt": "2026-12-25T09:27:31.000+08:00"
       },
       {
-        "title": "暴露后感染率超90% 麻疹高发如何避免中招",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754520.shtml",
-        "publishedAt": "2026-12-25T09:14:25.000+08:00"
+        "title": "天津数据产业集团揭牌成立 聚力激活数据要素潜能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754530.shtml",
+        "publishedAt": "2026-12-25T09:27:07.000+08:00"
       },
       {
-        "title": "前11个月 中国—中东欧国家经贸合作示范区贸易额超580亿元",
-        "url": "https://www.chinanews.com.cn/ydyl/2026/12-25/10754519.shtml",
-        "publishedAt": "2026-12-25T09:11:35.000+08:00"
+        "title": "马绍尔群岛籍邮轮“娜蒂卡”号首访三亚",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754525.shtml",
+        "publishedAt": "2026-12-25T09:26:39.000+08:00"
       },
       {
-        "title": "微短剧治理举措落地 短剧需要重新定义“爽感”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754518.shtml",
-        "publishedAt": "2026-12-25T09:08:00.000+08:00"
+        "title": "元首外交引领中美建设性战略稳定关系新进程",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754524.shtml",
+        "publishedAt": "2026-12-25T09:24:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T09:30:06.784+08:00",
+    "fetchedAt": "2026-12-25T09:40:03.296+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 15,
           "resetAt": "2026-12-25T14:23:46.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 43,
+          "usedPct": 45,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T09:30:12.081+08:00",
+      "fetchedAt": "2026-12-25T09:40:08.486+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T09:30:12.085+08:00",
+      "fetchedAt": "2026-12-25T09:40:08.496+08:00",
       "error": null
     }
   }
