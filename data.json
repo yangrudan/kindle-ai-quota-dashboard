@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T16:10:09.002+08:00",
+  "updatedAt": "2026-12-25T16:20:09.293+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.4,
-    "feelsLikeC": 3.1,
-    "humidity": 41,
-    "windKph": 17.4,
+    "tempC": 8,
+    "feelsLikeC": 2.9,
+    "humidity": 42,
+    "windKph": 16.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:10:09.003+08:00",
+    "observedAt": "2026-12-25T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T16:20:09.293+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754813.shtml",
+        "publishedAt": "2026-12-25T16:10:58.000+08:00"
+      },
+      {
+        "title": "长沙市发布新型工业化“十五五”规划 重点培育四大新兴产业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754790.shtml",
+        "publishedAt": "2026-12-25T16:10:06.000+08:00"
+      },
+      {
+        "title": "（经济观察）“进厂扫货”能否成为县域消费升级新动能？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754802.shtml",
+        "publishedAt": "2026-12-25T16:06:04.000+08:00"
+      },
+      {
+        "title": "学习贯彻党的二十届五中全会精神｜讲深讲透、可感可及——内蒙古、福建、重庆、共青团中央组织开展多种形式宣讲",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754811.shtml",
+        "publishedAt": "2026-12-25T16:03:24.000+08:00"
+      },
+      {
         "title": "2026年度“贵在执行”系列专项行动：已执结5万元以下小标的涉民生案件16.97万件",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754758.shtml",
         "publishedAt": "2026-12-25T15:56:28.000+08:00"
-      },
-      {
-        "title": "技防加人防织密保护网 山西和顺华北豹种群稳步增长",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754789.shtml",
-        "publishedAt": "2026-12-25T15:54:28.000+08:00"
-      },
-      {
-        "title": "瞄准近视、肥胖、脊柱弯曲：广东探索AI赋能学生健康干预",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754757.shtml",
-        "publishedAt": "2026-12-25T15:51:55.000+08:00"
-      },
-      {
-        "title": "赵东斌同志任山东省委常委",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754787.shtml",
-        "publishedAt": "2026-12-25T15:51:05.000+08:00"
-      },
-      {
-        "title": "花在国外的论文处理费：一年80亿",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754778.shtml",
-        "publishedAt": "2026-12-25T15:48:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:10:03.128+08:00",
+    "fetchedAt": "2026-12-25T16:20:02.927+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:10:07.810+08:00",
+      "fetchedAt": "2026-12-25T16:20:08.111+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T16:10:07.820+08:00",
+      "fetchedAt": "2026-12-25T16:20:08.120+08:00",
       "error": null
     }
   }
