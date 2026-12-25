@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T18:20:09.638+08:00",
+  "updatedAt": "2026-12-25T18:30:09.291+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.2,
-    "feelsLikeC": 0.9,
-    "humidity": 54,
-    "windKph": 11.7,
+    "tempC": 5,
+    "feelsLikeC": 0.6,
+    "humidity": 55,
+    "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:20:09.638+08:00",
+    "observedAt": "2026-12-25T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T18:30:09.291+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "以笔为桥聚同心 翰墨飘香润宜春——宜春市“同心筑梦·翰墨宜春”统战文化书画展举办",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754833.shtml",
-        "publishedAt": "2026-12-25T18:08:37.000+08:00"
+        "title": "国务院国资委中国大连高级经理学院原党委书记王文权被开除党籍",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754895.shtml",
+        "publishedAt": "2026-12-25T18:14:59.000+08:00"
       },
       {
-        "title": "中国工商银行河北分行原副行长李明海接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754892.shtml",
-        "publishedAt": "2026-12-25T18:08:01.000+08:00"
+        "title": "从文物到课堂：河北探索文旅促三交新路径",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754903.shtml",
+        "publishedAt": "2026-12-25T18:14:03.000+08:00"
       },
       {
-        "title": "潮涌渤海向海图强 河北打造沿海经济崛起带",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754900.shtml",
-        "publishedAt": "2026-12-25T18:07:27.000+08:00"
+        "title": "北京市通州区政协原党组副书记倪德才接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754898.shtml",
+        "publishedAt": "2026-12-25T18:13:59.000+08:00"
       },
       {
-        "title": "江西井冈山：智能建造赋能长赣高铁建设",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10754853.shtml",
-        "publishedAt": "2026-12-25T18:03:07.000+08:00"
+        "title": "《工程建设标准“十五五”规划》印发 加快“好房子”标准体系建设",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754920.shtml",
+        "publishedAt": "2026-12-25T18:13:39.000+08:00"
       },
       {
-        "title": "支持三币种即时清算 广发银行升级澳门地区跨境支付服务",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
-        "publishedAt": "2026-12-25T18:02:59.000+08:00"
+        "title": "冬奥遗产破季“生长” 全链协同释放发展动能",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754901.shtml",
+        "publishedAt": "2026-12-25T18:10:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:20:03.653+08:00",
+    "fetchedAt": "2026-12-25T18:30:02.962+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:20:08.388+08:00",
+      "fetchedAt": "2026-12-25T18:30:08.168+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T18:20:08.392+08:00",
+      "fetchedAt": "2026-12-25T18:30:08.177+08:00",
       "error": null
     }
   }
