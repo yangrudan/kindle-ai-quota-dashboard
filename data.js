@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:50:19.082+08:00",
+  "updatedAt": "2026-12-25T19:00:09.805+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.8,
-    "feelsLikeC": 0.4,
+    "tempC": 4.6,
+    "feelsLikeC": 0.2,
     "humidity": 55,
-    "windKph": 11.9,
+    "windKph": 12.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:50:19.082+08:00",
+    "observedAt": "2026-12-25T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T19:00:09.805+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家邮政局对中通快递开展行政约谈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
+        "publishedAt": "2026-12-25T18:53:24.000+08:00"
+      },
+      {
+        "title": "浙江瞄准海洋电子信息产业 力争产值年增速超15%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
+        "publishedAt": "2026-12-25T18:51:02.000+08:00"
+      },
+      {
+        "title": "上海国际邮轮港启用出入境办证服务站 “海上游”旅客登船当天可应急办证",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754867.shtml",
+        "publishedAt": "2026-12-25T18:46:37.000+08:00"
+      },
       {
         "title": "专家学者沈阳共探统战工作融入基层社会治理路径",
         "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754865.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2026，中国体育的青春刻度",
         "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754879.shtml",
         "publishedAt": "2026-12-25T18:39:27.000+08:00"
-      },
-      {
-        "title": "博士、律师、大厂产品经理……2026网络文学榜样作家出炉",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754868.shtml",
-        "publishedAt": "2026-12-25T18:39:17.000+08:00"
-      },
-      {
-        "title": "从红色金融记忆看“裕国便民”新征程实践",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754923.shtml",
-        "publishedAt": "2026-12-25T18:37:31.000+08:00"
-      },
-      {
-        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754889.shtml",
-        "publishedAt": "2026-12-25T18:36:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:50:12.091+08:00",
+    "fetchedAt": "2026-12-25T19:00:02.945+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:50:17.419+08:00",
+      "fetchedAt": "2026-12-25T19:00:08.684+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T18:50:17.428+08:00",
+      "fetchedAt": "2026-12-25T19:00:08.693+08:00",
       "error": null
     }
   }
