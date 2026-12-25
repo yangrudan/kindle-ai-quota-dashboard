@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:10:08.651+08:00",
+  "updatedAt": "2026-12-25T17:20:09.476+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.8,
-    "feelsLikeC": 2.1,
-    "humidity": 47,
-    "windKph": 14,
+    "tempC": 6.4,
+    "feelsLikeC": 1.8,
+    "humidity": 48,
+    "windKph": 13.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:10:08.651+08:00",
+    "observedAt": "2026-12-25T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:20:09.477+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中美经贸磋商联合安排延期有助“降风险、减压力、强预期”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754819.shtml",
-        "publishedAt": "2026-12-25T17:07:47.000+08:00"
+        "title": "水利部会商部署黄河封河期防凌工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
+        "publishedAt": "2026-12-25T17:13:41.000+08:00"
       },
       {
-        "title": "2.6亿种消费品正在放入你我“购物车”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754814.shtml",
-        "publishedAt": "2026-12-25T17:06:31.000+08:00"
+        "title": "四川：到2030年进出川大通道将达70条以上",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754808.shtml",
+        "publishedAt": "2026-12-25T17:13:33.000+08:00"
       },
       {
-        "title": "推动海洋产业融合发展 激发海洋经济新活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
-        "publishedAt": "2026-12-25T17:05:45.000+08:00"
+        "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
+        "publishedAt": "2026-12-25T17:12:53.000+08:00"
       },
       {
-        "title": "民盟湖南省第十五届委员会第七次全体会议召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754805.shtml",
-        "publishedAt": "2026-12-25T17:04:59.000+08:00"
+        "title": "信心，从“向上箭头”里读出来",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754831.shtml",
+        "publishedAt": "2026-12-25T17:11:31.000+08:00"
       },
       {
-        "title": "稳健前行，当好世界经济增长的“稳定锚”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754835.shtml",
-        "publishedAt": "2026-12-25T17:04:03.000+08:00"
+        "title": "各地多举措应对寒潮天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754838.shtml",
+        "publishedAt": "2026-12-25T17:10:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:10:02.625+08:00",
+    "fetchedAt": "2026-12-25T17:20:03.320+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:10:07.708+08:00",
+      "fetchedAt": "2026-12-25T17:20:07.091+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T17:10:07.718+08:00",
+      "fetchedAt": "2026-12-25T17:20:07.094+08:00",
       "error": null
     }
   }
