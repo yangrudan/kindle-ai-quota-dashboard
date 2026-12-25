@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:40:08.422+08:00",
+  "updatedAt": "2026-12-25T17:50:08.688+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.1,
-    "feelsLikeC": 1.6,
-    "humidity": 50,
-    "windKph": 12.7,
+    "tempC": 5.8,
+    "feelsLikeC": 1.4,
+    "humidity": 52,
+    "windKph": 12.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:40:08.422+08:00",
+    "observedAt": "2026-12-25T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:50:08.688+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国国家算力互联互通科研行业节点工程建设启动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
+        "publishedAt": "2026-12-25T17:44:21.000+08:00"
+      },
+      {
+        "title": "报告：中国2025年制造强国发展指数位居全球第三",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
+        "publishedAt": "2026-12-25T17:44:13.000+08:00"
+      },
+      {
+        "title": "韩国上调寒潮灾害预警级别",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754737.shtml",
+        "publishedAt": "2026-12-25T17:39:21.000+08:00"
+      },
+      {
+        "title": "韩国西南部海域两船相撞致重油泄漏",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
+        "publishedAt": "2026-12-25T17:38:39.000+08:00"
+      },
+      {
         "title": "直播海报：连接燕郊、平谷 记者体验北京地铁22号线",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754884.shtml",
         "publishedAt": "2026-12-25T17:33:17.000+08:00"
-      },
-      {
-        "title": "韩国海关申报网站遭黑客攻击 约86万人信息或遭泄露",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml",
-        "publishedAt": "2026-12-25T17:32:51.000+08:00"
-      },
-      {
-        "title": "日媒：日本新政党“自由党”正式成立",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754882.shtml",
-        "publishedAt": "2026-12-25T17:31:24.000+08:00"
-      },
-      {
-        "title": "国务院安委办、应急管理部视频调度岁末年初安全防范工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml",
-        "publishedAt": "2026-12-25T17:28:30.000+08:00"
-      },
-      {
-        "title": "聚力体育强省 解锁2026河北活力之姿",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754878.shtml",
-        "publishedAt": "2026-12-25T17:27:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:40:02.641+08:00",
+    "fetchedAt": "2026-12-25T17:50:03.248+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:40:06.913+08:00",
+      "fetchedAt": "2026-12-25T17:50:07.722+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T17:40:06.922+08:00",
+      "fetchedAt": "2026-12-25T17:50:07.730+08:00",
       "error": null
     }
   }
