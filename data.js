@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T10:00:10.519+08:00",
+  "updatedAt": "2026-12-25T10:10:08.391+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T10:00:10.519+08:00",
+    "fetchedAt": "2026-12-25T10:10:08.391+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "A股三大指数集体火速翻红，超3400只个股下跌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
-        "publishedAt": "2026-12-25T09:50:15.000+08:00"
+        "title": "花近15000元抽120单盲盒博大奖全是钥匙扣 男子起诉退款被法院驳回",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754581.shtml",
+        "publishedAt": "2026-12-25T10:02:28.000+08:00"
       },
       {
-        "title": "销量暴涨80%！今年“黑五”，中国造在海外卖爆了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754549.shtml",
-        "publishedAt": "2026-12-25T09:50:11.000+08:00"
+        "title": "武汉大众冰雪季将启 双城联动掀起全民冰雪热潮",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754566.shtml",
+        "publishedAt": "2026-12-25T10:02:18.000+08:00"
       },
       {
-        "title": "北方出现大风降温天气 寒潮继续影响中东部地区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754554.shtml",
-        "publishedAt": "2026-12-25T09:46:59.000+08:00"
+        "title": "慢一点，也挺好：成都“慢咖啡”里的特殊学生实训课",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754576.shtml",
+        "publishedAt": "2026-12-25T10:01:24.000+08:00"
       },
       {
-        "title": "A股开盘：超2700只个股飘绿，三大指数集体低开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
-        "publishedAt": "2026-12-25T09:43:43.000+08:00"
+        "title": "湖北宜昌：一笼花馍的“花样”之路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754574.shtml",
+        "publishedAt": "2026-12-25T09:57:29.000+08:00"
       },
       {
-        "title": "打造“冰雪+森林”文旅新场景 伊春·林都冰雪秘境开园",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754545.shtml",
-        "publishedAt": "2026-12-25T09:43:16.000+08:00"
+        "title": "公安部环境资源和食品药品犯罪侦查局下发通知要求 依法严打元旦春节期间食品领域突出犯罪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754579.shtml",
+        "publishedAt": "2026-12-25T09:57:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T10:00:02.621+08:00",
+    "fetchedAt": "2026-12-25T10:10:02.681+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 19,
+          "usedPct": 20,
           "resetAt": "2026-12-25T14:23:46.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T10:00:09.034+08:00",
+      "fetchedAt": "2026-12-25T10:10:07.477+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T10:00:09.037+08:00",
+      "fetchedAt": "2026-12-25T10:10:07.480+08:00",
       "error": null
     }
   }
