@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T22:10:09.569+08:00",
+  "updatedAt": "2026-12-25T22:20:08.606+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.6,
-    "feelsLikeC": -2,
+    "tempC": 2.5,
+    "feelsLikeC": -2.1,
     "humidity": 61,
-    "windKph": 13,
+    "windKph": 12.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T22:10:09.569+08:00",
+    "observedAt": "2026-12-25T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T22:20:08.606+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“最美五老”走进国新办 与中外记者分享培育时代新人心得体会",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755022.shtml",
-        "publishedAt": "2026-12-25T22:05:38.000+08:00"
+        "title": "中缅泰联合打击电诈在缅甸妙瓦底抓获478人",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755069.shtml",
+        "publishedAt": "2026-12-25T22:16:12.000+08:00"
       },
       {
-        "title": "“幸福阳光号”旅游专列从北京站发车 开启“阳光暖冬·燕赵文化行”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754948.shtml",
-        "publishedAt": "2026-12-25T22:05:26.000+08:00"
+        "title": "湖南完成一例罕见白血病化疗后脑-心联合搭桥手术",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754951.shtml",
+        "publishedAt": "2026-12-25T22:16:00.000+08:00"
       },
       {
-        "title": "海外华人科技社团在津“扎下根”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754925.shtml",
-        "publishedAt": "2026-12-25T22:04:40.000+08:00"
+        "title": "三年来拉萨综保区业务规模从千万级迈入十亿级",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755068.shtml",
+        "publishedAt": "2026-12-25T22:15:36.000+08:00"
       },
       {
-        "title": "山西归集6905个气象站点 共享数据服务多行业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754946.shtml",
-        "publishedAt": "2026-12-25T22:03:58.000+08:00"
+        "title": "拉萨市两级法院家事审判工作新闻发布会召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754994.shtml",
+        "publishedAt": "2026-12-25T22:15:10.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）广西龙州：良田提质 甘蔗甜出好日子",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755038.shtml",
-        "publishedAt": "2026-12-25T22:03:16.000+08:00"
+        "title": "美拟签署《2026年出口管制现代化法案》 中方将坚决反制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755009.shtml",
+        "publishedAt": "2026-12-25T22:14:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T22:10:03.486+08:00",
+    "fetchedAt": "2026-12-25T22:20:03.451+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T03:10:09.000+08:00"
+          "resetAt": "2026-12-26T03:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T22:10:08.267+08:00",
+      "fetchedAt": "2026-12-25T22:20:07.623+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T22:10:08.273+08:00",
+      "fetchedAt": "2026-12-25T22:20:07.632+08:00",
       "error": null
     }
   }
