@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T10:51:48.142+08:00",
+  "updatedAt": "2026-12-25T11:01:58.006+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T10:51:48.142+08:00",
+    "fetchedAt": "2026-12-25T11:01:58.006+08:00",
     "error": null
   },
   "news": {
@@ -82,7 +82,7 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-25T10:20:07.151+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T10:51:28.135+08:00"
+      "lastAttemptAt": "2026-12-25T11:01:37.995+08:00"
     },
     "mimo": {
       "ok": true,
@@ -100,10 +100,8 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T10:20:07.156+08:00",
-      "error": "fetch failed",
-      "stale": true,
-      "lastAttemptAt": "2026-12-25T10:51:28.139+08:00"
+      "fetchedAt": "2026-12-25T11:01:38.004+08:00",
+      "error": null
     }
   }
 };
