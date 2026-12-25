@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T14:40:11.821+08:00",
+  "updatedAt": "2026-12-25T14:50:08.930+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.6,
-    "feelsLikeC": 3.7,
+    "tempC": 9.5,
+    "feelsLikeC": 3.5,
     "humidity": 37,
-    "windKph": 21.8,
+    "windKph": 22,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T14:40:11.821+08:00",
+    "observedAt": "2026-12-25T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T14:50:08.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "重症肌无力:别误把“无力”当成累",
+        "title": "上海统战一周要闻（2026.12.14-12.20）",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754729.shtml",
+        "publishedAt": "2026-12-25T14:40:43.000+08:00"
+      },
+      {
+        "title": "发挥界别优势 传承匠心薪火——九三学社一汽集团委员会开展“科学匠心·汽车智造讲堂”活动",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754725.shtml",
+        "publishedAt": "2026-12-25T14:39:33.000+08:00"
+      },
+      {
+        "title": "海拔3620米 全球最高特高压变电站怎么建？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754730.shtml",
+        "publishedAt": "2026-12-25T14:37:47.000+08:00"
+      },
+      {
+        "title": "柳州海关关于开展2027年1月份“关领导接待日”的公告",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10754721.shtml",
+        "publishedAt": "2026-12-25T14:35:45.000+08:00"
+      },
+      {
+        "title": "重症肌无力：别误把“无力”当成累",
         "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754727.shtml",
         "publishedAt": "2026-12-25T14:32:17.000+08:00"
-      },
-      {
-        "title": "中国集邮举办《丁未年》生肖贺岁新品发布会 系列藏品集中亮相",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-25/1214856.shtml",
-        "publishedAt": "2026-12-25T14:29:47.000+08:00"
-      },
-      {
-        "title": "带队冲击世界杯失败的加图索 率拉齐奥捧起意大利超级杯",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754722.shtml",
-        "publishedAt": "2026-12-25T14:25:12.000+08:00"
-      },
-      {
-        "title": "“深汇保”汇率避险支持政策惠及超2.5万中小微企业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754720.shtml",
-        "publishedAt": "2026-12-25T14:21:00.000+08:00"
-      },
-      {
-        "title": "瞄准“世界区域性高等教育中心”，广东高教要建“四个一流”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754718.shtml",
-        "publishedAt": "2026-12-25T14:18:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T14:40:03.164+08:00",
+    "fetchedAt": "2026-12-25T14:50:03.124+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-25T19:40:11.000+08:00"
+          "resetAt": "2026-12-25T19:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T14:40:10.634+08:00",
+      "fetchedAt": "2026-12-25T14:50:07.723+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T14:40:10.644+08:00",
+      "fetchedAt": "2026-12-25T14:50:07.732+08:00",
       "error": null
     }
   }
