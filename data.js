@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T07:50:08.303+08:00",
+  "updatedAt": "2026-12-25T08:00:10.664+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.6,
-    "feelsLikeC": 2.1,
-    "humidity": 87,
-    "windKph": 13.8,
+    "tempC": 5.7,
+    "feelsLikeC": 2.2,
+    "humidity": 85,
+    "windKph": 13.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T07:50:08.303+08:00",
+    "observedAt": "2026-12-25T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T08:00:10.665+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "岁末年初 安全生产再提醒",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754490.shtml",
-        "publishedAt": "2026-12-25T07:42:03.000+08:00"
+        "title": "日本正在撕下“和平国家”假面（国际论坛）",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754496.shtml",
+        "publishedAt": "2026-12-25T07:55:00.000+08:00"
       },
       {
-        "title": "特朗普：将在几周内决定是否对古巴采取军事行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754489.shtml",
-        "publishedAt": "2026-12-25T07:41:55.000+08:00"
+        "title": "寒潮继续影响中东部地区 中东部及近海海区有大风",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754493.shtml",
+        "publishedAt": "2026-12-25T07:54:30.000+08:00"
       },
       {
-        "title": "寒潮预警：6省市部分地区降温超10℃ 局地降幅可达14℃以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754488.shtml",
-        "publishedAt": "2026-12-25T07:38:17.000+08:00"
+        "title": "不因应用AI减员降薪！湖北一企业在涨薪同时缩短工时",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754495.shtml",
+        "publishedAt": "2026-12-25T07:54:04.000+08:00"
       },
       {
-        "title": "“前额叶训练”视频刷屏，到底练什么？专家解读",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754487.shtml",
-        "publishedAt": "2026-12-25T07:36:43.000+08:00"
+        "title": "4乡村入选联合国“最佳旅游乡村” 中国乡村何以成为“旅游范本”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754494.shtml",
+        "publishedAt": "2026-12-25T07:52:12.000+08:00"
       },
       {
-        "title": "大风蓝色预警：十余省区市有大风 局地阵风可达10级以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754486.shtml",
-        "publishedAt": "2026-12-25T07:36:20.000+08:00"
+        "title": "事关36个月及以下婴幼儿服装 新国标将于明年12月实施",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754492.shtml",
+        "publishedAt": "2026-12-25T07:49:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T07:50:02.849+08:00",
+    "fetchedAt": "2026-12-25T08:00:03.203+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-25T12:50:08.000+08:00"
+          "resetAt": "2026-12-25T13:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T07:50:07.176+08:00",
+      "fetchedAt": "2026-12-25T08:00:08.170+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T07:50:07.180+08:00",
+      "fetchedAt": "2026-12-25T08:00:08.175+08:00",
       "error": null
     }
   }
