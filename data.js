@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T05:30:08.003+08:00",
+  "updatedAt": "2026-12-26T05:40:09.614+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T05:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T05:30:08.003+08:00",
+    "fetchedAt": "2026-12-26T05:40:09.614+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "直播：连接燕郊、平谷 记者体验北京地铁22号线",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
+        "publishedAt": "2026-12-26T05:31:28.000+08:00"
+      },
       {
         "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
         "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "目录“上新”，用药选择更多负担更轻",
         "url": "https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml",
         "publishedAt": "2026-12-25T23:32:09.000+08:00"
-      },
-      {
-        "title": "财经老王丨明年，国家的钱要怎么花？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
-        "publishedAt": "2026-12-25T23:28:31.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T05:30:02.903+08:00",
+    "fetchedAt": "2026-12-26T05:40:03.186+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T10:30:07.000+08:00"
+          "resetAt": "2026-12-26T10:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T05:30:06.873+08:00",
+      "fetchedAt": "2026-12-26T05:40:08.612+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T05:30:06.878+08:00",
+      "fetchedAt": "2026-12-26T05:40:08.617+08:00",
       "error": null
     }
   }
