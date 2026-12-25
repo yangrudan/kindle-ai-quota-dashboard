@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T20:50:13.865+08:00",
+  "updatedAt": "2026-12-25T21:00:07.682+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.3,
-    "feelsLikeC": -1.4,
+    "tempC": 3.2,
+    "feelsLikeC": -1.5,
     "humidity": 59,
-    "windKph": 14,
+    "windKph": 13.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T20:50:13.865+08:00",
+    "observedAt": "2026-12-25T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T21:00:07.682+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“科学加能站”太阳宫科学空间在京落成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754874.shtml",
-        "publishedAt": "2026-12-25T20:42:55.000+08:00"
+        "title": "北京地区2027年计划举办17场马拉松",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754914.shtml",
+        "publishedAt": "2026-12-25T20:53:33.000+08:00"
       },
       {
-        "title": "2026年中国棉花产量稳中略降",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754881.shtml",
-        "publishedAt": "2026-12-25T20:42:13.000+08:00"
+        "title": "毕加索油画真迹在渝展出《举着胳膊的女人》《朵拉的肖像》亮相",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10755020.shtml",
+        "publishedAt": "2026-12-25T20:51:55.000+08:00"
       },
       {
-        "title": "中缅泰联合打击电诈犯罪：在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755010.shtml",
-        "publishedAt": "2026-12-25T20:32:00.000+08:00"
+        "title": "以雪为媒激活冬日“热经济” 陕西省冬季文旅消费季启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754888.shtml",
+        "publishedAt": "2026-12-25T20:51:05.000+08:00"
       },
       {
-        "title": "中共中央组织部下发通知要求在元旦春节期间开展走访慰问生活困难党员、老党员、老干部活动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755001.shtml",
-        "publishedAt": "2026-12-25T20:25:23.000+08:00"
+        "title": "中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755024.shtml",
+        "publishedAt": "2026-12-25T20:49:37.000+08:00"
       },
       {
-        "title": "【讲习所·中国与世界】习近平：构建科技创新伙伴关系 避免出现马太效应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754976.shtml",
-        "publishedAt": "2026-12-25T20:22:13.000+08:00"
+        "title": "陕西汇聚村社发展合力 解锁乡村发展新方向",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754887.shtml",
+        "publishedAt": "2026-12-25T20:48:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T20:50:04.150+08:00",
+    "fetchedAt": "2026-12-25T21:00:02.689+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T01:50:13.000+08:00"
+          "resetAt": "2026-12-26T02:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T20:50:12.599+08:00",
+      "fetchedAt": "2026-12-25T21:00:06.315+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T20:50:12.609+08:00",
+      "fetchedAt": "2026-12-25T21:00:06.324+08:00",
       "error": null
     }
   }
