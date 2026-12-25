@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T22:40:08.308+08:00",
+  "updatedAt": "2026-12-25T22:50:08.573+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.3,
-    "feelsLikeC": -2.3,
-    "humidity": 61,
-    "windKph": 12.8,
+    "tempC": 2.2,
+    "feelsLikeC": -2.4,
+    "humidity": 62,
+    "windKph": 12.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T22:40:08.308+08:00",
+    "observedAt": "2026-12-25T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T22:50:08.573+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“经”彩新图景丨“持续筑牢”：一图读懂乡村振兴的坚实底气！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755088.shtml",
+        "publishedAt": "2026-12-25T22:40:20.000+08:00"
+      },
+      {
+        "title": "定调！2027，云南经济工作这么干！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755086.shtml",
+        "publishedAt": "2026-12-25T22:38:44.000+08:00"
+      },
+      {
+        "title": "人民论坛实评 | 遇事不慌、谋事有方、干事有效",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10755087.shtml",
+        "publishedAt": "2026-12-25T22:37:30.000+08:00"
+      },
       {
         "title": "民革十四届五中全会在北京召开",
         "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "吉林集中发布33本冰雪新书 为长春大冬会添书香",
         "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
         "publishedAt": "2026-12-25T22:28:53.000+08:00"
-      },
-      {
-        "title": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
-        "publishedAt": "2026-12-25T22:28:49.000+08:00"
-      },
-      {
-        "title": "广西自贸试验区以制度创新赋能中国—东盟自贸区3.0版建设",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
-        "publishedAt": "2026-12-25T22:28:45.000+08:00"
-      },
-      {
-        "title": "西藏军区总医院：聚焦使命任务 真情服务官兵",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754999.shtml",
-        "publishedAt": "2026-12-25T22:27:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T22:40:02.967+08:00",
+    "fetchedAt": "2026-12-25T22:50:03.210+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T03:40:07.000+08:00"
+          "resetAt": "2026-12-26T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T22:40:07.018+08:00",
+      "fetchedAt": "2026-12-25T22:50:07.296+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T22:40:07.024+08:00",
+      "fetchedAt": "2026-12-25T22:50:07.303+08:00",
       "error": null
     }
   }
