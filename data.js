@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T13:50:54.685+08:00",
+  "updatedAt": "2026-12-25T14:00:12.928+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 9.9,
-    "feelsLikeC": 4.3,
-    "humidity": 39,
-    "windKph": 21,
+    "feelsLikeC": 4.1,
+    "humidity": 38,
+    "windKph": 21.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T13:50:54.685+08:00",
+    "observedAt": "2026-12-25T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T14:00:12.929+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754703.shtml",
-        "publishedAt": "2026-12-25T13:24:54.000+08:00"
+        "title": "“侨界会客厅”在沪开讲 以侨为桥助力中医药出海",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-25/10754708.shtml",
+        "publishedAt": "2026-12-25T13:54:40.000+08:00"
       },
       {
-        "title": "日本正在撕下“和平国家”假面",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754677.shtml",
-        "publishedAt": "2026-12-25T13:22:34.000+08:00"
+        "title": "中国原研可降解封堵器为先心病患儿带来更友好治疗选择",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754709.shtml",
+        "publishedAt": "2026-12-25T13:53:50.000+08:00"
       },
       {
-        "title": "日本民众在首相官邸前举行集会 反对修宪扩军",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754673.shtml",
-        "publishedAt": "2026-12-25T13:20:56.000+08:00"
+        "title": "阿坝—成都东1000千伏特高压交流工程在川建成投运",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754706.shtml",
+        "publishedAt": "2026-12-25T13:53:08.000+08:00"
       },
       {
-        "title": "日本政府大幅增加防卫费遭批：加重国民负担 极不负责",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
-        "publishedAt": "2026-12-25T13:20:12.000+08:00"
+        "title": "箭楼话中轴 佳酿传京味——红星以“三个一”讲述北京中轴线的文化传承",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754705.shtml",
+        "publishedAt": "2026-12-25T13:44:40.000+08:00"
       },
       {
-        "title": "2027年抓好粮食保供稳价 全国粮食和物资储备工作会议召开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754698.shtml",
-        "publishedAt": "2026-12-25T13:19:58.000+08:00"
+        "title": "人均GDP超10万元意味什么",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754704.shtml",
+        "publishedAt": "2026-12-25T13:29:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T13:30:03.840+08:00",
+    "fetchedAt": "2026-12-25T14:00:03.244+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 21,
+          "usedPct": 22,
           "resetAt": "2026-12-25T14:23:46.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T13:50:53.104+08:00",
+      "fetchedAt": "2026-12-25T14:00:11.702+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T13:50:53.108+08:00",
+      "fetchedAt": "2026-12-25T14:00:11.711+08:00",
       "error": null
     }
   }
