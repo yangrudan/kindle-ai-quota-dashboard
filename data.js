@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T19:50:09.412+08:00",
+  "updatedAt": "2026-12-25T20:00:09.103+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.1,
-    "feelsLikeC": -0.5,
+    "tempC": 4,
+    "feelsLikeC": -0.7,
     "humidity": 54,
-    "windKph": 13.2,
+    "windKph": 13.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T19:50:09.412+08:00",
+    "observedAt": "2026-12-25T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T20:00:09.103+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“中华第一站”——北京站雨棚大修工程全面竣工投入使用",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10754966.shtml",
-        "publishedAt": "2026-12-25T19:46:37.000+08:00"
+        "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
+        "publishedAt": "2026-12-25T19:54:52.000+08:00"
       },
       {
-        "title": "沧州打造“诗同轩”专属AI形象",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754957.shtml",
-        "publishedAt": "2026-12-25T19:23:52.000+08:00"
+        "title": "鱼跃星云湖 云南江川迎来生态开渔季",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10754969.shtml",
+        "publishedAt": "2026-12-25T19:52:19.000+08:00"
       },
       {
-        "title": "述评：创新是长跑，浙江以耐心赢长远",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754873.shtml",
-        "publishedAt": "2026-12-25T19:14:19.000+08:00"
+        "title": "贵州梵净山：云海翻涌入画来",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10754973.shtml",
+        "publishedAt": "2026-12-25T19:50:09.000+08:00"
       },
       {
-        "title": "中共中央批准：张占礼同志任上海市委委员、常委",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754944.shtml",
-        "publishedAt": "2026-12-25T19:08:49.000+08:00"
+        "title": "韩国首尔一住宅发生火灾致7人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754997.shtml",
+        "publishedAt": "2026-12-25T19:49:39.000+08:00"
       },
       {
-        "title": "中共中央政治局召开民主生活会 习近平主持会议并发表重要讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754938.shtml",
-        "publishedAt": "2026-12-25T19:08:05.000+08:00"
+        "title": "荷兰法院叫停Meta智能眼镜销售：担忧隐蔽拍摄侵犯隐私",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml",
+        "publishedAt": "2026-12-25T19:48:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T19:50:03.183+08:00",
+    "fetchedAt": "2026-12-25T20:00:03.451+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T19:50:07.901+08:00",
+      "fetchedAt": "2026-12-25T20:00:08.206+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T19:50:07.909+08:00",
+      "fetchedAt": "2026-12-25T20:00:08.210+08:00",
       "error": null
     }
   }
