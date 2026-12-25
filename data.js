@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:20:09.476+08:00",
+  "updatedAt": "2026-12-25T17:30:08.338+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.4,
-    "feelsLikeC": 1.8,
-    "humidity": 48,
-    "windKph": 13.4,
+    "tempC": 6.1,
+    "feelsLikeC": 1.6,
+    "humidity": 50,
+    "windKph": 12.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:20:09.477+08:00",
+    "observedAt": "2026-12-25T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T17:30:08.338+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
+        "publishedAt": "2026-12-25T17:16:25.000+08:00"
+      },
       {
         "title": "水利部会商部署黄河封河期防凌工作",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "信心，从“向上箭头”里读出来",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754831.shtml",
         "publishedAt": "2026-12-25T17:11:31.000+08:00"
-      },
-      {
-        "title": "各地多举措应对寒潮天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754838.shtml",
-        "publishedAt": "2026-12-25T17:10:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:20:03.320+08:00",
+    "fetchedAt": "2026-12-25T17:30:03.022+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:20:07.091+08:00",
+      "fetchedAt": "2026-12-25T17:30:07.265+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T17:20:07.094+08:00",
+      "fetchedAt": "2026-12-25T17:30:07.275+08:00",
       "error": null
     }
   }
