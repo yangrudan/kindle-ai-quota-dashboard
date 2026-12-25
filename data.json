@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:00:08.950+08:00",
+  "updatedAt": "2026-12-25T17:10:08.651+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:00:08.950+08:00",
+    "fetchedAt": "2026-12-25T17:10:08.651+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全国摄影艺术展览精品展湖南桃江巡展",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754807.shtml",
-        "publishedAt": "2026-12-25T16:53:42.000+08:00"
+        "title": "中美经贸磋商联合安排延期有助“降风险、减压力、强预期”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754819.shtml",
+        "publishedAt": "2026-12-25T17:07:47.000+08:00"
       },
       {
-        "title": "报告：支持自由贸易、维护多边贸易体制符合中德共同关切",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754809.shtml",
-        "publishedAt": "2026-12-25T16:52:24.000+08:00"
+        "title": "2.6亿种消费品正在放入你我“购物车”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754814.shtml",
+        "publishedAt": "2026-12-25T17:06:31.000+08:00"
       },
       {
-        "title": "从断流到安澜 甘肃河湖十年之变",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754799.shtml",
-        "publishedAt": "2026-12-25T16:49:30.000+08:00"
+        "title": "推动海洋产业融合发展 激发海洋经济新活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754812.shtml",
+        "publishedAt": "2026-12-25T17:05:45.000+08:00"
       },
       {
-        "title": "广西梧州银发力量活跃城乡一线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754798.shtml",
-        "publishedAt": "2026-12-25T16:48:02.000+08:00"
+        "title": "民盟湖南省第十五届委员会第七次全体会议召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754805.shtml",
+        "publishedAt": "2026-12-25T17:04:59.000+08:00"
       },
       {
-        "title": "国家统计局：2026年全国棉花生产总体稳定",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754834.shtml",
-        "publishedAt": "2026-12-25T16:46:02.000+08:00"
+        "title": "稳健前行，当好世界经济增长的“稳定锚”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-25/10754835.shtml",
+        "publishedAt": "2026-12-25T17:04:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:00:02.854+08:00",
+    "fetchedAt": "2026-12-25T17:10:02.625+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 20,
+          "usedPct": 21,
           "resetAt": "2026-12-25T20:04:22.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:00:07.517+08:00",
+      "fetchedAt": "2026-12-25T17:10:07.708+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T17:00:07.524+08:00",
+      "fetchedAt": "2026-12-25T17:10:07.718+08:00",
       "error": null
     }
   }
