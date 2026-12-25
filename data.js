@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T15:20:09.097+08:00",
+  "updatedAt": "2026-12-25T15:30:10.387+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.1,
-    "feelsLikeC": 3.2,
+    "tempC": 8.9,
+    "feelsLikeC": 3.1,
     "humidity": 38,
-    "windKph": 21.5,
+    "windKph": 21,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T15:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T15:20:09.098+08:00",
+    "observedAt": "2026-12-25T15:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T15:30:10.387+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "外交部：中方对圣多美和普林西比政府的积极表态表示赞赏",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754760.shtml",
+        "publishedAt": "2026-12-25T15:23:06.000+08:00"
+      },
+      {
+        "title": "外交部：日方有关行径公然践踏人类良知 必然会遭到各国共同抵制",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754756.shtml",
+        "publishedAt": "2026-12-25T15:19:52.000+08:00"
+      },
+      {
+        "title": "A股收评：震荡日，超4700只个股飘绿，三大指数集体收跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754754.shtml",
+        "publishedAt": "2026-12-25T15:18:50.000+08:00"
+      },
       {
         "title": "专盯年轻男性 敲诈勒索上千人！警方起底美容店强迫交易套路",
         "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754752.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国迈入全球制造强国行列 制造强国发展指数位居全球第三",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754738.shtml",
         "publishedAt": "2026-12-25T15:08:45.000+08:00"
-      },
-      {
-        "title": "分区管控为发展“划界” 湖南城步守好苗乡绿水青山",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754736.shtml",
-        "publishedAt": "2026-12-25T15:05:41.000+08:00"
-      },
-      {
-        "title": "多国青年走进重庆史迪威博物馆重温中美并肩抗战记忆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754735.shtml",
-        "publishedAt": "2026-12-25T15:03:35.000+08:00"
-      },
-      {
-        "title": "从台北到江西上饶：“老游”咖啡店成了“街坊聚集点”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754734.shtml",
-        "publishedAt": "2026-12-25T15:00:47.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T15:20:03.000+08:00",
+    "fetchedAt": "2026-12-25T15:30:03.510+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T15:20:08.052+08:00",
+      "fetchedAt": "2026-12-25T15:30:09.232+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T15:20:08.061+08:00",
+      "fetchedAt": "2026-12-25T15:30:09.241+08:00",
       "error": null
     }
   }
