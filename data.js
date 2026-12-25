@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T14:20:09.583+08:00",
+  "updatedAt": "2026-12-25T14:30:11.015+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.8,
-    "feelsLikeC": 4,
+    "tempC": 9.6,
+    "feelsLikeC": 3.7,
     "humidity": 37,
-    "windKph": 21.4,
+    "windKph": 21.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-25T14:20:09.583+08:00",
+    "observedAt": "2026-12-25T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-25T14:30:11.015+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "带队冲击世界杯失败的加图索,率拉齐奥捧起意大利超级杯",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754722.shtml",
+        "publishedAt": "2026-12-25T14:25:12.000+08:00"
+      },
+      {
+        "title": "“深汇保”汇率避险支持政策惠及超2.5万中小微企业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754720.shtml",
+        "publishedAt": "2026-12-25T14:21:00.000+08:00"
+      },
+      {
+        "title": "瞄准“世界区域性高等教育中心”，广东高教要建“四个一流”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754718.shtml",
+        "publishedAt": "2026-12-25T14:18:58.000+08:00"
+      },
       {
         "title": "在“风”里 感受重庆高铁的速度、温度、力度",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754717.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "多地通过更新改造修复城市生态系统、改善人居环境",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754719.shtml",
         "publishedAt": "2026-12-25T14:12:57.000+08:00"
-      },
-      {
-        "title": "共享同心福 携手赴新程——福建统战文化周越办越好",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754715.shtml",
-        "publishedAt": "2026-12-25T14:07:23.000+08:00"
-      },
-      {
-        "title": "“你的钱被拿去买猪了！” 揭开诈骗团伙买猪、屠宰、变现洗钱新套路",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754716.shtml",
-        "publishedAt": "2026-12-25T14:06:07.000+08:00"
-      },
-      {
-        "title": "从“消劣”到“幸福河湖” 三亚十年治水让生态优势变发展优势",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754713.shtml",
-        "publishedAt": "2026-12-25T14:05:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T14:20:03.643+08:00",
+    "fetchedAt": "2026-12-25T14:30:03.431+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 23,
-          "resetAt": "2026-12-25T14:23:46.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-25T19:30:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T14:20:08.253+08:00",
+      "fetchedAt": "2026-12-25T14:30:09.703+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T14:20:08.262+08:00",
+      "fetchedAt": "2026-12-25T14:30:09.712+08:00",
       "error": null
     }
   }
