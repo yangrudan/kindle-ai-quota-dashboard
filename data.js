@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T16:00:08.776+08:00",
+  "updatedAt": "2026-12-25T16:10:09.002+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:00:08.777+08:00",
+    "fetchedAt": "2026-12-25T16:10:09.003+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年度“贵在执行”系列专项行动：已执结5万元以下小标的涉民生案件16.97万件",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754758.shtml",
+        "publishedAt": "2026-12-25T15:56:28.000+08:00"
+      },
+      {
+        "title": "技防加人防织密保护网 山西和顺华北豹种群稳步增长",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754789.shtml",
+        "publishedAt": "2026-12-25T15:54:28.000+08:00"
+      },
       {
         "title": "瞄准近视、肥胖、脊柱弯曲：广东探索AI赋能学生健康干预",
         "url": "https://www.chinanews.com.cn/jk/2026/12-25/10754757.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "花在国外的论文处理费：一年80亿",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754778.shtml",
         "publishedAt": "2026-12-25T15:48:57.000+08:00"
-      },
-      {
-        "title": "把AI当“情绪树洞”，为何让年轻人更脆弱？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754746.shtml",
-        "publishedAt": "2026-12-25T15:47:33.000+08:00"
-      },
-      {
-        "title": "中国驻札幌总领馆提醒领区中国公民注意防范暴雪等恶劣天气",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-25/10754766.shtml",
-        "publishedAt": "2026-12-25T15:46:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:00:03.070+08:00",
+    "fetchedAt": "2026-12-25T16:10:03.128+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 8,
+          "usedPct": 9,
           "resetAt": "2026-12-25T20:04:22.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:00:07.696+08:00",
+      "fetchedAt": "2026-12-25T16:10:07.810+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T16:00:07.704+08:00",
+      "fetchedAt": "2026-12-25T16:10:07.820+08:00",
       "error": null
     }
   }
