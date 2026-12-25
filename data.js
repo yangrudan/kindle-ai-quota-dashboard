@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T07:40:08.971+08:00",
+  "updatedAt": "2026-12-26T07:50:08.723+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -1.9,
-    "feelsLikeC": -6.4,
-    "humidity": 63,
-    "windKph": 9.9,
+    "tempC": -1.7,
+    "feelsLikeC": -6.1,
+    "humidity": 62,
+    "windKph": 9.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T07:40:08.972+08:00",
+    "observedAt": "2026-12-26T07:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T07:50:08.723+08:00",
     "error": null
   },
   "news": {
@@ -45,7 +45,7 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-26T06:22:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T07:40:03.147+08:00",
+    "fetchedAt": "2026-12-26T07:50:02.971+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T12:40:08.000+08:00"
+          "resetAt": "2026-12-26T12:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-02T07:40:08.000+08:00"
+          "resetAt": "2027-01-02T07:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T07:40:07.834+08:00",
+      "fetchedAt": "2026-12-26T07:50:07.543+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T07:40:07.839+08:00",
+      "fetchedAt": "2026-12-26T07:50:07.550+08:00",
       "error": null
     }
   }
