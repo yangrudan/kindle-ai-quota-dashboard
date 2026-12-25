@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:51:28.781+08:00",
+  "updatedAt": "2026-12-25T12:01:41.541+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T11:51:28.781+08:00",
+    "fetchedAt": "2026-12-25T12:01:41.541+08:00",
     "error": null
   },
   "news": {
@@ -82,7 +82,7 @@
       "fetchedAt": "2026-12-25T10:20:07.151+08:00",
       "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T11:51:18.242+08:00"
+      "lastAttemptAt": "2026-12-25T12:01:30.996+08:00"
     },
     "mimo": {
       "ok": true,
@@ -103,7 +103,7 @@
       "fetchedAt": "2026-12-25T11:01:38.004+08:00",
       "error": "fetch failed",
       "stale": true,
-      "lastAttemptAt": "2026-12-25T11:51:18.247+08:00"
+      "lastAttemptAt": "2026-12-25T12:01:31.006+08:00"
     }
   }
 }
