@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T16:30:09.883+08:00",
+  "updatedAt": "2026-12-25T16:40:09.522+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T16:30:09.883+08:00",
+    "fetchedAt": "2026-12-25T16:40:09.522+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中新网评学生吃馒头被停学：学校管理不能只向学生问责",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754827.shtml",
+        "publishedAt": "2026-12-25T16:33:13.000+08:00"
+      },
+      {
+        "title": "（年终特稿）中国成为全球“超级买家”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754826.shtml",
+        "publishedAt": "2026-12-25T16:32:39.000+08:00"
+      },
+      {
+        "title": "2026，中国篮球的阵痛与突围",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754824.shtml",
+        "publishedAt": "2026-12-25T16:28:34.000+08:00"
+      },
+      {
+        "title": "“新东方·霞客号”列车首发 在冰雪与人文之间读懂东北",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754786.shtml",
+        "publishedAt": "2026-12-25T16:23:57.000+08:00"
+      },
+      {
         "title": "甘肃会宁安置点里的“安全课”：科普服务接续暖心",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754796.shtml",
         "publishedAt": "2026-12-25T16:22:41.000+08:00"
-      },
-      {
-        "title": "特朗普拟签署芯片出口管制相关法案 中方：不得推动法案落地实施，否则必将坚决反制",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754822.shtml",
-        "publishedAt": "2026-12-25T16:22:35.000+08:00"
-      },
-      {
-        "title": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754788.shtml",
-        "publishedAt": "2026-12-25T16:21:09.000+08:00"
-      },
-      {
-        "title": "重庆：照母山，缘何吸引众多央企落子扎根？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754765.shtml",
-        "publishedAt": "2026-12-25T16:20:31.000+08:00"
-      },
-      {
-        "title": "特写丨在土耳其感受“中文热”升温",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754810.shtml",
-        "publishedAt": "2026-12-25T16:19:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T16:30:03.258+08:00",
+    "fetchedAt": "2026-12-25T16:40:03.493+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T16:30:07.942+08:00",
+      "fetchedAt": "2026-12-25T16:40:08.240+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T16:30:07.946+08:00",
+      "fetchedAt": "2026-12-25T16:40:08.258+08:00",
       "error": null
     }
   }
