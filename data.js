@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T10:10:08.391+08:00",
+  "updatedAt": "2026-12-25T10:20:11.491+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.4,
-    "feelsLikeC": 3.1,
-    "humidity": 67,
-    "windKph": 17.1,
+    "tempC": 7.7,
+    "feelsLikeC": 3.2,
+    "humidity": 64,
+    "windKph": 17.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T10:10:08.391+08:00",
+    "observedAt": "2026-12-25T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T10:20:11.491+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最高人民法院发布《人民法院工作发展“十五五”规划（2026—2030年）》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+        "publishedAt": "2026-12-25T10:10:48.000+08:00"
+      },
+      {
+        "title": "壹视界·任平文章解读｜发展和安全两手抓，中国经济无惧风浪挺立潮头",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754541.shtml",
+        "publishedAt": "2026-12-25T10:07:36.000+08:00"
+      },
       {
         "title": "花近15000元抽120单盲盒博大奖全是钥匙扣 男子起诉退款被法院驳回",
         "url": "https://www.chinanews.com.cn/fz/2026/12-25/10754581.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "慢一点，也挺好：成都“慢咖啡”里的特殊学生实训课",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754576.shtml",
         "publishedAt": "2026-12-25T10:01:24.000+08:00"
-      },
-      {
-        "title": "湖北宜昌：一笼花馍的“花样”之路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754574.shtml",
-        "publishedAt": "2026-12-25T09:57:29.000+08:00"
-      },
-      {
-        "title": "公安部环境资源和食品药品犯罪侦查局下发通知要求 依法严打元旦春节期间食品领域突出犯罪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754579.shtml",
-        "publishedAt": "2026-12-25T09:57:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T10:10:02.681+08:00",
+    "fetchedAt": "2026-12-25T10:20:02.624+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 20,
+          "usedPct": 21,
           "resetAt": "2026-12-25T14:23:46.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 45,
+          "usedPct": 46,
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T10:10:07.477+08:00",
+      "fetchedAt": "2026-12-25T10:20:07.151+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T10:10:07.480+08:00",
+      "fetchedAt": "2026-12-25T10:20:07.156+08:00",
       "error": null
     }
   }
