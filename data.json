@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:00:09.805+08:00",
+  "updatedAt": "2026-12-25T19:10:09.721+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T19:00:09.805+08:00",
+    "fetchedAt": "2026-12-25T19:10:09.721+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "浙江：“青春小店试验场”降低青年微创业门槛",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754872.shtml",
+        "publishedAt": "2026-12-25T19:04:22.000+08:00"
+      },
+      {
+        "title": "“奥运冠军之城”七台河以冠军IP和多元业态点燃冬日冰雪经济",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754871.shtml",
+        "publishedAt": "2026-12-25T18:59:18.000+08:00"
+      },
+      {
+        "title": "今年以来1850余架次公务机从上海虹桥国际机场口岸出入境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754870.shtml",
+        "publishedAt": "2026-12-25T18:58:52.000+08:00"
+      },
       {
         "title": "国家邮政局对中通快递开展行政约谈",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
@@ -28,24 +43,9 @@
         "title": "浙江瞄准海洋电子信息产业 力争产值年增速超15%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754869.shtml",
         "publishedAt": "2026-12-25T18:51:02.000+08:00"
-      },
-      {
-        "title": "上海国际邮轮港启用出入境办证服务站 “海上游”旅客登船当天可应急办证",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754867.shtml",
-        "publishedAt": "2026-12-25T18:46:37.000+08:00"
-      },
-      {
-        "title": "专家学者沈阳共探统战工作融入基层社会治理路径",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754865.shtml",
-        "publishedAt": "2026-12-25T18:46:17.000+08:00"
-      },
-      {
-        "title": "2026，中国体育的青春刻度",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754879.shtml",
-        "publishedAt": "2026-12-25T18:39:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T19:00:02.945+08:00",
+    "fetchedAt": "2026-12-25T19:10:03.508+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T19:00:08.684+08:00",
+      "fetchedAt": "2026-12-25T19:10:08.448+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T19:00:08.693+08:00",
+      "fetchedAt": "2026-12-25T19:10:08.457+08:00",
       "error": null
     }
   }
