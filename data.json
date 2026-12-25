@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T09:50:08.602+08:00",
+  "updatedAt": "2026-12-25T10:00:10.519+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.2,
-    "feelsLikeC": 2.9,
-    "humidity": 70,
-    "windKph": 17.3,
+    "tempC": 7.4,
+    "feelsLikeC": 3.1,
+    "humidity": 67,
+    "windKph": 17.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T09:50:08.602+08:00",
+    "observedAt": "2026-12-25T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T10:00:10.519+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "A股三大指数集体火速翻红，超3400只个股下跌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml",
+        "publishedAt": "2026-12-25T09:50:15.000+08:00"
+      },
+      {
+        "title": "销量暴涨80%！今年“黑五”，中国造在海外卖爆了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754549.shtml",
+        "publishedAt": "2026-12-25T09:50:11.000+08:00"
+      },
+      {
+        "title": "北方出现大风降温天气 寒潮继续影响中东部地区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754554.shtml",
+        "publishedAt": "2026-12-25T09:46:59.000+08:00"
+      },
       {
         "title": "A股开盘：超2700只个股飘绿，三大指数集体低开",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754565.shtml",
@@ -28,24 +43,9 @@
         "title": "打造“冰雪+森林”文旅新场景 伊春·林都冰雪秘境开园",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754545.shtml",
         "publishedAt": "2026-12-25T09:43:16.000+08:00"
-      },
-      {
-        "title": "贵州品牌农产品推介活动走进深圳 对接湾区市场",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-25/10754538.shtml",
-        "publishedAt": "2026-12-25T09:42:18.000+08:00"
-      },
-      {
-        "title": "京冀首条跨省域城市轨道交通22号线12月26日首班车起开通试运营",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754532.shtml",
-        "publishedAt": "2026-12-25T09:40:44.000+08:00"
-      },
-      {
-        "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754560.shtml",
-        "publishedAt": "2026-12-25T09:40:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T09:50:02.607+08:00",
+    "fetchedAt": "2026-12-25T10:00:02.621+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T09:50:07.533+08:00",
+      "fetchedAt": "2026-12-25T10:00:09.034+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T09:50:07.543+08:00",
+      "fetchedAt": "2026-12-25T10:00:09.037+08:00",
       "error": null
     }
   }
