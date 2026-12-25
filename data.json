@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:00:09.516+08:00",
+  "updatedAt": "2026-12-25T09:10:08.263+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-25T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T09:00:09.516+08:00",
+    "fetchedAt": "2026-12-25T09:10:08.264+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "微短剧治理举措落地 短剧需要重新定义“爽感”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754518.shtml",
+        "publishedAt": "2026-12-25T09:08:00.000+08:00"
+      },
+      {
+        "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
+        "publishedAt": "2026-12-25T09:05:48.000+08:00"
+      },
+      {
+        "title": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
+        "publishedAt": "2026-12-25T08:59:00.000+08:00"
+      },
       {
         "title": "新华社文化随笔：文物的流失与归来是国家由弱变强的写照",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754509.shtml",
@@ -28,24 +43,9 @@
         "title": "俄罗斯回应日本制裁 宣布禁止16人入境",
         "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754512.shtml",
         "publishedAt": "2026-12-25T08:33:40.000+08:00"
-      },
-      {
-        "title": "普京发声：停火已生效，双方总体遵守",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754510.shtml",
-        "publishedAt": "2026-12-25T08:32:58.000+08:00"
-      },
-      {
-        "title": "智能驾驶有了专属保险",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754508.shtml",
-        "publishedAt": "2026-12-25T08:27:04.000+08:00"
-      },
-      {
-        "title": "年末寒潮最冷时段到来！冰冻线将直抵华南 大部地区雨雪稀少",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754506.shtml",
-        "publishedAt": "2026-12-25T08:24:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T09:00:03.194+08:00",
+    "fetchedAt": "2026-12-25T09:10:02.500+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-25T14:00:09.000+08:00"
+          "resetAt": "2026-12-25T14:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T09:00:08.248+08:00",
+      "fetchedAt": "2026-12-25T09:10:07.328+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T09:00:08.258+08:00",
+      "fetchedAt": "2026-12-25T09:10:07.333+08:00",
       "error": null
     }
   }
