@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:10:10.410+08:00",
+  "updatedAt": "2026-12-25T18:20:09.638+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.5,
-    "feelsLikeC": 1.1,
-    "humidity": 53,
-    "windKph": 11.9,
+    "tempC": 5.2,
+    "feelsLikeC": 0.9,
+    "humidity": 54,
+    "windKph": 11.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:10:10.410+08:00",
+    "observedAt": "2026-12-25T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-25T18:20:09.638+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "甘肃民勤：沙地“捂”出软黄金",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754851.shtml",
-        "publishedAt": "2026-12-25T17:56:14.000+08:00"
+        "title": "以笔为桥聚同心 翰墨飘香润宜春——宜春市“同心筑梦·翰墨宜春”统战文化书画展举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754833.shtml",
+        "publishedAt": "2026-12-25T18:08:37.000+08:00"
       },
       {
-        "title": "台胞捐赠侵华日军史料地图 入藏东宁要塞博物馆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754880.shtml",
-        "publishedAt": "2026-12-25T17:53:38.000+08:00"
+        "title": "中国工商银行河北分行原副行长李明海接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754892.shtml",
+        "publishedAt": "2026-12-25T18:08:01.000+08:00"
       },
       {
-        "title": "重庆端出年末“产业+年货”大餐",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
-        "publishedAt": "2026-12-25T17:45:55.000+08:00"
+        "title": "潮涌渤海向海图强 河北打造沿海经济崛起带",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754900.shtml",
+        "publishedAt": "2026-12-25T18:07:27.000+08:00"
       },
       {
-        "title": "中国国家算力互联互通科研行业节点工程建设启动",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
-        "publishedAt": "2026-12-25T17:44:21.000+08:00"
+        "title": "江西井冈山：智能建造赋能长赣高铁建设",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-25/10754853.shtml",
+        "publishedAt": "2026-12-25T18:03:07.000+08:00"
       },
       {
-        "title": "报告：中国2025年制造强国发展指数位居全球第三",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754843.shtml",
-        "publishedAt": "2026-12-25T17:44:13.000+08:00"
+        "title": "支持三币种即时清算 广发银行升级澳门地区跨境支付服务",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754875.shtml",
+        "publishedAt": "2026-12-25T18:02:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:10:03.500+08:00",
+    "fetchedAt": "2026-12-25T18:20:03.653+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:10:08.560+08:00",
+      "fetchedAt": "2026-12-25T18:20:08.388+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T18:10:08.566+08:00",
+      "fetchedAt": "2026-12-25T18:20:08.392+08:00",
       "error": null
     }
   }
