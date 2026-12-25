@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:30:09.291+08:00",
+  "updatedAt": "2026-12-25T18:40:08.765+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:30:09.291+08:00",
+    "fetchedAt": "2026-12-25T18:40:08.765+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国务院国资委中国大连高级经理学院原党委书记王文权被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754895.shtml",
-        "publishedAt": "2026-12-25T18:14:59.000+08:00"
+        "title": "第十届中国金球奖各奖项候选人揭晓",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754821.shtml",
+        "publishedAt": "2026-12-25T18:33:14.000+08:00"
       },
       {
-        "title": "从文物到课堂：河北探索文旅促三交新路径",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754903.shtml",
-        "publishedAt": "2026-12-25T18:14:03.000+08:00"
+        "title": "从果树更新到全链提质 湖南永兴冰糖橙重塑产业竞争力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
+        "publishedAt": "2026-12-25T18:33:08.000+08:00"
       },
       {
-        "title": "北京市通州区政协原党组副书记倪德才接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754898.shtml",
-        "publishedAt": "2026-12-25T18:13:59.000+08:00"
+        "title": "河北省工商联以数字化手段整合服务资源、畅通企业诉求渠道、提升助企服务质效",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754922.shtml",
+        "publishedAt": "2026-12-25T18:32:56.000+08:00"
       },
       {
-        "title": "《工程建设标准“十五五”规划》印发 加快“好房子”标准体系建设",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754920.shtml",
-        "publishedAt": "2026-12-25T18:13:39.000+08:00"
+        "title": "湖北十堰张湾区光储氢一体化项目进入冲刺阶段",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
+        "publishedAt": "2026-12-25T18:30:52.000+08:00"
       },
       {
-        "title": "冬奥遗产破季“生长” 全链协同释放发展动能",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754901.shtml",
-        "publishedAt": "2026-12-25T18:10:23.000+08:00"
+        "title": "外籍化工船浙江沿海遇危 边检紧急开启救助绿色通道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754862.shtml",
+        "publishedAt": "2026-12-25T18:29:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:30:02.962+08:00",
+    "fetchedAt": "2026-12-25T18:40:03.050+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:30:08.168+08:00",
+      "fetchedAt": "2026-12-25T18:40:07.618+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T18:30:08.177+08:00",
+      "fetchedAt": "2026-12-25T18:40:07.626+08:00",
       "error": null
     }
   }
