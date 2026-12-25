@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T17:50:08.688+08:00",
+  "updatedAt": "2026-12-25T18:00:07.962+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.8,
-    "feelsLikeC": 1.4,
-    "humidity": 52,
-    "windKph": 12.3,
+    "tempC": 5.5,
+    "feelsLikeC": 1.1,
+    "humidity": 53,
+    "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:50:08.688+08:00",
+    "observedAt": "2026-12-25T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-25T18:00:07.962+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "重庆端出年末“产业+年货”大餐",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754850.shtml",
+        "publishedAt": "2026-12-25T17:45:55.000+08:00"
+      },
       {
         "title": "中国国家算力互联互通科研行业节点工程建设启动",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754844.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "韩国西南部海域两船相撞致重油泄漏",
         "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
         "publishedAt": "2026-12-25T17:38:39.000+08:00"
-      },
-      {
-        "title": "直播海报：连接燕郊、平谷 记者体验北京地铁22号线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754884.shtml",
-        "publishedAt": "2026-12-25T17:33:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:50:03.248+08:00",
+    "fetchedAt": "2026-12-25T18:00:02.843+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:50:07.722+08:00",
+      "fetchedAt": "2026-12-25T18:00:07.054+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T17:50:07.730+08:00",
+      "fetchedAt": "2026-12-25T18:00:07.063+08:00",
       "error": null
     }
   }
