@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T22:30:07.994+08:00",
+  "updatedAt": "2026-12-25T22:40:08.308+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T22:30:07.994+08:00",
+    "fetchedAt": "2026-12-25T22:40:08.308+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "铜韵伴渔歌 云南江川第十九届开渔系列活动启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755084.shtml",
-        "publishedAt": "2026-12-25T22:25:41.000+08:00"
+        "title": "民革十四届五中全会在北京召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754984.shtml",
+        "publishedAt": "2026-12-25T22:31:15.000+08:00"
       },
       {
-        "title": "“童伴妈妈”惠及95万余名乡村儿童 专家建言推动多方共创共建",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754989.shtml",
-        "publishedAt": "2026-12-25T22:25:37.000+08:00"
+        "title": "吉林集中发布33本冰雪新书 为长春大冬会添书香",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754996.shtml",
+        "publishedAt": "2026-12-25T22:28:53.000+08:00"
       },
       {
-        "title": "探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754990.shtml",
-        "publishedAt": "2026-12-25T22:24:47.000+08:00"
+        "title": "黑龙江发布新一轮妇女儿童发展规划 多项指标设置优于国家纲要目标",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754992.shtml",
+        "publishedAt": "2026-12-25T22:28:49.000+08:00"
       },
       {
-        "title": "中国国际友好城市联合会第六届理事会第二次会议在长沙召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754988.shtml",
-        "publishedAt": "2026-12-25T22:23:53.000+08:00"
+        "title": "广西自贸试验区以制度创新赋能中国—东盟自贸区3.0版建设",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-25/10755014.shtml",
+        "publishedAt": "2026-12-25T22:28:45.000+08:00"
       },
       {
-        "title": "天津外国语大学成立国际数智会展产业学院 探索“语言+产业+技术”育人模式",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-25/10754987.shtml",
-        "publishedAt": "2026-12-25T22:22:09.000+08:00"
+        "title": "西藏军区总医院：聚焦使命任务 真情服务官兵",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754999.shtml",
+        "publishedAt": "2026-12-25T22:27:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T22:30:02.857+08:00",
+    "fetchedAt": "2026-12-25T22:40:02.967+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T03:30:07.000+08:00"
+          "resetAt": "2026-12-26T03:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T22:30:06.660+08:00",
+      "fetchedAt": "2026-12-25T22:40:07.018+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T22:30:06.667+08:00",
+      "fetchedAt": "2026-12-25T22:40:07.024+08:00",
       "error": null
     }
   }
