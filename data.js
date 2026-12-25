@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T23:30:08.175+08:00",
+  "updatedAt": "2026-12-25T23:40:09.283+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T23:30:08.175+08:00",
+    "fetchedAt": "2026-12-25T23:40:09.284+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "目录“上新”，用药选择更多负担更轻",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-25/10755103.shtml",
+        "publishedAt": "2026-12-25T23:32:09.000+08:00"
+      },
+      {
+        "title": "财经老王丨明年，国家的钱要怎么花？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+        "publishedAt": "2026-12-25T23:28:31.000+08:00"
+      },
       {
         "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
         "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "台青知世派｜台商二代：大陆是台胞安心发展的沃土",
         "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755099.shtml",
         "publishedAt": "2026-12-25T22:58:17.000+08:00"
-      },
-      {
-        "title": "衡水产品吸引中外人士关注",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755098.shtml",
-        "publishedAt": "2026-12-25T22:57:45.000+08:00"
-      },
-      {
-        "title": "在河北李家庄感受家国情怀的传承与回响",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10755097.shtml",
-        "publishedAt": "2026-12-25T22:56:41.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T23:30:03.229+08:00",
+    "fetchedAt": "2026-12-25T23:40:02.930+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T04:30:08.000+08:00"
+          "resetAt": "2026-12-26T04:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T23:30:06.949+08:00",
+      "fetchedAt": "2026-12-25T23:40:07.953+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T23:30:06.958+08:00",
+      "fetchedAt": "2026-12-25T23:40:07.957+08:00",
       "error": null
     }
   }
