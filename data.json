@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:30:08.338+08:00",
+  "updatedAt": "2026-12-25T17:40:08.422+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T17:30:08.338+08:00",
+    "fetchedAt": "2026-12-25T17:40:08.422+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
-        "publishedAt": "2026-12-25T17:16:25.000+08:00"
+        "title": "直播海报：连接燕郊、平谷 记者体验北京地铁22号线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754884.shtml",
+        "publishedAt": "2026-12-25T17:33:17.000+08:00"
       },
       {
-        "title": "水利部会商部署黄河封河期防凌工作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754841.shtml",
-        "publishedAt": "2026-12-25T17:13:41.000+08:00"
+        "title": "韩国海关申报网站遭黑客攻击 约86万人信息或遭泄露",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml",
+        "publishedAt": "2026-12-25T17:32:51.000+08:00"
       },
       {
-        "title": "四川：到2030年进出川大通道将达70条以上",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754808.shtml",
-        "publishedAt": "2026-12-25T17:13:33.000+08:00"
+        "title": "日媒：日本新政党“自由党”正式成立",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754882.shtml",
+        "publishedAt": "2026-12-25T17:31:24.000+08:00"
       },
       {
-        "title": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754840.shtml",
-        "publishedAt": "2026-12-25T17:12:53.000+08:00"
+        "title": "国务院安委办、应急管理部视频调度岁末年初安全防范工作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754829.shtml",
+        "publishedAt": "2026-12-25T17:28:30.000+08:00"
       },
       {
-        "title": "信心，从“向上箭头”里读出来",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754831.shtml",
-        "publishedAt": "2026-12-25T17:11:31.000+08:00"
+        "title": "聚力体育强省 解锁2026河北活力之姿",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754878.shtml",
+        "publishedAt": "2026-12-25T17:27:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T17:30:03.022+08:00",
+    "fetchedAt": "2026-12-25T17:40:02.641+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T17:30:07.265+08:00",
+      "fetchedAt": "2026-12-25T17:40:06.913+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T17:30:07.275+08:00",
+      "fetchedAt": "2026-12-25T17:40:06.922+08:00",
       "error": null
     }
   }
