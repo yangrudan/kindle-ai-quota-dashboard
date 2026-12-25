@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T18:40:08.765+08:00",
+  "updatedAt": "2026-12-25T18:50:19.082+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5,
-    "feelsLikeC": 0.6,
+    "tempC": 4.8,
+    "feelsLikeC": 0.4,
     "humidity": 55,
     "windKph": 11.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-25T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T18:40:08.765+08:00",
+    "observedAt": "2026-12-25T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-25T18:50:19.082+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第十届中国金球奖各奖项候选人揭晓",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754821.shtml",
-        "publishedAt": "2026-12-25T18:33:14.000+08:00"
+        "title": "专家学者沈阳共探统战工作融入基层社会治理路径",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-25/10754865.shtml",
+        "publishedAt": "2026-12-25T18:46:17.000+08:00"
       },
       {
-        "title": "从果树更新到全链提质 湖南永兴冰糖橙重塑产业竞争力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754864.shtml",
-        "publishedAt": "2026-12-25T18:33:08.000+08:00"
+        "title": "2026，中国体育的青春刻度",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754879.shtml",
+        "publishedAt": "2026-12-25T18:39:27.000+08:00"
       },
       {
-        "title": "河北省工商联以数字化手段整合服务资源、畅通企业诉求渠道、提升助企服务质效",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754922.shtml",
-        "publishedAt": "2026-12-25T18:32:56.000+08:00"
+        "title": "博士、律师、大厂产品经理……2026网络文学榜样作家出炉",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-25/10754868.shtml",
+        "publishedAt": "2026-12-25T18:39:17.000+08:00"
       },
       {
-        "title": "湖北十堰张湾区光储氢一体化项目进入冲刺阶段",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754863.shtml",
-        "publishedAt": "2026-12-25T18:30:52.000+08:00"
+        "title": "从红色金融记忆看“裕国便民”新征程实践",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-25/10754923.shtml",
+        "publishedAt": "2026-12-25T18:37:31.000+08:00"
       },
       {
-        "title": "外籍化工船浙江沿海遇危 边检紧急开启救助绿色通道",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754862.shtml",
-        "publishedAt": "2026-12-25T18:29:16.000+08:00"
+        "title": "河南新野通报小学教师“吃空饷”：问题属实，正依规依纪依法处置",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754889.shtml",
+        "publishedAt": "2026-12-25T18:36:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T18:40:03.050+08:00",
+    "fetchedAt": "2026-12-25T18:50:12.091+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T18:40:07.618+08:00",
+      "fetchedAt": "2026-12-25T18:50:17.419+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T18:40:07.626+08:00",
+      "fetchedAt": "2026-12-25T18:50:17.428+08:00",
       "error": null
     }
   }
