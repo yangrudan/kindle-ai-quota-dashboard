@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T20:30:11.220+08:00",
+  "updatedAt": "2026-12-25T20:40:08.055+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-25T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-25T20:30:11.220+08:00",
+    "fetchedAt": "2026-12-25T20:40:08.055+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中缅泰联合打击电诈犯罪：在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10755010.shtml",
+        "publishedAt": "2026-12-25T20:32:00.000+08:00"
+      },
+      {
+        "title": "【讲习所·中国与世界】习近平：构建科技创新伙伴关系 避免出现马太效应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754976.shtml",
+        "publishedAt": "2026-12-25T20:22:13.000+08:00"
+      },
       {
         "title": "马斯克预测：2027年AI将几乎全方面超越人类",
         "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755006.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "沪渝蓉高铁沪宁段全工序机械化作业覆盖率达 100% 树立智能建造新标杆",
         "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754876.shtml",
         "publishedAt": "2026-12-25T20:16:07.000+08:00"
-      },
-      {
-        "title": "东西问丨陈建斌：中餐缘何“绽放”联合国教科文组织总部？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-25/10754939.shtml",
-        "publishedAt": "2026-12-25T20:08:06.000+08:00"
-      },
-      {
-        "title": "商务部回应美拟签署《2026年出口管制现代化法案》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755002.shtml",
-        "publishedAt": "2026-12-25T19:54:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-25T20:30:04.366+08:00",
+    "fetchedAt": "2026-12-25T20:40:02.885+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T01:30:11.000+08:00"
+          "resetAt": "2026-12-26T01:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:08:38.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T20:30:09.879+08:00",
+      "fetchedAt": "2026-12-25T20:40:06.895+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-25T20:30:09.887+08:00",
+      "fetchedAt": "2026-12-25T20:40:06.904+08:00",
       "error": null
     }
   }
