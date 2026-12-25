@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T07:30:08.191+08:00",
+  "updatedAt": "2026-12-26T07:40:08.971+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T07:30:08.191+08:00",
+    "fetchedAt": "2026-12-26T07:40:08.972+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
+        "publishedAt": "2026-12-26T07:29:17.000+08:00"
+      },
       {
         "title": "12月26日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“AI数学家”袭来，人类数学家何为",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755114.shtml",
         "publishedAt": "2026-12-26T06:22:41.000+08:00"
-      },
-      {
-        "title": "一票难求！APEC盛会主会场开放预约",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755113.shtml",
-        "publishedAt": "2026-12-26T06:17:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T07:30:02.993+08:00",
+    "fetchedAt": "2026-12-26T07:40:03.147+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T12:30:08.000+08:00"
+          "resetAt": "2026-12-26T12:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-02T07:30:08.000+08:00"
+          "resetAt": "2027-01-02T07:40:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T07:30:07.080+08:00",
+      "fetchedAt": "2026-12-26T07:40:07.834+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T07:30:07.089+08:00",
+      "fetchedAt": "2026-12-26T07:40:07.839+08:00",
       "error": null
     }
   }
