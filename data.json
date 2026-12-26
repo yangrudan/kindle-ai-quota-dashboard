@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T21:20:08.870+08:00",
+  "updatedAt": "2026-12-26T21:30:09.292+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.9,
-    "feelsLikeC": -6.4,
+    "tempC": -2,
+    "feelsLikeC": -6.5,
     "humidity": 57,
-    "windKph": 8.7,
+    "windKph": 8.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T21:20:08.870+08:00",
+    "observedAt": "2026-12-26T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T21:30:09.292+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全国大众冰雪季主会场首次在广东启动",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
+        "publishedAt": "2026-12-26T21:25:48.000+08:00"
+      },
       {
         "title": "英媒：全球舆论朝对中国有利方向转变",
         "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
@@ -38,14 +43,9 @@
         "title": "百余名专家学者齐聚云南腾冲 共话国家安全与边疆治理",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
         "publishedAt": "2026-12-26T21:07:03.000+08:00"
-      },
-      {
-        "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
-        "publishedAt": "2026-12-26T21:03:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T21:20:03.409+08:00",
+    "fetchedAt": "2026-12-26T21:30:03.709+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T21:20:07.911+08:00",
+      "fetchedAt": "2026-12-26T21:30:08.229+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T21:20:07.914+08:00",
+      "fetchedAt": "2026-12-26T21:30:08.238+08:00",
       "error": null
     }
   }
