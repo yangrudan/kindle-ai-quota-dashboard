@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T19:30:08.859+08:00",
+  "updatedAt": "2026-12-26T19:40:09.007+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T19:30:08.859+08:00",
+    "fetchedAt": "2026-12-26T19:40:09.007+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从牧场石头到全国赛场：边巴次仁让古老藏棋焕发新活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755347.shtml",
-        "publishedAt": "2026-12-26T19:28:33.000+08:00"
+        "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+        "publishedAt": "2026-12-26T19:33:49.000+08:00"
       },
       {
-        "title": "中国国家海洋博物馆IP矩阵在天津发布",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755336.shtml",
-        "publishedAt": "2026-12-26T19:28:10.000+08:00"
+        "title": "2026长沙橘子洲红色半程马拉松赛鸣枪开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755348.shtml",
+        "publishedAt": "2026-12-26T19:33:27.000+08:00"
       },
       {
-        "title": "青藏高原首个中国国家中医区域医疗中心开诊",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755335.shtml",
-        "publishedAt": "2026-12-26T19:27:54.000+08:00"
+        "title": "黑龙江双鸭山：2026年全国冰钓邀请赛开赛 360名选手冰上竞钓",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755344.shtml",
+        "publishedAt": "2026-12-26T19:32:53.000+08:00"
       },
       {
-        "title": "第八届长白山粉雪节开幕 多元冰雪产品引客来",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755339.shtml",
-        "publishedAt": "2026-12-26T19:27:18.000+08:00"
+        "title": "2026茂县冰雪嘉年华启幕 九鼎山滑雪场迎客",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755342.shtml",
+        "publishedAt": "2026-12-26T19:32:35.000+08:00"
       },
       {
-        "title": "黄河陕西段山东段出现流凌 当地加强巡查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755346.shtml",
-        "publishedAt": "2026-12-26T19:25:30.000+08:00"
+        "title": "解锁冬日新玩法 “雾凇之都”吉林市嬉雪点位持续上新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755350.shtml",
+        "publishedAt": "2026-12-26T19:32:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T19:30:03.263+08:00",
+    "fetchedAt": "2026-12-26T19:40:03.605+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T19:30:07.685+08:00",
+      "fetchedAt": "2026-12-26T19:40:07.911+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T19:30:07.694+08:00",
+      "fetchedAt": "2026-12-26T19:40:07.914+08:00",
       "error": null
     }
   }
