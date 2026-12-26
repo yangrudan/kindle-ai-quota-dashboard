@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:20:08.084+08:00",
+  "updatedAt": "2026-12-27T06:30:09.370+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@
     "tempC": -4.3,
     "feelsLikeC": -8.1,
     "humidity": 70,
-    "windKph": 4.2,
+    "windKph": 4.4,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-27T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T06:20:08.085+08:00",
+    "observedAt": "2026-12-27T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T06:30:09.370+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+        "publishedAt": "2026-12-27T06:22:26.000+08:00"
+      },
+      {
+        "title": "二〇二六 当AI成为“文化合伙人”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755432.shtml",
+        "publishedAt": "2026-12-27T06:14:23.000+08:00"
+      },
       {
         "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
@@ -33,19 +43,9 @@
         "title": "巴西南部一养老院火灾致14人死亡",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
         "publishedAt": "2026-12-27T06:03:21.000+08:00"
-      },
-      {
-        "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
-        "publishedAt": "2026-12-27T06:01:32.000+08:00"
-      },
-      {
-        "title": "年底敬自己",
-        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
-        "publishedAt": "2026-12-27T00:07:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T06:20:02.963+08:00",
+    "fetchedAt": "2026-12-27T06:30:02.515+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T06:20:07.047+08:00",
+      "fetchedAt": "2026-12-27T06:30:07.890+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T06:20:07.056+08:00",
+      "fetchedAt": "2026-12-27T06:30:07.900+08:00",
       "error": null
     }
   }
