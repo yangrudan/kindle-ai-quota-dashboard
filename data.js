@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T00:10:07.682+08:00",
+  "updatedAt": "2026-12-27T00:20:10.169+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2.7,
+    "tempC": -2.8,
     "feelsLikeC": -7.2,
     "humidity": 60,
-    "windKph": 8.9,
+    "windKph": 8.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-27T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T00:10:07.682+08:00",
+    "observedAt": "2026-12-27T00:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T00:20:10.169+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "年底敬自己",
+        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+        "publishedAt": "2026-12-27T00:07:30.000+08:00"
+      },
+      {
+        "title": "2026热梗考试你能过第二关吗",
+        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
+        "publishedAt": "2026-12-27T00:00:06.000+08:00"
+      },
       {
         "title": "CBA常规赛：山西队终结青岛队四连胜",
         "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
         "publishedAt": "2026-12-26T22:35:58.000+08:00"
-      },
-      {
-        "title": "仓颉输入法发明人朱邦复离世 享年89岁",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755417.shtml",
-        "publishedAt": "2026-12-26T22:34:10.000+08:00"
-      },
-      {
-        "title": "期待金砖“中国年”好戏连台",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-26/10755413.shtml",
-        "publishedAt": "2026-12-26T22:03:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T00:10:02.867+08:00",
+    "fetchedAt": "2026-12-27T00:20:03.569+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T05:10:07.000+08:00"
+          "resetAt": "2026-12-27T05:20:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T00:10:06.398+08:00",
+      "fetchedAt": "2026-12-27T00:20:09.043+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T00:10:06.406+08:00",
+      "fetchedAt": "2026-12-27T00:20:09.050+08:00",
       "error": null
     }
   }
