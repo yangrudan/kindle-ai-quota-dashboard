@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T10:30:08.035+08:00",
+  "updatedAt": "2026-12-26T10:40:08.777+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T10:30:08.035+08:00",
+    "fetchedAt": "2026-12-26T10:40:08.778+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
-        "publishedAt": "2026-12-26T10:16:48.000+08:00"
+        "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml",
+        "publishedAt": "2026-12-26T10:28:03.000+08:00"
       },
       {
-        "title": "习言道｜领导干部要时时处处抵住“围猎”和侵蚀",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755119.shtml",
-        "publishedAt": "2026-12-26T10:14:04.000+08:00"
+        "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
+        "publishedAt": "2026-12-26T10:27:00.000+08:00"
       },
       {
-        "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
-        "publishedAt": "2026-12-26T10:11:02.000+08:00"
+        "title": "云南雨崩景区每日“封顶”迎客 实名预约守住生态与安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755124.shtml",
+        "publishedAt": "2026-12-26T10:26:06.000+08:00"
       },
       {
-        "title": "山西新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755118.shtml",
-        "publishedAt": "2026-12-26T07:29:17.000+08:00"
+        "title": "海内外侨商考察团近70人走进辽宁阜新话发展、谋合作",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755122.shtml",
+        "publishedAt": "2026-12-26T10:24:34.000+08:00"
       },
       {
-        "title": "12月26日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755117.shtml",
-        "publishedAt": "2026-12-26T06:47:23.000+08:00"
+        "title": "AI预警烧伤脓毒症风险 广州医院发布专科模型",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755123.shtml",
+        "publishedAt": "2026-12-26T10:24:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T10:30:02.976+08:00",
+    "fetchedAt": "2026-12-26T10:40:03.662+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T10:30:06.859+08:00",
+      "fetchedAt": "2026-12-26T10:40:07.739+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T10:30:06.866+08:00",
+      "fetchedAt": "2026-12-26T10:40:07.745+08:00",
       "error": null
     }
   }
