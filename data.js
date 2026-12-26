@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T16:20:08.710+08:00",
+  "updatedAt": "2026-12-26T16:30:08.659+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.5,
-    "feelsLikeC": -3.1,
-    "humidity": 34,
-    "windKph": 14.9,
+    "tempC": 2.1,
+    "feelsLikeC": -3.3,
+    "humidity": 35,
+    "windKph": 14,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T16:20:08.710+08:00",
+    "observedAt": "2026-12-26T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T16:30:08.659+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026这些突破振奋人心！一组海报骄傲回顾",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755255.shtml",
-        "publishedAt": "2026-12-26T16:14:14.000+08:00"
+        "title": "（年终特稿）安徽特色文旅催生县域经济新图景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755249.shtml",
+        "publishedAt": "2026-12-26T16:24:17.000+08:00"
       },
       {
-        "title": "第四届“AI+公共治理”学术研讨会在厦门大学举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755233.shtml",
-        "publishedAt": "2026-12-26T16:09:06.000+08:00"
+        "title": "财政金融协同 政策落地助力中小民企扩产增资",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
+        "publishedAt": "2026-12-26T16:23:49.000+08:00"
       },
       {
-        "title": "新华述评｜坚持统筹近中远 一体贯通谋发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755252.shtml",
-        "publishedAt": "2026-12-26T16:07:56.000+08:00"
+        "title": "冰雪耀湾区 第十三届全国大众冰雪季在深圳启动",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755247.shtml",
+        "publishedAt": "2026-12-26T16:20:37.000+08:00"
       },
       {
-        "title": "台湾岛以东海域交通执法和救助演练结束",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755246.shtml",
-        "publishedAt": "2026-12-26T16:01:01.000+08:00"
+        "title": "“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755257.shtml",
+        "publishedAt": "2026-12-26T16:20:29.000+08:00"
       },
       {
-        "title": "广西横钦高速通车 打造零碳货运廊道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755234.shtml",
-        "publishedAt": "2026-12-26T15:52:15.000+08:00"
+        "title": "浙江民企打“创新牌”圈粉海外",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755250.shtml",
+        "publishedAt": "2026-12-26T16:17:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T16:20:03.559+08:00",
+    "fetchedAt": "2026-12-26T16:30:02.579+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T21:20:08.000+08:00"
+          "resetAt": "2026-12-26T21:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T16:20:07.601+08:00",
+      "fetchedAt": "2026-12-26T16:30:07.412+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T16:20:07.611+08:00",
+      "fetchedAt": "2026-12-26T16:30:07.421+08:00",
       "error": null
     }
   }
