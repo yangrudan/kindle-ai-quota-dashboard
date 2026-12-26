@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T06:10:09.149+08:00",
+  "updatedAt": "2026-12-27T06:20:08.084+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": -4.3,
     "feelsLikeC": -8.1,
     "humidity": 70,
-    "windKph": 4.4,
+    "windKph": 4.2,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-27T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T06:10:09.149+08:00",
+    "observedAt": "2026-12-27T06:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T06:20:08.085+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+        "publishedAt": "2026-12-27T06:09:59.000+08:00"
+      },
       {
         "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "年底敬自己",
         "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
         "publishedAt": "2026-12-27T00:07:30.000+08:00"
-      },
-      {
-        "title": "2026热梗考试你能过第二关吗",
-        "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
-        "publishedAt": "2026-12-27T00:00:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T06:10:03.507+08:00",
+    "fetchedAt": "2026-12-27T06:20:02.963+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T06:10:07.907+08:00",
+      "fetchedAt": "2026-12-27T06:20:07.047+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T06:10:07.912+08:00",
+      "fetchedAt": "2026-12-27T06:20:07.056+08:00",
       "error": null
     }
   }
