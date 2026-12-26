@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T12:20:09.623+08:00",
+  "updatedAt": "2026-12-26T12:30:11.030+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3,
-    "feelsLikeC": -2.3,
-    "humidity": 33,
-    "windKph": 15.1,
+    "tempC": 3.2,
+    "feelsLikeC": -2.2,
+    "humidity": 31,
+    "windKph": 15.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T12:20:09.623+08:00",
+    "observedAt": "2026-12-26T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T12:30:11.030+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习言道｜习近平：共产党就是为老百姓服务的",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755173.shtml",
+        "publishedAt": "2026-12-26T12:19:32.000+08:00"
+      },
       {
         "title": "新编京剧《江州行》在重庆首演 创新呈现“湖广填四川”移民史",
         "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755169.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "广西马克思主义学院联盟在桂林交流经典阅读经验",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755166.shtml",
         "publishedAt": "2026-12-26T12:08:07.000+08:00"
-      },
-      {
-        "title": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755157.shtml",
-        "publishedAt": "2026-12-26T12:06:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T12:20:03.463+08:00",
+    "fetchedAt": "2026-12-26T12:30:04.984+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T12:20:08.609+08:00",
+      "fetchedAt": "2026-12-26T12:30:09.308+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T12:20:08.618+08:00",
+      "fetchedAt": "2026-12-26T12:30:09.318+08:00",
       "error": null
     }
   }
