@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T11:40:11.494+08:00",
+  "updatedAt": "2026-12-26T11:50:09.052+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.4,
-    "feelsLikeC": -2.8,
+    "tempC": 2.6,
+    "feelsLikeC": -2.6,
     "humidity": 35,
-    "windKph": 14.3,
+    "windKph": 14.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T11:40:11.494+08:00",
+    "observedAt": "2026-12-26T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T11:50:09.052+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京地铁22号线“繁花与共”贯全线 艺术站点亮点纷呈",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755153.shtml",
-        "publishedAt": "2026-12-26T11:33:53.000+08:00"
+        "title": "创新谈丨以科技筑牢大国粮仓根基",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755164.shtml",
+        "publishedAt": "2026-12-26T11:46:45.000+08:00"
       },
       {
-        "title": "新华时评｜岁末安全生产不容侥幸心态",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755160.shtml",
-        "publishedAt": "2026-12-26T11:32:41.000+08:00"
+        "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755163.shtml",
+        "publishedAt": "2026-12-26T11:45:01.000+08:00"
       },
       {
-        "title": "（年终特稿）数字赋能、权益护航 为侨服务持续升级",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755159.shtml",
-        "publishedAt": "2026-12-26T11:32:21.000+08:00"
+        "title": "北京地铁22号线最高时速可达160公里 满载可容乘客2600余人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755148.shtml",
+        "publishedAt": "2026-12-26T11:43:01.000+08:00"
       },
       {
-        "title": "在泥土上舞动四时烟火 舞剧《生生不息》长沙首演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755156.shtml",
-        "publishedAt": "2026-12-26T11:32:19.000+08:00"
+        "title": "主播说联播丨30项硬举措！护航民营经济再出招",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755150.shtml",
+        "publishedAt": "2026-12-26T11:39:33.000+08:00"
       },
       {
-        "title": "（年终特稿）一次次太空往返，见证中国航天的开放与突破",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755158.shtml",
-        "publishedAt": "2026-12-26T11:31:07.000+08:00"
+        "title": "年终报道｜2026年这些纪录被刷新",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755146.shtml",
+        "publishedAt": "2026-12-26T11:38:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T11:40:04.955+08:00",
+    "fetchedAt": "2026-12-26T11:50:03.441+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T11:40:10.167+08:00",
+      "fetchedAt": "2026-12-26T11:50:07.785+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T11:40:10.176+08:00",
+      "fetchedAt": "2026-12-26T11:50:07.794+08:00",
       "error": null
     }
   }
