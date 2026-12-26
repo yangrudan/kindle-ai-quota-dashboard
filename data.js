@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T21:10:08.578+08:00",
+  "updatedAt": "2026-12-26T21:20:08.870+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -1.9,
-    "feelsLikeC": -6.3,
+    "feelsLikeC": -6.4,
     "humidity": 57,
-    "windKph": 8.6,
+    "windKph": 8.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T21:10:08.578+08:00",
+    "observedAt": "2026-12-26T21:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T21:20:08.870+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "英媒：全球舆论朝对中国有利方向转变",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
+        "publishedAt": "2026-12-26T21:13:09.000+08:00"
+      },
+      {
+        "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+        "publishedAt": "2026-12-26T21:10:57.000+08:00"
+      },
       {
         "title": "67所高校学生在京竞技“人工智能+”创新大赛 促校企协同创新",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
         "publishedAt": "2026-12-26T21:03:22.000+08:00"
-      },
-      {
-        "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
-        "publishedAt": "2026-12-26T21:02:50.000+08:00"
-      },
-      {
-        "title": "大陆学界首部台湾建筑通史著作《台湾近现代建筑史：上下卷》在厦大发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755364.shtml",
-        "publishedAt": "2026-12-26T21:02:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T21:10:03.346+08:00",
+    "fetchedAt": "2026-12-26T21:20:03.409+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T21:10:07.380+08:00",
+      "fetchedAt": "2026-12-26T21:20:07.911+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T21:10:07.390+08:00",
+      "fetchedAt": "2026-12-26T21:20:07.914+08:00",
       "error": null
     }
   }
