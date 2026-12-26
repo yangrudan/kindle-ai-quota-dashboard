@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T11:50:09.052+08:00",
+  "updatedAt": "2026-12-26T12:00:08.174+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.6,
-    "feelsLikeC": -2.6,
-    "humidity": 35,
-    "windKph": 14.5,
+    "tempC": 2.8,
+    "feelsLikeC": -2.4,
+    "humidity": 34,
+    "windKph": 14.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T11:50:09.052+08:00",
+    "observedAt": "2026-12-26T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T12:00:08.174+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755161.shtml",
+        "publishedAt": "2026-12-26T11:53:22.000+08:00"
+      },
+      {
+        "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
+        "publishedAt": "2026-12-26T11:49:50.000+08:00"
+      },
       {
         "title": "创新谈丨以科技筑牢大国粮仓根基",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755164.shtml",
@@ -33,19 +43,9 @@
         "title": "北京地铁22号线最高时速可达160公里 满载可容乘客2600余人",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755148.shtml",
         "publishedAt": "2026-12-26T11:43:01.000+08:00"
-      },
-      {
-        "title": "主播说联播丨30项硬举措！护航民营经济再出招",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755150.shtml",
-        "publishedAt": "2026-12-26T11:39:33.000+08:00"
-      },
-      {
-        "title": "年终报道｜2026年这些纪录被刷新",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755146.shtml",
-        "publishedAt": "2026-12-26T11:38:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T11:50:03.441+08:00",
+    "fetchedAt": "2026-12-26T12:00:03.144+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T11:50:07.785+08:00",
+      "fetchedAt": "2026-12-26T12:00:07.242+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T11:50:07.794+08:00",
+      "fetchedAt": "2026-12-26T12:00:07.247+08:00",
       "error": null
     }
   }
