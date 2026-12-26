@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T11:00:08.830+08:00",
+  "updatedAt": "2026-12-26T11:10:09.025+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T11:00:08.830+08:00",
+    "fetchedAt": "2026-12-26T11:10:09.025+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "粤见先进制造：从承接订单到创新策源，这里有“看不见的变化”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755134.shtml",
+        "publishedAt": "2026-12-26T11:01:01.000+08:00"
+      },
+      {
+        "title": "中共江西省委十六届二次全体会议在南昌召开",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755131.shtml",
+        "publishedAt": "2026-12-26T10:57:56.000+08:00"
+      },
       {
         "title": "北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755135.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "乌苏里江“冰上走廊”启用 饶河口岸浮箱固冰通道冬季开关",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755130.shtml",
         "publishedAt": "2026-12-26T10:43:30.000+08:00"
-      },
-      {
-        "title": "宋词为何被称为“大宋流行乐”？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755132.shtml",
-        "publishedAt": "2026-12-26T10:42:50.000+08:00"
-      },
-      {
-        "title": "真相来了丨噱头之下漏洞百出 拆解“伪史论”传播套路",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755133.shtml",
-        "publishedAt": "2026-12-26T10:39:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T11:00:03.107+08:00",
+    "fetchedAt": "2026-12-26T11:10:02.983+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T11:00:07.629+08:00",
+      "fetchedAt": "2026-12-26T11:10:07.695+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T11:00:07.635+08:00",
+      "fetchedAt": "2026-12-26T11:10:07.700+08:00",
       "error": null
     }
   }
