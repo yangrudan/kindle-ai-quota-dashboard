@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T13:30:08.430+08:00",
+  "updatedAt": "2026-12-26T13:40:08.103+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T13:30:08.430+08:00",
+    "fetchedAt": "2026-12-26T13:40:08.103+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（走进中国乡村）山东巨野工笔牡丹“画”向世界",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755197.shtml",
-        "publishedAt": "2026-12-26T13:24:08.000+08:00"
+        "title": "理响中国·党校微讲堂（第四季） | 第十一讲：脱贫之后怎样确保不发生规模性返贫？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml",
+        "publishedAt": "2026-12-26T13:29:52.000+08:00"
       },
       {
-        "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
-        "publishedAt": "2026-12-26T13:22:44.000+08:00"
+        "title": "青春华章•青春问答 | 韩璧丞：从微弱脑信号到“读懂”人心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755191.shtml",
+        "publishedAt": "2026-12-26T13:29:06.000+08:00"
       },
       {
-        "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
-        "publishedAt": "2026-12-26T13:20:07.000+08:00"
+        "title": "重庆举行2026中外友好交流活动 各国青年山城迎新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755193.shtml",
+        "publishedAt": "2026-12-26T13:25:52.000+08:00"
       },
       {
-        "title": "泰国沙功那空府举行圣诞星灯巡游吸引各国游客",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755167.shtml",
-        "publishedAt": "2026-12-26T13:15:43.000+08:00"
+        "title": "世遗泉州·海丝同韵——中国当代艺术家世遗泉州写生作品展启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755194.shtml",
+        "publishedAt": "2026-12-26T13:25:22.000+08:00"
       },
       {
-        "title": "广西东盟天然药物研究院揭牌成立",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-26/10755189.shtml",
-        "publishedAt": "2026-12-26T13:06:07.000+08:00"
+        "title": "（走进中国乡村）零下44℃ “神州北极”把“最北”做成热产业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755198.shtml",
+        "publishedAt": "2026-12-26T13:25:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T13:30:02.977+08:00",
+    "fetchedAt": "2026-12-26T13:40:02.972+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T13:30:07.328+08:00",
+      "fetchedAt": "2026-12-26T13:40:06.979+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T13:30:07.337+08:00",
+      "fetchedAt": "2026-12-26T13:40:06.985+08:00",
       "error": null
     }
   }
