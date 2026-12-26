@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T06:00:08.472+08:00",
+  "updatedAt": "2026-12-27T06:10:09.149+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-27T06:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T06:00:08.472+08:00",
+    "fetchedAt": "2026-12-27T06:10:09.149+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新闻调查丨老人“去看病难” 陪诊行业需求大、订单少该如何破局？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755430.shtml",
+        "publishedAt": "2026-12-27T06:07:17.000+08:00"
+      },
+      {
+        "title": "巴西南部一养老院火灾致14人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+        "publishedAt": "2026-12-27T06:03:21.000+08:00"
+      },
+      {
+        "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
+        "publishedAt": "2026-12-27T06:01:32.000+08:00"
+      },
       {
         "title": "年底敬自己",
         "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2026热梗考试你能过第二关吗",
         "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
         "publishedAt": "2026-12-27T00:00:06.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：山西队终结青岛队四连胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755424.shtml",
-        "publishedAt": "2026-12-26T23:14:39.000+08:00"
-      },
-      {
-        "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
-        "publishedAt": "2026-12-26T23:12:17.000+08:00"
-      },
-      {
-        "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
-        "publishedAt": "2026-12-26T22:35:58.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T06:00:02.918+08:00",
+    "fetchedAt": "2026-12-27T06:10:03.507+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T06:00:07.428+08:00",
+      "fetchedAt": "2026-12-27T06:10:07.907+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T06:00:07.438+08:00",
+      "fetchedAt": "2026-12-27T06:10:07.912+08:00",
       "error": null
     }
   }
