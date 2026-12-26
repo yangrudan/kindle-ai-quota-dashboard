@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T13:50:09.124+08:00",
+  "updatedAt": "2026-12-26T14:00:08.973+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 3.8,
     "feelsLikeC": -2.1,
     "humidity": 28,
-    "windKph": 16.5,
+    "windKph": 16.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T13:50:09.124+08:00",
+    "observedAt": "2026-12-26T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T14:00:08.973+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755204.shtml",
+        "publishedAt": "2026-12-26T13:50:59.000+08:00"
+      },
+      {
+        "title": "多地出台办法 违规徒步者遇险须承担社会救援费用",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755203.shtml",
+        "publishedAt": "2026-12-26T13:47:07.000+08:00"
+      },
       {
         "title": "全国化工领域首个育人共同体在京成立",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755200.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2026年我国人形机器人出货量占全球九成以上",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755202.shtml",
         "publishedAt": "2026-12-26T13:42:07.000+08:00"
-      },
-      {
-        "title": "理响中国·党校微讲堂（第四季） | 第十一讲：脱贫之后怎样确保不发生规模性返贫？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755190.shtml",
-        "publishedAt": "2026-12-26T13:29:52.000+08:00"
-      },
-      {
-        "title": "青春华章•青春问答 | 韩璧丞：从微弱脑信号到“读懂”人心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755191.shtml",
-        "publishedAt": "2026-12-26T13:29:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T13:50:03.215+08:00",
+    "fetchedAt": "2026-12-26T14:00:03.052+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T13:50:07.975+08:00",
+      "fetchedAt": "2026-12-26T14:00:07.972+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T13:50:07.984+08:00",
+      "fetchedAt": "2026-12-26T14:00:07.981+08:00",
       "error": null
     }
   }
