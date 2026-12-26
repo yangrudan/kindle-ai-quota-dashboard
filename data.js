@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T20:00:10.400+08:00",
+  "updatedAt": "2026-12-26T20:10:09.279+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T20:00:10.401+08:00",
+    "fetchedAt": "2026-12-26T20:10:09.279+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
-        "publishedAt": "2026-12-26T19:33:49.000+08:00"
+        "title": "广东气温持续下降 最低气温跌破0℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755354.shtml",
+        "publishedAt": "2026-12-26T20:04:31.000+08:00"
       },
       {
-        "title": "2026长沙橘子洲红色半程马拉松赛鸣枪开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755348.shtml",
-        "publishedAt": "2026-12-26T19:33:27.000+08:00"
+        "title": "广州论坛发布五项成果 研判2027全球政经形势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+        "publishedAt": "2026-12-26T20:02:37.000+08:00"
       },
       {
-        "title": "黑龙江双鸭山：2026年全国冰钓邀请赛开赛 360名选手冰上竞钓",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755344.shtml",
-        "publishedAt": "2026-12-26T19:32:53.000+08:00"
+        "title": "逛小城市集 品安徽年味",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755355.shtml",
+        "publishedAt": "2026-12-26T20:01:03.000+08:00"
       },
       {
-        "title": "2026茂县冰雪嘉年华启幕 九鼎山滑雪场迎客",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755342.shtml",
-        "publishedAt": "2026-12-26T19:32:35.000+08:00"
+        "title": "国风融冰雪 第30届长春冰雪节启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755356.shtml",
+        "publishedAt": "2026-12-26T19:59:24.000+08:00"
       },
       {
-        "title": "解锁冬日新玩法 “雾凇之都”吉林市嬉雪点位持续上新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755350.shtml",
-        "publishedAt": "2026-12-26T19:32:27.000+08:00"
+        "title": "潮玩体育补链广州文旅 湾区都市冲浪综合体动工",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755352.shtml",
+        "publishedAt": "2026-12-26T19:57:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T20:00:02.664+08:00",
+    "fetchedAt": "2026-12-26T20:10:03.536+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T20:00:09.147+08:00",
+      "fetchedAt": "2026-12-26T20:10:07.876+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T20:00:09.153+08:00",
+      "fetchedAt": "2026-12-26T20:10:07.884+08:00",
       "error": null
     }
   }
