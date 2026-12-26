@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T14:20:10.106+08:00",
+  "updatedAt": "2026-12-26T14:30:13.085+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.8,
-    "feelsLikeC": -2.1,
+    "tempC": 3.7,
+    "feelsLikeC": -2.2,
     "humidity": 28,
     "windKph": 16.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T14:20:10.106+08:00",
+    "observedAt": "2026-12-26T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T14:30:13.085+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755211.shtml",
+        "publishedAt": "2026-12-26T14:23:41.000+08:00"
+      },
       {
         "title": "黑河—布拉戈维申斯克浮箱固冰通道客货运输开通",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755207.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "华南地区最长公路隧道建成通车",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755212.shtml",
         "publishedAt": "2026-12-26T14:12:39.000+08:00"
-      },
-      {
-        "title": "子弹库战国帛书第一卷回归祖国 三卷合璧",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755210.shtml",
-        "publishedAt": "2026-12-26T14:08:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T14:20:03.989+08:00",
+    "fetchedAt": "2026-12-26T14:30:02.900+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T14:20:09.094+08:00",
+      "fetchedAt": "2026-12-26T14:30:11.239+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T14:20:09.103+08:00",
+      "fetchedAt": "2026-12-26T14:30:11.247+08:00",
       "error": null
     }
   }
