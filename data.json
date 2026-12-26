@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:30:08.659+08:00",
+  "updatedAt": "2026-12-26T16:40:08.806+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T16:30:08.659+08:00",
+    "fetchedAt": "2026-12-26T16:40:08.806+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（年终特稿）安徽特色文旅催生县域经济新图景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755249.shtml",
-        "publishedAt": "2026-12-26T16:24:17.000+08:00"
+        "title": "甘肃会宁地震灾区：烟火升腾 生活有序",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755269.shtml",
+        "publishedAt": "2026-12-26T16:33:33.000+08:00"
       },
       {
-        "title": "财政金融协同 政策落地助力中小民企扩产增资",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
-        "publishedAt": "2026-12-26T16:23:49.000+08:00"
+        "title": "各地各部门出台多项关爱举措 保障困难群众温暖过节",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755266.shtml",
+        "publishedAt": "2026-12-26T16:30:45.000+08:00"
       },
       {
-        "title": "冰雪耀湾区 第十三届全国大众冰雪季在深圳启动",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755247.shtml",
-        "publishedAt": "2026-12-26T16:20:37.000+08:00"
+        "title": "（年终特稿）中国汽车驶向“全球化2.0”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755251.shtml",
+        "publishedAt": "2026-12-26T16:28:03.000+08:00"
       },
       {
-        "title": "“工作不好找？”强身健体找准新动向——三谈警惕所谓“经济寒冬论”流感病毒",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755257.shtml",
-        "publishedAt": "2026-12-26T16:20:29.000+08:00"
+        "title": "万家灯火里的幸福新篇（大国小家这一年）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755262.shtml",
+        "publishedAt": "2026-12-26T16:27:03.000+08:00"
       },
       {
-        "title": "浙江民企打“创新牌”圈粉海外",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755250.shtml",
-        "publishedAt": "2026-12-26T16:17:40.000+08:00"
+        "title": "安徽合肥：万余名科创少年同台竞技AI创新",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755244.shtml",
+        "publishedAt": "2026-12-26T16:24:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T16:30:02.579+08:00",
+    "fetchedAt": "2026-12-26T16:40:03.129+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T21:30:08.000+08:00"
+          "resetAt": "2026-12-26T21:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T16:30:07.412+08:00",
+      "fetchedAt": "2026-12-26T16:40:07.478+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T16:30:07.421+08:00",
+      "fetchedAt": "2026-12-26T16:40:07.483+08:00",
       "error": null
     }
   }
