@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T19:20:07.491+08:00",
+  "updatedAt": "2026-12-26T19:30:08.859+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1,
-    "feelsLikeC": -5.6,
-    "humidity": 48,
-    "windKph": 8.9,
+    "tempC": -1.2,
+    "feelsLikeC": -5.8,
+    "humidity": 49,
+    "windKph": 8.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T19:20:07.491+08:00",
+    "observedAt": "2026-12-26T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T19:30:08.859+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广西戏剧院彩调剧团把“七十年”唱给观众听",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755319.shtml",
-        "publishedAt": "2026-12-26T18:43:26.000+08:00"
+        "title": "从牧场石头到全国赛场：边巴次仁让古老藏棋焕发新活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755347.shtml",
+        "publishedAt": "2026-12-26T19:28:33.000+08:00"
       },
       {
-        "title": "智利侨界连续13年举办圣诞新年慈善午宴",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755329.shtml",
-        "publishedAt": "2026-12-26T18:42:04.000+08:00"
+        "title": "中国国家海洋博物馆IP矩阵在天津发布",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755336.shtml",
+        "publishedAt": "2026-12-26T19:28:10.000+08:00"
       },
       {
-        "title": "济滨高铁开通运营 山东高铁运营里程重回中国首位",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
-        "publishedAt": "2026-12-26T18:41:56.000+08:00"
+        "title": "青藏高原首个中国国家中医区域医疗中心开诊",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-26/10755335.shtml",
+        "publishedAt": "2026-12-26T19:27:54.000+08:00"
       },
       {
-        "title": "长白山历史博物馆开馆",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755315.shtml",
-        "publishedAt": "2026-12-26T18:40:05.000+08:00"
+        "title": "第八届长白山粉雪节开幕 多元冰雪产品引客来",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755339.shtml",
+        "publishedAt": "2026-12-26T19:27:18.000+08:00"
       },
       {
-        "title": "武夷山林“酿”出新滋味：小蜂箱里的生态致富经",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755328.shtml",
-        "publishedAt": "2026-12-26T18:36:33.000+08:00"
+        "title": "黄河陕西段山东段出现流凌 当地加强巡查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755346.shtml",
+        "publishedAt": "2026-12-26T19:25:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T19:20:03.069+08:00",
+    "fetchedAt": "2026-12-26T19:30:03.263+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T19:20:06.352+08:00",
+      "fetchedAt": "2026-12-26T19:30:07.685+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T19:20:06.357+08:00",
+      "fetchedAt": "2026-12-26T19:30:07.694+08:00",
       "error": null
     }
   }
