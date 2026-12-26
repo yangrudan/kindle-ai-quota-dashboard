@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T20:40:08.591+08:00",
+  "updatedAt": "2026-12-26T20:50:08.652+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.7,
+    "tempC": -1.8,
     "feelsLikeC": -6.2,
     "humidity": 56,
     "windKph": 8.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T20:40:08.591+08:00",
+    "observedAt": "2026-12-26T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T20:50:08.653+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全球储能竞速，中国企业优势何在？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755369.shtml",
-        "publishedAt": "2026-12-26T20:35:47.000+08:00"
+        "title": "中国成功发射遥感五十六号04-09星",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214947.shtml",
+        "publishedAt": "2026-12-26T20:46:14.000+08:00"
       },
       {
-        "title": "太原海外王氏联谊后援会举行年会 凝聚宗亲力量服务祖地发展",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-26/10755368.shtml",
-        "publishedAt": "2026-12-26T20:24:02.000+08:00"
+        "title": "东西问丨高文勇：巴西东北部走近中国，何以是“文明的重逢”？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755382.shtml",
+        "publishedAt": "2026-12-26T20:45:05.000+08:00"
       },
       {
-        "title": "黑龙江双鸭山：2026 “冰超” 冰泳挑战赛开赛",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755365.shtml",
-        "publishedAt": "2026-12-26T20:22:12.000+08:00"
+        "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
+        "publishedAt": "2026-12-26T20:43:31.000+08:00"
       },
       {
-        "title": "专家：深骨数据库已收录30多万件脊椎动物标本信息并开放共享",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755357.shtml",
-        "publishedAt": "2026-12-26T20:19:20.000+08:00"
+        "title": "微视频｜步履不停 民生为要",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755372.shtml",
+        "publishedAt": "2026-12-26T20:39:31.000+08:00"
       },
       {
-        "title": "我国成功发射遥感五十六号04-09星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755362.shtml",
-        "publishedAt": "2026-12-26T20:15:05.000+08:00"
+        "title": "2026湖北省二手商品寻宝活动在襄阳举行",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755367.shtml",
+        "publishedAt": "2026-12-26T20:38:09.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T20:40:03.327+08:00",
+    "fetchedAt": "2026-12-26T20:50:02.621+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T20:40:07.617+08:00",
+      "fetchedAt": "2026-12-26T20:50:07.449+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T20:40:07.625+08:00",
+      "fetchedAt": "2026-12-26T20:50:07.454+08:00",
       "error": null
     }
   }
