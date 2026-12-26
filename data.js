@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T20:50:08.652+08:00",
+  "updatedAt": "2026-12-26T21:00:09.279+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.8,
-    "feelsLikeC": -6.2,
-    "humidity": 56,
-    "windKph": 8.5,
+    "tempC": -1.9,
+    "feelsLikeC": -6.3,
+    "humidity": 57,
+    "windKph": 8.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T20:50:08.653+08:00",
+    "observedAt": "2026-12-26T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T21:00:09.280+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国成功发射遥感五十六号04-09星",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214947.shtml",
-        "publishedAt": "2026-12-26T20:46:14.000+08:00"
+        "title": "马秀兰当选银川市人民政府市长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml",
+        "publishedAt": "2026-12-26T20:55:34.000+08:00"
       },
       {
-        "title": "东西问丨高文勇：巴西东北部走近中国，何以是“文明的重逢”？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755382.shtml",
-        "publishedAt": "2026-12-26T20:45:05.000+08:00"
+        "title": "前三季度广东完成城市更新项目投资3256亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml",
+        "publishedAt": "2026-12-26T20:55:20.000+08:00"
       },
       {
-        "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
-        "publishedAt": "2026-12-26T20:43:31.000+08:00"
+        "title": "“东方既白——纪念李可染诞辰120周年艺术研究展”在成都市美术馆启幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755370.shtml",
+        "publishedAt": "2026-12-26T20:54:50.000+08:00"
       },
       {
-        "title": "微视频｜步履不停 民生为要",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755372.shtml",
-        "publishedAt": "2026-12-26T20:39:31.000+08:00"
+        "title": "湖北启动冰雪运动消费季 点燃冬日文旅消费热",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755389.shtml",
+        "publishedAt": "2026-12-26T20:54:46.000+08:00"
       },
       {
-        "title": "2026湖北省二手商品寻宝活动在襄阳举行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755367.shtml",
-        "publishedAt": "2026-12-26T20:38:09.000+08:00"
+        "title": "佳节临近推动年宵花市场消费升温 企业赶制“国风”花卉出海订单忙",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755393.shtml",
+        "publishedAt": "2026-12-26T20:54:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T20:50:02.621+08:00",
+    "fetchedAt": "2026-12-26T21:00:03.505+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T20:50:07.449+08:00",
+      "fetchedAt": "2026-12-26T21:00:08.237+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T20:50:07.454+08:00",
+      "fetchedAt": "2026-12-26T21:00:08.245+08:00",
       "error": null
     }
   }
