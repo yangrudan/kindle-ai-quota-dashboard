@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T21:30:09.292+08:00",
+  "updatedAt": "2026-12-26T21:40:07.499+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T21:30:09.292+08:00",
+    "fetchedAt": "2026-12-26T21:40:07.500+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "好评中国丨数瞰新发展：三组数字读懂一个流动的中国",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755408.shtml",
+        "publishedAt": "2026-12-26T21:32:46.000+08:00"
+      },
+      {
+        "title": "中国成功发射遥感五十六号04-09星",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755405.shtml",
+        "publishedAt": "2026-12-26T21:29:24.000+08:00"
+      },
       {
         "title": "全国大众冰雪季主会场首次在广东启动",
         "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755406.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
         "publishedAt": "2026-12-26T21:10:57.000+08:00"
-      },
-      {
-        "title": "67所高校学生在京竞技“人工智能+”创新大赛 促校企协同创新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml",
-        "publishedAt": "2026-12-26T21:07:05.000+08:00"
-      },
-      {
-        "title": "百余名专家学者齐聚云南腾冲 共话国家安全与边疆治理",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
-        "publishedAt": "2026-12-26T21:07:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T21:30:03.709+08:00",
+    "fetchedAt": "2026-12-26T21:40:03.010+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T21:30:08.229+08:00",
+      "fetchedAt": "2026-12-26T21:40:06.385+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T21:30:08.238+08:00",
+      "fetchedAt": "2026-12-26T21:40:06.393+08:00",
       "error": null
     }
   }
