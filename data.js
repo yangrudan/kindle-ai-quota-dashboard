@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T18:40:08.610+08:00",
+  "updatedAt": "2026-12-26T18:50:08.921+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.3,
-    "feelsLikeC": -5.1,
+    "tempC": -0.5,
+    "feelsLikeC": -5.2,
     "humidity": 45,
-    "windKph": 10.3,
+    "windKph": 9.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-26T18:40:08.610+08:00",
+    "observedAt": "2026-12-26T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-26T18:50:08.921+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "广西戏剧院彩调剧团把“七十年”唱给观众听",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755319.shtml",
+        "publishedAt": "2026-12-26T18:43:26.000+08:00"
+      },
+      {
+        "title": "智利侨界连续13年举办圣诞新年慈善午宴",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755329.shtml",
+        "publishedAt": "2026-12-26T18:42:04.000+08:00"
+      },
+      {
+        "title": "济滨高铁开通运营 山东高铁运营里程重回中国首位",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755311.shtml",
+        "publishedAt": "2026-12-26T18:41:56.000+08:00"
+      },
+      {
+        "title": "长白山历史博物馆开馆",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755315.shtml",
+        "publishedAt": "2026-12-26T18:40:05.000+08:00"
+      },
+      {
         "title": "武夷山林“酿”出新滋味：小蜂箱里的生态致富经",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755328.shtml",
         "publishedAt": "2026-12-26T18:36:33.000+08:00"
-      },
-      {
-        "title": "吉林长白山：“冰心玫瑰”冬日绽放",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755313.shtml",
-        "publishedAt": "2026-12-26T18:36:21.000+08:00"
-      },
-      {
-        "title": "云南省级重大项目年度计划投资完成率超100%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
-        "publishedAt": "2026-12-26T18:25:09.000+08:00"
-      },
-      {
-        "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755326.shtml",
-        "publishedAt": "2026-12-26T18:24:37.000+08:00"
-      },
-      {
-        "title": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
-        "publishedAt": "2026-12-26T18:23:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T18:40:03.275+08:00",
+    "fetchedAt": "2026-12-26T18:50:02.901+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T18:40:07.641+08:00",
+      "fetchedAt": "2026-12-26T18:50:07.607+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T18:40:07.644+08:00",
+      "fetchedAt": "2026-12-26T18:50:07.612+08:00",
       "error": null
     }
   }
