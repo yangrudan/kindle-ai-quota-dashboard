@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T10:50:09.906+08:00",
+  "updatedAt": "2026-12-26T11:00:08.830+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.6,
-    "feelsLikeC": -3.8,
-    "humidity": 38,
+    "tempC": 1.9,
+    "feelsLikeC": -3.4,
+    "humidity": 37,
     "windKph": 13.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T10:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T10:50:09.907+08:00",
+    "observedAt": "2026-12-26T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T11:00:08.830+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755135.shtml",
+        "publishedAt": "2026-12-26T10:54:00.000+08:00"
+      },
+      {
+        "title": "寒潮蓝色预警继续 为何预警级别低，体感却如此寒冷？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755138.shtml",
+        "publishedAt": "2026-12-26T10:48:42.000+08:00"
+      },
       {
         "title": "乌苏里江“冰上走廊”启用 饶河口岸浮箱固冰通道冬季开关",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755130.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "真相来了丨噱头之下漏洞百出 拆解“伪史论”传播套路",
         "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755133.shtml",
         "publishedAt": "2026-12-26T10:39:03.000+08:00"
-      },
-      {
-        "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml",
-        "publishedAt": "2026-12-26T10:28:03.000+08:00"
-      },
-      {
-        "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
-        "publishedAt": "2026-12-26T10:27:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T10:50:03.471+08:00",
+    "fetchedAt": "2026-12-26T11:00:03.107+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T10:50:08.582+08:00",
+      "fetchedAt": "2026-12-26T11:00:07.629+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T10:50:08.587+08:00",
+      "fetchedAt": "2026-12-26T11:00:07.635+08:00",
       "error": null
     }
   }
