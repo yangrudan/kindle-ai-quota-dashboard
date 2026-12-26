@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T15:10:08.703+08:00",
+  "updatedAt": "2026-12-26T15:20:08.998+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.6,
-    "feelsLikeC": -2.3,
-    "humidity": 29,
-    "windKph": 16.4,
+    "tempC": 3.4,
+    "feelsLikeC": -2.4,
+    "humidity": 30,
+    "windKph": 16.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T15:10:08.703+08:00",
+    "observedAt": "2026-12-26T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T15:20:08.998+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年中国无人机竞速联赛成都站开赛 300余名飞手同台竞速",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755229.shtml",
+        "publishedAt": "2026-12-26T15:17:57.000+08:00"
+      },
+      {
+        "title": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755230.shtml",
+        "publishedAt": "2026-12-26T15:14:57.000+08:00"
+      },
       {
         "title": "广西最大侨乡玉林市容县通高铁",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755227.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“超级镜子发电站”落地 吉林新能源再添稳定电源",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755221.shtml",
         "publishedAt": "2026-12-26T14:41:59.000+08:00"
-      },
-      {
-        "title": "破解农业科创成果转化堵点 沈阳农科硅谷孵化园正式开园",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755220.shtml",
-        "publishedAt": "2026-12-26T14:40:48.000+08:00"
-      },
-      {
-        "title": "河北省保定市产学研合作推进大会召开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755226.shtml",
-        "publishedAt": "2026-12-26T14:39:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T15:10:03.564+08:00",
+    "fetchedAt": "2026-12-26T15:20:03.217+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T20:10:08.000+08:00"
+          "resetAt": "2026-12-26T20:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T15:10:06.838+08:00",
+      "fetchedAt": "2026-12-26T15:20:07.889+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T15:10:06.845+08:00",
+      "fetchedAt": "2026-12-26T15:20:07.895+08:00",
       "error": null
     }
   }
