@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T12:00:08.174+08:00",
+  "updatedAt": "2026-12-26T12:10:10.640+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T12:00:08.174+08:00",
+    "fetchedAt": "2026-12-26T12:10:10.640+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "四川：除冰机器人与无人机齐上阵 保障川西电力大动脉安全运行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755157.shtml",
+        "publishedAt": "2026-12-26T12:06:45.000+08:00"
+      },
+      {
+        "title": "北京地铁22号线打通跨城通勤廊道 激活京津冀协同新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755152.shtml",
+        "publishedAt": "2026-12-26T12:06:19.000+08:00"
+      },
       {
         "title": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755161.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "创新谈丨以科技筑牢大国粮仓根基",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755164.shtml",
         "publishedAt": "2026-12-26T11:46:45.000+08:00"
-      },
-      {
-        "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755163.shtml",
-        "publishedAt": "2026-12-26T11:45:01.000+08:00"
-      },
-      {
-        "title": "北京地铁22号线最高时速可达160公里 满载可容乘客2600余人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755148.shtml",
-        "publishedAt": "2026-12-26T11:43:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T12:00:03.144+08:00",
+    "fetchedAt": "2026-12-26T12:10:04.257+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T12:00:07.242+08:00",
+      "fetchedAt": "2026-12-26T12:10:07.517+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T12:00:07.247+08:00",
+      "fetchedAt": "2026-12-26T12:10:07.526+08:00",
       "error": null
     }
   }
