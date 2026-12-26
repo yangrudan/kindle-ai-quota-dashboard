@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T18:20:09.288+08:00",
+  "updatedAt": "2026-12-26T18:30:09.393+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0,
-    "feelsLikeC": -4.9,
-    "humidity": 44,
-    "windKph": 10.8,
+    "tempC": -0.3,
+    "feelsLikeC": -5.1,
+    "humidity": 45,
+    "windKph": 10.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T18:20:09.288+08:00",
+    "observedAt": "2026-12-26T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T18:30:09.393+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民众在国家博物馆争睹回归文物",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214929.shtml",
-        "publishedAt": "2026-12-26T18:16:18.000+08:00"
+        "title": "云南省级重大项目年度计划投资完成率超100%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755318.shtml",
+        "publishedAt": "2026-12-26T18:25:09.000+08:00"
       },
       {
-        "title": "山西晋中：47项冰雪赛事联动 激活冬季文旅“热效应”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755310.shtml",
-        "publishedAt": "2026-12-26T18:11:32.000+08:00"
+        "title": "鄂伦春冰雪盛会启幕 海内外游客体验千年狩猎文化",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755326.shtml",
+        "publishedAt": "2026-12-26T18:24:37.000+08:00"
       },
       {
-        "title": "东西问丨彭靖：《伟大的长征》为何如此出彩？外国传教士洞见真实的长征",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755305.shtml",
-        "publishedAt": "2026-12-26T18:01:57.000+08:00"
+        "title": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+        "publishedAt": "2026-12-26T18:23:38.000+08:00"
       },
       {
-        "title": "书香与年味相融 北京东城区“阅迎新”实体书店系列文化活动启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755306.shtml",
-        "publishedAt": "2026-12-26T18:00:57.000+08:00"
+        "title": "第十三届北京市民快乐冰雪季系列活动冰雪嘉年华启动",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755322.shtml",
+        "publishedAt": "2026-12-26T18:23:00.000+08:00"
       },
       {
-        "title": "海拔4400米的新房里，罗布卓成将迎来第一个新年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755308.shtml",
-        "publishedAt": "2026-12-26T18:00:05.000+08:00"
+        "title": "（走进中国乡村）“一人公司”进村 安徽“00后”村庄长出创客新生态",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755327.shtml",
+        "publishedAt": "2026-12-26T18:22:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T18:20:03.522+08:00",
+    "fetchedAt": "2026-12-26T18:30:03.004+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T18:20:08.293+08:00",
+      "fetchedAt": "2026-12-26T18:30:07.325+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T18:20:08.298+08:00",
+      "fetchedAt": "2026-12-26T18:30:07.328+08:00",
       "error": null
     }
   }
