@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T13:20:08.924+08:00",
+  "updatedAt": "2026-12-26T13:30:08.430+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.6,
-    "feelsLikeC": -2.1,
+    "tempC": 3.7,
+    "feelsLikeC": -2.2,
     "humidity": 28,
-    "windKph": 16.2,
+    "windKph": 16.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T13:20:08.924+08:00",
+    "observedAt": "2026-12-26T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T13:30:08.430+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "（走进中国乡村）山东巨野工笔牡丹“画”向世界",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755197.shtml",
+        "publishedAt": "2026-12-26T13:24:08.000+08:00"
+      },
+      {
+        "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
+        "publishedAt": "2026-12-26T13:22:44.000+08:00"
+      },
+      {
+        "title": "“提笔不忘字”挑战走红 熟悉的字为何一提笔，大脑就像断了网？",
+        "url": "https://www.chinanews.com.cn/life/2026/12-26/10755199.shtml",
+        "publishedAt": "2026-12-26T13:20:07.000+08:00"
+      },
+      {
+        "title": "泰国沙功那空府举行圣诞星灯巡游吸引各国游客",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755167.shtml",
+        "publishedAt": "2026-12-26T13:15:43.000+08:00"
+      },
+      {
         "title": "广西东盟天然药物研究院揭牌成立",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-26/10755189.shtml",
         "publishedAt": "2026-12-26T13:06:07.000+08:00"
-      },
-      {
-        "title": "广州白云边检何懿华：方寸之间守国门 把证件鉴别“找茬”做成学问",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755188.shtml",
-        "publishedAt": "2026-12-26T13:06:03.000+08:00"
-      },
-      {
-        "title": "数智化改造持续推进 AI如何赋能物业行业转型升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml",
-        "publishedAt": "2026-12-26T13:04:40.000+08:00"
-      },
-      {
-        "title": "央广财评丨百万亿央企“含科量” 从“量大”向“质优”华丽转身",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755192.shtml",
-        "publishedAt": "2026-12-26T13:01:30.000+08:00"
-      },
-      {
-        "title": "托木尔峰下的“护绿人”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755187.shtml",
-        "publishedAt": "2026-12-26T12:50:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T13:20:02.940+08:00",
+    "fetchedAt": "2026-12-26T13:30:02.977+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T13:20:07.671+08:00",
+      "fetchedAt": "2026-12-26T13:30:07.328+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T13:20:07.680+08:00",
+      "fetchedAt": "2026-12-26T13:30:07.337+08:00",
       "error": null
     }
   }
