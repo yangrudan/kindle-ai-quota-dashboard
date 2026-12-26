@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T17:50:09.230+08:00",
+  "updatedAt": "2026-12-26T18:00:08.556+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.5,
-    "feelsLikeC": -4.5,
-    "humidity": 42,
-    "windKph": 11.5,
+    "tempC": 0.2,
+    "feelsLikeC": -4.8,
+    "humidity": 43,
+    "windKph": 11.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-26T17:50:09.230+08:00",
+    "observedAt": "2026-12-26T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-26T18:00:08.556+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全国大众滑雪技术达标赛（宁夏站）开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755293.shtml",
+        "publishedAt": "2026-12-26T17:55:11.000+08:00"
+      },
+      {
+        "title": "香港教育大学交流团参访“世界第一高桥”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-26/10755263.shtml",
+        "publishedAt": "2026-12-26T17:49:08.000+08:00"
+      },
       {
         "title": "【天路长歌】图说西藏——川藏公路建成通车72周年",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755303.shtml",
@@ -30,22 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-26T17:37:56.000+08:00"
       },
       {
-        "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml",
-        "publishedAt": "2026-12-26T17:36:11.000+08:00"
-      },
-      {
-        "title": "南京“草场门刘若英”：以艺术激活汉字 用诗意联结丝路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755289.shtml",
-        "publishedAt": "2026-12-26T17:36:03.000+08:00"
-      },
-      {
-        "title": "日本2027财年防卫预算再创新高 民众集会抗议扩军备武",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml",
-        "publishedAt": "2026-12-26T17:33:47.000+08:00"
+        "title": "青藏高原首个国家中医区域医疗中心开诊",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755290.shtml",
+        "publishedAt": "2026-12-26T17:36:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T17:50:03.954+08:00",
+    "fetchedAt": "2026-12-26T18:00:02.973+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T17:50:08.044+08:00",
+      "fetchedAt": "2026-12-26T18:00:07.460+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T17:50:08.054+08:00",
+      "fetchedAt": "2026-12-26T18:00:07.466+08:00",
       "error": null
     }
   }
