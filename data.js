@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T11:10:09.025+08:00",
+  "updatedAt": "2026-12-26T11:20:07.723+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.9,
-    "feelsLikeC": -3.4,
-    "humidity": 37,
-    "windKph": 13.9,
+    "tempC": 2.1,
+    "feelsLikeC": -3.1,
+    "humidity": 36,
+    "windKph": 14.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T11:10:09.025+08:00",
+    "observedAt": "2026-12-26T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T11:20:07.723+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤见先进制造：从承接订单到创新策源，这里有“看不见的变化”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755134.shtml",
-        "publishedAt": "2026-12-26T11:01:01.000+08:00"
+        "title": "时政特稿｜2026：历史坐标上的开局之年",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755136.shtml",
+        "publishedAt": "2026-12-26T11:13:01.000+08:00"
       },
       {
-        "title": "中共江西省委十六届二次全体会议在南昌召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755131.shtml",
-        "publishedAt": "2026-12-26T10:57:56.000+08:00"
+        "title": "辛识平：城映山河，读懂自信昂扬的中国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755139.shtml",
+        "publishedAt": "2026-12-26T11:12:57.000+08:00"
       },
       {
-        "title": "北京地铁22号线开通试运营 燕郊37分钟可达北京CBD",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755135.shtml",
-        "publishedAt": "2026-12-26T10:54:00.000+08:00"
+        "title": "推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml",
+        "publishedAt": "2026-12-26T11:10:31.000+08:00"
       },
       {
-        "title": "寒潮蓝色预警继续 为何预警级别低，体感却如此寒冷？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755138.shtml",
-        "publishedAt": "2026-12-26T10:48:42.000+08:00"
+        "title": "青海省海东市政协原一级巡视员赵宁军被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755140.shtml",
+        "publishedAt": "2026-12-26T11:08:17.000+08:00"
       },
       {
-        "title": "乌苏里江“冰上走廊”启用 饶河口岸浮箱固冰通道冬季开关",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755130.shtml",
-        "publishedAt": "2026-12-26T10:43:30.000+08:00"
+        "title": "京冀首条跨省域城市轨道交通——北京地铁22号线开通试运营",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214867.shtml",
+        "publishedAt": "2026-12-26T11:08:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T11:10:02.983+08:00",
+    "fetchedAt": "2026-12-26T11:20:03.160+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T11:10:07.695+08:00",
+      "fetchedAt": "2026-12-26T11:20:06.261+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T11:10:07.700+08:00",
+      "fetchedAt": "2026-12-26T11:20:06.267+08:00",
       "error": null
     }
   }
