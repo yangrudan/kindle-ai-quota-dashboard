@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T11:20:07.723+08:00",
+  "updatedAt": "2026-12-26T11:30:08.022+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.1,
-    "feelsLikeC": -3.1,
-    "humidity": 36,
-    "windKph": 14.1,
+    "tempC": 2.4,
+    "feelsLikeC": -2.8,
+    "humidity": 35,
+    "windKph": 14.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-26T11:20:07.723+08:00",
+    "observedAt": "2026-12-26T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-26T11:30:08.022+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "北京地铁22号线跨省同网同价 河北段实名制进站便捷",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755143.shtml",
+        "publishedAt": "2026-12-26T11:26:12.000+08:00"
+      },
+      {
+        "title": "【学习贯彻党的二十届五中全会精神】深入基层宣讲 推动全会精神走深走实",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755154.shtml",
+        "publishedAt": "2026-12-26T11:25:12.000+08:00"
+      },
       {
         "title": "时政特稿｜2026：历史坐标上的开局之年",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755136.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "推动经济持续向新向优向好发展（稳中求进，做好2027年经济工作）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755142.shtml",
         "publishedAt": "2026-12-26T11:10:31.000+08:00"
-      },
-      {
-        "title": "青海省海东市政协原一级巡视员赵宁军被查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755140.shtml",
-        "publishedAt": "2026-12-26T11:08:17.000+08:00"
-      },
-      {
-        "title": "京冀首条跨省域城市轨道交通——北京地铁22号线开通试运营",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214867.shtml",
-        "publishedAt": "2026-12-26T11:08:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T11:20:03.160+08:00",
+    "fetchedAt": "2026-12-26T11:30:02.674+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T11:20:06.261+08:00",
+      "fetchedAt": "2026-12-26T11:30:06.194+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T11:20:06.267+08:00",
+      "fetchedAt": "2026-12-26T11:30:06.198+08:00",
       "error": null
     }
   }
