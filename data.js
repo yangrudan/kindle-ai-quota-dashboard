@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T18:10:09.455+08:00",
+  "updatedAt": "2026-12-26T18:20:09.288+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.2,
-    "feelsLikeC": -4.8,
-    "humidity": 43,
-    "windKph": 11.3,
+    "tempC": 0,
+    "feelsLikeC": -4.9,
+    "humidity": 44,
+    "windKph": 10.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T18:10:09.455+08:00",
+    "observedAt": "2026-12-26T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T18:20:09.288+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "民众在国家博物馆争睹回归文物",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-26/1214929.shtml",
+        "publishedAt": "2026-12-26T18:16:18.000+08:00"
+      },
+      {
+        "title": "山西晋中：47项冰雪赛事联动 激活冬季文旅“热效应”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755310.shtml",
+        "publishedAt": "2026-12-26T18:11:32.000+08:00"
+      },
       {
         "title": "东西问丨彭靖：《伟大的长征》为何如此出彩？外国传教士洞见真实的长征",
         "url": "https://www.chinanews.com.cn/dxw/2026/12-26/10755305.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "海拔4400米的新房里，罗布卓成将迎来第一个新年",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755308.shtml",
         "publishedAt": "2026-12-26T18:00:05.000+08:00"
-      },
-      {
-        "title": "全国大众滑雪技术达标赛（宁夏站）开赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755293.shtml",
-        "publishedAt": "2026-12-26T17:55:11.000+08:00"
-      },
-      {
-        "title": "香港教育大学交流团参访“世界第一高桥”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-26/10755263.shtml",
-        "publishedAt": "2026-12-26T17:49:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T18:10:03.540+08:00",
+    "fetchedAt": "2026-12-26T18:20:03.522+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T18:10:08.260+08:00",
+      "fetchedAt": "2026-12-26T18:20:08.293+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T18:10:08.268+08:00",
+      "fetchedAt": "2026-12-26T18:20:08.298+08:00",
       "error": null
     }
   }
