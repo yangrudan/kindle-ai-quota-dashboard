@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:00:09.279+08:00",
+  "updatedAt": "2026-12-26T21:10:08.578+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-26T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T21:00:09.280+08:00",
+    "fetchedAt": "2026-12-26T21:10:08.578+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "马秀兰当选银川市人民政府市长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755383.shtml",
-        "publishedAt": "2026-12-26T20:55:34.000+08:00"
+        "title": "67所高校学生在京竞技“人工智能+”创新大赛 促校企协同创新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755399.shtml",
+        "publishedAt": "2026-12-26T21:07:05.000+08:00"
       },
       {
-        "title": "前三季度广东完成城市更新项目投资3256亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755380.shtml",
-        "publishedAt": "2026-12-26T20:55:20.000+08:00"
+        "title": "百余名专家学者齐聚云南腾冲 共话国家安全与边疆治理",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755398.shtml",
+        "publishedAt": "2026-12-26T21:07:03.000+08:00"
       },
       {
-        "title": "“东方既白——纪念李可染诞辰120周年艺术研究展”在成都市美术馆启幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-26/10755370.shtml",
-        "publishedAt": "2026-12-26T20:54:50.000+08:00"
+        "title": "云南富源致6人死亡交通事故调查报告公布 两车分别超载与超员",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755381.shtml",
+        "publishedAt": "2026-12-26T21:03:22.000+08:00"
       },
       {
-        "title": "湖北启动冰雪运动消费季 点燃冬日文旅消费热",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755389.shtml",
-        "publishedAt": "2026-12-26T20:54:46.000+08:00"
+        "title": "一张雪票串联多元业态 山东济南释放冰雪全链条消费潜力",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-26/10755394.shtml",
+        "publishedAt": "2026-12-26T21:02:50.000+08:00"
       },
       {
-        "title": "佳节临近推动年宵花市场消费升温 企业赶制“国风”花卉出海订单忙",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755393.shtml",
-        "publishedAt": "2026-12-26T20:54:24.000+08:00"
+        "title": "大陆学界首部台湾建筑通史著作《台湾近现代建筑史：上下卷》在厦大发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755364.shtml",
+        "publishedAt": "2026-12-26T21:02:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T21:00:03.505+08:00",
+    "fetchedAt": "2026-12-26T21:10:03.346+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T21:00:08.237+08:00",
+      "fetchedAt": "2026-12-26T21:10:07.380+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T21:00:08.245+08:00",
+      "fetchedAt": "2026-12-26T21:10:07.390+08:00",
       "error": null
     }
   }
