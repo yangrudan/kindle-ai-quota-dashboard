@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T14:10:09.231+08:00",
+  "updatedAt": "2026-12-26T14:20:10.106+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 16.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T14:10:09.232+08:00",
+    "observedAt": "2026-12-26T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T14:20:10.106+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "（年终特稿）一座海岛，成中国开放新前沿",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755205.shtml",
-        "publishedAt": "2026-12-26T14:04:34.000+08:00"
+        "title": "黑河—布拉戈维申斯克浮箱固冰通道客货运输开通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755207.shtml",
+        "publishedAt": "2026-12-26T14:13:43.000+08:00"
       },
       {
-        "title": "安徽铜陵一炼钢厂转炉发生喷爆 致4人死亡",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755204.shtml",
-        "publishedAt": "2026-12-26T13:50:59.000+08:00"
+        "title": "马来西亚华裔青少年于广东侨乡信宜追寻先辈“下南洋”足迹",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-26/10755209.shtml",
+        "publishedAt": "2026-12-26T14:13:37.000+08:00"
       },
       {
-        "title": "多地出台办法 违规徒步者遇险须承担社会救援费用",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755203.shtml",
-        "publishedAt": "2026-12-26T13:47:07.000+08:00"
+        "title": "日本黄瓜价格飞涨创纪录，行业人士：40年来首见",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755213.shtml",
+        "publishedAt": "2026-12-26T14:13:37.000+08:00"
       },
       {
-        "title": "全国化工领域首个育人共同体在京成立",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755200.shtml",
-        "publishedAt": "2026-12-26T13:43:43.000+08:00"
+        "title": "华南地区最长公路隧道建成通车",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755212.shtml",
+        "publishedAt": "2026-12-26T14:12:39.000+08:00"
       },
       {
-        "title": "中西器乐“对话”荒野影像：《听见万物》走进星海音乐厅",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-26/10755201.shtml",
-        "publishedAt": "2026-12-26T13:43:09.000+08:00"
+        "title": "子弹库战国帛书第一卷回归祖国 三卷合璧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755210.shtml",
+        "publishedAt": "2026-12-26T14:08:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T14:10:04.147+08:00",
+    "fetchedAt": "2026-12-26T14:20:03.989+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T14:10:08.002+08:00",
+      "fetchedAt": "2026-12-26T14:20:09.094+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T14:10:08.005+08:00",
+      "fetchedAt": "2026-12-26T14:20:09.103+08:00",
       "error": null
     }
   }
