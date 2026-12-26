@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-26T23:10:09.251+08:00",
+  "updatedAt": "2026-12-26T23:20:08.043+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2.4,
+    "tempC": -2.5,
     "feelsLikeC": -7.1,
     "humidity": 59,
     "windKph": 9.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-26T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-26T23:10:09.251+08:00",
+    "observedAt": "2026-12-26T23:15:00.000+08:00",
+    "fetchedAt": "2026-12-26T23:20:08.043+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "安徽铜陵“12·25”事故系检修时转炉喷爆致人员死亡",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755425.shtml",
+        "publishedAt": "2026-12-26T23:12:17.000+08:00"
+      },
       {
         "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
         "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "海外博主看中国｜中国农业无人机还能这么用？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-26/10755412.shtml",
         "publishedAt": "2026-12-26T21:58:10.000+08:00"
-      },
-      {
-        "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
-        "publishedAt": "2026-12-26T21:51:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-26T23:10:03.250+08:00",
+    "fetchedAt": "2026-12-26T23:20:03.046+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T04:10:09.000+08:00"
+          "resetAt": "2026-12-27T04:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T23:10:08.146+08:00",
+      "fetchedAt": "2026-12-26T23:20:06.917+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-26T23:10:08.149+08:00",
+      "fetchedAt": "2026-12-26T23:20:06.924+08:00",
       "error": null
     }
   }
