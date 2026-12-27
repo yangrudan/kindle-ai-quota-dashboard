@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T18:20:08.617+08:00",
+  "updatedAt": "2026-12-27T18:30:08.335+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 1.8,
     "feelsLikeC": -1.1,
     "humidity": 63,
-    "windKph": 1.1,
+    "windKph": 0.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-27T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T18:20:08.618+08:00",
+    "observedAt": "2026-12-27T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T18:30:08.335+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "纯猪肉冒充！39.9元一斤“卤牛肉”翻车 商家被行政处罚",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755625.shtml",
+        "publishedAt": "2026-12-27T18:16:31.000+08:00"
+      },
       {
         "title": "专家称，安全应成为具身智能“与生俱来的属性”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755619.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全国多所高校学子广州比拼AIGC与计算传播创新创意",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755618.shtml",
         "publishedAt": "2026-12-27T18:07:50.000+08:00"
-      },
-      {
-        "title": "百余名摩托车手竞逐云南安宁 矿山赛道考验控车硬功夫",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755617.shtml",
-        "publishedAt": "2026-12-27T18:07:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T18:20:02.946+08:00",
+    "fetchedAt": "2026-12-27T18:30:02.694+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T23:20:08.000+08:00"
+          "resetAt": "2026-12-27T23:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T18:20:07.339+08:00",
+      "fetchedAt": "2026-12-27T18:30:07.307+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T18:20:07.343+08:00",
+      "fetchedAt": "2026-12-27T18:30:07.315+08:00",
       "error": null
     }
   }
