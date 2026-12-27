@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T20:20:08.279+08:00",
+  "updatedAt": "2026-12-27T20:30:08.757+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.5,
-    "feelsLikeC": -2.7,
+    "tempC": 0.3,
+    "feelsLikeC": -2.9,
     "humidity": 66,
     "windKph": 2.4,
-    "windDir": "南风",
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T20:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T20:20:08.280+08:00",
+    "observedAt": "2026-12-27T20:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T20:30:08.757+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
+        "publishedAt": "2026-12-27T20:23:41.000+08:00"
+      },
+      {
+        "title": "辽宁朝阳天鹅吸引游客前来拍照",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755665.shtml",
+        "publishedAt": "2026-12-27T20:23:25.000+08:00"
+      },
+      {
+        "title": "广西三江：大棚蔬菜富农家",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755655.shtml",
+        "publishedAt": "2026-12-27T20:21:19.000+08:00"
+      },
       {
         "title": "深圳口岸年内出入境人员首破3亿人次",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755663.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "近600名中越选手广西边境跨境跑叙情谊",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755662.shtml",
         "publishedAt": "2026-12-27T20:12:26.000+08:00"
-      },
-      {
-        "title": "雄安互联网卫星智造中心（超级工厂）卫星生产线正式贯通",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755659.shtml",
-        "publishedAt": "2026-12-27T20:12:20.000+08:00"
-      },
-      {
-        "title": "第十三届中国青年创青春大赛消费专项赛在沪闭幕 2.9万余名青年参与",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755658.shtml",
-        "publishedAt": "2026-12-27T20:06:26.000+08:00"
-      },
-      {
-        "title": "2026 IT新治理领导力论坛共话数智治理新蓝图",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755657.shtml",
-        "publishedAt": "2026-12-27T20:06:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T20:20:02.437+08:00",
+    "fetchedAt": "2026-12-27T20:30:03.302+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T01:20:08.000+08:00"
+          "resetAt": "2026-12-28T01:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T20:20:07.014+08:00",
+      "fetchedAt": "2026-12-27T20:30:07.617+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T20:20:07.023+08:00",
+      "fetchedAt": "2026-12-27T20:30:07.622+08:00",
       "error": null
     }
   }
