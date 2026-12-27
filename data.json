@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T16:10:09.622+08:00",
+  "updatedAt": "2026-12-27T16:20:09.548+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.4,
-    "feelsLikeC": 1.9,
-    "humidity": 32,
+    "tempC": 4.9,
+    "feelsLikeC": 1.5,
+    "humidity": 36,
     "windKph": 1.3,
-    "windDir": "西风",
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-27T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T16:10:09.622+08:00",
+    "observedAt": "2026-12-27T16:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T16:20:09.549+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“欧洲制造”治不好欧洲制造业病根",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755571.shtml",
+        "publishedAt": "2026-12-27T16:07:35.000+08:00"
+      },
       {
         "title": "（走进中国乡村）长三角“菜园子”冬日采收忙 产品畅销海内外",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755580.shtml",
@@ -38,14 +43,9 @@
         "title": "菲律宾西达沃省附近海域发生5.5级地震",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
         "publishedAt": "2026-12-27T15:47:51.000+08:00"
-      },
-      {
-        "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml",
-        "publishedAt": "2026-12-27T15:47:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T16:10:03.847+08:00",
+    "fetchedAt": "2026-12-27T16:20:03.459+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T21:10:09.000+08:00"
+          "resetAt": "2026-12-27T21:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T16:10:08.618+08:00",
+      "fetchedAt": "2026-12-27T16:20:07.980+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T16:10:08.628+08:00",
+      "fetchedAt": "2026-12-27T16:20:07.988+08:00",
       "error": null
     }
   }
