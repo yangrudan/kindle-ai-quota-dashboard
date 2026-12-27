@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T07:20:09.246+08:00",
+  "updatedAt": "2026-12-28T07:30:08.910+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.5,
-    "feelsLikeC": -4.9,
+    "tempC": -1.1,
+    "feelsLikeC": -4.6,
     "humidity": 75,
-    "windKph": 3.9,
+    "windKph": 4.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T07:20:09.246+08:00",
+    "observedAt": "2026-12-28T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T07:30:08.910+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
+        "publishedAt": "2026-12-28T07:19:34.000+08:00"
+      },
+      {
+        "title": "厄尔尼诺的影响，不只鱼油涨价",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755718.shtml",
+        "publishedAt": "2026-12-28T07:19:00.000+08:00"
+      },
       {
         "title": "山东首趟直达香港高铁列车开行",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755716.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
         "publishedAt": "2026-12-28T06:40:44.000+08:00"
-      },
-      {
-        "title": "哪些职业资格证书可享个税专项附加扣除",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
-        "publishedAt": "2026-12-28T06:38:35.000+08:00"
-      },
-      {
-        "title": "喀麦隆首都发生踩踏事件致21死31伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
-        "publishedAt": "2026-12-28T00:12:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T07:20:03.123+08:00",
+    "fetchedAt": "2026-12-28T07:30:03.270+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T12:20:09.000+08:00"
+          "resetAt": "2026-12-28T12:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T07:20:08.154+08:00",
+      "fetchedAt": "2026-12-28T07:30:07.779+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T07:20:08.157+08:00",
+      "fetchedAt": "2026-12-28T07:30:07.788+08:00",
       "error": null
     }
   }
