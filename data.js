@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T18:00:10.082+08:00",
+  "updatedAt": "2026-12-27T18:10:09.111+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-27T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T18:00:10.082+08:00",
+    "fetchedAt": "2026-12-27T18:10:09.111+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“和光同尘——卢江枫绘画作品展”在京开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755616.shtml",
+        "publishedAt": "2026-12-27T18:03:22.000+08:00"
+      },
       {
         "title": "追着那道多彩的光——文明交流互鉴摄影纪实",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214995.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "乌苏里江畔“热雪”沸腾 黑龙江饶河县中俄冰雪户外运动嘉年华开幕",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755605.shtml",
         "publishedAt": "2026-12-27T17:13:43.000+08:00"
-      },
-      {
-        "title": "“中国故事”AI影创产业高峰对话将在杭州举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755604.shtml",
-        "publishedAt": "2026-12-27T17:13:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T18:00:03.836+08:00",
+    "fetchedAt": "2026-12-27T18:10:03.406+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T23:00:09.000+08:00"
+          "resetAt": "2026-12-27T23:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T18:00:08.386+08:00",
+      "fetchedAt": "2026-12-27T18:10:08.021+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T18:00:08.392+08:00",
+      "fetchedAt": "2026-12-27T18:10:08.024+08:00",
       "error": null
     }
   }
