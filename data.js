@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T17:20:08.237+08:00",
+  "updatedAt": "2026-12-27T17:30:08.288+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.4,
-    "feelsLikeC": -0.8,
-    "humidity": 57,
-    "windKph": 2.9,
+    "tempC": 2.2,
+    "feelsLikeC": -1,
+    "humidity": 59,
+    "windKph": 2.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-27T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T17:20:08.237+08:00",
+    "observedAt": "2026-12-27T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T17:30:08.288+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "追着那道多彩的光——文明交流互鉴摄影纪实",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214995.shtml",
+        "publishedAt": "2026-12-27T17:18:44.000+08:00"
+      },
+      {
+        "title": "中央军委表彰全军装备保障先进单位和先进个人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755607.shtml",
+        "publishedAt": "2026-12-27T17:14:55.000+08:00"
+      },
       {
         "title": "昊邦医药集团：把“植物王国”变成医药宝库",
         "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755606.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“中国故事”AI影创产业高峰对话将在杭州举行",
         "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755604.shtml",
         "publishedAt": "2026-12-27T17:13:39.000+08:00"
-      },
-      {
-        "title": "气温骤降警惕！心梗为啥总挑冬夜下手？",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755609.shtml",
-        "publishedAt": "2026-12-27T17:13:15.000+08:00"
-      },
-      {
-        "title": "“话说月季”对话沙龙举办 学者研讨种业创新与全产业链升级",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755603.shtml",
-        "publishedAt": "2026-12-27T17:11:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T17:20:02.778+08:00",
+    "fetchedAt": "2026-12-27T17:30:03.132+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T22:20:08.000+08:00"
+          "resetAt": "2026-12-27T22:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T17:20:07.144+08:00",
+      "fetchedAt": "2026-12-27T17:30:07.317+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T17:20:07.150+08:00",
+      "fetchedAt": "2026-12-27T17:30:07.327+08:00",
       "error": null
     }
   }
