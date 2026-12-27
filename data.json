@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:00:08.368+08:00",
+  "updatedAt": "2026-12-27T12:10:07.913+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-27T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T12:00:08.368+08:00",
+    "fetchedAt": "2026-12-27T12:10:07.913+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（年终特稿）2026，中国竞技体育交出高分“成绩单”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755517.shtml",
+        "publishedAt": "2026-12-27T12:00:47.000+08:00"
+      },
+      {
+        "title": "云南省委书记缘何冀望腾冲科学家论坛“永不闭幕”？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755515.shtml",
+        "publishedAt": "2026-12-27T11:59:37.000+08:00"
+      },
+      {
+        "title": "低温寒潮下，文旅演艺一线从业者健康保障引关注",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755514.shtml",
+        "publishedAt": "2026-12-27T11:55:37.000+08:00"
+      },
       {
         "title": "首都花园城市建设3年：一座城市的花园，如何长进普通人的生活",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755513.shtml",
@@ -28,24 +43,9 @@
         "title": "我国海洋垃圾污染态势得到有效遏制 重点海湾清洁程度稳中向好",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755512.shtml",
         "publishedAt": "2026-12-27T11:49:38.000+08:00"
-      },
-      {
-        "title": "（八闽千姿）从庙檐到航站楼：厦门高崎机场的城市记忆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755510.shtml",
-        "publishedAt": "2026-12-27T11:45:52.000+08:00"
-      },
-      {
-        "title": "海上一箭12星 中国成功发射吉利星座07组卫星",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755511.shtml",
-        "publishedAt": "2026-12-27T11:44:20.000+08:00"
-      },
-      {
-        "title": "湖南“跨境贸易”加速跑 催生国际青年创业潮",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755509.shtml",
-        "publishedAt": "2026-12-27T11:44:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T12:00:02.755+08:00",
+    "fetchedAt": "2026-12-27T12:10:02.702+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T12:00:07.368+08:00",
+      "fetchedAt": "2026-12-27T12:10:06.806+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T12:00:07.378+08:00",
+      "fetchedAt": "2026-12-27T12:10:06.811+08:00",
       "error": null
     }
   }
