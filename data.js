@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T11:20:08.053+08:00",
+  "updatedAt": "2026-12-27T11:30:08.951+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.6,
-    "feelsLikeC": -0.2,
-    "humidity": 36,
-    "windKph": 5.5,
+    "tempC": 3.8,
+    "feelsLikeC": 0,
+    "humidity": 34,
+    "windKph": 5.8,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T11:20:08.053+08:00",
+    "observedAt": "2026-12-27T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T11:30:08.952+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "涨价、爆单 这一行业月薪过万 急缺人",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755504.shtml",
+        "publishedAt": "2026-12-27T11:24:23.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：北京首钢128：104战胜广东东阳光",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214963.shtml",
+        "publishedAt": "2026-12-27T11:23:06.000+08:00"
+      },
+      {
+        "title": "中亚媒体走进新疆阿勒泰 参访人类滑雪起源地博物馆",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755472.shtml",
+        "publishedAt": "2026-12-27T11:17:42.000+08:00"
+      },
+      {
         "title": "换一个角度，香港原来这么“硬核”",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755501.shtml",
         "publishedAt": "2026-12-27T11:07:18.000+08:00"
       },
       {
-        "title": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755500.shtml",
-        "publishedAt": "2026-12-27T11:05:40.000+08:00"
-      },
-      {
-        "title": "“中文热”打开了解中国新窗口",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755499.shtml",
-        "publishedAt": "2026-12-27T11:04:43.000+08:00"
-      },
-      {
-        "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755498.shtml",
-        "publishedAt": "2026-12-27T11:03:27.000+08:00"
-      },
-      {
-        "title": "从本土叙事到跨国对话 妈祖文化加快走向世界",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755497.shtml",
-        "publishedAt": "2026-12-27T11:02:31.000+08:00"
+        "title": "【新思想引领新征程】用心用情守护灾区群众温暖过冬",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755474.shtml",
+        "publishedAt": "2026-12-27T11:06:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T11:20:02.962+08:00",
+    "fetchedAt": "2026-12-27T11:30:02.903+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T11:20:07.023+08:00",
+      "fetchedAt": "2026-12-27T11:30:07.721+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T11:20:07.030+08:00",
+      "fetchedAt": "2026-12-27T11:30:07.727+08:00",
       "error": null
     }
   }
