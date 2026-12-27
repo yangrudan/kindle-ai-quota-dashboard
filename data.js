@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T09:10:09.522+08:00",
+  "updatedAt": "2026-12-27T09:20:08.833+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.3,
-    "feelsLikeC": -3.4,
-    "humidity": 55,
-    "windKph": 3.9,
+    "tempC": 0.8,
+    "feelsLikeC": -2.9,
+    "humidity": 52,
+    "windKph": 4,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T09:10:09.522+08:00",
+    "observedAt": "2026-12-27T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T09:20:08.833+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "让游客慢下来，乡村活起来：武夷山茶旅融合探新路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755452.shtml",
+        "publishedAt": "2026-12-27T09:10:54.000+08:00"
+      },
+      {
+        "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
+        "publishedAt": "2026-12-27T09:08:12.000+08:00"
+      },
+      {
+        "title": "（寻味中华｜技艺）赫哲族鱼皮载史 渔猎新艺传海内外",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755458.shtml",
+        "publishedAt": "2026-12-27T09:07:48.000+08:00"
+      },
       {
         "title": "南防铁路钦防段增建二线全线开通",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
         "publishedAt": "2026-12-27T09:04:06.000+08:00"
-      },
-      {
-        "title": "家书抵万金 山西4770份新春暖心包发往7个国家",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755444.shtml",
-        "publishedAt": "2026-12-27T09:02:08.000+08:00"
-      },
-      {
-        "title": "浙江宁波东钱湖跨年冬捕季启幕 70斤大青鱼拍卖成交",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755443.shtml",
-        "publishedAt": "2026-12-27T09:01:02.000+08:00"
-      },
-      {
-        "title": "打造产业新生态 南昌智能穿戴研发制造服务平台发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
-        "publishedAt": "2026-12-27T08:57:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T09:10:02.733+08:00",
+    "fetchedAt": "2026-12-27T09:20:03.477+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T09:10:07.118+08:00",
+      "fetchedAt": "2026-12-27T09:20:07.828+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T09:10:07.126+08:00",
+      "fetchedAt": "2026-12-27T09:20:07.837+08:00",
       "error": null
     }
   }
