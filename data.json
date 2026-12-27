@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T14:20:08.354+08:00",
+  "updatedAt": "2026-12-27T14:30:13.872+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.5,
-    "feelsLikeC": 1.8,
+    "tempC": 5.6,
+    "feelsLikeC": 2,
     "humidity": 33,
-    "windKph": 3.2,
+    "windKph": 2.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T14:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T14:20:08.355+08:00",
+    "observedAt": "2026-12-27T14:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T14:30:13.873+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一个傈僳族家庭，一部怒江大峡谷减贫史",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755556.shtml",
-        "publishedAt": "2026-12-27T14:08:51.000+08:00"
+        "title": "（走进中国乡村）西藏琼结久河卓舞“跳”出乡村新生活",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755560.shtml",
+        "publishedAt": "2026-12-27T14:21:10.000+08:00"
       },
       {
-        "title": "西藏交通部门护航巴青异地复课学子平安回家",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755545.shtml",
-        "publishedAt": "2026-12-27T14:05:23.000+08:00"
+        "title": "逾百名车手广州争夺今年中国山地速降联赛总决赛冠军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755559.shtml",
+        "publishedAt": "2026-12-27T14:19:28.000+08:00"
       },
       {
-        "title": "湖北赤壁打造生态警务 护航“候鸟食堂”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755544.shtml",
-        "publishedAt": "2026-12-27T14:04:13.000+08:00"
+        "title": "宁夏泾源：以雪为媒聚人气 冰雪嘉年华点燃冬日狂欢",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755558.shtml",
+        "publishedAt": "2026-12-27T14:18:38.000+08:00"
       },
       {
-        "title": "“阅行千里·益路同心”成果分享 京甘少年在共读中接力长征路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755553.shtml",
-        "publishedAt": "2026-12-27T14:02:57.000+08:00"
+        "title": "全国中医药专家齐聚青海 为高原医学研究建言献策",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755557.shtml",
+        "publishedAt": "2026-12-27T14:17:38.000+08:00"
       },
       {
-        "title": "广西北部湾港果子山作业区泊位工程动工",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755551.shtml",
-        "publishedAt": "2026-12-27T14:01:39.000+08:00"
+        "title": "广州：2026黄埔马拉松鸣枪开赛",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755550.shtml",
+        "publishedAt": "2026-12-27T14:17:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T14:20:03.018+08:00",
+    "fetchedAt": "2026-12-27T14:30:04.510+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T14:20:07.114+08:00",
+      "fetchedAt": "2026-12-27T14:30:09.016+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T14:20:07.123+08:00",
+      "fetchedAt": "2026-12-27T14:30:09.024+08:00",
       "error": null
     }
   }
