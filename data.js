@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T19:10:17.883+08:00",
+  "updatedAt": "2026-12-27T19:20:08.824+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.7,
-    "feelsLikeC": -1.2,
-    "humidity": 62,
-    "windKph": 0.8,
+    "tempC": 1.5,
+    "feelsLikeC": -1.5,
+    "humidity": 63,
+    "windKph": 1.2,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T19:10:17.883+08:00",
+    "observedAt": "2026-12-27T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T19:20:08.824+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家安全学如何“立”起来 百余名专家学者云南腾冲论道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755640.shtml",
+        "publishedAt": "2026-12-27T19:14:08.000+08:00"
+      },
+      {
+        "title": "中国美术馆展出三千余件莫朴作品与文献 《南昌起义》创作稿首次集中亮相",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755639.shtml",
+        "publishedAt": "2026-12-27T19:10:34.000+08:00"
+      },
+      {
+        "title": "陈茂波：2026年香港经济表现胜于预期",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755636.shtml",
+        "publishedAt": "2026-12-27T19:07:46.000+08:00"
+      },
       {
         "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "尼泊尔一直升机坠毁 机上4人全部遇难",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml",
         "publishedAt": "2026-12-27T19:02:52.000+08:00"
-      },
-      {
-        "title": "京沪高铁一站直达、车次编码改革‌ 明天起铁路出行有变化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755635.shtml",
-        "publishedAt": "2026-12-27T18:43:24.000+08:00"
-      },
-      {
-        "title": "市场监管总局部署冬季供暖锅炉安全保供工作",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755627.shtml",
-        "publishedAt": "2026-12-27T18:36:18.000+08:00"
-      },
-      {
-        "title": "第三届首都安全治理论坛在北京召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755628.shtml",
-        "publishedAt": "2026-12-27T18:34:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T19:10:12.566+08:00",
+    "fetchedAt": "2026-12-27T19:20:03.256+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T00:10:17.000+08:00"
+          "resetAt": "2026-12-28T00:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T19:10:16.542+08:00",
+      "fetchedAt": "2026-12-27T19:20:07.678+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T19:10:16.545+08:00",
+      "fetchedAt": "2026-12-27T19:20:07.687+08:00",
       "error": null
     }
   }
