@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T15:40:09.493+08:00",
+  "updatedAt": "2026-12-27T15:50:10.203+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.8,
-    "feelsLikeC": 2.3,
-    "humidity": 33,
-    "windKph": 1.9,
-    "windDir": "东南风",
+    "tempC": 5.6,
+    "feelsLikeC": 2.1,
+    "humidity": 31,
+    "windKph": 1.7,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-27T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T15:40:09.493+08:00",
+    "observedAt": "2026-12-27T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T15:50:10.204+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026福州马拉松鸣枪开跑",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755565.shtml",
+        "publishedAt": "2026-12-27T15:31:30.000+08:00"
+      },
       {
         "title": "特写：“越冷越激情”的内蒙古西部城市",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755570.shtml",
@@ -30,22 +35,17 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-27T15:17:27.000+08:00"
       },
       {
+        "title": "重庆武隆仙女山国家森林公园雪后初霁美如画",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214988.shtml",
+        "publishedAt": "2026-12-27T15:00:46.000+08:00"
+      },
+      {
         "title": "近五千架无人机点亮南昌夜空 绘就穿戴历史长卷",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214979.shtml",
         "publishedAt": "2026-12-27T14:57:32.000+08:00"
-      },
-      {
-        "title": "专家分析：明年“两新”政策将有进有退 持续优化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755562.shtml",
-        "publishedAt": "2026-12-27T14:37:17.000+08:00"
-      },
-      {
-        "title": "我国节水交出年度成绩单，如何盘活每一滴水？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755561.shtml",
-        "publishedAt": "2026-12-27T14:36:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T15:40:03.575+08:00",
+    "fetchedAt": "2026-12-27T15:50:04.417+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T20:40:09.000+08:00"
+          "resetAt": "2026-12-27T20:50:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T15:40:08.270+08:00",
+      "fetchedAt": "2026-12-27T15:50:09.163+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T15:40:08.275+08:00",
+      "fetchedAt": "2026-12-27T15:50:09.171+08:00",
       "error": null
     }
   }
