@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T06:40:09.423+08:00",
+  "updatedAt": "2026-12-28T06:50:18.237+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-28T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T06:40:09.423+08:00",
+    "fetchedAt": "2026-12-28T06:50:18.238+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
+        "publishedAt": "2026-12-28T06:40:44.000+08:00"
+      },
+      {
+        "title": "哪些职业资格证书可享个税专项附加扣除",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755713.shtml",
+        "publishedAt": "2026-12-28T06:38:35.000+08:00"
+      },
       {
         "title": "喀麦隆首都发生踩踏事件致21死31伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "今冬中国北方首船智利进口车厘子抵达天津港",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
         "publishedAt": "2026-12-27T23:56:04.000+08:00"
-      },
-      {
-        "title": "AI跑得快，影视业不必慌",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
-        "publishedAt": "2026-12-27T23:53:00.000+08:00"
-      },
-      {
-        "title": "楼道堆物屡禁不止 该如何治理？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755708.shtml",
-        "publishedAt": "2026-12-27T23:31:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T06:40:03.345+08:00",
+    "fetchedAt": "2026-12-28T06:50:12.830+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T11:40:08.000+08:00"
+          "resetAt": "2026-12-28T11:50:18.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T06:40:07.111+08:00",
+      "fetchedAt": "2026-12-28T06:50:17.047+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T06:40:07.120+08:00",
+      "fetchedAt": "2026-12-28T06:50:17.050+08:00",
       "error": null
     }
   }
