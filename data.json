@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T14:40:07.631+08:00",
+  "updatedAt": "2026-12-27T14:50:08.839+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.6,
-    "feelsLikeC": 2,
+    "tempC": 5.7,
+    "feelsLikeC": 2.2,
     "humidity": 33,
-    "windKph": 2.6,
-    "windDir": "西南风",
+    "windKph": 1.9,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T14:40:07.631+08:00",
+    "observedAt": "2026-12-27T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T14:50:08.839+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "专家分析：明年“两新”政策将有进有退 持续优化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755562.shtml",
+        "publishedAt": "2026-12-27T14:37:17.000+08:00"
+      },
+      {
+        "title": "我国节水交出年度成绩单，如何盘活每一滴水？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755561.shtml",
+        "publishedAt": "2026-12-27T14:36:27.000+08:00"
+      },
       {
         "title": "（走进中国乡村）西藏琼结久河卓舞“跳”出乡村新生活",
         "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755560.shtml",
@@ -33,19 +43,9 @@
         "title": "宁夏泾源：以雪为媒聚人气 冰雪嘉年华点燃冬日狂欢",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755558.shtml",
         "publishedAt": "2026-12-27T14:18:38.000+08:00"
-      },
-      {
-        "title": "全国中医药专家齐聚青海 为高原医学研究建言献策",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755557.shtml",
-        "publishedAt": "2026-12-27T14:17:38.000+08:00"
-      },
-      {
-        "title": "广州：2026黄埔马拉松鸣枪开赛",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755550.shtml",
-        "publishedAt": "2026-12-27T14:17:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T14:40:03.030+08:00",
+    "fetchedAt": "2026-12-27T14:50:03.082+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T14:40:06.636+08:00",
+      "fetchedAt": "2026-12-27T14:50:07.502+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T14:40:06.645+08:00",
+      "fetchedAt": "2026-12-27T14:50:07.509+08:00",
       "error": null
     }
   }
