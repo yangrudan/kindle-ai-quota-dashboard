@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T22:00:09.681+08:00",
+  "updatedAt": "2026-12-27T22:10:09.029+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-27T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T22:00:09.681+08:00",
+    "fetchedAt": "2026-12-27T22:10:09.029+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+        "publishedAt": "2026-12-27T21:58:43.000+08:00"
+      },
       {
         "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755704.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
         "publishedAt": "2026-12-27T21:38:13.000+08:00"
-      },
-      {
-        "title": "中新健康 | 雅培因变质风险召回52批次治疗性营养产品",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755700.shtml",
-        "publishedAt": "2026-12-27T21:30:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T22:00:03.038+08:00",
+    "fetchedAt": "2026-12-27T22:10:02.676+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T03:00:08.000+08:00"
+          "resetAt": "2026-12-28T03:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T22:00:07.761+08:00",
+      "fetchedAt": "2026-12-27T22:10:07.088+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T22:00:07.770+08:00",
+      "fetchedAt": "2026-12-27T22:10:07.096+08:00",
       "error": null
     }
   }
