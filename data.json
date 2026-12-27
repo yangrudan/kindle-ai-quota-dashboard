@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T19:20:08.824+08:00",
+  "updatedAt": "2026-12-27T19:30:08.647+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.5,
-    "feelsLikeC": -1.5,
-    "humidity": 63,
-    "windKph": 1.2,
-    "windDir": "东南风",
+    "tempC": 1.2,
+    "feelsLikeC": -1.8,
+    "humidity": 64,
+    "windKph": 1.7,
+    "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T19:20:08.824+08:00",
+    "observedAt": "2026-12-27T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T19:30:08.648+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中俄选手冰上竞龙舟 呼玛冰雪武侠文化周开幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755645.shtml",
+        "publishedAt": "2026-12-27T19:25:15.000+08:00"
+      },
+      {
+        "title": "第十二届全国艺术院校哲学社会科学发展论坛在天津开幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755644.shtml",
+        "publishedAt": "2026-12-27T19:20:11.000+08:00"
+      },
+      {
+        "title": "重庆武隆仙女山冰雪季启幕 “冷资源”撬动“热经济”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755643.shtml",
+        "publishedAt": "2026-12-27T19:19:27.000+08:00"
+      },
+      {
+        "title": "陈昶当选上海市工商联主席",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755637.shtml",
+        "publishedAt": "2026-12-27T19:18:57.000+08:00"
+      },
+      {
         "title": "国家安全学如何“立”起来 百余名专家学者云南腾冲论道",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755640.shtml",
         "publishedAt": "2026-12-27T19:14:08.000+08:00"
-      },
-      {
-        "title": "中国美术馆展出三千余件莫朴作品与文献 《南昌起义》创作稿首次集中亮相",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755639.shtml",
-        "publishedAt": "2026-12-27T19:10:34.000+08:00"
-      },
-      {
-        "title": "陈茂波：2026年香港经济表现胜于预期",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755636.shtml",
-        "publishedAt": "2026-12-27T19:07:46.000+08:00"
-      },
-      {
-        "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
-        "publishedAt": "2026-12-27T19:04:28.000+08:00"
-      },
-      {
-        "title": "尼泊尔一直升机坠毁 机上4人全部遇难",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml",
-        "publishedAt": "2026-12-27T19:02:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T19:20:03.256+08:00",
+    "fetchedAt": "2026-12-27T19:30:02.643+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T00:20:08.000+08:00"
+          "resetAt": "2026-12-28T00:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T19:20:07.678+08:00",
+      "fetchedAt": "2026-12-27T19:30:07.256+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T19:20:07.687+08:00",
+      "fetchedAt": "2026-12-27T19:30:07.259+08:00",
       "error": null
     }
   }
