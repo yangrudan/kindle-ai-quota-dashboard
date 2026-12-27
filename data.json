@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T12:40:08.906+08:00",
+  "updatedAt": "2026-12-27T12:50:08.842+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.7,
-    "feelsLikeC": 0.8,
+    "tempC": 4.8,
+    "feelsLikeC": 0.9,
     "humidity": 31,
-    "windKph": 6.4,
-    "windDir": "西风",
+    "windKph": 6.3,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T12:40:08.906+08:00",
+    "observedAt": "2026-12-27T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T12:50:08.842+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【好评中国·街巷新声】做好城市更新“加减法”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755476.shtml",
+        "publishedAt": "2026-12-27T12:43:22.000+08:00"
+      },
       {
         "title": "寒风难抑“追箭”热 游客山东海阳近海见证“一箭十二星”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755522.shtml",
@@ -35,17 +40,12 @@
         "publishedAt": "2026-12-27T12:13:36.000+08:00"
       },
       {
-        "title": "（年终特稿）2026，中国竞技体育交出高分“成绩单”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755517.shtml",
-        "publishedAt": "2026-12-27T12:00:47.000+08:00"
-      },
-      {
-        "title": "云南省委书记缘何冀望腾冲科学家论坛“永不闭幕”？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755515.shtml",
-        "publishedAt": "2026-12-27T11:59:37.000+08:00"
+        "title": "“推动多边合作更好回应现实需求”",
+        "url": "https://www.chinanews.com.cn/ydyl/2026/12-27/10755493.shtml",
+        "publishedAt": "2026-12-27T12:07:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T12:40:02.790+08:00",
+    "fetchedAt": "2026-12-27T12:50:03.126+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T12:40:07.328+08:00",
+      "fetchedAt": "2026-12-27T12:50:07.815+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T12:40:07.331+08:00",
+      "fetchedAt": "2026-12-27T12:50:07.823+08:00",
       "error": null
     }
   }
