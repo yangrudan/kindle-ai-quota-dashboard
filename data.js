@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T11:30:08.951+08:00",
+  "updatedAt": "2026-12-27T11:40:08.840+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-27T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T11:30:08.952+08:00",
+    "fetchedAt": "2026-12-27T11:40:08.841+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最高法发布商标注册与保护专题指导性案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755507.shtml",
+        "publishedAt": "2026-12-27T11:33:13.000+08:00"
+      },
+      {
+        "title": "摔倒无小事！冰雪运动有技巧 防寒防伤多留意",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755506.shtml",
+        "publishedAt": "2026-12-27T11:30:01.000+08:00"
+      },
       {
         "title": "涨价、爆单 这一行业月薪过万 急缺人",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755504.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中亚媒体走进新疆阿勒泰 参访人类滑雪起源地博物馆",
         "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755472.shtml",
         "publishedAt": "2026-12-27T11:17:42.000+08:00"
-      },
-      {
-        "title": "换一个角度，香港原来这么“硬核”",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755501.shtml",
-        "publishedAt": "2026-12-27T11:07:18.000+08:00"
-      },
-      {
-        "title": "【新思想引领新征程】用心用情守护灾区群众温暖过冬",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755474.shtml",
-        "publishedAt": "2026-12-27T11:06:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T11:30:02.903+08:00",
+    "fetchedAt": "2026-12-27T11:40:03.123+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T11:30:07.721+08:00",
+      "fetchedAt": "2026-12-27T11:40:07.473+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T11:30:07.727+08:00",
+      "fetchedAt": "2026-12-27T11:40:07.480+08:00",
       "error": null
     }
   }
