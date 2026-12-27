@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T09:40:07.958+08:00",
+  "updatedAt": "2026-12-27T09:50:08.148+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.2,
-    "feelsLikeC": -2.5,
-    "humidity": 50,
-    "windKph": 4.2,
+    "tempC": 1.6,
+    "feelsLikeC": -2.2,
+    "humidity": 47,
+    "windKph": 4.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T09:40:07.959+08:00",
+    "observedAt": "2026-12-27T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-27T09:50:08.148+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国成功发射吉利星座07组卫星",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214951.shtml",
+        "publishedAt": "2026-12-27T09:35:00.000+08:00"
+      },
+      {
+        "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+        "publishedAt": "2026-12-27T09:33:34.000+08:00"
+      },
       {
         "title": "我国成功发射吉利星座07组卫星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755463.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "古巴国家主席：古巴不会投降 也不会措手不及",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
         "publishedAt": "2026-12-27T09:29:07.000+08:00"
-      },
-      {
-        "title": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
-        "publishedAt": "2026-12-27T09:23:03.000+08:00"
-      },
-      {
-        "title": "广西桂林会仙板鸭美食圩启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
-        "publishedAt": "2026-12-27T09:16:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T09:40:03.023+08:00",
+    "fetchedAt": "2026-12-27T09:50:02.805+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T14:40:07.000+08:00"
+          "resetAt": "2026-12-27T14:50:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-03T09:40:07.000+08:00"
+          "resetAt": "2027-01-03T09:50:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T09:40:06.973+08:00",
+      "fetchedAt": "2026-12-27T09:50:06.963+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T09:40:06.979+08:00",
+      "fetchedAt": "2026-12-27T09:50:06.967+08:00",
       "error": null
     }
   }
