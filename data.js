@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T12:20:08.780+08:00",
+  "updatedAt": "2026-12-27T12:30:07.787+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.5,
-    "feelsLikeC": 0.6,
-    "humidity": 32,
-    "windKph": 6.5,
+    "tempC": 4.7,
+    "feelsLikeC": 0.8,
+    "humidity": 31,
+    "windKph": 6.4,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-27T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T12:20:08.780+08:00",
+    "observedAt": "2026-12-27T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-27T12:30:07.788+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "瞭望·治国理政纪事｜保护和利用好历史文化街区",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755475.shtml",
+        "publishedAt": "2026-12-27T12:13:36.000+08:00"
+      },
       {
         "title": "（年终特稿）2026，中国竞技体育交出高分“成绩单”",
         "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755517.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "首都花园城市建设3年：一座城市的花园，如何长进普通人的生活",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755513.shtml",
         "publishedAt": "2026-12-27T11:54:35.000+08:00"
-      },
-      {
-        "title": "我国海洋垃圾污染态势得到有效遏制 重点海湾清洁程度稳中向好",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755512.shtml",
-        "publishedAt": "2026-12-27T11:49:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T12:20:03.140+08:00",
+    "fetchedAt": "2026-12-27T12:30:02.626+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T12:20:07.449+08:00",
+      "fetchedAt": "2026-12-27T12:30:06.474+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T12:20:07.454+08:00",
+      "fetchedAt": "2026-12-27T12:30:06.483+08:00",
       "error": null
     }
   }
