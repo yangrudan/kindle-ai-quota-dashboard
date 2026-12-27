@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T09:20:08.833+08:00",
+  "updatedAt": "2026-12-27T09:30:18.116+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-27T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-27T09:20:08.833+08:00",
+    "fetchedAt": "2026-12-27T09:30:18.116+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "让游客慢下来，乡村活起来：武夷山茶旅融合探新路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755452.shtml",
-        "publishedAt": "2026-12-27T09:10:54.000+08:00"
+        "title": "中央气象台：全国大部天气晴好 西藏西部南部等地有降雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755459.shtml",
+        "publishedAt": "2026-12-27T09:23:03.000+08:00"
       },
       {
-        "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml",
-        "publishedAt": "2026-12-27T09:08:12.000+08:00"
+        "title": "广西桂林会仙板鸭美食圩启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755456.shtml",
+        "publishedAt": "2026-12-27T09:16:57.000+08:00"
       },
       {
-        "title": "（寻味中华｜技艺）赫哲族鱼皮载史 渔猎新艺传海内外",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755458.shtml",
-        "publishedAt": "2026-12-27T09:07:48.000+08:00"
+        "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+        "publishedAt": "2026-12-27T09:15:19.000+08:00"
       },
       {
-        "title": "南防铁路钦防段增建二线全线开通",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
-        "publishedAt": "2026-12-27T09:06:28.000+08:00"
+        "title": "特写：潮白河畔的协同新图景",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755454.shtml",
+        "publishedAt": "2026-12-27T09:14:06.000+08:00"
       },
       {
-        "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
-        "publishedAt": "2026-12-27T09:04:06.000+08:00"
+        "title": "国家艺术基金资助项目粤剧《热血》在南宁首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755457.shtml",
+        "publishedAt": "2026-12-27T09:13:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T09:20:03.477+08:00",
+    "fetchedAt": "2026-12-27T09:30:12.962+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 7,
-          "resetAt": "2026-12-27T09:32:18.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-27T14:30:18.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 4,
-          "resetAt": "2027-01-02T09:35:02.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2027-01-03T09:30:18.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T09:20:07.828+08:00",
+      "fetchedAt": "2026-12-27T09:30:16.977+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T09:20:07.837+08:00",
+      "fetchedAt": "2026-12-27T09:30:16.986+08:00",
       "error": null
     }
   }
