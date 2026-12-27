@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:30:08.647+08:00",
+  "updatedAt": "2026-12-27T19:40:07.940+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-27T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T19:30:08.648+08:00",
+    "fetchedAt": "2026-12-27T19:40:07.940+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中俄选手冰上竞龙舟 呼玛冰雪武侠文化周开幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755645.shtml",
-        "publishedAt": "2026-12-27T19:25:15.000+08:00"
+        "title": "第14届上海市“中华杯”职业技能竞赛收官 1644名选手角逐36个赛项",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755648.shtml",
+        "publishedAt": "2026-12-27T19:30:05.000+08:00"
       },
       {
-        "title": "第十二届全国艺术院校哲学社会科学发展论坛在天津开幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755644.shtml",
-        "publishedAt": "2026-12-27T19:20:11.000+08:00"
+        "title": "澳门举行首届“社科研究征文”颁奖典礼",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755647.shtml",
+        "publishedAt": "2026-12-27T19:29:45.000+08:00"
       },
       {
-        "title": "重庆武隆仙女山冰雪季启幕 “冷资源”撬动“热经济”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755643.shtml",
-        "publishedAt": "2026-12-27T19:19:27.000+08:00"
+        "title": "1.2万名跑者“世界客都”竞逐2026梅州马拉松赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755651.shtml",
+        "publishedAt": "2026-12-27T19:29:45.000+08:00"
       },
       {
-        "title": "陈昶当选上海市工商联主席",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755637.shtml",
-        "publishedAt": "2026-12-27T19:18:57.000+08:00"
+        "title": "万名跑者竞逐滨江赛道 2026重庆半程马拉松向新开跑",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755650.shtml",
+        "publishedAt": "2026-12-27T19:28:51.000+08:00"
       },
       {
-        "title": "国家安全学如何“立”起来 百余名专家学者云南腾冲论道",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755640.shtml",
-        "publishedAt": "2026-12-27T19:14:08.000+08:00"
+        "title": "踏雪迎新纳福 七台河雪地徒步大赛开赛",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755649.shtml",
+        "publishedAt": "2026-12-27T19:27:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T19:30:02.643+08:00",
+    "fetchedAt": "2026-12-27T19:40:02.927+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T00:30:08.000+08:00"
+          "resetAt": "2026-12-28T00:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T19:30:07.256+08:00",
+      "fetchedAt": "2026-12-27T19:40:06.715+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T19:30:07.259+08:00",
+      "fetchedAt": "2026-12-27T19:40:06.721+08:00",
       "error": null
     }
   }
