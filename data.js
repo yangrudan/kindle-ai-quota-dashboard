@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T12:30:07.787+08:00",
+  "updatedAt": "2026-12-27T12:40:08.906+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-27T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T12:30:07.788+08:00",
+    "fetchedAt": "2026-12-27T12:40:08.906+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "寒风难抑“追箭”热 游客山东海阳近海见证“一箭十二星”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755522.shtml",
+        "publishedAt": "2026-12-27T12:35:09.000+08:00"
+      },
+      {
+        "title": "就冒用单位名义、伪造赛事公文一事 湖北省足协已报案",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755505.shtml",
+        "publishedAt": "2026-12-27T12:28:33.000+08:00"
+      },
       {
         "title": "瞭望·治国理政纪事｜保护和利用好历史文化街区",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755475.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "云南省委书记缘何冀望腾冲科学家论坛“永不闭幕”？",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755515.shtml",
         "publishedAt": "2026-12-27T11:59:37.000+08:00"
-      },
-      {
-        "title": "低温寒潮下，文旅演艺一线从业者健康保障引关注",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755514.shtml",
-        "publishedAt": "2026-12-27T11:55:37.000+08:00"
-      },
-      {
-        "title": "首都花园城市建设3年：一座城市的花园，如何长进普通人的生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755513.shtml",
-        "publishedAt": "2026-12-27T11:54:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T12:30:02.626+08:00",
+    "fetchedAt": "2026-12-27T12:40:02.790+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T12:30:06.474+08:00",
+      "fetchedAt": "2026-12-27T12:40:07.328+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T12:30:06.483+08:00",
+      "fetchedAt": "2026-12-27T12:40:07.331+08:00",
       "error": null
     }
   }
