@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T17:10:08.795+08:00",
+  "updatedAt": "2026-12-27T17:20:08.237+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.8,
-    "feelsLikeC": -0.5,
-    "humidity": 53,
+    "tempC": 2.4,
+    "feelsLikeC": -0.8,
+    "humidity": 57,
     "windKph": 2.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-27T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T17:10:08.795+08:00",
+    "observedAt": "2026-12-27T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T17:20:08.237+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从“水上漂”到“岸上稳” 广州番禺600余户疍家渔民上岸安居",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755599.shtml",
-        "publishedAt": "2026-12-27T16:55:00.000+08:00"
+        "title": "昊邦医药集团：把“植物王国”变成医药宝库",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755606.shtml",
+        "publishedAt": "2026-12-27T17:14:39.000+08:00"
       },
       {
-        "title": "沪市主板一周超60家公司披露利好",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755601.shtml",
-        "publishedAt": "2026-12-27T16:53:52.000+08:00"
+        "title": "乌苏里江畔“热雪”沸腾 黑龙江饶河县中俄冰雪户外运动嘉年华开幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755605.shtml",
+        "publishedAt": "2026-12-27T17:13:43.000+08:00"
       },
       {
-        "title": "台青长沙创业 助力台企开辟线上销售新通道",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755596.shtml",
-        "publishedAt": "2026-12-27T16:52:43.000+08:00"
+        "title": "“中国故事”AI影创产业高峰对话将在杭州举行",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755604.shtml",
+        "publishedAt": "2026-12-27T17:13:39.000+08:00"
       },
       {
-        "title": "超范围经营 安全风险突出 起底一家“不怕查”的物流园",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755598.shtml",
-        "publishedAt": "2026-12-27T16:43:47.000+08:00"
+        "title": "气温骤降警惕！心梗为啥总挑冬夜下手？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755609.shtml",
+        "publishedAt": "2026-12-27T17:13:15.000+08:00"
       },
       {
-        "title": "明起 上海⇌北京更快了 京沪高铁一站直达！",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755597.shtml",
-        "publishedAt": "2026-12-27T16:41:41.000+08:00"
+        "title": "“话说月季”对话沙龙举办 学者研讨种业创新与全产业链升级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755603.shtml",
+        "publishedAt": "2026-12-27T17:11:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T17:10:02.893+08:00",
+    "fetchedAt": "2026-12-27T17:20:02.778+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T22:10:08.000+08:00"
+          "resetAt": "2026-12-27T22:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T17:10:07.687+08:00",
+      "fetchedAt": "2026-12-27T17:20:07.144+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T17:10:07.696+08:00",
+      "fetchedAt": "2026-12-27T17:20:07.150+08:00",
       "error": null
     }
   }
