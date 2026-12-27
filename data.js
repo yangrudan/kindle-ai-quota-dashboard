@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T09:00:09.032+08:00",
+  "updatedAt": "2026-12-27T09:10:09.522+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-27T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T09:00:09.032+08:00",
+    "fetchedAt": "2026-12-27T09:10:09.522+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“我的店名被英国公司起诉了” 这起商标“碰瓷”案判了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755450.shtml",
-        "publishedAt": "2026-12-27T08:56:51.000+08:00"
+        "title": "南防铁路钦防段增建二线全线开通",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml",
+        "publishedAt": "2026-12-27T09:06:28.000+08:00"
       },
       {
-        "title": "老中青演员同台献艺 共叙广西彩调七秩岁月",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-27/10755440.shtml",
-        "publishedAt": "2026-12-27T08:55:45.000+08:00"
+        "title": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+        "publishedAt": "2026-12-27T09:04:06.000+08:00"
       },
       {
-        "title": "街头“一元购”背后牵出大病筹款灰色链条 谁在利用公众的同情心牟利？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755449.shtml",
-        "publishedAt": "2026-12-27T08:55:31.000+08:00"
+        "title": "家书抵万金 山西4770份新春暖心包发往7个国家",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-27/10755444.shtml",
+        "publishedAt": "2026-12-27T09:02:08.000+08:00"
       },
       {
-        "title": "防寒“三件套”为动车组披上专属“防护铠甲”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755438.shtml",
-        "publishedAt": "2026-12-27T08:54:33.000+08:00"
+        "title": "浙江宁波东钱湖跨年冬捕季启幕 70斤大青鱼拍卖成交",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755443.shtml",
+        "publishedAt": "2026-12-27T09:01:02.000+08:00"
       },
       {
-        "title": "武荆宜高速通过交工验收",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755436.shtml",
-        "publishedAt": "2026-12-27T08:52:27.000+08:00"
+        "title": "打造产业新生态 南昌智能穿戴研发制造服务平台发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755442.shtml",
+        "publishedAt": "2026-12-27T08:57:53.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T09:00:03.264+08:00",
+    "fetchedAt": "2026-12-27T09:10:02.733+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T09:35:02.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T09:00:07.458+08:00",
+      "fetchedAt": "2026-12-27T09:10:07.118+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T09:00:07.467+08:00",
+      "fetchedAt": "2026-12-27T09:10:07.126+08:00",
       "error": null
     }
   }
