@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T10:00:10.084+08:00",
+  "updatedAt": "2026-12-27T10:10:09.485+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-27T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T10:00:10.084+08:00",
+    "fetchedAt": "2026-12-27T10:10:09.485+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“村超”燃动校园 贵州榕江“班超”托起少年足球梦",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755468.shtml",
+        "publishedAt": "2026-12-27T09:54:41.000+08:00"
+      },
+      {
+        "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+        "publishedAt": "2026-12-27T09:52:59.000+08:00"
+      },
       {
         "title": "中国成功发射吉利星座07组卫星",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214951.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "我国成功发射吉利星座07组卫星",
         "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755463.shtml",
         "publishedAt": "2026-12-27T09:31:58.000+08:00"
-      },
-      {
-        "title": "海军四川舰试验稳步推进 创新设计带来哪些新能力？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755462.shtml",
-        "publishedAt": "2026-12-27T09:30:46.000+08:00"
-      },
-      {
-        "title": "古巴国家主席：古巴不会投降 也不会措手不及",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
-        "publishedAt": "2026-12-27T09:29:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T10:00:03.396+08:00",
+    "fetchedAt": "2026-12-27T10:10:03.136+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T15:00:09.000+08:00"
+          "resetAt": "2026-12-27T15:10:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-03T10:00:09.000+08:00"
+          "resetAt": "2027-01-03T10:10:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T10:00:08.921+08:00",
+      "fetchedAt": "2026-12-27T10:10:08.155+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T10:00:08.929+08:00",
+      "fetchedAt": "2026-12-27T10:10:08.160+08:00",
       "error": null
     }
   }
