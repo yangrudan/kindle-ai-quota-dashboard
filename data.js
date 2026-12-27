@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T16:30:07.523+08:00",
+  "updatedAt": "2026-12-27T16:40:08.737+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-27T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-27T16:30:07.523+08:00",
+    "fetchedAt": "2026-12-27T16:40:08.737+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“欧洲制造”治不好欧洲制造业病根",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755571.shtml",
-        "publishedAt": "2026-12-27T16:07:35.000+08:00"
+        "title": "烟火不息 温情常在——甘肃会宁震区安置点生活有序恢复",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755592.shtml",
+        "publishedAt": "2026-12-27T16:29:42.000+08:00"
       },
       {
-        "title": "（走进中国乡村）长三角“菜园子”冬日采收忙 产品畅销海内外",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755580.shtml",
-        "publishedAt": "2026-12-27T15:53:12.000+08:00"
+        "title": "2026 不容易 了不起丨换个方向试试 学出新路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755591.shtml",
+        "publishedAt": "2026-12-27T16:27:58.000+08:00"
       },
       {
-        "title": "入珠融湾 大湾区工程清花高速建成通车",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755579.shtml",
-        "publishedAt": "2026-12-27T15:52:14.000+08:00"
+        "title": "从汽车钢到“关节钢” 高端钢材上新 产业结构持续优化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755590.shtml",
+        "publishedAt": "2026-12-27T16:27:00.000+08:00"
       },
       {
-        "title": "京冀首条跨省域城市轨道交通线路开通试运营 国产盾构机助力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755578.shtml",
-        "publishedAt": "2026-12-27T15:50:34.000+08:00"
+        "title": "一条地铁连京冀，通勤线也是发展线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755589.shtml",
+        "publishedAt": "2026-12-27T16:25:52.000+08:00"
       },
       {
-        "title": "菲律宾西达沃省附近海域发生5.5级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
-        "publishedAt": "2026-12-27T15:47:51.000+08:00"
+        "title": "新场景新业态 北方冰雪游持续升温",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755588.shtml",
+        "publishedAt": "2026-12-27T16:24:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T16:30:02.695+08:00",
+    "fetchedAt": "2026-12-27T16:40:03.435+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T21:30:07.000+08:00"
+          "resetAt": "2026-12-27T21:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T16:30:06.459+08:00",
+      "fetchedAt": "2026-12-27T16:40:07.618+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T16:30:06.469+08:00",
+      "fetchedAt": "2026-12-27T16:40:07.626+08:00",
       "error": null
     }
   }
