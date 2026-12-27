@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T07:10:07.999+08:00",
+  "updatedAt": "2026-12-28T07:20:09.246+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.7,
-    "feelsLikeC": -5.1,
+    "tempC": -1.5,
+    "feelsLikeC": -4.9,
     "humidity": 75,
-    "windKph": 3.5,
+    "windKph": 3.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T07:10:07.999+08:00",
+    "observedAt": "2026-12-28T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T07:20:09.246+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "山东首趟直达香港高铁列车开行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755716.shtml",
+        "publishedAt": "2026-12-28T07:12:20.000+08:00"
+      },
+      {
+        "title": "12月28日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-28/10755715.shtml",
+        "publishedAt": "2026-12-28T07:05:17.000+08:00"
+      },
       {
         "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
@@ -33,19 +43,9 @@
         "title": "喀麦隆首都发生踩踏事件致21死31伤",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
         "publishedAt": "2026-12-28T00:12:57.000+08:00"
-      },
-      {
-        "title": "四川攀枝花市盐边县发生3.1级地震 震源深度9千米",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755711.shtml",
-        "publishedAt": "2026-12-28T00:10:41.000+08:00"
-      },
-      {
-        "title": "今冬中国北方首船智利进口车厘子抵达天津港",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
-        "publishedAt": "2026-12-27T23:56:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T07:10:03.193+08:00",
+    "fetchedAt": "2026-12-28T07:20:03.123+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T12:10:07.000+08:00"
+          "resetAt": "2026-12-28T12:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T07:10:06.924+08:00",
+      "fetchedAt": "2026-12-28T07:20:08.154+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T07:10:06.929+08:00",
+      "fetchedAt": "2026-12-28T07:20:08.157+08:00",
       "error": null
     }
   }
