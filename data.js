@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T11:10:08.005+08:00",
+  "updatedAt": "2026-12-27T11:20:08.053+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.3,
-    "feelsLikeC": -0.6,
-    "humidity": 38,
-    "windKph": 5.1,
+    "tempC": 3.6,
+    "feelsLikeC": -0.2,
+    "humidity": 36,
+    "windKph": 5.5,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T11:10:08.005+08:00",
+    "observedAt": "2026-12-27T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-27T11:20:08.053+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "换一个角度，香港原来这么“硬核”",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-27/10755501.shtml",
+        "publishedAt": "2026-12-27T11:07:18.000+08:00"
+      },
+      {
+        "title": "第八批中国援巴巴多斯医疗队收获当地广泛赞誉——“最可靠的白衣卫士”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755500.shtml",
+        "publishedAt": "2026-12-27T11:05:40.000+08:00"
+      },
       {
         "title": "“中文热”打开了解中国新窗口",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755499.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "从本土叙事到跨国对话 妈祖文化加快走向世界",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755497.shtml",
         "publishedAt": "2026-12-27T11:02:31.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：北京首钢队战胜广东东阳光队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214958.shtml",
-        "publishedAt": "2026-12-27T11:02:03.000+08:00"
-      },
-      {
-        "title": "秉持开放精神，凝聚世界经济增长合力（国际论坛）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-27/10755495.shtml",
-        "publishedAt": "2026-12-27T10:59:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T11:10:02.472+08:00",
+    "fetchedAt": "2026-12-27T11:20:02.962+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T11:10:06.551+08:00",
+      "fetchedAt": "2026-12-27T11:20:07.023+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T11:10:06.554+08:00",
+      "fetchedAt": "2026-12-27T11:20:07.030+08:00",
       "error": null
     }
   }
