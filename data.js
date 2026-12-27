@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T15:50:10.203+08:00",
+  "updatedAt": "2026-12-27T16:00:09.257+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.6,
-    "feelsLikeC": 2.1,
-    "humidity": 31,
-    "windKph": 1.7,
+    "tempC": 5.4,
+    "feelsLikeC": 1.9,
+    "humidity": 32,
+    "windKph": 1.3,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-27T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T15:50:10.204+08:00",
+    "observedAt": "2026-12-27T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T16:00:09.257+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "京冀首条跨省域城市轨道交通线路开通试运营 国产盾构机助力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755578.shtml",
+        "publishedAt": "2026-12-27T15:50:34.000+08:00"
+      },
+      {
+        "title": "菲律宾西达沃省附近海域发生5.5级地震",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
+        "publishedAt": "2026-12-27T15:47:51.000+08:00"
+      },
+      {
+        "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml",
+        "publishedAt": "2026-12-27T15:47:35.000+08:00"
+      },
+      {
+        "title": "万羽迎朝阳 湖南东古湖越冬候鸟超12万羽",
+        "url": "http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-27/news1079093.shtml",
+        "publishedAt": "2026-12-27T15:42:02.000+08:00"
+      },
+      {
         "title": "2026福州马拉松鸣枪开跑",
         "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755565.shtml",
         "publishedAt": "2026-12-27T15:31:30.000+08:00"
-      },
-      {
-        "title": "特写：“越冷越激情”的内蒙古西部城市",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755570.shtml",
-        "publishedAt": "2026-12-27T15:17:37.000+08:00"
-      },
-      {
-        "title": "宁夏：乡镇集市人气旺",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755563.shtml",
-        "publishedAt": "2026-12-27T15:17:27.000+08:00"
-      },
-      {
-        "title": "重庆武隆仙女山国家森林公园雪后初霁美如画",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214988.shtml",
-        "publishedAt": "2026-12-27T15:00:46.000+08:00"
-      },
-      {
-        "title": "近五千架无人机点亮南昌夜空 绘就穿戴历史长卷",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-27/1214979.shtml",
-        "publishedAt": "2026-12-27T14:57:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T15:50:04.417+08:00",
+    "fetchedAt": "2026-12-27T16:00:03.465+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T20:50:10.000+08:00"
+          "resetAt": "2026-12-27T21:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T15:50:09.163+08:00",
+      "fetchedAt": "2026-12-27T16:00:08.029+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T15:50:09.171+08:00",
+      "fetchedAt": "2026-12-27T16:00:08.034+08:00",
       "error": null
     }
   }
