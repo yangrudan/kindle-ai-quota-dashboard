@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T16:00:09.257+08:00",
+  "updatedAt": "2026-12-27T16:10:09.622+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-27T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-27T16:00:09.257+08:00",
+    "fetchedAt": "2026-12-27T16:10:09.622+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（走进中国乡村）长三角“菜园子”冬日采收忙 产品畅销海内外",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755580.shtml",
+        "publishedAt": "2026-12-27T15:53:12.000+08:00"
+      },
+      {
+        "title": "入珠融湾 大湾区工程清花高速建成通车",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755579.shtml",
+        "publishedAt": "2026-12-27T15:52:14.000+08:00"
+      },
       {
         "title": "京冀首条跨省域城市轨道交通线路开通试运营 国产盾构机助力",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755578.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
         "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml",
         "publishedAt": "2026-12-27T15:47:35.000+08:00"
-      },
-      {
-        "title": "万羽迎朝阳 湖南东古湖越冬候鸟超12万羽",
-        "url": "http://www.chinanews.com.cn/sh/shipin/cns-d/2026/12-27/news1079093.shtml",
-        "publishedAt": "2026-12-27T15:42:02.000+08:00"
-      },
-      {
-        "title": "2026福州马拉松鸣枪开跑",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-27/10755565.shtml",
-        "publishedAt": "2026-12-27T15:31:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T16:00:03.465+08:00",
+    "fetchedAt": "2026-12-27T16:10:03.847+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T21:00:09.000+08:00"
+          "resetAt": "2026-12-27T21:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T16:00:08.029+08:00",
+      "fetchedAt": "2026-12-27T16:10:08.618+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T16:00:08.034+08:00",
+      "fetchedAt": "2026-12-27T16:10:08.628+08:00",
       "error": null
     }
   }
