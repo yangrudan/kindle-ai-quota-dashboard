@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T21:50:08.314+08:00",
+  "updatedAt": "2026-12-27T22:00:09.681+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.3,
-    "feelsLikeC": -3.5,
-    "humidity": 61,
-    "windKph": 6.1,
+    "tempC": 0.2,
+    "feelsLikeC": -3.6,
+    "humidity": 60,
+    "windKph": 6.3,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T21:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T21:50:08.314+08:00",
+    "observedAt": "2026-12-27T22:00:00.000+08:00",
+    "fetchedAt": "2026-12-27T22:00:09.681+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755704.shtml",
+        "publishedAt": "2026-12-27T21:51:22.000+08:00"
+      },
+      {
+        "title": "让智能体干活 它们却集体“开小差”办婚礼 AI跑偏怎么管？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755703.shtml",
+        "publishedAt": "2026-12-27T21:46:02.000+08:00"
+      },
+      {
+        "title": "暖气不够热 能少交供暖费吗？法官详解用暖纠纷",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755702.shtml",
+        "publishedAt": "2026-12-27T21:45:44.000+08:00"
+      },
       {
         "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
         "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中新健康 | 雅培因变质风险召回52批次治疗性营养产品",
         "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755700.shtml",
         "publishedAt": "2026-12-27T21:30:45.000+08:00"
-      },
-      {
-        "title": "聚焦中国特色城市发展道路等，与会专家共探新思路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755699.shtml",
-        "publishedAt": "2026-12-27T21:10:12.000+08:00"
-      },
-      {
-        "title": "2026年“环云南”国际公路自行车赛暨ACC格兰芬多亚洲系列赛在德宏圆满落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-27/10755698.shtml",
-        "publishedAt": "2026-12-27T21:07:25.000+08:00"
-      },
-      {
-        "title": "链接资本园区校友资源 长沙“满天星杯”赋能青年科创成果转化",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755697.shtml",
-        "publishedAt": "2026-12-27T21:06:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T21:50:03.012+08:00",
+    "fetchedAt": "2026-12-27T22:00:03.038+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T02:50:08.000+08:00"
+          "resetAt": "2026-12-28T03:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T21:50:07.279+08:00",
+      "fetchedAt": "2026-12-27T22:00:07.761+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T21:50:07.288+08:00",
+      "fetchedAt": "2026-12-27T22:00:07.770+08:00",
       "error": null
     }
   }
