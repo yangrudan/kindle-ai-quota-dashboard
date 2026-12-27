@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T23:50:12.630+08:00",
+  "updatedAt": "2026-12-28T00:00:14.656+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": -0.1,
     "feelsLikeC": -4,
     "humidity": 60,
-    "windKph": 6.4,
+    "windKph": 6.6,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-27T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-27T23:50:12.630+08:00",
+    "observedAt": "2026-12-28T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-28T00:00:14.656+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "今冬中国北方首船智利进口车厘子抵达天津港",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+        "publishedAt": "2026-12-27T23:56:04.000+08:00"
+      },
+      {
+        "title": "AI跑得快，影视业不必慌",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755709.shtml",
+        "publishedAt": "2026-12-27T23:53:00.000+08:00"
+      },
       {
         "title": "楼道堆物屡禁不止 该如何治理？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755708.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "断崖式降温易导致心梗高发 医生提醒：警惕隐蔽症状，抓住4分钟急救窗口",
         "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755706.shtml",
         "publishedAt": "2026-12-27T22:18:58.000+08:00"
-      },
-      {
-        "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
-        "publishedAt": "2026-12-27T21:58:43.000+08:00"
-      },
-      {
-        "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-27/10755704.shtml",
-        "publishedAt": "2026-12-27T21:51:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-27T23:50:06.642+08:00",
+    "fetchedAt": "2026-12-28T00:00:02.503+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T04:50:12.000+08:00"
+          "resetAt": "2026-12-28T05:00:14.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T23:50:11.560+08:00",
+      "fetchedAt": "2026-12-28T00:00:13.245+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-27T23:50:11.565+08:00",
+      "fetchedAt": "2026-12-28T00:00:13.250+08:00",
       "error": null
     }
   }
