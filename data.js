@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T17:50:11.472+08:00",
+  "updatedAt": "2026-12-28T18:00:17.165+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.4,
-    "feelsLikeC": 3.3,
-    "humidity": 58,
+    "tempC": 6.2,
+    "feelsLikeC": 3.1,
+    "humidity": 57,
     "windKph": 5.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-28T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:50:11.473+08:00",
+    "observedAt": "2026-12-28T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-28T18:00:17.166+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美军袭击古巴四处军用仓库 美官员称“并未进入古巴领空”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756119.shtml",
+        "publishedAt": "2026-12-28T17:51:22.000+08:00"
+      },
+      {
+        "title": "中柬泰三方领导人会晤发表桂林共识",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756120.shtml",
+        "publishedAt": "2026-12-28T17:50:50.000+08:00"
+      },
+      {
+        "title": "河北衡水至沧州黄骅港高铁开通 补充河北东南部客运",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756115.shtml",
+        "publishedAt": "2026-12-28T17:48:20.000+08:00"
+      },
       {
         "title": "中国节能发布绿色低碳AI技术成果 启动央企数据互联互通工程",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756112.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "高安市召开全市法院、检察院工作情况通报会暨优化营商环境民主监督工作情况汇报会",
         "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756046.shtml",
         "publishedAt": "2026-12-28T17:41:48.000+08:00"
-      },
-      {
-        "title": "从南昌这场沉浸式“科技大集”，看见怎样的“未来”生活？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756109.shtml",
-        "publishedAt": "2026-12-28T17:40:55.000+08:00"
-      },
-      {
-        "title": "以精美影音再讲经典故事 《林冲：风雪山神庙》北京首映礼举办",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756108.shtml",
-        "publishedAt": "2026-12-28T17:39:59.000+08:00"
-      },
-      {
-        "title": "吉林省中山书画院：金石铭初心 翰墨绘同心",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756038.shtml",
-        "publishedAt": "2026-12-28T17:39:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:50:02.941+08:00",
+    "fetchedAt": "2026-12-28T18:00:03.352+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:50:09.074+08:00",
+      "fetchedAt": "2026-12-28T18:00:13.339+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T17:50:09.082+08:00",
+      "fetchedAt": "2026-12-28T18:00:13.345+08:00",
       "error": null
     }
   }
