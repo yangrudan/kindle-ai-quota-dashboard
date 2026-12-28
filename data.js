@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T11:20:08.678+08:00",
+  "updatedAt": "2026-12-28T11:30:14.541+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 8.1,
-    "feelsLikeC": 5.1,
-    "humidity": 45,
-    "windKph": 4.1,
+    "tempC": 8.5,
+    "feelsLikeC": 5.6,
+    "humidity": 43,
+    "windKph": 4.4,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T11:20:08.678+08:00",
+    "observedAt": "2026-12-28T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T11:30:14.541+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "警惕不起眼的骨头疼",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755826.shtml",
-        "publishedAt": "2026-12-28T11:16:43.000+08:00"
+        "title": "1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755857.shtml",
+        "publishedAt": "2026-12-28T11:27:38.000+08:00"
       },
       {
-        "title": "转向“研发能力输出” 我国创新药对外授权规模再创新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755860.shtml",
-        "publishedAt": "2026-12-28T11:13:27.000+08:00"
+        "title": "文化和旅游部发布元旦、春节假期出游提示",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755843.shtml",
+        "publishedAt": "2026-12-28T11:27:24.000+08:00"
       },
       {
-        "title": "山为底色 共生为答——武夷山国家公园设立五周年观察",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755856.shtml",
-        "publishedAt": "2026-12-28T11:12:29.000+08:00"
+        "title": "从西侯度火种到庄上村绿电——中国“零碳”实践的农村样本",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755845.shtml",
+        "publishedAt": "2026-12-28T11:27:16.000+08:00"
       },
       {
-        "title": "元旦将至 消费市场持续升温",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755825.shtml",
-        "publishedAt": "2026-12-28T11:12:27.000+08:00"
+        "title": "习言道｜习近平：既防止“新官不理旧账”，也防止“三把火”乱烧",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755848.shtml",
+        "publishedAt": "2026-12-28T11:26:18.000+08:00"
       },
       {
-        "title": "郑永年：大湾区应以普惠金融等优势走向世界",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755827.shtml",
-        "publishedAt": "2026-12-28T11:10:45.000+08:00"
+        "title": "中国官方：往来港澳人才签注政策实施范围扩大至全国",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755865.shtml",
+        "publishedAt": "2026-12-28T11:23:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T11:20:02.834+08:00",
+    "fetchedAt": "2026-12-28T11:30:03.284+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T11:20:07.626+08:00",
+      "fetchedAt": "2026-12-28T11:30:11.314+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T11:20:07.634+08:00",
+      "fetchedAt": "2026-12-28T11:30:11.320+08:00",
       "error": null
     }
   }
