@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T18:20:11.670+08:00",
+  "updatedAt": "2026-12-28T18:30:09.722+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 6.1,
-    "feelsLikeC": 2.9,
-    "humidity": 57,
-    "windKph": 5.3,
-    "windDir": "东北风",
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 6,
+    "feelsLikeC": 2.7,
+    "humidity": 56,
+    "windKph": 5.4,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-28T18:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:20:11.670+08:00",
+    "observedAt": "2026-12-28T18:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T18:30:09.723+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "文旅融合，共赴“诗和远方”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756041.shtml",
-        "publishedAt": "2026-12-28T18:12:19.000+08:00"
+        "title": "福州巨型古榕独木成林",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756141.shtml",
+        "publishedAt": "2026-12-28T18:25:02.000+08:00"
       },
       {
-        "title": "他们用脑机接口“接”入未来",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756073.shtml",
-        "publishedAt": "2026-12-28T18:12:07.000+08:00"
+        "title": "2026年全国岩馆联赛总决赛于北京怀柔落幕",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756128.shtml",
+        "publishedAt": "2026-12-28T18:24:18.000+08:00"
       },
       {
-        "title": "长期主义的秘密",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756059.shtml",
-        "publishedAt": "2026-12-28T18:11:57.000+08:00"
+        "title": "李强主持中柬泰三方领导人会晤",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756129.shtml",
+        "publishedAt": "2026-12-28T18:24:02.000+08:00"
       },
       {
-        "title": "俄总统助理就美国对古巴发动打击发声：“无端侵略”行为",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756137.shtml",
-        "publishedAt": "2026-12-28T18:08:43.000+08:00"
+        "title": "《国家大剧院芭蕾舞团·启幕盛典》首演",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756127.shtml",
+        "publishedAt": "2026-12-28T18:23:46.000+08:00"
       },
       {
-        "title": "河北乐亭：皮影进校园 非遗润童心",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756107.shtml",
-        "publishedAt": "2026-12-28T18:07:11.000+08:00"
+        "title": "打开海外视角 “国宝回家”故事新说",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756126.shtml",
+        "publishedAt": "2026-12-28T18:23:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:20:03.212+08:00",
+    "fetchedAt": "2026-12-28T18:30:02.721+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:20:08.931+08:00",
+      "fetchedAt": "2026-12-28T18:30:08.265+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T18:20:08.939+08:00",
+      "fetchedAt": "2026-12-28T18:30:08.271+08:00",
       "error": null
     }
   }
