@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:30:07.621+08:00",
+  "updatedAt": "2026-12-28T17:40:09.687+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-28T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:30:07.622+08:00",
+    "fetchedAt": "2026-12-28T17:40:09.687+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "武汉天河机场口岸今年出入境人员突破150万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756062.shtml",
-        "publishedAt": "2026-12-28T17:23:28.000+08:00"
+        "title": "四川雅砻江流域两座大型风光电站同步投产",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756093.shtml",
+        "publishedAt": "2026-12-28T17:33:37.000+08:00"
       },
       {
-        "title": "中美经贸“停战”再延期的战略逻辑",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756056.shtml",
-        "publishedAt": "2026-12-28T17:22:56.000+08:00"
+        "title": "勾勒海洋图景与历史记忆 “潮声——徐义绘画作品展”启幕",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756071.shtml",
+        "publishedAt": "2026-12-28T17:32:45.000+08:00"
       },
       {
-        "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756100.shtml",
-        "publishedAt": "2026-12-28T17:18:08.000+08:00"
+        "title": "以大师之声，答青年之问 李政道图书馆宣传片《追问》发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756092.shtml",
+        "publishedAt": "2026-12-28T17:32:35.000+08:00"
       },
       {
-        "title": "揭开利用“科技概念”实施“精神控制”有害培训犯罪真面目",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756103.shtml",
-        "publishedAt": "2026-12-28T17:17:58.000+08:00"
+        "title": "宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756091.shtml",
+        "publishedAt": "2026-12-28T17:31:51.000+08:00"
       },
       {
-        "title": "今年，浙江“爷爷奶奶”为什么频频出圈？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756049.shtml",
-        "publishedAt": "2026-12-28T17:17:34.000+08:00"
+        "title": "程维明：三尺讲台到参政一线，他的答卷写满初心与实干",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756089.shtml",
+        "publishedAt": "2026-12-28T17:31:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:30:02.547+08:00",
+    "fetchedAt": "2026-12-28T17:40:03.696+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:30:06.404+08:00",
+      "fetchedAt": "2026-12-28T17:40:08.194+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T17:30:06.410+08:00",
+      "fetchedAt": "2026-12-28T17:40:08.201+08:00",
       "error": null
     }
   }
