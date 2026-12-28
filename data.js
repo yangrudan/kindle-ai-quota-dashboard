@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T00:20:10.152+08:00",
+  "updatedAt": "2026-12-29T00:30:09.318+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.6,
-    "feelsLikeC": -0.9,
+    "tempC": 1.5,
+    "feelsLikeC": -1,
     "humidity": 79,
-    "windKph": 1.3,
+    "windKph": 1.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T00:20:10.152+08:00",
+    "observedAt": "2026-12-29T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T00:30:09.318+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
+        "publishedAt": "2026-12-29T00:24:51.000+08:00"
+      },
+      {
+        "title": "全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml",
+        "publishedAt": "2026-12-29T00:17:29.000+08:00"
+      },
       {
         "title": "陕西：城乡融合重塑区域发展格局",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "古巴可能对美做出哪些军事回应？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
         "publishedAt": "2026-12-28T23:51:51.000+08:00"
-      },
-      {
-        "title": "日子越过越有盼头！2026一路向前一路收获",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml",
-        "publishedAt": "2026-12-28T23:46:07.000+08:00"
-      },
-      {
-        "title": "承接宇宙能量的“能量金字塔”里装着啥——办案法官揭示案件中“科技概念”骗局",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756329.shtml",
-        "publishedAt": "2026-12-28T23:40:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T00:20:03.053+08:00",
+    "fetchedAt": "2026-12-29T00:30:03.183+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T05:20:08.000+08:00"
+          "resetAt": "2026-12-29T05:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T00:20:07.464+08:00",
+      "fetchedAt": "2026-12-29T00:30:07.838+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T00:20:07.469+08:00",
+      "fetchedAt": "2026-12-29T00:30:07.846+08:00",
       "error": null
     }
   }
