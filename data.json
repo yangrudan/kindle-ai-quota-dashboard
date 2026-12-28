@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:00:11.170+08:00",
+  "updatedAt": "2026-12-28T16:10:11.368+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T16:00:11.170+08:00",
+    "fetchedAt": "2026-12-28T16:10:11.368+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗谴责美国袭击古巴：公然违反《联合国宪章》",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756007.shtml",
+        "publishedAt": "2026-12-28T15:58:31.000+08:00"
+      },
+      {
+        "title": "杭州交警通报一起交通事故 两人伤势较重 司机排除酒驾嫌疑",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756005.shtml",
+        "publishedAt": "2026-12-28T15:58:23.000+08:00"
+      },
       {
         "title": "山西文水“十五五”起笔：“减”酒、强农、治生态",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755991.shtml",
@@ -33,19 +43,9 @@
         "title": "外媒：美官员称暂无进一步打击古巴计划",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756003.shtml",
         "publishedAt": "2026-12-28T15:56:27.000+08:00"
-      },
-      {
-        "title": "西藏粮食年产量再创新高 青稞占比近八成",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755989.shtml",
-        "publishedAt": "2026-12-28T15:55:49.000+08:00"
-      },
-      {
-        "title": "岷江张坎航电枢纽启动 千吨级船舶2030年有望直航长江",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755986.shtml",
-        "publishedAt": "2026-12-28T15:53:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T16:00:03.958+08:00",
+    "fetchedAt": "2026-12-28T16:10:03.875+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T16:00:09.878+08:00",
+      "fetchedAt": "2026-12-28T16:10:10.110+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T16:00:09.886+08:00",
+      "fetchedAt": "2026-12-28T16:10:10.118+08:00",
       "error": null
     }
   }
