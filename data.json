@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T22:10:07.820+08:00",
+  "updatedAt": "2026-12-28T22:20:08.707+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.7,
-    "feelsLikeC": -0.3,
-    "humidity": 71,
-    "windKph": 4.4,
+    "tempC": 2.6,
+    "feelsLikeC": -0.4,
+    "humidity": 73,
+    "windKph": 4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-28T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T22:10:07.821+08:00",
+    "observedAt": "2026-12-28T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T22:20:08.707+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "我将无我 不负人民",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756226.shtml",
-        "publishedAt": "2026-12-28T22:05:42.000+08:00"
+        "title": "古巴宣布与美国断交 将设定美国外交人员撤离古巴的期限",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756307.shtml",
+        "publishedAt": "2026-12-28T22:16:05.000+08:00"
       },
       {
-        "title": "2026年第九届粤港杯男子篮球赛首回合 广东队先下一城",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756259.shtml",
-        "publishedAt": "2026-12-28T22:05:18.000+08:00"
+        "title": "AI浪潮中语音直播向何处去？业界共探声音经济人本价值",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756304.shtml",
+        "publishedAt": "2026-12-28T22:11:27.000+08:00"
       },
       {
-        "title": "中国国产固定翼飞机首次落地南极",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756299.shtml",
-        "publishedAt": "2026-12-28T22:05:04.000+08:00"
+        "title": "青春之船泊杭州 香港青年赵霖灏的浙港情缘",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756302.shtml",
+        "publishedAt": "2026-12-28T22:10:24.000+08:00"
       },
       {
-        "title": "总书记的人民情怀 | “促进民营经济健康发展、高质量发展”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756225.shtml",
-        "publishedAt": "2026-12-28T22:05:00.000+08:00"
+        "title": "今年珠江水系四省（自治区）完成水路货运量15.8亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756287.shtml",
+        "publishedAt": "2026-12-28T22:10:22.000+08:00"
       },
       {
-        "title": "南宁打造数字贸易集聚区 拓展与东盟合作新空间",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10756298.shtml",
-        "publishedAt": "2026-12-28T22:04:54.000+08:00"
+        "title": "云南迪庆邀游客冬季赴一场雪域之约",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756295.shtml",
+        "publishedAt": "2026-12-28T22:10:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T22:10:03.478+08:00",
+    "fetchedAt": "2026-12-28T22:20:02.826+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T03:10:07.000+08:00"
+          "resetAt": "2026-12-29T03:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T22:10:06.781+08:00",
+      "fetchedAt": "2026-12-28T22:20:07.661+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T22:10:06.787+08:00",
+      "fetchedAt": "2026-12-28T22:20:07.670+08:00",
       "error": null
     }
   }
