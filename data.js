@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T17:00:12.190+08:00",
+  "updatedAt": "2026-12-28T17:10:11.753+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:00:12.191+08:00",
+    "fetchedAt": "2026-12-28T17:10:11.753+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "每一个平凡的日子，都值得书写",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756029.shtml",
-        "publishedAt": "2026-12-28T16:57:33.000+08:00"
+        "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756015.shtml",
+        "publishedAt": "2026-12-28T17:08:19.000+08:00"
       },
       {
-        "title": "日月谈：一个“通”字，道出两岸同胞美好愿望",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756072.shtml",
-        "publishedAt": "2026-12-28T16:56:47.000+08:00"
+        "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215094.shtml",
+        "publishedAt": "2026-12-28T17:07:36.000+08:00"
       },
       {
-        "title": "特朗普称预计不会进一步打击古巴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756074.shtml",
-        "publishedAt": "2026-12-28T16:56:43.000+08:00"
+        "title": "以“证券知识培训”为名荐股非法经营数额超5亿元，廖某强获刑8年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756014.shtml",
+        "publishedAt": "2026-12-28T17:06:37.000+08:00"
       },
       {
-        "title": "玉溪抚仙湖畔人鸥同乐 邂逅冬日暖阳",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756043.shtml",
-        "publishedAt": "2026-12-28T16:56:41.000+08:00"
+        "title": "一片雪花撬动万亿产业 中国“冰雪经济”正热",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756085.shtml",
+        "publishedAt": "2026-12-28T17:06:15.000+08:00"
       },
       {
-        "title": "相向而行，读懂世界眼中的中国（望海楼）",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756067.shtml",
-        "publishedAt": "2026-12-28T16:55:53.000+08:00"
+        "title": "“时机耐人寻味” 美国为何对古巴发动打击？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756083.shtml",
+        "publishedAt": "2026-12-28T17:06:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:00:03.461+08:00",
+    "fetchedAt": "2026-12-28T17:10:03.463+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 57,
+          "usedPct": 59,
           "resetAt": "2026-12-28T18:57:01.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:00:10.914+08:00",
+      "fetchedAt": "2026-12-28T17:10:10.065+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T17:00:10.922+08:00",
+      "fetchedAt": "2026-12-28T17:10:10.073+08:00",
       "error": null
     }
   }
