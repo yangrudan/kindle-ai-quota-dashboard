@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T20:00:09.410+08:00",
+  "updatedAt": "2026-12-28T20:10:09.948+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T20:00:09.410+08:00",
+    "fetchedAt": "2026-12-28T20:10:09.948+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台湾消费者信心指数连续三个月下降",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756188.shtml",
-        "publishedAt": "2026-12-28T19:56:08.000+08:00"
+        "title": "呼和浩特：来华留学生体验京剧文化迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756210.shtml",
+        "publishedAt": "2026-12-28T20:07:41.000+08:00"
       },
       {
-        "title": "多国青少年在新疆开展冰雪竞技",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756187.shtml",
-        "publishedAt": "2026-12-28T19:55:36.000+08:00"
+        "title": "贵州实现51个行业3676个事项“全省通办”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756193.shtml",
+        "publishedAt": "2026-12-28T20:07:15.000+08:00"
       },
       {
-        "title": "浙江：产业走“新路” 乡村换“活法”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756181.shtml",
-        "publishedAt": "2026-12-28T19:55:02.000+08:00"
+        "title": "美国发动军事打击，古巴会变成第二个委内瑞拉吗？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756207.shtml",
+        "publishedAt": "2026-12-28T20:06:49.000+08:00"
       },
       {
-        "title": "青海油田2026年原油产量同比增长3.8% 创新高",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756179.shtml",
-        "publishedAt": "2026-12-28T19:54:38.000+08:00"
+        "title": "上海首批农业设施和畜禽活体抵押贷款投放落地",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756192.shtml",
+        "publishedAt": "2026-12-28T20:05:09.000+08:00"
       },
       {
-        "title": "“中国故事”AI影创产业高峰对话在杭州举行",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756178.shtml",
-        "publishedAt": "2026-12-28T19:54:34.000+08:00"
+        "title": "“梦天之境——中国航天装置艺术展”即将在中国国家博物馆开展",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215111.shtml",
+        "publishedAt": "2026-12-28T20:04:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T20:00:03.011+08:00",
+    "fetchedAt": "2026-12-28T20:10:03.729+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T01:00:08.000+08:00"
+          "resetAt": "2026-12-29T01:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T20:00:07.750+08:00",
+      "fetchedAt": "2026-12-28T20:10:08.745+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T20:00:07.755+08:00",
+      "fetchedAt": "2026-12-28T20:10:08.753+08:00",
       "error": null
     }
   }
