@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T14:00:09.580+08:00",
+  "updatedAt": "2026-12-28T14:10:08.469+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T14:00:09.581+08:00",
+    "fetchedAt": "2026-12-28T14:10:08.469+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "沈阳故宫博物院建院百年百件文物展部分展品换新",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755945.shtml",
+        "publishedAt": "2026-12-28T14:04:48.000+08:00"
+      },
+      {
+        "title": "2026三湘民营企业百强榜发布 营业收入总额达13691.42亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755941.shtml",
+        "publishedAt": "2026-12-28T14:03:04.000+08:00"
+      },
+      {
+        "title": "一份建议推动口岸腹地一体化改革——通关时间从30分钟到10分钟",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10755944.shtml",
+        "publishedAt": "2026-12-28T13:58:45.000+08:00"
+      },
+      {
+        "title": "（年终特稿）动能转换关键期，中国民企发力破瓶颈",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755940.shtml",
+        "publishedAt": "2026-12-28T13:55:57.000+08:00"
+      },
+      {
         "title": "托育服务法草案二审 明确普惠性托育机构收费实行政府指导价",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755938.shtml",
         "publishedAt": "2026-12-28T13:52:55.000+08:00"
-      },
-      {
-        "title": "万载县委统战部举办AI专题培训",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755937.shtml",
-        "publishedAt": "2026-12-28T13:51:19.000+08:00"
-      },
-      {
-        "title": "安徽新春文旅系列活动启动 邀八方游客体验中式美学生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755936.shtml",
-        "publishedAt": "2026-12-28T13:50:43.000+08:00"
-      },
-      {
-        "title": "师宗：农文旅商融合兴籽籽同心一家亲",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755935.shtml",
-        "publishedAt": "2026-12-28T13:48:59.000+08:00"
-      },
-      {
-        "title": "桂林入境游的“下一段”",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10755939.shtml",
-        "publishedAt": "2026-12-28T13:48:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T14:00:03.335+08:00",
+    "fetchedAt": "2026-12-28T14:10:03.016+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T14:00:08.333+08:00",
+      "fetchedAt": "2026-12-28T14:10:07.178+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T14:00:08.344+08:00",
+      "fetchedAt": "2026-12-28T14:10:07.189+08:00",
       "error": null
     }
   }
