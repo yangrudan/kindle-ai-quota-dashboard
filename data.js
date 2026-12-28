@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T06:30:12.802+08:00",
+  "updatedAt": "2026-12-29T06:40:09.926+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-29T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T06:30:12.802+08:00",
+    "fetchedAt": "2026-12-29T06:40:09.926+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "当下为何还需要“技术能手”荣誉称号？未来技能人才如何培养？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756342.shtml",
-        "publishedAt": "2026-12-29T06:22:44.000+08:00"
+        "title": "普京：俄导弹因技术故障侵入芬兰领空",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
+        "publishedAt": "2026-12-29T06:33:04.000+08:00"
       },
       {
-        "title": "在青河县感受边境小城的“热”雪沸腾",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
-        "publishedAt": "2026-12-29T00:30:21.000+08:00"
+        "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+        "publishedAt": "2026-12-29T06:32:36.000+08:00"
       },
       {
-        "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
-        "publishedAt": "2026-12-29T00:24:51.000+08:00"
+        "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+        "publishedAt": "2026-12-29T06:32:06.000+08:00"
       },
       {
-        "title": "全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml",
-        "publishedAt": "2026-12-29T00:17:29.000+08:00"
+        "title": "联合国秘书长谴责美国袭击古巴",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
+        "publishedAt": "2026-12-29T06:27:00.000+08:00"
       },
       {
-        "title": "陕西：城乡融合重塑区域发展格局",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
-        "publishedAt": "2026-12-29T00:06:22.000+08:00"
+        "title": "香港青年代表团在尼泊尔开展人文交流",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-29/10756337.shtml",
+        "publishedAt": "2026-12-29T06:26:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T06:30:03.683+08:00",
+    "fetchedAt": "2026-12-29T06:40:03.559+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T11:30:09.000+08:00"
+          "resetAt": "2026-12-29T11:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T06:30:08.616+08:00",
+      "fetchedAt": "2026-12-29T06:40:08.181+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T06:30:08.621+08:00",
+      "fetchedAt": "2026-12-29T06:40:08.185+08:00",
       "error": null
     }
   }
