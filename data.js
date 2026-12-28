@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T13:10:08.680+08:00",
+  "updatedAt": "2026-12-28T13:20:08.687+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.6,
-    "feelsLikeC": 7.6,
+    "tempC": 10.7,
+    "feelsLikeC": 7.7,
     "humidity": 34,
-    "windKph": 2.8,
+    "windKph": 2.4,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T13:10:08.681+08:00",
+    "observedAt": "2026-12-28T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T13:20:08.687+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "高市政府被批“把权力当儿戏” 民众对政治不信任感加剧",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755863.shtml",
+        "publishedAt": "2026-12-28T13:12:07.000+08:00"
+      },
+      {
+        "title": "民盟佳木斯市委会举办庆祝佳木斯民盟组织成立70周年暨学海行舟“同心教育行”活动汇报演出",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755904.shtml",
+        "publishedAt": "2026-12-28T13:09:52.000+08:00"
+      },
       {
         "title": "断喙金雕“莽莽”早已康复为何冬天放飞？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755902.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2027年起中国将公民出入境证件“全程网办”扩至102城（地区）",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml",
         "publishedAt": "2026-12-28T12:18:47.000+08:00"
-      },
-      {
-        "title": "甘肃通报5起违反中央八项规定精神问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
-        "publishedAt": "2026-12-28T12:01:54.000+08:00"
-      },
-      {
-        "title": "安徽通报5起违反中央八项规定精神问题",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
-        "publishedAt": "2026-12-28T12:01:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T13:10:03.097+08:00",
+    "fetchedAt": "2026-12-28T13:20:02.707+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 56,
-          "resetAt": "2026-12-28T13:19:53.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-28T18:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T13:10:07.246+08:00",
+      "fetchedAt": "2026-12-28T13:20:07.610+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T13:10:07.256+08:00",
+      "fetchedAt": "2026-12-28T13:20:07.619+08:00",
       "error": null
     }
   }
