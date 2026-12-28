@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T12:20:09.576+08:00",
+  "updatedAt": "2026-12-28T12:30:08.469+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.7,
-    "feelsLikeC": 6.8,
-    "humidity": 38,
-    "windKph": 4.2,
+    "tempC": 10,
+    "feelsLikeC": 7.1,
+    "humidity": 37,
+    "windKph": 3.8,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T12:20:09.577+08:00",
+    "observedAt": "2026-12-28T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T12:30:08.470+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "算力平台集中落地 “人工智能+”赋能江西千行百业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755889.shtml",
+        "publishedAt": "2026-12-28T12:19:23.000+08:00"
+      },
+      {
+        "title": "2027年起中国将公民出入境证件“全程网办”扩至102城（地区）",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755891.shtml",
+        "publishedAt": "2026-12-28T12:18:47.000+08:00"
+      },
       {
         "title": "甘肃通报5起违反中央八项规定精神问题",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2026海南“村VA”东南亚邀请赛收官 印度尼西亚队夺冠",
         "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755887.shtml",
         "publishedAt": "2026-12-28T11:59:12.000+08:00"
-      },
-      {
-        "title": "灯火映雪夜 彩灯游园会点亮七台河冠军城冬夜",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755885.shtml",
-        "publishedAt": "2026-12-28T11:57:46.000+08:00"
-      },
-      {
-        "title": "贵州从江：苗族同胞欢庆芦笙节",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755883.shtml",
-        "publishedAt": "2026-12-28T11:56:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T12:20:03.194+08:00",
+    "fetchedAt": "2026-12-28T12:30:03.268+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T12:20:08.593+08:00",
+      "fetchedAt": "2026-12-28T12:30:07.409+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T12:20:08.602+08:00",
+      "fetchedAt": "2026-12-28T12:30:07.418+08:00",
       "error": null
     }
   }
