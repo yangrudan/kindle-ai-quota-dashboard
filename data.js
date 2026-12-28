@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T15:50:08.895+08:00",
+  "updatedAt": "2026-12-28T16:00:11.170+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.2,
-    "feelsLikeC": 7.1,
-    "humidity": 43,
+    "tempC": 9.9,
+    "feelsLikeC": 6.8,
+    "humidity": 45,
     "windKph": 5.2,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-28T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T15:50:08.896+08:00",
+    "observedAt": "2026-12-28T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-28T16:00:11.170+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "外交部：中俄在包括能源在内的各领域都保持着良好合作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755995.shtml",
-        "publishedAt": "2026-12-28T15:46:18.000+08:00"
+        "title": "山西文水“十五五”起笔：“减”酒、强农、治生态",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755991.shtml",
+        "publishedAt": "2026-12-28T15:57:37.000+08:00"
       },
       {
-        "title": "特朗普称出口管制措施或引发台海军事冲突 中方回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755990.shtml",
-        "publishedAt": "2026-12-28T15:39:24.000+08:00"
+        "title": "美国防长警告：古巴若报复，将面临压倒性打击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756004.shtml",
+        "publishedAt": "2026-12-28T15:57:29.000+08:00"
       },
       {
-        "title": "美媒称美军打击古巴“规模有限” 无进一步行动计划",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755988.shtml",
-        "publishedAt": "2026-12-28T15:37:52.000+08:00"
+        "title": "外媒：美官员称暂无进一步打击古巴计划",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756003.shtml",
+        "publishedAt": "2026-12-28T15:56:27.000+08:00"
       },
       {
-        "title": "教育部、财政部部署进一步推进义务教育薄弱环节改善与能力提升工作",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755972.shtml",
-        "publishedAt": "2026-12-28T15:37:08.000+08:00"
+        "title": "西藏粮食年产量再创新高 青稞占比近八成",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755989.shtml",
+        "publishedAt": "2026-12-28T15:55:49.000+08:00"
       },
       {
-        "title": "涉非法经营犯罪、上市公司退市等 最高法发布指导性案例",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10755969.shtml",
-        "publishedAt": "2026-12-28T15:36:56.000+08:00"
+        "title": "岷江张坎航电枢纽启动 千吨级船舶2030年有望直航长江",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755986.shtml",
+        "publishedAt": "2026-12-28T15:53:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T15:50:02.965+08:00",
+    "fetchedAt": "2026-12-28T16:00:03.958+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T15:50:07.784+08:00",
+      "fetchedAt": "2026-12-28T16:00:09.878+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T15:50:07.793+08:00",
+      "fetchedAt": "2026-12-28T16:00:09.886+08:00",
       "error": null
     }
   }
