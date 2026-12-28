@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T00:30:09.318+08:00",
+  "updatedAt": "2026-12-29T00:40:09.492+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-29T00:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T00:30:09.318+08:00",
+    "fetchedAt": "2026-12-29T00:40:09.493+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "在青河县感受边境小城的“热”雪沸腾",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
+        "publishedAt": "2026-12-29T00:30:21.000+08:00"
+      },
       {
         "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
         "publishedAt": "2026-12-28T23:58:29.000+08:00"
-      },
-      {
-        "title": "古巴可能对美做出哪些军事回应？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
-        "publishedAt": "2026-12-28T23:51:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T00:30:03.183+08:00",
+    "fetchedAt": "2026-12-29T00:40:03.016+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T05:30:09.000+08:00"
+          "resetAt": "2026-12-29T05:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T00:30:07.838+08:00",
+      "fetchedAt": "2026-12-29T00:40:08.424+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T00:30:07.846+08:00",
+      "fetchedAt": "2026-12-29T00:40:08.430+08:00",
       "error": null
     }
   }
