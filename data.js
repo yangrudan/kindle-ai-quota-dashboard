@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T18:10:11.037+08:00",
+  "updatedAt": "2026-12-28T18:20:11.670+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.2,
-    "feelsLikeC": 3.1,
+    "tempC": 6.1,
+    "feelsLikeC": 2.9,
     "humidity": 57,
-    "windKph": 5.4,
+    "windKph": 5.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-28T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:10:11.037+08:00",
+    "observedAt": "2026-12-28T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T18:20:11.670+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普称袭击前“接触”古巴领导人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756135.shtml",
-        "publishedAt": "2026-12-28T18:04:27.000+08:00"
+        "title": "文旅融合，共赴“诗和远方”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756041.shtml",
+        "publishedAt": "2026-12-28T18:12:19.000+08:00"
       },
       {
-        "title": "古巴外长：美国寻找借口对古巴发动攻击 背后或是佛罗里达州少数政客的野心",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756132.shtml",
-        "publishedAt": "2026-12-28T18:01:47.000+08:00"
+        "title": "他们用脑机接口“接”入未来",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756073.shtml",
+        "publishedAt": "2026-12-28T18:12:07.000+08:00"
       },
       {
-        "title": "新版《生物降解塑料购物袋》国家标准2027年1月1日起实施",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756069.shtml",
-        "publishedAt": "2026-12-28T18:01:17.000+08:00"
+        "title": "长期主义的秘密",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756059.shtml",
+        "publishedAt": "2026-12-28T18:11:57.000+08:00"
       },
       {
-        "title": "古巴副外长：“为了祖国，不惜牺牲；我们终将胜利！”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756130.shtml",
-        "publishedAt": "2026-12-28T17:59:51.000+08:00"
+        "title": "俄总统助理就美国对古巴发动打击发声：“无端侵略”行为",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756137.shtml",
+        "publishedAt": "2026-12-28T18:08:43.000+08:00"
       },
       {
-        "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756105.shtml",
-        "publishedAt": "2026-12-28T17:58:13.000+08:00"
+        "title": "河北乐亭：皮影进校园 非遗润童心",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756107.shtml",
+        "publishedAt": "2026-12-28T18:07:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:10:03.658+08:00",
+    "fetchedAt": "2026-12-28T18:20:03.212+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:10:08.257+08:00",
+      "fetchedAt": "2026-12-28T18:20:08.931+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T18:10:08.265+08:00",
+      "fetchedAt": "2026-12-28T18:20:08.939+08:00",
       "error": null
     }
   }
