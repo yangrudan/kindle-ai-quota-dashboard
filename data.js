@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T07:10:09.706+08:00",
+  "updatedAt": "2026-12-29T07:20:10.505+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.3,
-    "feelsLikeC": -4.3,
-    "humidity": 88,
-    "windKph": 3.1,
+    "tempC": -1,
+    "feelsLikeC": -3.9,
+    "humidity": 87,
+    "windKph": 3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T07:10:09.706+08:00",
+    "observedAt": "2026-12-29T07:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T07:20:10.505+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "网售矫姿带，真能矫正脊柱侧弯吗？",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756344.shtml",
+        "publishedAt": "2026-12-29T07:14:33.000+08:00"
+      },
       {
         "title": "12月29日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-29/10756343.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
         "publishedAt": "2026-12-29T06:32:06.000+08:00"
-      },
-      {
-        "title": "联合国秘书长谴责美国袭击古巴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
-        "publishedAt": "2026-12-29T06:27:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T07:10:03.342+08:00",
+    "fetchedAt": "2026-12-29T07:20:03.356+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T12:10:09.000+08:00"
+          "resetAt": "2026-12-29T12:20:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T07:10:07.867+08:00",
+      "fetchedAt": "2026-12-29T07:20:09.152+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T07:10:07.872+08:00",
+      "fetchedAt": "2026-12-29T07:20:09.155+08:00",
       "error": null
     }
   }
