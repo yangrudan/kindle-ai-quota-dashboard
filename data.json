@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:30:08.351+08:00",
+  "updatedAt": "2026-12-28T09:40:07.308+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-28T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T09:30:08.352+08:00",
+    "fetchedAt": "2026-12-28T09:40:07.308+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "金融法草案三审 进一步规范金融产品营销行为",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755765.shtml",
+        "publishedAt": "2026-12-28T09:32:20.000+08:00"
+      },
+      {
+        "title": "国有资产法草案三审 明确加强境外国有资产管理",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755762.shtml",
+        "publishedAt": "2026-12-28T09:27:40.000+08:00"
+      },
+      {
+        "title": "这一年，我们看到了“中国人能飞”的许多种可能",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755761.shtml",
+        "publishedAt": "2026-12-28T09:25:58.000+08:00"
+      },
       {
         "title": "京沪高铁首次开行一站直达列车",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755757.shtml",
@@ -28,24 +43,9 @@
         "title": "年轻人“为回忆买单”，撬动内需新空间",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755754.shtml",
         "publishedAt": "2026-12-28T09:19:19.000+08:00"
-      },
-      {
-        "title": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755752.shtml",
-        "publishedAt": "2026-12-28T09:12:47.000+08:00"
-      },
-      {
-        "title": "产业和就业当算“一本账”（人民时评）",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10755751.shtml",
-        "publishedAt": "2026-12-28T09:09:57.000+08:00"
-      },
-      {
-        "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
-        "publishedAt": "2026-12-28T09:07:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T09:30:03.373+08:00",
+    "fetchedAt": "2026-12-28T09:40:02.930+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 14,
+          "usedPct": 20,
           "resetAt": "2026-12-28T13:19:53.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 2,
+          "usedPct": 3,
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T09:30:07.392+08:00",
+      "fetchedAt": "2026-12-28T09:40:06.344+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T09:30:07.401+08:00",
+      "fetchedAt": "2026-12-28T09:40:06.349+08:00",
       "error": null
     }
   }
