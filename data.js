@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T13:30:08.920+08:00",
+  "updatedAt": "2026-12-28T13:40:09.011+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-28T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T13:30:08.921+08:00",
+    "fetchedAt": "2026-12-28T13:40:09.012+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "整合机构力量 搭建服务平台 桂企出海综合服务联盟启动",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-28/10755916.shtml",
+        "publishedAt": "2026-12-28T13:29:28.000+08:00"
+      },
+      {
+        "title": "刘浩存：戏里不知身是客",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10755913.shtml",
+        "publishedAt": "2026-12-28T13:26:51.000+08:00"
+      },
       {
         "title": "王树国：为大学蹚新路",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755909.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "笔墨润童心 美育践初心——海口民革公益课堂第七学期教学任务圆满收官",
         "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755906.shtml",
         "publishedAt": "2026-12-28T13:18:07.000+08:00"
-      },
-      {
-        "title": "高市政府被批“把权力当儿戏” 民众对政治不信任感加剧",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755863.shtml",
-        "publishedAt": "2026-12-28T13:12:07.000+08:00"
-      },
-      {
-        "title": "民盟佳木斯市委会举办庆祝佳木斯民盟组织成立70周年暨学海行舟“同心教育行”活动汇报演出",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755904.shtml",
-        "publishedAt": "2026-12-28T13:09:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T13:30:03.628+08:00",
+    "fetchedAt": "2026-12-28T13:40:02.917+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T18:30:08.000+08:00"
+          "resetAt": "2026-12-28T18:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T13:30:07.843+08:00",
+      "fetchedAt": "2026-12-28T13:40:07.812+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T13:30:07.849+08:00",
+      "fetchedAt": "2026-12-28T13:40:07.817+08:00",
       "error": null
     }
   }
