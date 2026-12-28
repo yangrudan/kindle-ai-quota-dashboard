@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T10:50:22.866+08:00",
+  "updatedAt": "2026-12-28T11:00:08.925+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.7,
-    "feelsLikeC": 3.7,
-    "humidity": 49,
-    "windKph": 3.5,
+    "tempC": 7.6,
+    "feelsLikeC": 4.6,
+    "humidity": 47,
+    "windKph": 3.9,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T10:50:22.866+08:00",
+    "observedAt": "2026-12-28T11:00:00.000+08:00",
+    "fetchedAt": "2026-12-28T11:00:08.925+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "服务送到街头、矛盾化解在源头（贯彻五中全会精神一线见闻）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755814.shtml",
-        "publishedAt": "2026-12-28T10:44:01.000+08:00"
+        "title": "2026年中国台球俱乐部职业联赛总决赛成都收官 上海久狮加冕总冠军",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755844.shtml",
+        "publishedAt": "2026-12-28T10:56:40.000+08:00"
       },
       {
-        "title": "（乡村行·看振兴）从“猫冬”到“忙冬” 梅里斯达斡尔族区敖宝村平菇抢鲜出棚",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755811.shtml",
-        "publishedAt": "2026-12-28T10:43:21.000+08:00"
+        "title": "国铁郑州局实行新的列车运行图 开行规模增至1519列",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755818.shtml",
+        "publishedAt": "2026-12-28T10:54:06.000+08:00"
       },
       {
-        "title": "国家消防救援人员法草案三审 进一步充实监督规定",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755839.shtml",
-        "publishedAt": "2026-12-28T10:42:51.000+08:00"
+        "title": "哈尔滨铁路增开多趟列车保障假期运力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755816.shtml",
+        "publishedAt": "2026-12-28T10:53:44.000+08:00"
       },
       {
-        "title": "人工智能法草案提请全国人大常委会会议初次审议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755837.shtml",
-        "publishedAt": "2026-12-28T10:41:13.000+08:00"
+        "title": "“揭榜挂帅”，江苏一企业与科研机构联合攻关",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755838.shtml",
+        "publishedAt": "2026-12-28T10:50:34.000+08:00"
       },
       {
-        "title": "2026年度生活关键词",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755790.shtml",
-        "publishedAt": "2026-12-28T10:41:05.000+08:00"
+        "title": "（年终特稿）一张蓝图，绘就香港发展新未来",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755819.shtml",
+        "publishedAt": "2026-12-28T10:50:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T10:50:12.921+08:00",
+    "fetchedAt": "2026-12-28T11:00:03.212+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 42,
+          "usedPct": 56,
           "resetAt": "2026-12-28T13:19:53.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 7,
+          "usedPct": 9,
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T10:50:18.138+08:00",
+      "fetchedAt": "2026-12-28T11:00:07.650+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T10:50:18.147+08:00",
+      "fetchedAt": "2026-12-28T11:00:07.661+08:00",
       "error": null
     }
   }
