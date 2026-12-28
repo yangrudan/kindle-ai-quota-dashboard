@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T12:00:11.066+08:00",
+  "updatedAt": "2026-12-28T12:10:08.340+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2026-12-28T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T12:00:11.066+08:00",
+    "fetchedAt": "2026-12-28T12:10:08.341+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "甘肃通报5起违反中央八项规定精神问题",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755888.shtml",
+        "publishedAt": "2026-12-28T12:01:54.000+08:00"
+      },
+      {
+        "title": "安徽通报5起违反中央八项规定精神问题",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
+        "publishedAt": "2026-12-28T12:01:24.000+08:00"
+      },
+      {
+        "title": "2026海南“村VA”东南亚邀请赛收官 印度尼西亚队夺冠",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755887.shtml",
+        "publishedAt": "2026-12-28T11:59:12.000+08:00"
+      },
       {
         "title": "灯火映雪夜 彩灯游园会点亮七台河冠军城冬夜",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755885.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "贵州从江：苗族同胞欢庆芦笙节",
         "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755883.shtml",
         "publishedAt": "2026-12-28T11:56:10.000+08:00"
-      },
-      {
-        "title": "推动优质医疗下基层，粤知联·粤超声菁英培育项目启动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755876.shtml",
-        "publishedAt": "2026-12-28T11:54:42.000+08:00"
-      },
-      {
-        "title": "聚焦赋能企业研发创新，广东省新阶联成立科创服务百人团",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10755875.shtml",
-        "publishedAt": "2026-12-28T11:53:14.000+08:00"
-      },
-      {
-        "title": "湖北鄂州至新疆阿克苏双向全货机首航",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755877.shtml",
-        "publishedAt": "2026-12-28T11:51:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T12:00:03.453+08:00",
+    "fetchedAt": "2026-12-28T12:10:03.420+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T12:00:09.546+08:00",
+      "fetchedAt": "2026-12-28T12:10:07.266+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T12:00:09.553+08:00",
+      "fetchedAt": "2026-12-28T12:10:07.274+08:00",
       "error": null
     }
   }
