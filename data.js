@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T12:40:12.791+08:00",
+  "updatedAt": "2026-12-28T12:50:08.125+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10,
-    "feelsLikeC": 7.1,
-    "humidity": 37,
-    "windKph": 3.8,
+    "tempC": 10.3,
+    "feelsLikeC": 7.4,
+    "humidity": 35,
+    "windKph": 3.2,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T12:40:12.792+08:00",
+    "observedAt": "2026-12-28T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T12:50:08.125+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "断喙金雕“莽莽”早已康复为何冬天放飞？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755902.shtml",
+        "publishedAt": "2026-12-28T12:43:25.000+08:00"
+      },
       {
         "title": "算力平台集中落地 “人工智能+”赋能江西千行百业",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755889.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "安徽通报5起违反中央八项规定精神问题",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755886.shtml",
         "publishedAt": "2026-12-28T12:01:24.000+08:00"
-      },
-      {
-        "title": "2026海南“村VA”东南亚邀请赛收官 印度尼西亚队夺冠",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755887.shtml",
-        "publishedAt": "2026-12-28T11:59:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T12:40:03.130+08:00",
+    "fetchedAt": "2026-12-28T12:50:02.944+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T12:40:10.705+08:00",
+      "fetchedAt": "2026-12-28T12:50:06.887+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T12:40:10.720+08:00",
+      "fetchedAt": "2026-12-28T12:50:06.894+08:00",
       "error": null
     }
   }
