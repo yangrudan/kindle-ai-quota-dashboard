@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T08:20:07.954+08:00",
+  "updatedAt": "2026-12-28T08:30:10.681+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0.6,
-    "feelsLikeC": -2.7,
-    "humidity": 71,
-    "windKph": 4.6,
+    "tempC": 1.4,
+    "feelsLikeC": -1.8,
+    "humidity": 68,
+    "windKph": 3.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T08:20:07.954+08:00",
+    "observedAt": "2026-12-28T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T08:30:10.681+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "多部门研究部署，2027年要做这些事！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml",
+        "publishedAt": "2026-12-28T08:24:18.000+08:00"
+      },
+      {
+        "title": "未来三天全国大部天气晴好 31日起寒潮影响中东部大部",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755738.shtml",
+        "publishedAt": "2026-12-28T08:21:34.000+08:00"
+      },
       {
         "title": "给大家提个醒：天气再冷，也记得开窗通风！",
         "url": "https://www.chinanews.com.cn/life/2026/12-28/10755737.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "AI会取代老师吗？",
         "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
         "publishedAt": "2026-12-28T07:53:00.000+08:00"
-      },
-      {
-        "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
-        "publishedAt": "2026-12-28T07:50:18.000+08:00"
-      },
-      {
-        "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215018.shtml",
-        "publishedAt": "2026-12-28T07:49:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T08:20:03.472+08:00",
+    "fetchedAt": "2026-12-28T08:30:03.321+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T08:20:06.876+08:00",
+      "fetchedAt": "2026-12-28T08:30:09.126+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T08:20:06.885+08:00",
+      "fetchedAt": "2026-12-28T08:30:09.135+08:00",
       "error": null
     }
   }
