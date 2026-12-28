@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T18:30:09.722+08:00",
+  "updatedAt": "2026-12-28T18:40:07.913+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:30:09.723+08:00",
+    "fetchedAt": "2026-12-28T18:40:07.913+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "福州巨型古榕独木成林",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756141.shtml",
-        "publishedAt": "2026-12-28T18:25:02.000+08:00"
+        "title": "从一条渠到一部法 河南立法传承红旗渠精神",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756149.shtml",
+        "publishedAt": "2026-12-28T18:30:59.000+08:00"
       },
       {
-        "title": "2026年全国岩馆联赛总决赛于北京怀柔落幕",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10756128.shtml",
-        "publishedAt": "2026-12-28T18:24:18.000+08:00"
+        "title": "龚新高院士：人工智能开辟物理新领域“智能物理学”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756148.shtml",
+        "publishedAt": "2026-12-28T18:30:55.000+08:00"
       },
       {
-        "title": "李强主持中柬泰三方领导人会晤",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756129.shtml",
-        "publishedAt": "2026-12-28T18:24:02.000+08:00"
+        "title": "乌鲁木齐：2026“一带一路”国际青少年冰雪运动交流大会开幕",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756139.shtml",
+        "publishedAt": "2026-12-28T18:30:03.000+08:00"
       },
       {
-        "title": "《国家大剧院芭蕾舞团·启幕盛典》首演",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756127.shtml",
-        "publishedAt": "2026-12-28T18:23:46.000+08:00"
+        "title": "第38届哈尔滨国际冰雪雕比赛启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756147.shtml",
+        "publishedAt": "2026-12-28T18:29:30.000+08:00"
       },
       {
-        "title": "打开海外视角 “国宝回家”故事新说",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756126.shtml",
-        "publishedAt": "2026-12-28T18:23:42.000+08:00"
+        "title": "海南创新推出五张规划管理清单 进一步支持城市更新",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756145.shtml",
+        "publishedAt": "2026-12-28T18:29:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:30:02.721+08:00",
+    "fetchedAt": "2026-12-28T18:40:03.169+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:30:08.265+08:00",
+      "fetchedAt": "2026-12-28T18:40:06.648+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T18:30:08.271+08:00",
+      "fetchedAt": "2026-12-28T18:40:06.652+08:00",
       "error": null
     }
   }
