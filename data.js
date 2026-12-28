@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T21:30:08.363+08:00",
+  "updatedAt": "2026-12-28T21:40:09.324+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T21:30:08.363+08:00",
+    "fetchedAt": "2026-12-28T21:40:09.324+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "长洲枢纽船闸年货运量连续三年突破2亿吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756270.shtml",
-        "publishedAt": "2026-12-28T21:24:52.000+08:00"
+        "title": "香港业界：往来港澳人才签注政策实施范围扩大 助力人才双向流动",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756276.shtml",
+        "publishedAt": "2026-12-28T21:29:26.000+08:00"
       },
       {
-        "title": "中国两部门明确土地出让环节有关契税政策",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
-        "publishedAt": "2026-12-28T21:24:46.000+08:00"
+        "title": "直击古巴哈瓦那港口受袭后景象",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215117.shtml",
+        "publishedAt": "2026-12-28T21:28:57.000+08:00"
       },
       {
-        "title": "马克龙发声：美国对古巴的军事行动违反国际法，希望美国保持克制",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756274.shtml",
-        "publishedAt": "2026-12-28T21:24:08.000+08:00"
+        "title": "广州最低气温跌至2.7℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756232.shtml",
+        "publishedAt": "2026-12-28T21:28:04.000+08:00"
       },
       {
-        "title": "蒙古国11个省遭遇“白灾” 近八成国土被积雪覆盖",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756273.shtml",
-        "publishedAt": "2026-12-28T21:21:59.000+08:00"
+        "title": "中国即将调整部分商品关税税率税目",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
+        "publishedAt": "2026-12-28T21:27:54.000+08:00"
       },
       {
-        "title": "梅德韦杰夫评论美国袭击古巴：不会取得任何成果、行动将仅限于一次或几次象征性的打击",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756271.shtml",
-        "publishedAt": "2026-12-28T21:17:47.000+08:00"
+        "title": "2025年中国版权产业增加值占GDP的7.48%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756229.shtml",
+        "publishedAt": "2026-12-28T21:27:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T21:30:03.152+08:00",
+    "fetchedAt": "2026-12-28T21:40:03.455+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T02:30:08.000+08:00"
+          "resetAt": "2026-12-29T02:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T21:30:07.295+08:00",
+      "fetchedAt": "2026-12-28T21:40:08.053+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T21:30:07.299+08:00",
+      "fetchedAt": "2026-12-28T21:40:08.063+08:00",
       "error": null
     }
   }
