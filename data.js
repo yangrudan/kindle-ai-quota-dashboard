@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T23:40:09.151+08:00",
+  "updatedAt": "2026-12-28T23:50:08.705+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.9,
-    "feelsLikeC": -0.7,
-    "humidity": 77,
-    "windKph": 1.7,
+    "tempC": 1.8,
+    "feelsLikeC": -0.8,
+    "humidity": 78,
+    "windKph": 1.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-28T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T23:40:09.151+08:00",
+    "observedAt": "2026-12-28T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T23:50:08.705+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
-        "publishedAt": "2026-12-28T23:16:07.000+08:00"
+        "title": "日子越过越有盼头！2026一路向前一路收获",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml",
+        "publishedAt": "2026-12-28T23:46:07.000+08:00"
       },
       {
-        "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
-        "publishedAt": "2026-12-28T23:16:05.000+08:00"
+        "title": "承接宇宙能量的“能量金字塔”里装着啥——办案法官揭示案件中“科技概念”骗局",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756329.shtml",
+        "publishedAt": "2026-12-28T23:40:40.000+08:00"
       },
       {
-        "title": "马来西亚柔佛州水灾灾情加剧 临时安置灾民增至407人",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml",
-        "publishedAt": "2026-12-28T23:15:35.000+08:00"
+        "title": "我国冬季旅游市场南北两旺",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
+        "publishedAt": "2026-12-28T23:36:38.000+08:00"
       },
       {
-        "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
-        "publishedAt": "2026-12-28T23:14:57.000+08:00"
+        "title": "财经老王丨我们的2026：两个字读懂中国经济",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756326.shtml",
+        "publishedAt": "2026-12-28T23:35:30.000+08:00"
       },
       {
-        "title": "研究建议推动更多公共财富用于保障和改善民生",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756321.shtml",
-        "publishedAt": "2026-12-28T23:13:28.000+08:00"
+        "title": "2026中国经济回眸｜激发“进”的动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756325.shtml",
+        "publishedAt": "2026-12-28T23:34:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T23:40:03.728+08:00",
+    "fetchedAt": "2026-12-28T23:50:03.506+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T04:40:08.000+08:00"
+          "resetAt": "2026-12-29T04:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T23:40:08.025+08:00",
+      "fetchedAt": "2026-12-28T23:50:07.502+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T23:40:08.030+08:00",
+      "fetchedAt": "2026-12-28T23:50:07.511+08:00",
       "error": null
     }
   }
