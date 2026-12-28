@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T22:30:10.550+08:00",
+  "updatedAt": "2026-12-28T22:40:09.564+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T22:30:10.550+08:00",
+    "fetchedAt": "2026-12-28T22:40:09.564+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普称“可能还会对古巴进行更多”军事打击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756310.shtml",
+        "publishedAt": "2026-12-28T22:36:58.000+08:00"
+      },
+      {
+        "title": "【好评中国】徽评：农业“韧”字当头，沃野丰收为经济向上筑牢坚实“底座”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756309.shtml",
+        "publishedAt": "2026-12-28T22:33:26.000+08:00"
+      },
+      {
+        "title": "汽车出口破千万辆，美妆走进顶级百货：中国品牌正在全球 “集体出圈”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756308.shtml",
+        "publishedAt": "2026-12-28T22:29:04.000+08:00"
+      },
       {
         "title": "古巴宣布与美国断交 将设定美国外交人员撤离古巴的期限",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756307.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "AI浪潮中语音直播向何处去？业界共探声音经济人本价值",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756304.shtml",
         "publishedAt": "2026-12-28T22:11:27.000+08:00"
-      },
-      {
-        "title": "青春之船泊杭州 香港青年赵霖灏的浙港情缘",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756302.shtml",
-        "publishedAt": "2026-12-28T22:10:24.000+08:00"
-      },
-      {
-        "title": "今年珠江水系四省（自治区）完成水路货运量15.8亿吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756287.shtml",
-        "publishedAt": "2026-12-28T22:10:22.000+08:00"
-      },
-      {
-        "title": "云南迪庆邀游客冬季赴一场雪域之约",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756295.shtml",
-        "publishedAt": "2026-12-28T22:10:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T22:30:04.733+08:00",
+    "fetchedAt": "2026-12-28T22:40:03.615+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T03:30:10.000+08:00"
+          "resetAt": "2026-12-29T03:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T22:30:09.228+08:00",
+      "fetchedAt": "2026-12-28T22:40:08.478+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T22:30:09.237+08:00",
+      "fetchedAt": "2026-12-28T22:40:08.483+08:00",
       "error": null
     }
   }
