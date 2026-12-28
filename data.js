@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T06:20:12.848+08:00",
+  "updatedAt": "2026-12-29T06:30:12.802+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": -1.3,
-    "feelsLikeC": -4.2,
+    "tempC": -1.4,
+    "feelsLikeC": -4.3,
     "humidity": 88,
-    "windKph": 2.7,
+    "windKph": 2.6,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-29T06:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T06:20:12.848+08:00",
+    "observedAt": "2026-12-29T06:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T06:30:12.802+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "当下为何还需要“技术能手”荣誉称号？未来技能人才如何培养？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756342.shtml",
+        "publishedAt": "2026-12-29T06:22:44.000+08:00"
+      },
       {
         "title": "在青河县感受边境小城的“热”雪沸腾",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756335.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "陕西：城乡融合重塑区域发展格局",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
         "publishedAt": "2026-12-29T00:06:22.000+08:00"
-      },
-      {
-        "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
-        "publishedAt": "2026-12-28T23:58:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T06:20:02.817+08:00",
+    "fetchedAt": "2026-12-29T06:30:03.683+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T11:20:12.000+08:00"
+          "resetAt": "2026-12-29T11:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T06:20:10.802+08:00",
+      "fetchedAt": "2026-12-29T06:30:08.616+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T06:20:10.807+08:00",
+      "fetchedAt": "2026-12-29T06:30:08.621+08:00",
       "error": null
     }
   }
