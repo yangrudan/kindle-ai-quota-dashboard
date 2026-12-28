@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T15:00:09.876+08:00",
+  "updatedAt": "2026-12-28T15:10:10.158+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T15:00:09.877+08:00",
+    "fetchedAt": "2026-12-28T15:10:10.158+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "京沪高铁首次开行“一站直达”高铁 全程4小时08分",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215076.shtml",
+        "publishedAt": "2026-12-28T14:59:23.000+08:00"
+      },
+      {
+        "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755967.shtml",
+        "publishedAt": "2026-12-28T14:56:05.000+08:00"
+      },
       {
         "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
         "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755961.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "（机遇香港）香港西九龙站直达内地站点增至135个 新开往返山东青岛路线",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755957.shtml",
         "publishedAt": "2026-12-28T14:27:39.000+08:00"
-      },
-      {
-        "title": "黑龙江跳绳小将全国锦标赛揽“两金”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-28/10755959.shtml",
-        "publishedAt": "2026-12-28T14:27:17.000+08:00"
-      },
-      {
-        "title": "江苏扬州强化转型举措做强实体经济：推动发展向新、结构转优、质态问效",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755956.shtml",
-        "publishedAt": "2026-12-28T14:26:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T15:00:03.732+08:00",
+    "fetchedAt": "2026-12-28T15:10:02.703+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 6,
           "resetAt": "2026-12-28T18:57:01.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 9,
+          "usedPct": 10,
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T15:00:08.566+08:00",
+      "fetchedAt": "2026-12-28T15:10:08.647+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T15:00:08.576+08:00",
+      "fetchedAt": "2026-12-28T15:10:08.656+08:00",
       "error": null
     }
   }
