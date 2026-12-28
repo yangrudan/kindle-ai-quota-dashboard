@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T00:10:09.942+08:00",
+  "updatedAt": "2026-12-29T00:20:10.152+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.7,
+    "tempC": 1.6,
     "feelsLikeC": -0.9,
-    "humidity": 78,
-    "windKph": 1.5,
+    "humidity": 79,
+    "windKph": 1.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T00:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T00:10:09.942+08:00",
+    "observedAt": "2026-12-29T00:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T00:20:10.152+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "陕西：城乡融合重塑区域发展格局",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756332.shtml",
+        "publishedAt": "2026-12-29T00:06:22.000+08:00"
+      },
       {
         "title": "探索“深蓝” 我国海洋装备创新能力持续增强",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756331.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "承接宇宙能量的“能量金字塔”里装着啥——办案法官揭示案件中“科技概念”骗局",
         "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756329.shtml",
         "publishedAt": "2026-12-28T23:40:40.000+08:00"
-      },
-      {
-        "title": "我国冬季旅游市场南北两旺",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756327.shtml",
-        "publishedAt": "2026-12-28T23:36:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T00:10:02.883+08:00",
+    "fetchedAt": "2026-12-29T00:20:03.053+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T05:10:09.000+08:00"
+          "resetAt": "2026-12-29T05:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T00:10:08.414+08:00",
+      "fetchedAt": "2026-12-29T00:20:07.464+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T00:10:08.421+08:00",
+      "fetchedAt": "2026-12-29T00:20:07.469+08:00",
       "error": null
     }
   }
