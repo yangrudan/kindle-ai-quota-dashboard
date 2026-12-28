@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T16:30:09.434+08:00",
+  "updatedAt": "2026-12-28T16:40:12.473+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-28T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T16:30:09.434+08:00",
+    "fetchedAt": "2026-12-28T16:40:12.474+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美媒：美官员称“正在与古巴官员对话”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756035.shtml",
+        "publishedAt": "2026-12-28T16:28:35.000+08:00"
+      },
       {
         "title": "进一步明确土地出让环节契税有关规定 两部门发布公告",
         "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756034.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "看图学习丨“产业出题、科技答题” 开局之年总书记指引这条融合之路",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755964.shtml",
         "publishedAt": "2026-12-28T16:16:30.000+08:00"
-      },
-      {
-        "title": "“羊了个羊”开发公司成被执行人",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756009.shtml",
-        "publishedAt": "2026-12-28T16:14:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T16:30:04.047+08:00",
+    "fetchedAt": "2026-12-28T16:40:03.130+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 30,
+          "usedPct": 49,
           "resetAt": "2026-12-28T18:57:01.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 13,
+          "usedPct": 16,
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T16:30:08.351+08:00",
+      "fetchedAt": "2026-12-28T16:40:11.185+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T16:30:08.360+08:00",
+      "fetchedAt": "2026-12-28T16:40:11.195+08:00",
       "error": null
     }
   }
