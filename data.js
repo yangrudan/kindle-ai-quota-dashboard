@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T17:20:08.583+08:00",
+  "updatedAt": "2026-12-28T17:30:07.621+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 6.8,
-    "feelsLikeC": 3.8,
+    "tempC": 6.6,
+    "feelsLikeC": 3.5,
     "humidity": 58,
-    "windKph": 5.1,
+    "windKph": 5.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-28T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:20:08.583+08:00",
+    "observedAt": "2026-12-28T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T17:30:07.622+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "武汉天河机场口岸今年出入境人员突破150万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756062.shtml",
+        "publishedAt": "2026-12-28T17:23:28.000+08:00"
+      },
+      {
+        "title": "中美经贸“停战”再延期的战略逻辑",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756056.shtml",
+        "publishedAt": "2026-12-28T17:22:56.000+08:00"
+      },
       {
         "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756100.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "今年，浙江“爷爷奶奶”为什么频频出圈？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756049.shtml",
         "publishedAt": "2026-12-28T17:17:34.000+08:00"
-      },
-      {
-        "title": "外媒观察 | 年终特稿：2026年，全球视野下的中国观察",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756094.shtml",
-        "publishedAt": "2026-12-28T17:17:30.000+08:00"
-      },
-      {
-        "title": "特朗普称已准备好与古巴谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756102.shtml",
-        "publishedAt": "2026-12-28T17:17:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:20:03.060+08:00",
+    "fetchedAt": "2026-12-28T17:30:02.547+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:20:07.387+08:00",
+      "fetchedAt": "2026-12-28T17:30:06.404+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T17:20:07.392+08:00",
+      "fetchedAt": "2026-12-28T17:30:06.410+08:00",
       "error": null
     }
   }
