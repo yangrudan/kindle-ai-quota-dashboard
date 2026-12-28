@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T09:00:08.602+08:00",
+  "updatedAt": "2026-12-28T09:10:08.671+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-28T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T09:00:08.602+08:00",
+    "fetchedAt": "2026-12-28T09:10:08.672+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "两万余人居住的保护区，如何成为候鸟天堂",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755748.shtml",
+        "publishedAt": "2026-12-28T09:01:14.000+08:00"
+      },
       {
         "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "中东部气温回升昼夜温差加大 新疆西藏等地警惕较强降雪",
         "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755743.shtml",
         "publishedAt": "2026-12-28T08:30:16.000+08:00"
-      },
-      {
-        "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755740.shtml",
-        "publishedAt": "2026-12-28T08:25:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T09:00:03.028+08:00",
+    "fetchedAt": "2026-12-28T09:10:03.345+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T09:00:07.255+08:00",
+      "fetchedAt": "2026-12-28T09:10:07.499+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T09:00:07.265+08:00",
+      "fetchedAt": "2026-12-28T09:10:07.504+08:00",
       "error": null
     }
   }
