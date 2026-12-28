@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T15:10:10.158+08:00",
+  "updatedAt": "2026-12-28T15:20:12.155+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.7,
-    "feelsLikeC": 7.5,
-    "humidity": 38,
-    "windKph": 4.5,
+    "tempC": 10.6,
+    "feelsLikeC": 7.4,
+    "humidity": 39,
+    "windKph": 4.9,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-28T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T15:10:10.158+08:00",
+    "observedAt": "2026-12-28T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T15:20:12.156+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普称美军已对古巴发动精确打击",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755971.shtml",
+        "publishedAt": "2026-12-28T15:15:00.000+08:00"
+      },
+      {
+        "title": "无人机、机器狗、新型战车，中式装备成多国“反恐扫黑利器”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755897.shtml",
+        "publishedAt": "2026-12-28T15:14:42.000+08:00"
+      },
+      {
+        "title": "歼-10CE性价比高获青睐，已有多国空军订购列装",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755896.shtml",
+        "publishedAt": "2026-12-28T15:09:50.000+08:00"
+      },
       {
         "title": "京沪高铁首次开行“一站直达”高铁 全程4小时08分",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215076.shtml",
@@ -28,24 +43,9 @@
         "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755967.shtml",
         "publishedAt": "2026-12-28T14:56:05.000+08:00"
-      },
-      {
-        "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755961.shtml",
-        "publishedAt": "2026-12-28T14:41:26.000+08:00"
-      },
-      {
-        "title": "衡港高铁开通 助力京津冀互联互通",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10755962.shtml",
-        "publishedAt": "2026-12-28T14:37:50.000+08:00"
-      },
-      {
-        "title": "（机遇香港）香港西九龙站直达内地站点增至135个 新开往返山东青岛路线",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10755957.shtml",
-        "publishedAt": "2026-12-28T14:27:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T15:10:02.703+08:00",
+    "fetchedAt": "2026-12-28T15:20:02.585+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 6,
+          "usedPct": 10,
           "resetAt": "2026-12-28T18:57:01.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T15:10:08.647+08:00",
+      "fetchedAt": "2026-12-28T15:20:10.385+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T15:10:08.656+08:00",
+      "fetchedAt": "2026-12-28T15:20:10.396+08:00",
       "error": null
     }
   }
