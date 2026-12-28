@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T10:10:09.064+08:00",
+  "updatedAt": "2026-12-28T10:20:08.430+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.7,
-    "feelsLikeC": 2.7,
-    "humidity": 53,
-    "windKph": 3.1,
+    "tempC": 6.2,
+    "feelsLikeC": 3.2,
+    "humidity": 51,
+    "windKph": 3.3,
     "windDir": "南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T10:10:09.064+08:00",
+    "observedAt": "2026-12-28T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T10:20:08.431+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "价格法修正草案提请审议",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755796.shtml",
-        "publishedAt": "2026-12-28T10:04:38.000+08:00"
+        "title": "我国拟修法保障高素质专业化教师队伍建设",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755804.shtml",
+        "publishedAt": "2026-12-28T10:16:15.000+08:00"
       },
       {
-        "title": "中华人民共和国出入境管理局关于全面实施往来港澳人才签注政策的公告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755795.shtml",
-        "publishedAt": "2026-12-28T10:04:30.000+08:00"
+        "title": "从“和平方舟”到“吉祥方舟”，跨越16年的重逢",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755775.shtml",
+        "publishedAt": "2026-12-28T10:15:09.000+08:00"
       },
       {
-        "title": "要敢于在化解矛盾中担当作为",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10755764.shtml",
-        "publishedAt": "2026-12-28T10:02:58.000+08:00"
+        "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215021.shtml",
+        "publishedAt": "2026-12-28T10:15:08.000+08:00"
       },
       {
-        "title": "鞋架柜子扎堆，家门口成“私人领地”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755793.shtml",
-        "publishedAt": "2026-12-28T10:02:22.000+08:00"
+        "title": "凝聚多边共识，携手应对全球性挑战",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755789.shtml",
+        "publishedAt": "2026-12-28T10:11:47.000+08:00"
       },
       {
-        "title": "黑龙江检察机关依法对孙绍骋涉嫌受贿案提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755791.shtml",
-        "publishedAt": "2026-12-28T10:01:22.000+08:00"
+        "title": "第一观察｜总书记的2026，一瞬一帧的印记",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755768.shtml",
+        "publishedAt": "2026-12-28T10:11:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T10:10:02.989+08:00",
+    "fetchedAt": "2026-12-28T10:20:03.051+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T10:10:07.887+08:00",
+      "fetchedAt": "2026-12-28T10:20:07.483+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T10:10:07.892+08:00",
+      "fetchedAt": "2026-12-28T10:20:07.487+08:00",
       "error": null
     }
   }
