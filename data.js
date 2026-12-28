@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T17:10:11.753+08:00",
+  "updatedAt": "2026-12-28T17:20:08.583+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 7.2,
-    "feelsLikeC": 4.2,
-    "humidity": 57,
-    "windKph": 5,
-    "windDir": "东风",
+    "tempC": 6.8,
+    "feelsLikeC": 3.8,
+    "humidity": 58,
+    "windKph": 5.1,
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-28T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T17:10:11.753+08:00",
+    "observedAt": "2026-12-28T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-28T17:20:08.583+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "银川至巴彦浩特铁路通车 两地50分钟可达",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756015.shtml",
-        "publishedAt": "2026-12-28T17:08:19.000+08:00"
+        "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756100.shtml",
+        "publishedAt": "2026-12-28T17:18:08.000+08:00"
       },
       {
-        "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215094.shtml",
-        "publishedAt": "2026-12-28T17:07:36.000+08:00"
+        "title": "揭开利用“科技概念”实施“精神控制”有害培训犯罪真面目",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-28/10756103.shtml",
+        "publishedAt": "2026-12-28T17:17:58.000+08:00"
       },
       {
-        "title": "以“证券知识培训”为名荐股非法经营数额超5亿元，廖某强获刑8年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756014.shtml",
-        "publishedAt": "2026-12-28T17:06:37.000+08:00"
+        "title": "今年，浙江“爷爷奶奶”为什么频频出圈？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756049.shtml",
+        "publishedAt": "2026-12-28T17:17:34.000+08:00"
       },
       {
-        "title": "一片雪花撬动万亿产业 中国“冰雪经济”正热",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756085.shtml",
-        "publishedAt": "2026-12-28T17:06:15.000+08:00"
+        "title": "外媒观察 | 年终特稿：2026年，全球视野下的中国观察",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756094.shtml",
+        "publishedAt": "2026-12-28T17:17:30.000+08:00"
       },
       {
-        "title": "“时机耐人寻味” 美国为何对古巴发动打击？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756083.shtml",
-        "publishedAt": "2026-12-28T17:06:01.000+08:00"
+        "title": "特朗普称已准备好与古巴谈判",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756102.shtml",
+        "publishedAt": "2026-12-28T17:17:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T17:10:03.463+08:00",
+    "fetchedAt": "2026-12-28T17:20:03.060+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T17:10:10.065+08:00",
+      "fetchedAt": "2026-12-28T17:20:07.387+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T17:10:10.073+08:00",
+      "fetchedAt": "2026-12-28T17:20:07.392+08:00",
       "error": null
     }
   }
