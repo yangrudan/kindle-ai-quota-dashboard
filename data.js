@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T08:00:08.294+08:00",
+  "updatedAt": "2026-12-28T08:10:07.695+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-28T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T08:00:08.295+08:00",
+    "fetchedAt": "2026-12-28T08:10:07.695+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "给大家提个醒：天气再冷，也记得开窗通风！",
+        "url": "https://www.chinanews.com.cn/life/2026/12-28/10755737.shtml",
+        "publishedAt": "2026-12-28T07:59:10.000+08:00"
+      },
+      {
+        "title": "一人感染全家都可能中招！这4个习惯赶快改",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755736.shtml",
+        "publishedAt": "2026-12-28T07:56:10.000+08:00"
+      },
       {
         "title": "AI会取代老师吗？",
         "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215018.shtml",
         "publishedAt": "2026-12-28T07:49:44.000+08:00"
-      },
-      {
-        "title": "最近的新爱好：在人社局上技能培训班（免费）",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755732.shtml",
-        "publishedAt": "2026-12-28T07:48:54.000+08:00"
-      },
-      {
-        "title": "特朗普：古巴拥有并正在生产导弹和无人机",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
-        "publishedAt": "2026-12-28T07:45:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T08:00:03.387+08:00",
+    "fetchedAt": "2026-12-28T08:10:03.313+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T13:00:08.000+08:00"
+          "resetAt": "2026-12-28T13:10:07.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 3,
-          "resetAt": "2027-01-03T10:38:01.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2027-01-04T08:10:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T08:00:07.179+08:00",
+      "fetchedAt": "2026-12-28T08:10:06.596+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T08:00:07.184+08:00",
+      "fetchedAt": "2026-12-28T08:10:06.605+08:00",
       "error": null
     }
   }
