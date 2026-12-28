@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T18:40:07.913+08:00",
+  "updatedAt": "2026-12-28T18:50:08.555+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6,
-    "feelsLikeC": 2.7,
+    "tempC": 5.8,
+    "feelsLikeC": 2.6,
     "humidity": 56,
     "windKph": 5.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-28T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:40:07.913+08:00",
+    "observedAt": "2026-12-28T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T18:50:08.555+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从一条渠到一部法 河南立法传承红旗渠精神",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756149.shtml",
-        "publishedAt": "2026-12-28T18:30:59.000+08:00"
+        "title": "破浪入海，奔赴人生下半场——专访香港艺人方力申",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-28/10756166.shtml",
+        "publishedAt": "2026-12-28T18:44:37.000+08:00"
       },
       {
-        "title": "龚新高院士：人工智能开辟物理新领域“智能物理学”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756148.shtml",
-        "publishedAt": "2026-12-28T18:30:55.000+08:00"
+        "title": "（年终特稿）国产算力撑起中国AI下一程",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+        "publishedAt": "2026-12-28T18:43:03.000+08:00"
       },
       {
-        "title": "乌鲁木齐：2026“一带一路”国际青少年冰雪运动交流大会开幕",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-28/10756139.shtml",
-        "publishedAt": "2026-12-28T18:30:03.000+08:00"
+        "title": "海南创新不动产登记服务：产权不断档 资产可盘活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756156.shtml",
+        "publishedAt": "2026-12-28T18:41:45.000+08:00"
       },
       {
-        "title": "第38届哈尔滨国际冰雪雕比赛启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756147.shtml",
-        "publishedAt": "2026-12-28T18:29:30.000+08:00"
+        "title": "国产化实现突破 中国石化POE年产能达25万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756158.shtml",
+        "publishedAt": "2026-12-28T18:41:41.000+08:00"
       },
       {
-        "title": "海南创新推出五张规划管理清单 进一步支持城市更新",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756145.shtml",
-        "publishedAt": "2026-12-28T18:29:12.000+08:00"
+        "title": "北京离境退税商店超2300家",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756160.shtml",
+        "publishedAt": "2026-12-28T18:41:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:40:03.169+08:00",
+    "fetchedAt": "2026-12-28T18:50:02.873+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:40:06.648+08:00",
+      "fetchedAt": "2026-12-28T18:50:07.420+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T18:40:06.652+08:00",
+      "fetchedAt": "2026-12-28T18:50:07.428+08:00",
       "error": null
     }
   }
