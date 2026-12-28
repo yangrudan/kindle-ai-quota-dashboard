@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T22:40:09.564+08:00",
+  "updatedAt": "2026-12-28T22:50:08.799+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.4,
+    "tempC": 2.3,
     "feelsLikeC": -0.5,
-    "humidity": 74,
-    "windKph": 3.4,
+    "humidity": 75,
+    "windKph": 2.9,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-28T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-28T22:40:09.564+08:00",
+    "observedAt": "2026-12-28T22:45:00.000+08:00",
+    "fetchedAt": "2026-12-28T22:50:08.800+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "特朗普：可能还会对古巴进行更多打击，我们拭目以待",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756314.shtml",
+        "publishedAt": "2026-12-28T22:46:11.000+08:00"
+      },
+      {
+        "title": "青海高原古村迎“於菟”",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-28/10756312.shtml",
+        "publishedAt": "2026-12-28T22:45:51.000+08:00"
+      },
+      {
+        "title": "好评中国丨 一张新运行图，见证流动中国的传承与跃升",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756313.shtml",
+        "publishedAt": "2026-12-28T22:43:31.000+08:00"
+      },
+      {
+        "title": "秘鲁宣布国家电力系统将进入紧急状态",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756311.shtml",
+        "publishedAt": "2026-12-28T22:40:50.000+08:00"
+      },
+      {
         "title": "特朗普称“可能还会对古巴进行更多”军事打击",
         "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756310.shtml",
         "publishedAt": "2026-12-28T22:36:58.000+08:00"
-      },
-      {
-        "title": "【好评中国】徽评：农业“韧”字当头，沃野丰收为经济向上筑牢坚实“底座”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-28/10756309.shtml",
-        "publishedAt": "2026-12-28T22:33:26.000+08:00"
-      },
-      {
-        "title": "汽车出口破千万辆，美妆走进顶级百货：中国品牌正在全球 “集体出圈”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756308.shtml",
-        "publishedAt": "2026-12-28T22:29:04.000+08:00"
-      },
-      {
-        "title": "古巴宣布与美国断交 将设定美国外交人员撤离古巴的期限",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756307.shtml",
-        "publishedAt": "2026-12-28T22:16:05.000+08:00"
-      },
-      {
-        "title": "AI浪潮中语音直播向何处去？业界共探声音经济人本价值",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756304.shtml",
-        "publishedAt": "2026-12-28T22:11:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T22:40:03.615+08:00",
+    "fetchedAt": "2026-12-28T22:50:03.457+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T03:40:09.000+08:00"
+          "resetAt": "2026-12-29T03:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T22:40:08.478+08:00",
+      "fetchedAt": "2026-12-28T22:50:07.534+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T22:40:08.483+08:00",
+      "fetchedAt": "2026-12-28T22:50:07.543+08:00",
       "error": null
     }
   }
