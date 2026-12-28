@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T23:20:08.524+08:00",
+  "updatedAt": "2026-12-28T23:30:07.887+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2,
-    "feelsLikeC": -0.6,
+    "tempC": 1.9,
+    "feelsLikeC": -0.7,
     "humidity": 77,
-    "windKph": 2,
+    "windKph": 1.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-28T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-28T23:20:08.524+08:00",
+    "observedAt": "2026-12-28T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-28T23:30:07.887+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
-        "publishedAt": "2026-12-28T23:11:30.000+08:00"
+        "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
+        "publishedAt": "2026-12-28T23:16:07.000+08:00"
       },
       {
-        "title": "古巴宣布与美国断交",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215129.shtml",
-        "publishedAt": "2026-12-28T23:11:16.000+08:00"
+        "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
+        "publishedAt": "2026-12-28T23:16:05.000+08:00"
       },
       {
-        "title": "古巴外长：古巴革命领袖和国家主席将为保卫国家而战，必要时不惜牺牲生命",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756322.shtml",
-        "publishedAt": "2026-12-28T23:08:18.000+08:00"
+        "title": "马来西亚柔佛州水灾灾情加剧 临时安置灾民增至407人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml",
+        "publishedAt": "2026-12-28T23:15:35.000+08:00"
       },
       {
-        "title": "特朗普称不认为有必要对古巴采取更多行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756320.shtml",
-        "publishedAt": "2026-12-28T23:03:50.000+08:00"
+        "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
+        "publishedAt": "2026-12-28T23:14:57.000+08:00"
       },
       {
-        "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
-        "publishedAt": "2026-12-28T23:03:02.000+08:00"
+        "title": "研究建议推动更多公共财富用于保障和改善民生",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756321.shtml",
+        "publishedAt": "2026-12-28T23:13:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T23:20:02.673+08:00",
+    "fetchedAt": "2026-12-28T23:30:03.449+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T04:20:08.000+08:00"
+          "resetAt": "2026-12-29T04:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T23:20:07.453+08:00",
+      "fetchedAt": "2026-12-28T23:30:06.609+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T23:20:07.461+08:00",
+      "fetchedAt": "2026-12-28T23:30:06.618+08:00",
       "error": null
     }
   }
