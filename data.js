@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T07:50:08.323+08:00",
+  "updatedAt": "2026-12-28T08:00:08.294+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -0.6,
-    "feelsLikeC": -4.1,
-    "humidity": 74,
-    "windKph": 5,
+    "tempC": -0.1,
+    "feelsLikeC": -3.5,
+    "humidity": 73,
+    "windKph": 5.1,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-28T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-28T07:50:08.324+08:00",
+    "observedAt": "2026-12-28T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-28T08:00:08.295+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "AI在数学城堡一路闯关，下一个会是物理学吗",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755727.shtml",
-        "publishedAt": "2026-12-28T07:39:33.000+08:00"
+        "title": "AI会取代老师吗？",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-28/10755735.shtml",
+        "publishedAt": "2026-12-28T07:53:00.000+08:00"
       },
       {
-        "title": "今明天北京以晴为主气温有所回升 后天西部北部将迎弱降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755726.shtml",
-        "publishedAt": "2026-12-28T07:35:35.000+08:00"
+        "title": "金价大幅回落，水贝柜台前人挤人！商户：忙到没空吃饭",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755734.shtml",
+        "publishedAt": "2026-12-28T07:50:18.000+08:00"
       },
       {
-        "title": "年度词语、流行语陆续公布——触动你的2026记忆了吗？",
-        "url": "https://www.chinanews.com.cn/life/2026/12-28/10755725.shtml",
-        "publishedAt": "2026-12-28T07:32:27.000+08:00"
+        "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-28/1215018.shtml",
+        "publishedAt": "2026-12-28T07:49:44.000+08:00"
       },
       {
-        "title": "“碎片化睡眠”正在悄悄伤害身体 教你几招拥有好睡眠",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-28/10755724.shtml",
-        "publishedAt": "2026-12-28T07:31:45.000+08:00"
+        "title": "最近的新爱好：在人社局上技能培训班（免费）",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10755732.shtml",
+        "publishedAt": "2026-12-28T07:48:54.000+08:00"
       },
       {
-        "title": "中国日均词元调用量超1200万亿",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755723.shtml",
-        "publishedAt": "2026-12-28T07:29:17.000+08:00"
+        "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+        "publishedAt": "2026-12-28T07:45:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T07:50:03.212+08:00",
+    "fetchedAt": "2026-12-28T08:00:03.387+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T12:50:08.000+08:00"
+          "resetAt": "2026-12-28T13:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-03T10:38:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T07:50:07.285+08:00",
+      "fetchedAt": "2026-12-28T08:00:07.179+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T07:50:07.288+08:00",
+      "fetchedAt": "2026-12-28T08:00:07.184+08:00",
       "error": null
     }
   }
