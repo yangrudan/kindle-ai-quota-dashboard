@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-28T18:00:17.165+08:00",
+  "updatedAt": "2026-12-28T18:10:11.037+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-28T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-28T18:00:17.166+08:00",
+    "fetchedAt": "2026-12-28T18:10:11.037+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "美军袭击古巴四处军用仓库 美官员称“并未进入古巴领空”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756119.shtml",
-        "publishedAt": "2026-12-28T17:51:22.000+08:00"
+        "title": "特朗普称袭击前“接触”古巴领导人",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756135.shtml",
+        "publishedAt": "2026-12-28T18:04:27.000+08:00"
       },
       {
-        "title": "中柬泰三方领导人会晤发表桂林共识",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756120.shtml",
-        "publishedAt": "2026-12-28T17:50:50.000+08:00"
+        "title": "古巴外长：美国寻找借口对古巴发动攻击 背后或是佛罗里达州少数政客的野心",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756132.shtml",
+        "publishedAt": "2026-12-28T18:01:47.000+08:00"
       },
       {
-        "title": "河北衡水至沧州黄骅港高铁开通 补充河北东南部客运",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756115.shtml",
-        "publishedAt": "2026-12-28T17:48:20.000+08:00"
+        "title": "新版《生物降解塑料购物袋》国家标准2027年1月1日起实施",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756069.shtml",
+        "publishedAt": "2026-12-28T18:01:17.000+08:00"
       },
       {
-        "title": "中国节能发布绿色低碳AI技术成果 启动央企数据互联互通工程",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756112.shtml",
-        "publishedAt": "2026-12-28T17:42:42.000+08:00"
+        "title": "古巴副外长：“为了祖国，不惜牺牲；我们终将胜利！”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756130.shtml",
+        "publishedAt": "2026-12-28T17:59:51.000+08:00"
       },
       {
-        "title": "高安市召开全市法院、检察院工作情况通报会暨优化营商环境民主监督工作情况汇报会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-28/10756046.shtml",
-        "publishedAt": "2026-12-28T17:41:48.000+08:00"
+        "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10756105.shtml",
+        "publishedAt": "2026-12-28T17:58:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-28T18:00:03.352+08:00",
+    "fetchedAt": "2026-12-28T18:10:03.658+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-04T08:19:53.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T18:00:13.339+08:00",
+      "fetchedAt": "2026-12-28T18:10:08.257+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-28T18:00:13.345+08:00",
+      "fetchedAt": "2026-12-28T18:10:08.265+08:00",
       "error": null
     }
   }
