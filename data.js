@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T20:00:08.847+08:00",
+  "updatedAt": "2026-12-29T20:10:09.859+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:00:08.848+08:00",
+    "fetchedAt": "2026-12-29T20:10:09.859+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "归国留学人才工作交流座谈会在阳江举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756832.shtml",
-        "publishedAt": "2026-12-29T19:53:43.000+08:00"
+        "title": "福建海警位金门附近海域依法开展常态执法巡查",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756814.shtml",
+        "publishedAt": "2026-12-29T19:57:43.000+08:00"
       },
       {
-        "title": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
-        "publishedAt": "2026-12-29T19:53:31.000+08:00"
+        "title": "四川电网12项迎峰度冬重点工程全部进入试运行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756834.shtml",
+        "publishedAt": "2026-12-29T19:56:31.000+08:00"
       },
       {
-        "title": "特写：当青春遇见AI，县域如何作答？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756830.shtml",
-        "publishedAt": "2026-12-29T19:53:05.000+08:00"
+        "title": "“十四五”期间青藏高原生态系统水源涵养功能增加4.23%",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756815.shtml",
+        "publishedAt": "2026-12-29T19:56:19.000+08:00"
       },
       {
-        "title": "四川成都：汇聚法务力量 畅通涉侨权益保障渠道",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756831.shtml",
-        "publishedAt": "2026-12-29T19:52:29.000+08:00"
+        "title": "福建新增两个台胞购物离境退税口岸",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756826.shtml",
+        "publishedAt": "2026-12-29T19:56:11.000+08:00"
       },
       {
-        "title": "天津国资国企前11月增加值、净利润实现双增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756808.shtml",
-        "publishedAt": "2026-12-29T19:51:55.000+08:00"
+        "title": "北京亦庄今年工业总产值预计突破7800亿元、增长超12%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756798.shtml",
+        "publishedAt": "2026-12-29T19:56:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:00:02.997+08:00",
+    "fetchedAt": "2026-12-29T20:10:03.603+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T01:00:08.000+08:00"
+          "resetAt": "2026-12-30T01:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:00:07.809+08:00",
+      "fetchedAt": "2026-12-29T20:10:08.583+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T20:00:07.814+08:00",
+      "fetchedAt": "2026-12-29T20:10:08.589+08:00",
       "error": null
     }
   }
