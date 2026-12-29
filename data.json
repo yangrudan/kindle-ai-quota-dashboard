@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:30:11.204+08:00",
+  "updatedAt": "2026-12-29T09:40:09.611+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-29T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:30:11.204+08:00",
+    "fetchedAt": "2026-12-29T09:40:09.612+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "配料表失真，网红零食怎么让人放心？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756385.shtml",
+        "publishedAt": "2026-12-29T09:30:53.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：山西队主场31分大胜福建队",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756382.shtml",
+        "publishedAt": "2026-12-29T09:28:13.000+08:00"
+      },
       {
         "title": "广西中成药首次出口文莱",
         "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756377.shtml",
@@ -33,19 +43,9 @@
         "title": "（寻味中华丨书香）千年封龙书院：算筹声里文脉不绝",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756380.shtml",
         "publishedAt": "2026-12-29T09:20:35.000+08:00"
-      },
-      {
-        "title": "“知音故里”崛起生态新城 打造城市可持续发展典范",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756379.shtml",
-        "publishedAt": "2026-12-29T09:19:29.000+08:00"
-      },
-      {
-        "title": "“百戏迎春”贺岁演出季在北京启幕 南北好戏将轮番登场",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756378.shtml",
-        "publishedAt": "2026-12-29T09:17:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:30:03.465+08:00",
+    "fetchedAt": "2026-12-29T09:40:03.572+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 19,
+          "usedPct": 24,
           "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 3,
+          "usedPct": 4,
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:30:08.862+08:00",
+      "fetchedAt": "2026-12-29T09:40:08.431+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T09:30:08.869+08:00",
+      "fetchedAt": "2026-12-29T09:40:08.440+08:00",
       "error": null
     }
   }
