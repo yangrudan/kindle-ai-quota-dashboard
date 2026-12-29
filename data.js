@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T09:40:09.611+08:00",
+  "updatedAt": "2026-12-29T09:50:08.351+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.5,
-    "feelsLikeC": 3.2,
-    "humidity": 70,
-    "windKph": 1.3,
-    "windDir": "西北风",
+    "tempC": 6.1,
+    "feelsLikeC": 3.9,
+    "humidity": 68,
+    "windKph": 1.5,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:40:09.612+08:00",
+    "observedAt": "2026-12-29T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T09:50:08.351+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "配料表失真，网红零食怎么让人放心？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756385.shtml",
-        "publishedAt": "2026-12-29T09:30:53.000+08:00"
+        "title": "一图梳理：对其封锁超过半世纪，美国“闪电袭击”古巴有何图谋？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756383.shtml",
+        "publishedAt": "2026-12-29T09:44:26.000+08:00"
       },
       {
-        "title": "CBA常规赛：山西队主场31分大胜福建队",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756382.shtml",
-        "publishedAt": "2026-12-29T09:28:13.000+08:00"
+        "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
+        "publishedAt": "2026-12-29T09:39:14.000+08:00"
       },
       {
-        "title": "广西中成药首次出口文莱",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756377.shtml",
-        "publishedAt": "2026-12-29T09:23:45.000+08:00"
+        "title": "美国警告：法国、西班牙、瑞士、冰岛、墨西哥、智利使领馆周边或现示威活动，可能升级为暴力事件，美国公民避开",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756392.shtml",
+        "publishedAt": "2026-12-29T09:38:04.000+08:00"
       },
       {
-        "title": "“AI转型”不是随意辞退员工的借口",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756381.shtml",
-        "publishedAt": "2026-12-29T09:22:09.000+08:00"
+        "title": "12月29日央行开展1030亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
+        "publishedAt": "2026-12-29T09:36:42.000+08:00"
       },
       {
-        "title": "（寻味中华丨书香）千年封龙书院：算筹声里文脉不绝",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756380.shtml",
-        "publishedAt": "2026-12-29T09:20:35.000+08:00"
+        "title": "12月29日人民币对美元中间价报6.7002 上调15个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756384.shtml",
+        "publishedAt": "2026-12-29T09:36:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:40:03.572+08:00",
+    "fetchedAt": "2026-12-29T09:50:02.500+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:40:08.431+08:00",
+      "fetchedAt": "2026-12-29T09:50:07.163+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T09:40:08.440+08:00",
+      "fetchedAt": "2026-12-29T09:50:07.173+08:00",
       "error": null
     }
   }
