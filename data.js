@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T21:00:07.716+08:00",
+  "updatedAt": "2026-12-29T21:10:07.792+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T21:00:07.716+08:00",
+    "fetchedAt": "2026-12-29T21:10:07.793+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中哈合建哈萨克斯坦最大光储项目举行并网仪式",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml",
-        "publishedAt": "2026-12-29T20:50:12.000+08:00"
+        "title": "九场沙龙，一场长谈：党外智慧如何汇入海南自贸港？",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756868.shtml",
+        "publishedAt": "2026-12-29T21:03:23.000+08:00"
       },
       {
-        "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756837.shtml",
-        "publishedAt": "2026-12-29T20:49:38.000+08:00"
+        "title": "氛围感拉满 南京城南添彩灯迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756871.shtml",
+        "publishedAt": "2026-12-29T21:03:07.000+08:00"
       },
       {
-        "title": "“人生的赛道不止一条”：6位世赛获奖选手共话技能成才",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756858.shtml",
-        "publishedAt": "2026-12-29T20:48:40.000+08:00"
+        "title": "云-端-芯架构赋能新日魔尊智能两轮车量产上市",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756869.shtml",
+        "publishedAt": "2026-12-29T21:02:25.000+08:00"
       },
       {
-        "title": "台湾歌手吴克群再赴贵阳卖菜：村民把他当自家人",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756854.shtml",
-        "publishedAt": "2026-12-29T20:48:36.000+08:00"
+        "title": "外媒：古巴革命领袖已指示家人“若美军入侵古巴，就杀死他”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756875.shtml",
+        "publishedAt": "2026-12-29T21:01:33.000+08:00"
       },
       {
-        "title": "国务院报告：2025年全国公立医院卫生人员总数达717万人",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756849.shtml",
-        "publishedAt": "2026-12-29T20:45:40.000+08:00"
+        "title": "北京市东城区2027新年音乐会举行",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756872.shtml",
+        "publishedAt": "2026-12-29T21:00:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T21:00:03.276+08:00",
+    "fetchedAt": "2026-12-29T21:10:03.191+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T02:00:07.000+08:00"
+          "resetAt": "2026-12-30T02:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T21:00:06.614+08:00",
+      "fetchedAt": "2026-12-29T21:10:06.536+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T21:00:06.619+08:00",
+      "fetchedAt": "2026-12-29T21:10:06.543+08:00",
       "error": null
     }
   }
