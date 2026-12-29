@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:30:09.192+08:00",
+  "updatedAt": "2026-12-30T07:40:13.267+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-30T07:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T07:30:09.192+08:00",
+    "fetchedAt": "2026-12-30T07:40:13.267+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "联合国安理会举行古巴局势紧急公开会",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215207.shtml",
+        "publishedAt": "2026-12-30T07:30:16.000+08:00"
+      },
+      {
+        "title": "2026年度字词 为何指向“人工智能”？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
+        "publishedAt": "2026-12-30T07:29:41.000+08:00"
+      },
       {
         "title": "国家高等教育智慧教育平台2.0正式发布",
         "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
@@ -33,19 +43,9 @@
         "title": "12月30日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-30/10756958.shtml",
         "publishedAt": "2026-12-30T06:59:51.000+08:00"
-      },
-      {
-        "title": "冬季血压别降得太狠 脑梗复发或与“降过头”有关",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10756957.shtml",
-        "publishedAt": "2026-12-30T06:47:58.000+08:00"
-      },
-      {
-        "title": "中方在安理会强烈谴责美国军事打击古巴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
-        "publishedAt": "2026-12-30T06:38:07.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T07:30:03.155+08:00",
+    "fetchedAt": "2026-12-30T07:40:03.495+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T12:30:09.000+08:00"
+          "resetAt": "2026-12-30T12:40:11.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T07:30:08.024+08:00",
+      "fetchedAt": "2026-12-30T07:40:08.127+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T07:30:08.035+08:00",
+      "fetchedAt": "2026-12-30T07:40:08.135+08:00",
       "error": null
     }
   }
