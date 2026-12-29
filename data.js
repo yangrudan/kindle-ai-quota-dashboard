@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T14:30:10.780+08:00",
+  "updatedAt": "2026-12-29T14:40:11.519+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-29T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T14:30:10.781+08:00",
+    "fetchedAt": "2026-12-29T14:40:11.519+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "让爱走得更远：河南安阳大学生二次捐献造血干细胞",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756531.shtml",
-        "publishedAt": "2026-12-29T14:21:34.000+08:00"
+        "title": "“台独”顽固分子滥用“罄竹难书”闹笑话，台湾退休语文教师用两个成语犀利点评：沐猴而冠、贻笑大方",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756543.shtml",
+        "publishedAt": "2026-12-29T14:32:57.000+08:00"
       },
       {
-        "title": "四川：“十五五”多措提升自驾旅行体验 把公路打造成旅游新场景",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756533.shtml",
-        "publishedAt": "2026-12-29T14:21:06.000+08:00"
+        "title": "2026年广州在水网与地下管网领域开展超60个项目",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756548.shtml",
+        "publishedAt": "2026-12-29T14:32:43.000+08:00"
       },
       {
-        "title": "侨心永向党 欢聚迎新年——湘潭市侨界艺术培训展演暨侨心合唱团迎新年会精彩上演",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756536.shtml",
-        "publishedAt": "2026-12-29T14:17:42.000+08:00"
+        "title": "广东海丰湿地首次观测到中华凤头燕鸥",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756547.shtml",
+        "publishedAt": "2026-12-29T14:32:01.000+08:00"
       },
       {
-        "title": "湖北武汉：候鸟翔集沉湖湿地绘就冬日生态画卷",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215157.shtml",
-        "publishedAt": "2026-12-29T14:17:03.000+08:00"
+        "title": "青藏高原首次开行跨线高铁大站快车 直达上海",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756546.shtml",
+        "publishedAt": "2026-12-29T14:29:08.000+08:00"
       },
       {
-        "title": "陕西丹凤中学疑似学生欺负教师 官方通报：涉事学生被给予记过处分",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756516.shtml",
-        "publishedAt": "2026-12-29T14:14:23.000+08:00"
+        "title": "从冈仁波齐到岭南 藏医公益展在穗开幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756541.shtml",
+        "publishedAt": "2026-12-29T14:27:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T14:30:03.107+08:00",
+    "fetchedAt": "2026-12-29T14:40:03.893+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 4,
+          "usedPct": 13,
           "resetAt": "2026-12-29T19:27:48.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 6,
+          "usedPct": 7,
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T14:30:09.496+08:00",
+      "fetchedAt": "2026-12-29T14:40:10.266+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T14:30:09.505+08:00",
+      "fetchedAt": "2026-12-29T14:40:10.273+08:00",
       "error": null
     }
   }
