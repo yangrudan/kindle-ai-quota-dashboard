@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T09:20:09.059+08:00",
+  "updatedAt": "2026-12-29T09:30:11.204+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.8,
-    "feelsLikeC": 2.5,
-    "humidity": 72,
-    "windKph": 1.5,
-    "windDir": "西风",
+    "tempC": 5.5,
+    "feelsLikeC": 3.2,
+    "humidity": 70,
+    "windKph": 1.3,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T09:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:20:09.059+08:00",
+    "observedAt": "2026-12-29T09:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T09:30:11.204+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "方寸阵地大文章，赤峰“阵地+”把民族团结宣传融入烟火日常",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756370.shtml",
-        "publishedAt": "2026-12-29T09:08:54.000+08:00"
+        "title": "广西中成药首次出口文莱",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756377.shtml",
+        "publishedAt": "2026-12-29T09:23:45.000+08:00"
       },
       {
-        "title": "快递进村 大山深处青年过上新生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756376.shtml",
-        "publishedAt": "2026-12-29T09:06:12.000+08:00"
+        "title": "“AI转型”不是随意辞退员工的借口",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756381.shtml",
+        "publishedAt": "2026-12-29T09:22:09.000+08:00"
       },
       {
-        "title": "CBA常规赛：北京控股队战胜广东东阳光队",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215137.shtml",
-        "publishedAt": "2026-12-29T09:02:19.000+08:00"
+        "title": "（寻味中华丨书香）千年封龙书院：算筹声里文脉不绝",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756380.shtml",
+        "publishedAt": "2026-12-29T09:20:35.000+08:00"
       },
       {
-        "title": "这一年，人工智能“走”到哪了",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756372.shtml",
-        "publishedAt": "2026-12-29T09:00:11.000+08:00"
+        "title": "“知音故里”崛起生态新城 打造城市可持续发展典范",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756379.shtml",
+        "publishedAt": "2026-12-29T09:19:29.000+08:00"
       },
       {
-        "title": "小伤口也会感染破伤风？这些处理细节别忽视",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756368.shtml",
-        "publishedAt": "2026-12-29T08:52:25.000+08:00"
+        "title": "“百戏迎春”贺岁演出季在北京启幕 南北好戏将轮番登场",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756378.shtml",
+        "publishedAt": "2026-12-29T09:17:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:20:03.613+08:00",
+    "fetchedAt": "2026-12-29T09:30:03.465+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-29T14:20:08.000+08:00"
+          "usedPct": 19,
+          "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2027-01-05T09:20:08.000+08:00"
+          "usedPct": 3,
+          "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:20:07.833+08:00",
+      "fetchedAt": "2026-12-29T09:30:08.862+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T09:20:07.843+08:00",
+      "fetchedAt": "2026-12-29T09:30:08.869+08:00",
       "error": null
     }
   }
