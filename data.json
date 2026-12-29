@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:00:10.435+08:00",
+  "updatedAt": "2026-12-29T17:10:09.208+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T17:00:10.436+08:00",
+    "fetchedAt": "2026-12-29T17:10:09.208+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "贵州：兜住兜准兜牢基本民生底线",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756709.shtml",
-        "publishedAt": "2026-12-29T16:56:12.000+08:00"
+        "title": "一张防贫网 如何兜住千家万户的好日子？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756703.shtml",
+        "publishedAt": "2026-12-29T17:01:40.000+08:00"
       },
       {
-        "title": "守好“地下生命线” 广西“十五五”地下水水位控制指标印发实施",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756708.shtml",
-        "publishedAt": "2026-12-29T16:56:06.000+08:00"
+        "title": "广西以科技创新深化澜湄务实合作",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756718.shtml",
+        "publishedAt": "2026-12-29T17:01:04.000+08:00"
       },
       {
-        "title": "滚装外轮“船对船+同步装卸”LNG加注落地新沙口岸",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756711.shtml",
-        "publishedAt": "2026-12-29T16:55:58.000+08:00"
+        "title": "海南省委原常委、秘书长倪强受贿案一审宣判",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756721.shtml",
+        "publishedAt": "2026-12-29T17:01:02.000+08:00"
       },
       {
-        "title": "从大漠孤烟到灯火胡杨 《垦荒》写下几代兵团人的史诗",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756706.shtml",
-        "publishedAt": "2026-12-29T16:55:08.000+08:00"
+        "title": "九三学社社员程维明谈履职：要沉到基层提管用之策",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756717.shtml",
+        "publishedAt": "2026-12-29T17:00:06.000+08:00"
       },
       {
-        "title": "“世界锡都”个旧携百余款特色好物进京 “秀”出民族团结新画卷",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756704.shtml",
-        "publishedAt": "2026-12-29T16:54:28.000+08:00"
+        "title": "天津新春消费嘉年华将推出超千场活动 30余家商场跨年夜延时营业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756716.shtml",
+        "publishedAt": "2026-12-29T16:59:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T17:00:03.339+08:00",
+    "fetchedAt": "2026-12-29T17:10:03.552+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 56,
+          "usedPct": 58,
           "resetAt": "2026-12-29T19:27:48.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 14,
+          "usedPct": 15,
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T17:00:08.126+08:00",
+      "fetchedAt": "2026-12-29T17:10:07.889+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T17:00:08.133+08:00",
+      "fetchedAt": "2026-12-29T17:10:07.893+08:00",
       "error": null
     }
   }
