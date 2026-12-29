@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T22:00:10.350+08:00",
+  "updatedAt": "2026-12-29T22:10:09.179+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T22:00:10.350+08:00",
+    "fetchedAt": "2026-12-29T22:10:09.179+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "外交部介绍澜沧江－湄公河合作第五次领导人会议相关情况",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756907.shtml",
+        "publishedAt": "2026-12-29T21:56:23.000+08:00"
+      },
       {
         "title": "中方谴责美国对古巴发动打击 专家：中国站在公平正义一边",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756900.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁",
         "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756899.shtml",
         "publishedAt": "2026-12-29T21:46:10.000+08:00"
-      },
-      {
-        "title": "中国科研团队提取出高纯镭-226 为抗癌核药提供关键原料",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756895.shtml",
-        "publishedAt": "2026-12-29T21:46:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T22:00:03.512+08:00",
+    "fetchedAt": "2026-12-29T22:10:03.718+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T03:00:10.000+08:00"
+          "resetAt": "2026-12-30T03:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T22:00:08.845+08:00",
+      "fetchedAt": "2026-12-29T22:10:07.879+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T22:00:08.853+08:00",
+      "fetchedAt": "2026-12-29T22:10:07.888+08:00",
       "error": null
     }
   }
