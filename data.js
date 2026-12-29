@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T12:20:10.025+08:00",
+  "updatedAt": "2026-12-29T12:30:09.506+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.3,
-    "feelsLikeC": 8.2,
-    "humidity": 58,
-    "windKph": 4,
+    "tempC": 10.6,
+    "feelsLikeC": 8.4,
+    "humidity": 56,
+    "windKph": 4.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T12:20:10.025+08:00",
+    "observedAt": "2026-12-29T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T12:30:09.506+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
-        "publishedAt": "2026-12-29T12:11:24.000+08:00"
+        "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756499.shtml",
+        "publishedAt": "2026-12-29T12:22:52.000+08:00"
       },
       {
-        "title": "AI影视的分发与传播生态：好内容如何“被看见”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756491.shtml",
-        "publishedAt": "2026-12-29T12:10:44.000+08:00"
+        "title": "湖北出台措施打造国家脑机接口医工交叉转化枢纽",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756496.shtml",
+        "publishedAt": "2026-12-29T12:21:20.000+08:00"
       },
       {
-        "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
-        "publishedAt": "2026-12-29T12:08:15.000+08:00"
+        "title": "今年贸促会共审批出国展览计划1781项",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756498.shtml",
+        "publishedAt": "2026-12-29T12:21:12.000+08:00"
       },
       {
-        "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
-        "publishedAt": "2026-12-29T12:05:57.000+08:00"
+        "title": "美国航空暂停往返古巴航班至2027年1月1日",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756497.shtml",
+        "publishedAt": "2026-12-29T12:20:26.000+08:00"
       },
       {
-        "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756426.shtml",
-        "publishedAt": "2026-12-29T12:05:27.000+08:00"
+        "title": "吴青任巴西累西腓华侨华人协会第五届理监事会长",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-29/10756495.shtml",
+        "publishedAt": "2026-12-29T12:20:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T12:20:03.445+08:00",
+    "fetchedAt": "2026-12-29T12:30:03.501+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T12:20:08.791+08:00",
+      "fetchedAt": "2026-12-29T12:30:08.236+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T12:20:08.800+08:00",
+      "fetchedAt": "2026-12-29T12:30:08.243+08:00",
       "error": null
     }
   }
