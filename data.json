@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T13:50:09.923+08:00",
+  "updatedAt": "2026-12-29T14:00:09.439+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.6,
-    "feelsLikeC": 9.1,
-    "humidity": 52,
-    "windKph": 4.9,
+    "tempC": 11.8,
+    "feelsLikeC": 9.3,
+    "humidity": 51,
+    "windKph": 5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T13:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T13:50:09.923+08:00",
+    "observedAt": "2026-12-29T14:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T14:00:09.440+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "民盟“地域+领域”组团式帮扶毕节教师座谈会在贵州毕节召开",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756514.shtml",
+        "publishedAt": "2026-12-29T13:54:36.000+08:00"
+      },
+      {
+        "title": "雪橇，雪地摩托，冬季漂流……台湾网红分享东北游：“人没冻坏，技术还得练”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756512.shtml",
+        "publishedAt": "2026-12-29T13:53:54.000+08:00"
+      },
       {
         "title": "2026年全国人大常委会备案审查“成绩单”发布",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756511.shtml",
@@ -33,19 +43,9 @@
         "title": "“千万别穿珊瑚绒睡衣做饭”， 冲上热搜",
         "url": "https://www.chinanews.com.cn/life/2026/12-29/10756510.shtml",
         "publishedAt": "2026-12-29T13:33:09.000+08:00"
-      },
-      {
-        "title": "疆小言·视评丨在人文叙事里感受活力新疆",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756411.shtml",
-        "publishedAt": "2026-12-29T13:29:27.000+08:00"
-      },
-      {
-        "title": "声动中国·年终盘点｜这一年，他们把日子过得滚烫",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756428.shtml",
-        "publishedAt": "2026-12-29T13:28:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T13:50:03.643+08:00",
+    "fetchedAt": "2026-12-29T14:00:03.593+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 29,
+          "usedPct": 30,
           "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T13:50:08.791+08:00",
+      "fetchedAt": "2026-12-29T14:00:08.413+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T13:50:08.796+08:00",
+      "fetchedAt": "2026-12-29T14:00:08.422+08:00",
       "error": null
     }
   }
