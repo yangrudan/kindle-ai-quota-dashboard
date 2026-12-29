@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T18:40:10.452+08:00",
+  "updatedAt": "2026-12-29T18:50:11.488+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.4,
-    "feelsLikeC": 2.7,
-    "humidity": 59,
+    "tempC": 6.1,
+    "feelsLikeC": 2.4,
+    "humidity": 62,
     "windKph": 9.6,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T18:40:10.452+08:00",
+    "observedAt": "2026-12-29T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T18:50:11.488+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南省委原秘书长倪强一审被判死缓",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756765.shtml",
-        "publishedAt": "2026-12-29T18:36:32.000+08:00"
+        "title": "2026年中国航天发射次数达99次 创历史新高",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756760.shtml",
+        "publishedAt": "2026-12-29T18:46:11.000+08:00"
       },
       {
-        "title": "海外华裔青少年中华诗词大赛颁奖典礼在哈尔滨举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756764.shtml",
-        "publishedAt": "2026-12-29T18:34:58.000+08:00"
+        "title": "杨秀玲任北京市副市长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756762.shtml",
+        "publishedAt": "2026-12-29T18:44:36.000+08:00"
       },
       {
-        "title": "“钱凯—上海”海运航线带动前11月上海对秘鲁进出口额同比增三成",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756766.shtml",
-        "publishedAt": "2026-12-29T18:34:12.000+08:00"
+        "title": "（经济观察）中国人形机器人试水“偶像经济”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756761.shtml",
+        "publishedAt": "2026-12-29T18:42:50.000+08:00"
       },
       {
-        "title": "单抗类生物药首次全国集采 临床主流产品普遍中选",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756763.shtml",
-        "publishedAt": "2026-12-29T18:31:46.000+08:00"
+        "title": "福建海警位金门附近海域依法开展常态执法巡查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756767.shtml",
+        "publishedAt": "2026-12-29T18:39:26.000+08:00"
       },
       {
-        "title": "刨猪汤、九大碗迎新年 四川内江年货集市人气旺",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756757.shtml",
-        "publishedAt": "2026-12-29T18:25:47.000+08:00"
+        "title": "东西问丨辽宁这座古塔何以承载千年民族交融？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-29/10756758.shtml",
+        "publishedAt": "2026-12-29T18:38:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T18:40:03.705+08:00",
+    "fetchedAt": "2026-12-29T18:50:03.875+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T18:40:09.330+08:00",
+      "fetchedAt": "2026-12-29T18:50:10.139+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T18:40:09.335+08:00",
+      "fetchedAt": "2026-12-29T18:50:10.149+08:00",
       "error": null
     }
   }
