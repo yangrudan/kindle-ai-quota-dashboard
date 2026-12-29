@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T09:50:08.351+08:00",
+  "updatedAt": "2026-12-29T10:00:09.088+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.1,
-    "feelsLikeC": 3.9,
-    "humidity": 68,
-    "windKph": 1.5,
+    "tempC": 6.7,
+    "feelsLikeC": 4.5,
+    "humidity": 67,
+    "windKph": 1.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:50:08.351+08:00",
+    "observedAt": "2026-12-29T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T10:00:09.088+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "事关万亿美妆市场 化妆品标签新国标发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756408.shtml",
+        "publishedAt": "2026-12-29T09:55:29.000+08:00"
+      },
+      {
+        "title": "明明吃着不咸，盐却超标了？这些食物都是藏盐大户，很多人天天在吃",
+        "url": "https://www.chinanews.com.cn/life/2026/12-29/10756403.shtml",
+        "publishedAt": "2026-12-29T09:52:29.000+08:00"
+      },
+      {
+        "title": "不止于通勤，跨域轨交持续上新带来哪些新变化？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756399.shtml",
+        "publishedAt": "2026-12-29T09:50:11.000+08:00"
+      },
+      {
+        "title": "东西问丨古巴，是一个怎样的国家？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-29/10756387.shtml",
+        "publishedAt": "2026-12-29T09:48:29.000+08:00"
+      },
+      {
         "title": "一图梳理：对其封锁超过半世纪，美国“闪电袭击”古巴有何图谋？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756383.shtml",
         "publishedAt": "2026-12-29T09:44:26.000+08:00"
-      },
-      {
-        "title": "A股开盘：三大指数集体高开，超2300只个股飘红",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756393.shtml",
-        "publishedAt": "2026-12-29T09:39:14.000+08:00"
-      },
-      {
-        "title": "美国警告：法国、西班牙、瑞士、冰岛、墨西哥、智利使领馆周边或现示威活动，可能升级为暴力事件，美国公民避开",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756392.shtml",
-        "publishedAt": "2026-12-29T09:38:04.000+08:00"
-      },
-      {
-        "title": "12月29日央行开展1030亿元隔夜逆回购操作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756386.shtml",
-        "publishedAt": "2026-12-29T09:36:42.000+08:00"
-      },
-      {
-        "title": "12月29日人民币对美元中间价报6.7002 上调15个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756384.shtml",
-        "publishedAt": "2026-12-29T09:36:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:50:02.500+08:00",
+    "fetchedAt": "2026-12-29T10:00:03.697+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 24,
+          "usedPct": 25,
           "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:50:07.163+08:00",
+      "fetchedAt": "2026-12-29T10:00:08.034+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T09:50:07.173+08:00",
+      "fetchedAt": "2026-12-29T10:00:08.037+08:00",
       "error": null
     }
   }
