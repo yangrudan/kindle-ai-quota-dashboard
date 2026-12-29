@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T23:40:08.714+08:00",
+  "updatedAt": "2026-12-29T23:50:08.362+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.1,
+    "tempC": 4,
     "feelsLikeC": 1.5,
-    "humidity": 88,
-    "windKph": 5.5,
+    "humidity": 89,
+    "windKph": 5.2,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T23:40:08.714+08:00",
+    "observedAt": "2026-12-29T23:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T23:50:08.362+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "述评：“同心共富路”是条什么“路”？",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756943.shtml",
+        "publishedAt": "2026-12-29T23:37:25.000+08:00"
+      },
       {
         "title": "江西企业家畅谈社会责任：以实干护民生 以责任促发展",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2026中国跨境电商行业蓝皮书在深首发",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml",
         "publishedAt": "2026-12-29T23:30:12.000+08:00"
-      },
-      {
-        "title": "评论：C919见证9000万人次，广州白云机场写下开放新刻度",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756937.shtml",
-        "publishedAt": "2026-12-29T23:24:32.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T23:40:03.231+08:00",
+    "fetchedAt": "2026-12-29T23:50:02.887+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T04:40:08.000+08:00"
+          "resetAt": "2026-12-30T04:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T23:40:07.523+08:00",
+      "fetchedAt": "2026-12-29T23:50:07.184+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T23:40:07.527+08:00",
+      "fetchedAt": "2026-12-29T23:50:07.187+08:00",
       "error": null
     }
   }
