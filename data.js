@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T19:50:08.834+08:00",
+  "updatedAt": "2026-12-29T20:00:08.847+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.5,
+    "tempC": 5.4,
     "feelsLikeC": 2,
-    "humidity": 70,
+    "humidity": 72,
     "windKph": 9.5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:50:08.835+08:00",
+    "observedAt": "2026-12-29T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T20:00:08.848+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "雄安新区“15分钟生活圈”文体场景广泛覆盖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756810.shtml",
-        "publishedAt": "2026-12-29T19:44:30.000+08:00"
+        "title": "归国留学人才工作交流座谈会在阳江举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756832.shtml",
+        "publishedAt": "2026-12-29T19:53:43.000+08:00"
       },
       {
-        "title": "探访浙江海宁“无声”烧饼摊：“一只烧饼”温暖冬日",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756809.shtml",
-        "publishedAt": "2026-12-29T19:44:00.000+08:00"
+        "title": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+        "publishedAt": "2026-12-29T19:53:31.000+08:00"
       },
       {
-        "title": "河北阜城：冬日嫁接西瓜苗 集约育苗助增收",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756822.shtml",
-        "publishedAt": "2026-12-29T19:43:18.000+08:00"
+        "title": "特写：当青春遇见AI，县域如何作答？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756830.shtml",
+        "publishedAt": "2026-12-29T19:53:05.000+08:00"
       },
       {
-        "title": "（年终特稿）海外设备排队来华“问诊” 中国维修服务拓新赛道",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756816.shtml",
-        "publishedAt": "2026-12-29T19:42:40.000+08:00"
+        "title": "四川成都：汇聚法务力量 畅通涉侨权益保障渠道",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756831.shtml",
+        "publishedAt": "2026-12-29T19:52:29.000+08:00"
       },
       {
-        "title": "广州港货物吞吐量突破7亿吨 商品汽车出口超120万辆",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756789.shtml",
-        "publishedAt": "2026-12-29T19:37:16.000+08:00"
+        "title": "天津国资国企前11月增加值、净利润实现双增长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756808.shtml",
+        "publishedAt": "2026-12-29T19:51:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T19:50:03.292+08:00",
+    "fetchedAt": "2026-12-29T20:00:02.997+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T00:50:08.000+08:00"
+          "resetAt": "2026-12-30T01:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T19:50:07.546+08:00",
+      "fetchedAt": "2026-12-29T20:00:07.809+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T19:50:07.549+08:00",
+      "fetchedAt": "2026-12-29T20:00:07.814+08:00",
       "error": null
     }
   }
