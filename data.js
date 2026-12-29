@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T10:10:09.080+08:00",
+  "updatedAt": "2026-12-29T10:20:08.774+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.7,
-    "feelsLikeC": 4.5,
-    "humidity": 67,
-    "windKph": 1.8,
+    "tempC": 7.3,
+    "feelsLikeC": 5,
+    "humidity": 66,
+    "windKph": 2.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T10:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T10:10:09.080+08:00",
+    "observedAt": "2026-12-29T10:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T10:20:08.774+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "河南检察机关依法对伍浩涉嫌受贿案提起公诉",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756414.shtml",
-        "publishedAt": "2026-12-29T10:01:13.000+08:00"
+        "title": "山水有知音 天涯若比邻 澜湄合作主题AI短片上线",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756424.shtml",
+        "publishedAt": "2026-12-29T10:14:24.000+08:00"
       },
       {
-        "title": "加快动能转换，推动经济转型发展",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
-        "publishedAt": "2026-12-29T09:57:47.000+08:00"
+        "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
+        "publishedAt": "2026-12-29T10:12:30.000+08:00"
       },
       {
-        "title": "【我们的2026】在新的长征路上奋力创造新的辉煌",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756374.shtml",
-        "publishedAt": "2026-12-29T09:57:41.000+08:00"
+        "title": "美企高管：中国成为企业全球创新策源地 规划新一轮在华投资",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
+        "publishedAt": "2026-12-29T10:08:48.000+08:00"
       },
       {
-        "title": "此行间·2026“向东看”，世界看到了什么？",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756371.shtml",
-        "publishedAt": "2026-12-29T09:57:35.000+08:00"
+        "title": "投资加码网架升级 长春新型电网建设筑牢城市能源底座",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756405.shtml",
+        "publishedAt": "2026-12-29T10:07:18.000+08:00"
       },
       {
-        "title": "事关万亿美妆市场 化妆品标签新国标发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756408.shtml",
-        "publishedAt": "2026-12-29T09:55:29.000+08:00"
+        "title": "广东湛江市选举产生新一届市委领导班子",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756396.shtml",
+        "publishedAt": "2026-12-29T10:07:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T10:10:02.840+08:00",
+    "fetchedAt": "2026-12-29T10:20:03.090+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 25,
+          "usedPct": 26,
           "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T10:10:07.815+08:00",
+      "fetchedAt": "2026-12-29T10:20:07.506+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T10:10:07.825+08:00",
+      "fetchedAt": "2026-12-29T10:20:07.510+08:00",
       "error": null
     }
   }
