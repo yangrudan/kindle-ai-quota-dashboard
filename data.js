@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T13:30:09.215+08:00",
+  "updatedAt": "2026-12-29T13:40:09.444+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-29T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T13:30:09.215+08:00",
+    "fetchedAt": "2026-12-29T13:40:09.445+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "人人都是营商环境",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756439.shtml",
-        "publishedAt": "2026-12-29T13:21:56.000+08:00"
+        "title": "“千万别穿珊瑚绒睡衣做饭”， 冲上热搜",
+        "url": "https://www.chinanews.com.cn/life/2026/12-29/10756510.shtml",
+        "publishedAt": "2026-12-29T13:33:09.000+08:00"
       },
       {
-        "title": "【好评中国】调图启新程，摁下幸福“快进键”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756435.shtml",
-        "publishedAt": "2026-12-29T13:20:00.000+08:00"
+        "title": "疆小言·视评丨在人文叙事里感受活力新疆",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756411.shtml",
+        "publishedAt": "2026-12-29T13:29:27.000+08:00"
       },
       {
-        "title": "新年临近 节令产品产销两旺",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756434.shtml",
-        "publishedAt": "2026-12-29T13:18:32.000+08:00"
+        "title": "声动中国·年终盘点｜这一年，他们把日子过得滚烫",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756428.shtml",
+        "publishedAt": "2026-12-29T13:28:25.000+08:00"
       },
       {
-        "title": "漫“说”2026 新规护航美好生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756430.shtml",
-        "publishedAt": "2026-12-29T13:17:12.000+08:00"
+        "title": "李强会见缅甸总统敏昂莱",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756492.shtml",
+        "publishedAt": "2026-12-29T13:25:06.000+08:00"
       },
       {
-        "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
-        "publishedAt": "2026-12-29T13:13:50.000+08:00"
+        "title": "李强会见柬埔寨首相洪玛奈",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756503.shtml",
+        "publishedAt": "2026-12-29T13:25:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T13:30:03.277+08:00",
+    "fetchedAt": "2026-12-29T13:40:03.990+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T13:30:07.837+08:00",
+      "fetchedAt": "2026-12-29T13:40:08.219+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T13:30:07.842+08:00",
+      "fetchedAt": "2026-12-29T13:40:08.224+08:00",
       "error": null
     }
   }
