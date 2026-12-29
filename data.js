@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T09:10:16.007+08:00",
+  "updatedAt": "2026-12-29T09:20:09.059+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.3,
-    "feelsLikeC": 1.8,
-    "humidity": 73,
-    "windKph": 2.3,
+    "tempC": 4.8,
+    "feelsLikeC": 2.5,
+    "humidity": 72,
+    "windKph": 1.5,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-29T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:10:16.007+08:00",
+    "observedAt": "2026-12-29T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T09:20:09.059+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "方寸阵地大文章，赤峰“阵地+”把民族团结宣传融入烟火日常",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756370.shtml",
+        "publishedAt": "2026-12-29T09:08:54.000+08:00"
+      },
+      {
+        "title": "快递进村 大山深处青年过上新生活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756376.shtml",
+        "publishedAt": "2026-12-29T09:06:12.000+08:00"
+      },
       {
         "title": "CBA常规赛：北京控股队战胜广东东阳光队",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215137.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "小伤口也会感染破伤风？这些处理细节别忽视",
         "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756368.shtml",
         "publishedAt": "2026-12-29T08:52:25.000+08:00"
-      },
-      {
-        "title": "2026世界年度账单出炉：150亿世界杯进项、483亿军费支出、1.18亿人背井离乡……还有多少“挂账”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756362.shtml",
-        "publishedAt": "2026-12-29T08:42:14.000+08:00"
-      },
-      {
-        "title": "中东部将先回暖后迎寒潮 明天南北方多地迎雨雪天气",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756364.shtml",
-        "publishedAt": "2026-12-29T08:40:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:10:04.216+08:00",
+    "fetchedAt": "2026-12-29T09:20:03.613+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T14:10:15.000+08:00"
+          "resetAt": "2026-12-29T14:20:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T09:10:15.000+08:00"
+          "resetAt": "2027-01-05T09:20:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:10:11.341+08:00",
+      "fetchedAt": "2026-12-29T09:20:07.833+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T09:10:11.346+08:00",
+      "fetchedAt": "2026-12-29T09:20:07.843+08:00",
       "error": null
     }
   }
