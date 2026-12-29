@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T19:30:10.743+08:00",
+  "updatedAt": "2026-12-29T19:40:09.016+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:30:10.743+08:00",
+    "fetchedAt": "2026-12-29T19:40:09.016+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "东西问丨专访中亚三记者：如何用影像增进贵州与中亚人文交流？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-29/10756797.shtml",
+        "publishedAt": "2026-12-29T19:33:12.000+08:00"
+      },
       {
         "title": "“榕台同心·工创未来”榕台职工2027年迎新交流活动在福州举行",
         "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756801.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "国内首艘LNG动力沥青运输船在扬州成功试航",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756803.shtml",
         "publishedAt": "2026-12-29T19:21:47.000+08:00"
-      },
-      {
-        "title": "潮起之江“绿意”涌动 浙江绿色低碳转型有何“秘诀”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756799.shtml",
-        "publishedAt": "2026-12-29T19:20:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T19:30:03.483+08:00",
+    "fetchedAt": "2026-12-29T19:40:03.328+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T00:30:10.000+08:00"
+          "resetAt": "2026-12-30T00:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T19:30:09.473+08:00",
+      "fetchedAt": "2026-12-29T19:40:07.997+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T19:30:09.482+08:00",
+      "fetchedAt": "2026-12-29T19:40:08.006+08:00",
       "error": null
     }
   }
