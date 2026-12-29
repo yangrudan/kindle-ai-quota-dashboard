@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T15:50:13.751+08:00",
+  "updatedAt": "2026-12-29T16:00:10.761+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.5,
-    "feelsLikeC": 8.7,
-    "humidity": 52,
-    "windKph": 6.4,
+    "tempC": 11.2,
+    "feelsLikeC": 8.5,
+    "humidity": 53,
+    "windKph": 6.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T15:50:13.751+08:00",
+    "observedAt": "2026-12-29T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T16:00:10.761+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "万载县开展“同心万载 共启新程”统战文化周活动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756599.shtml",
-        "publishedAt": "2026-12-29T15:45:03.000+08:00"
+        "title": "育儿嫂、清洁工、厨师......这群“民间写作者”被看见，中国新闻网联合伊利发出征集令",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756612.shtml",
+        "publishedAt": "2026-12-29T15:53:50.000+08:00"
       },
       {
-        "title": "回眸2026·奋进的一年：“烟火气”打底、“硬实力”撑腰",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756586.shtml",
-        "publishedAt": "2026-12-29T15:43:03.000+08:00"
+        "title": "澜湄合作第五次领导人会议在广西桂林成功举行 中方介绍会议成果",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756604.shtml",
+        "publishedAt": "2026-12-29T15:52:56.000+08:00"
       },
       {
-        "title": "总台羊年春晚分会场发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756602.shtml",
-        "publishedAt": "2026-12-29T15:40:23.000+08:00"
+        "title": "美国打古巴暴露自身尴尬处境",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756610.shtml",
+        "publishedAt": "2026-12-29T15:51:16.000+08:00"
       },
       {
-        "title": "京沪4小时直达，跑出中国发展加速度",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756572.shtml",
-        "publishedAt": "2026-12-29T15:40:15.000+08:00"
+        "title": "日月谭天丨为何说2026年是“台独”被挫败的一年？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756577.shtml",
+        "publishedAt": "2026-12-29T15:48:45.000+08:00"
       },
       {
-        "title": "甘肃民生答卷有温度：既有“学位账”也有“暖心账”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756597.shtml",
-        "publishedAt": "2026-12-29T15:34:38.000+08:00"
+        "title": "“赛事流量”变“度假留量” 山西榆社“一湖带全域”激活文旅产业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756607.shtml",
+        "publishedAt": "2026-12-29T15:48:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T15:50:03.396+08:00",
+    "fetchedAt": "2026-12-29T16:00:03.637+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 36,
+          "usedPct": 45,
           "resetAt": "2026-12-29T19:27:48.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 11,
+          "usedPct": 12,
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T15:50:12.429+08:00",
+      "fetchedAt": "2026-12-29T16:00:09.538+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T15:50:12.435+08:00",
+      "fetchedAt": "2026-12-29T16:00:09.545+08:00",
       "error": null
     }
   }
