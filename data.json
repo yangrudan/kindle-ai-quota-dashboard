@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T07:20:11.965+08:00",
+  "updatedAt": "2026-12-30T07:30:09.192+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.8,
-    "feelsLikeC": -0.6,
-    "humidity": 97,
-    "windKph": 3.1,
+    "tempC": 2.1,
+    "feelsLikeC": -0.3,
+    "humidity": 96,
+    "windKph": 3.5,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-30T07:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T07:20:11.965+08:00",
+    "observedAt": "2026-12-30T07:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T07:30:09.192+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家高等教育智慧教育平台2.0正式发布",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-30/10756961.shtml",
+        "publishedAt": "2026-12-30T07:26:22.000+08:00"
+      },
+      {
+        "title": "第三届中国记协新闻道德委员会成立",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756959.shtml",
+        "publishedAt": "2026-12-30T07:20:18.000+08:00"
+      },
       {
         "title": "12月30日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2026/12-30/10756958.shtml",
@@ -33,19 +43,9 @@
         "title": "中方在安理会强烈谴责美国军事打击古巴",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
         "publishedAt": "2026-12-30T06:38:07.000+08:00"
-      },
-      {
-        "title": "“三包”承诺变“等消息” 警惕出国务工推广套路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756955.shtml",
-        "publishedAt": "2026-12-30T06:29:35.000+08:00"
-      },
-      {
-        "title": "这样的“保险”很有风险！警惕几类骗局→",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
-        "publishedAt": "2026-12-30T01:40:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T07:20:03.442+08:00",
+    "fetchedAt": "2026-12-30T07:30:03.155+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T12:20:11.000+08:00"
+          "resetAt": "2026-12-30T12:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T07:20:10.357+08:00",
+      "fetchedAt": "2026-12-30T07:30:08.024+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T07:20:10.362+08:00",
+      "fetchedAt": "2026-12-30T07:30:08.035+08:00",
       "error": null
     }
   }
