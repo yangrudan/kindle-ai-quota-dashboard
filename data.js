@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T17:30:09.495+08:00",
+  "updatedAt": "2026-12-29T17:40:09.441+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T17:30:09.495+08:00",
+    "fetchedAt": "2026-12-29T17:40:09.441+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "元旦假期广州白云机场口岸预计日均出入境6.4万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756739.shtml",
+        "publishedAt": "2026-12-29T17:32:12.000+08:00"
+      },
+      {
+        "title": "2026年宁夏电诈案件发案数、财损数同比下降近五成",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756740.shtml",
+        "publishedAt": "2026-12-29T17:32:10.000+08:00"
+      },
+      {
+        "title": "马来西亚小幅改组内阁 扎希德不再担任副总理",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756737.shtml",
+        "publishedAt": "2026-12-29T17:31:58.000+08:00"
+      },
+      {
+        "title": "港澳会客厅｜80岁罗家英：明知不可为而为之的粤剧人生",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-29/10756732.shtml",
+        "publishedAt": "2026-12-29T17:24:09.000+08:00"
+      },
+      {
         "title": "三峡库区：冬日晴光满峡江",
         "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756697.shtml",
         "publishedAt": "2026-12-29T17:18:29.000+08:00"
-      },
-      {
-        "title": "河北滦州：花市迎来销售高峰",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756699.shtml",
-        "publishedAt": "2026-12-29T17:17:09.000+08:00"
-      },
-      {
-        "title": "河南济源：新能源产线加紧生产 储能产品走向海外",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756720.shtml",
-        "publishedAt": "2026-12-29T17:15:03.000+08:00"
-      },
-      {
-        "title": "广西将推动十大现代化支柱产业向海集聚",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756727.shtml",
-        "publishedAt": "2026-12-29T17:11:17.000+08:00"
-      },
-      {
-        "title": "到2028年上海拟推动2万台具身智能机器人实景应用",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756726.shtml",
-        "publishedAt": "2026-12-29T17:10:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T17:30:02.843+08:00",
+    "fetchedAt": "2026-12-29T17:40:03.654+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T17:30:08.275+08:00",
+      "fetchedAt": "2026-12-29T17:40:07.954+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T17:30:08.283+08:00",
+      "fetchedAt": "2026-12-29T17:40:07.962+08:00",
       "error": null
     }
   }
