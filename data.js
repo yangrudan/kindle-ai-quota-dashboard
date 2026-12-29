@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T01:40:08.709+08:00",
+  "updatedAt": "2026-12-30T01:50:10.251+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.2,
-    "feelsLikeC": 0.9,
-    "humidity": 93,
-    "windKph": 3.7,
+    "tempC": 3.1,
+    "feelsLikeC": 0.8,
+    "humidity": 94,
+    "windKph": 3.2,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T01:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T01:40:08.709+08:00",
+    "observedAt": "2026-12-30T01:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T01:50:10.251+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "这样的“保险”很有风险！警惕几类骗局→",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756954.shtml",
+        "publishedAt": "2026-12-30T01:40:01.000+08:00"
+      },
       {
         "title": "美国AI公司Anthropic遭全球开发者社区抵制",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“好好吃饭”！饭碗里的新变化：吃饱、吃好、吃放心",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756950.shtml",
         "publishedAt": "2026-12-30T00:38:41.000+08:00"
-      },
-      {
-        "title": "新华解码｜促发展、惠民生，解读2027年关税调整方案",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756949.shtml",
-        "publishedAt": "2026-12-30T00:35:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T01:40:02.985+08:00",
+    "fetchedAt": "2026-12-30T01:50:02.862+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T06:40:08.000+08:00"
+          "resetAt": "2026-12-30T06:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T01:40:07.177+08:00",
+      "fetchedAt": "2026-12-30T01:50:07.649+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T01:40:07.181+08:00",
+      "fetchedAt": "2026-12-30T01:50:07.652+08:00",
       "error": null
     }
   }
