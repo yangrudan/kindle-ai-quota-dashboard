@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T19:20:08.751+08:00",
+  "updatedAt": "2026-12-29T19:30:10.743+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.7,
-    "feelsLikeC": 2.1,
-    "humidity": 66,
+    "tempC": 5.5,
+    "feelsLikeC": 2,
+    "humidity": 68,
     "windKph": 9.6,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:20:08.751+08:00",
+    "observedAt": "2026-12-29T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T19:30:10.743+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "北京地铁既有线加装工程首台扶梯在大望路站正式投用",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215192.shtml",
-        "publishedAt": "2026-12-29T19:19:43.000+08:00"
+        "title": "“榕台同心·工创未来”榕台职工2027年迎新交流活动在福州举行",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756801.shtml",
+        "publishedAt": "2026-12-29T19:22:41.000+08:00"
       },
       {
-        "title": "北京冰雪季迎来台湾民众参访交流热潮",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756795.shtml",
-        "publishedAt": "2026-12-29T19:18:41.000+08:00"
+        "title": "美国袭击古巴，就凭几张“航模”照片？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756802.shtml",
+        "publishedAt": "2026-12-29T19:22:35.000+08:00"
       },
       {
-        "title": "一年来北京市人大代表共提出建议1045件 均依法按期办结",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756793.shtml",
-        "publishedAt": "2026-12-29T19:18:09.000+08:00"
+        "title": "吉乌两国落实边界协议 逾千人获新国籍",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756785.shtml",
+        "publishedAt": "2026-12-29T19:22:13.000+08:00"
       },
       {
-        "title": "广东2027年汛期或提前 前汛期降水将偏多",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756790.shtml",
-        "publishedAt": "2026-12-29T19:17:51.000+08:00"
+        "title": "国内首艘LNG动力沥青运输船在扬州成功试航",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756803.shtml",
+        "publishedAt": "2026-12-29T19:21:47.000+08:00"
       },
       {
-        "title": "丽江激活冬季旅居市场 联合滇川7地共推“大香格里拉环线文旅线路”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756794.shtml",
-        "publishedAt": "2026-12-29T19:16:38.000+08:00"
+        "title": "潮起之江“绿意”涌动 浙江绿色低碳转型有何“秘诀”？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756799.shtml",
+        "publishedAt": "2026-12-29T19:20:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T19:20:03.662+08:00",
+    "fetchedAt": "2026-12-29T19:30:03.483+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 60,
-          "resetAt": "2026-12-29T19:27:48.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-30T00:30:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T19:20:07.701+08:00",
+      "fetchedAt": "2026-12-29T19:30:09.473+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T19:20:07.710+08:00",
+      "fetchedAt": "2026-12-29T19:30:09.482+08:00",
       "error": null
     }
   }
