@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T08:10:07.922+08:00",
+  "updatedAt": "2026-12-29T08:20:09.346+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.7,
-    "feelsLikeC": -2.2,
-    "humidity": 84,
+    "tempC": 1.5,
+    "feelsLikeC": -1.3,
+    "humidity": 81,
     "windKph": 3.4,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-29T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T08:10:07.922+08:00",
+    "observedAt": "2026-12-29T08:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T08:20:09.346+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“过山车”行情放缓 机构看多2027年金价走势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756358.shtml",
+        "publishedAt": "2026-12-29T08:13:09.000+08:00"
+      },
       {
         "title": "从“人找车”到“车找人”：城际客运靠什么重聚客流",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756356.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756353.shtml",
         "publishedAt": "2026-12-29T07:48:23.000+08:00"
-      },
-      {
-        "title": "一颗“小豆子”，凭啥硬控年轻人",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756352.shtml",
-        "publishedAt": "2026-12-29T07:45:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T08:10:02.849+08:00",
+    "fetchedAt": "2026-12-29T08:20:02.998+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T13:10:07.000+08:00"
+          "resetAt": "2026-12-29T13:20:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T08:10:07.000+08:00"
+          "resetAt": "2027-01-05T08:20:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T08:10:06.859+08:00",
+      "fetchedAt": "2026-12-29T08:20:07.840+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T08:10:06.865+08:00",
+      "fetchedAt": "2026-12-29T08:20:07.845+08:00",
       "error": null
     }
   }
