@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:00:10.318+08:00",
+  "updatedAt": "2026-12-29T23:10:09.546+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T23:00:10.318+08:00",
+    "fetchedAt": "2026-12-29T23:10:09.546+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "央地合作余热供暖项目意向协议签约 将落地辽宁锦州",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756925.shtml",
+        "publishedAt": "2026-12-29T23:09:29.000+08:00"
+      },
+      {
+        "title": "香港成立“大学城建设及发展委员会” 确保北都大学城项目高效推进",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-29/10756923.shtml",
+        "publishedAt": "2026-12-29T23:06:35.000+08:00"
+      },
       {
         "title": "冷资源释放热活力 呼和浩特在北京推介冬季文旅",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756922.shtml",
@@ -33,19 +43,9 @@
         "title": "仁青措姆赶集买肉记",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756916.shtml",
         "publishedAt": "2026-12-29T22:17:22.000+08:00"
-      },
-      {
-        "title": "巴基斯坦航天员齐尚·阿里：从太空归来，向孩子们讲述梦想",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756909.shtml",
-        "publishedAt": "2026-12-29T22:16:18.000+08:00"
-      },
-      {
-        "title": "那拉提雪场开板！新疆冰雪产业深度融合 迸发新活力",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756914.shtml",
-        "publishedAt": "2026-12-29T22:10:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T23:00:03.928+08:00",
+    "fetchedAt": "2026-12-29T23:10:03.481+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T04:00:10.000+08:00"
+          "resetAt": "2026-12-30T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T23:00:08.756+08:00",
+      "fetchedAt": "2026-12-29T23:10:08.156+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T23:00:08.765+08:00",
+      "fetchedAt": "2026-12-29T23:10:08.161+08:00",
       "error": null
     }
   }
