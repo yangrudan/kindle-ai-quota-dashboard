@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T16:20:08.846+08:00",
+  "updatedAt": "2026-12-29T16:30:08.634+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.8,
-    "feelsLikeC": 7.9,
-    "humidity": 54,
-    "windKph": 7.1,
+    "tempC": 10.2,
+    "feelsLikeC": 7.2,
+    "humidity": 56,
+    "windKph": 8,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T16:20:08.847+08:00",
+    "observedAt": "2026-12-29T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T16:30:08.634+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江西生产安全事故起数较前三年同期下降28.77%",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756645.shtml",
-        "publishedAt": "2026-12-29T16:14:39.000+08:00"
+        "title": "侨领谈美国袭击古巴：希望局势降温 期待平平安安生活",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-29/10756522.shtml",
+        "publishedAt": "2026-12-29T16:23:20.000+08:00"
       },
       {
-        "title": "上海警方披露针对海外留学生新骗局：诱骗回国取现、购金",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756640.shtml",
-        "publishedAt": "2026-12-29T16:14:13.000+08:00"
+        "title": "一支山歌里的民族交融史",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756664.shtml",
+        "publishedAt": "2026-12-29T16:23:16.000+08:00"
       },
       {
-        "title": "2026年全国人大常委会备案审查“成绩单”发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756644.shtml",
-        "publishedAt": "2026-12-29T16:14:09.000+08:00"
+        "title": "《欢迎来龙餐馆》印尼热映 华裔观众：吃中餐时会想起这部电影",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-29/10756649.shtml",
+        "publishedAt": "2026-12-29T16:21:08.000+08:00"
       },
       {
-        "title": "元旦假期中国日均出入境旅客预计将达236万人次",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756637.shtml",
-        "publishedAt": "2026-12-29T16:12:47.000+08:00"
+        "title": "海峡零距离｜台胞的回家路，今年更“短”了",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756560.shtml",
+        "publishedAt": "2026-12-29T16:20:29.000+08:00"
       },
       {
-        "title": "银企直联遭AI攻击，请企事业单位立即排查安全风险",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756639.shtml",
-        "publishedAt": "2026-12-29T16:12:23.000+08:00"
+        "title": "辽宁公安深入推进“平安护航”专项行动",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756647.shtml",
+        "publishedAt": "2026-12-29T16:17:33.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T16:20:03.031+08:00",
+    "fetchedAt": "2026-12-29T16:30:03.727+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 45,
+          "usedPct": 52,
           "resetAt": "2026-12-29T19:27:48.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 13,
+          "usedPct": 14,
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T16:20:07.699+08:00",
+      "fetchedAt": "2026-12-29T16:30:06.949+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T16:20:07.704+08:00",
+      "fetchedAt": "2026-12-29T16:30:06.955+08:00",
       "error": null
     }
   }
