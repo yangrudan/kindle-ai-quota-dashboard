@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T17:20:09.714+08:00",
+  "updatedAt": "2026-12-29T17:30:09.495+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.5,
-    "feelsLikeC": 5.1,
-    "humidity": 58,
+    "tempC": 8,
+    "feelsLikeC": 4.4,
+    "humidity": 57,
     "windKph": 9.8,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T17:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T17:20:09.715+08:00",
+    "observedAt": "2026-12-29T17:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T17:30:09.495+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "三峡库区：冬日晴光满峡江",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756697.shtml",
+        "publishedAt": "2026-12-29T17:18:29.000+08:00"
+      },
+      {
+        "title": "河北滦州：花市迎来销售高峰",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756699.shtml",
+        "publishedAt": "2026-12-29T17:17:09.000+08:00"
+      },
+      {
+        "title": "河南济源：新能源产线加紧生产 储能产品走向海外",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756720.shtml",
+        "publishedAt": "2026-12-29T17:15:03.000+08:00"
+      },
       {
         "title": "广西将推动十大现代化支柱产业向海集聚",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756727.shtml",
@@ -28,24 +43,9 @@
         "title": "到2028年上海拟推动2万台具身智能机器人实景应用",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756726.shtml",
         "publishedAt": "2026-12-29T17:10:55.000+08:00"
-      },
-      {
-        "title": "全球首例 医学具身智能体在渝参与PIPAC治疗并独立“值守”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756725.shtml",
-        "publishedAt": "2026-12-29T17:10:51.000+08:00"
-      },
-      {
-        "title": "中新网评：方向盘加热也要收费？车企吃相未免太难看",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756728.shtml",
-        "publishedAt": "2026-12-29T17:08:42.000+08:00"
-      },
-      {
-        "title": "西藏规划推进建设雅江国家卓越工程师学院",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756724.shtml",
-        "publishedAt": "2026-12-29T17:07:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T17:20:03.182+08:00",
+    "fetchedAt": "2026-12-29T17:30:02.843+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T17:20:08.486+08:00",
+      "fetchedAt": "2026-12-29T17:30:08.275+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T17:20:08.494+08:00",
+      "fetchedAt": "2026-12-29T17:30:08.283+08:00",
       "error": null
     }
   }
