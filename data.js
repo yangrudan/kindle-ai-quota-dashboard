@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T13:00:13.595+08:00",
+  "updatedAt": "2026-12-29T13:10:08.231+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-29T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T13:00:13.595+08:00",
+    "fetchedAt": "2026-12-29T13:10:08.232+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "卫星图像显示古巴遭遇美军袭击前后的景象",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215152.shtml",
+        "publishedAt": "2026-12-29T13:00:43.000+08:00"
+      },
+      {
+        "title": "中国财长：要解决钱从哪里来、钱该怎么用的问题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756505.shtml",
+        "publishedAt": "2026-12-29T12:57:03.000+08:00"
+      },
       {
         "title": "美国务院更新古巴旅行警告",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756506.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "中国最高法发布司法解释明确适用商标法时间效力",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756502.shtml",
         "publishedAt": "2026-12-29T12:54:38.000+08:00"
-      },
-      {
-        "title": "局地降幅或超14℃！多地将迎“断崖式”降温",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756501.shtml",
-        "publishedAt": "2026-12-29T12:47:36.000+08:00"
-      },
-      {
-        "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756499.shtml",
-        "publishedAt": "2026-12-29T12:22:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T13:00:04.025+08:00",
+    "fetchedAt": "2026-12-29T13:10:03.024+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 29,
-          "resetAt": "2026-12-29T14:23:07.000+08:00"
+          "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2027-01-05T09:23:07.000+08:00"
+          "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T13:00:09.215+08:00",
+      "fetchedAt": "2026-12-29T13:10:07.070+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T13:00:09.219+08:00",
+      "fetchedAt": "2026-12-29T13:10:07.077+08:00",
       "error": null
     }
   }
