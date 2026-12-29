@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T13:10:08.231+08:00",
+  "updatedAt": "2026-12-29T13:20:09.429+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.1,
-    "feelsLikeC": 8.6,
+    "tempC": 11.3,
+    "feelsLikeC": 8.8,
     "humidity": 53,
-    "windKph": 4.6,
+    "windKph": 4.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T13:10:08.232+08:00",
+    "observedAt": "2026-12-29T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T13:20:09.430+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
+        "publishedAt": "2026-12-29T13:13:50.000+08:00"
+      },
+      {
+        "title": "汇丰报告：全球经济增长动能有望逐步拓宽",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756508.shtml",
+        "publishedAt": "2026-12-29T13:11:27.000+08:00"
+      },
+      {
+        "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
+        "publishedAt": "2026-12-29T13:09:43.000+08:00"
+      },
       {
         "title": "卫星图像显示古巴遭遇美军袭击前后的景象",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215152.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国财长：要解决钱从哪里来、钱该怎么用的问题",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756505.shtml",
         "publishedAt": "2026-12-29T12:57:03.000+08:00"
-      },
-      {
-        "title": "美国务院更新古巴旅行警告",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756506.shtml",
-        "publishedAt": "2026-12-29T12:56:16.000+08:00"
-      },
-      {
-        "title": "台湾“癌症时钟”再拨快一秒 肺癌连续4年居首",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756504.shtml",
-        "publishedAt": "2026-12-29T12:55:54.000+08:00"
-      },
-      {
-        "title": "中国最高法发布司法解释明确适用商标法时间效力",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756502.shtml",
-        "publishedAt": "2026-12-29T12:54:38.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T13:10:03.024+08:00",
+    "fetchedAt": "2026-12-29T13:20:03.953+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T13:10:07.070+08:00",
+      "fetchedAt": "2026-12-29T13:20:08.341+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T13:10:07.077+08:00",
+      "fetchedAt": "2026-12-29T13:20:08.348+08:00",
       "error": null
     }
   }
