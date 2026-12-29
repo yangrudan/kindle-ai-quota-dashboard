@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T08:00:09.121+08:00",
+  "updatedAt": "2026-12-29T08:10:07.922+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-29T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T08:00:09.122+08:00",
+    "fetchedAt": "2026-12-29T08:10:07.922+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "从“人找车”到“车找人”：城际客运靠什么重聚客流",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756356.shtml",
+        "publishedAt": "2026-12-29T08:02:04.000+08:00"
+      },
+      {
+        "title": "古巴领导人参加游行抗议美国军事袭击",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215132.shtml",
+        "publishedAt": "2026-12-29T08:01:07.000+08:00"
+      },
       {
         "title": "别点！这种类型的“年度报告”，可能有风险",
         "url": "https://www.chinanews.com.cn/life/2026/12-29/10756354.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "一颗“小豆子”，凭啥硬控年轻人",
         "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756352.shtml",
         "publishedAt": "2026-12-29T07:45:17.000+08:00"
-      },
-      {
-        "title": "谁在为“幽灵外卖”开门？——超40亿元罚单背后的产业链调查",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756351.shtml",
-        "publishedAt": "2026-12-29T07:40:16.000+08:00"
-      },
-      {
-        "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
-        "publishedAt": "2026-12-29T07:33:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T08:00:03.384+08:00",
+    "fetchedAt": "2026-12-29T08:10:02.849+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T13:00:08.000+08:00"
+          "resetAt": "2026-12-29T13:10:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T08:00:08.000+08:00"
+          "resetAt": "2027-01-05T08:10:07.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T08:00:06.909+08:00",
+      "fetchedAt": "2026-12-29T08:10:06.859+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T08:00:06.916+08:00",
+      "fetchedAt": "2026-12-29T08:10:06.865+08:00",
       "error": null
     }
   }
