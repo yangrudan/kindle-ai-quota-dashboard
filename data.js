@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T08:30:08.539+08:00",
+  "updatedAt": "2026-12-29T08:40:09.883+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-29T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T08:30:08.539+08:00",
+    "fetchedAt": "2026-12-29T08:40:09.884+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756357.shtml",
+        "publishedAt": "2026-12-29T08:29:48.000+08:00"
+      },
       {
         "title": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756361.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "“过山车”行情放缓 机构看多2027年金价走势",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756358.shtml",
         "publishedAt": "2026-12-29T08:13:09.000+08:00"
-      },
-      {
-        "title": "从“人找车”到“车找人”：城际客运靠什么重聚客流",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756356.shtml",
-        "publishedAt": "2026-12-29T08:02:04.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T08:30:03.397+08:00",
+    "fetchedAt": "2026-12-29T08:40:03.758+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T13:30:08.000+08:00"
+          "resetAt": "2026-12-29T13:40:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T08:30:08.000+08:00"
+          "resetAt": "2027-01-05T08:40:09.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T08:30:07.491+08:00",
+      "fetchedAt": "2026-12-29T08:40:08.468+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T08:30:07.498+08:00",
+      "fetchedAt": "2026-12-29T08:40:08.473+08:00",
       "error": null
     }
   }
