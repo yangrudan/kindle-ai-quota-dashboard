@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T12:00:08.450+08:00",
+  "updatedAt": "2026-12-29T12:10:10.123+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-29T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T12:00:08.450+08:00",
+    "fetchedAt": "2026-12-29T12:10:10.123+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "天津积分落户新规发布 2027年1月1日起施行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
-        "publishedAt": "2026-12-29T11:50:04.000+08:00"
+        "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml",
+        "publishedAt": "2026-12-29T12:02:41.000+08:00"
       },
       {
-        "title": "化妆品标签新国标来了 “零致敏”“食品级”都是违规词",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756484.shtml",
-        "publishedAt": "2026-12-29T11:46:42.000+08:00"
+        "title": "“大陆是最好的出口市场”——走访台湾台东果农",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756419.shtml",
+        "publishedAt": "2026-12-29T12:02:21.000+08:00"
       },
       {
-        "title": "2026 不容易 了不起丨坚持到底 一定能成功",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756397.shtml",
-        "publishedAt": "2026-12-29T11:46:30.000+08:00"
+        "title": "大看台｜“城超”：“成”在何处，“超”向何方",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756420.shtml",
+        "publishedAt": "2026-12-29T12:00:19.000+08:00"
       },
       {
-        "title": "全国专家学者广州交流林草生物质高值化利用产业技术",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756482.shtml",
-        "publishedAt": "2026-12-29T11:43:42.000+08:00"
+        "title": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
+        "publishedAt": "2026-12-29T11:58:37.000+08:00"
       },
       {
-        "title": "罗源“罗川宴”入藏闽菜文化博物馆 推动县域美食向产业资产转化",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756476.shtml",
-        "publishedAt": "2026-12-29T11:41:54.000+08:00"
+        "title": "读懂中国的“稳实力”",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756395.shtml",
+        "publishedAt": "2026-12-29T11:57:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T12:00:03.022+08:00",
+    "fetchedAt": "2026-12-29T12:10:03.565+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T12:00:07.340+08:00",
+      "fetchedAt": "2026-12-29T12:10:08.644+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T12:00:07.346+08:00",
+      "fetchedAt": "2026-12-29T12:10:08.653+08:00",
       "error": null
     }
   }
