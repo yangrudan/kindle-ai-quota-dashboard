@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T10:30:07.619+08:00",
+  "updatedAt": "2026-12-29T10:40:08.984+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-29T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T10:30:07.620+08:00",
+    "fetchedAt": "2026-12-29T10:40:08.984+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "违规收集个人信息、窗口乱跳转……41款APP及SDK被通报",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756433.shtml",
+        "publishedAt": "2026-12-29T10:31:35.000+08:00"
+      },
+      {
+        "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756423.shtml",
+        "publishedAt": "2026-12-29T10:30:07.000+08:00"
+      },
+      {
+        "title": "超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756427.shtml",
+        "publishedAt": "2026-12-29T10:27:47.000+08:00"
+      },
+      {
+        "title": "单抗类药物联盟集采开标 可用于治疗癌症、感染性疾病等",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756437.shtml",
+        "publishedAt": "2026-12-29T10:27:11.000+08:00"
+      },
+      {
         "title": "单抗类药物联盟集采今天开标",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756429.shtml",
         "publishedAt": "2026-12-29T10:19:45.000+08:00"
-      },
-      {
-        "title": "山水有知音 天涯若比邻 澜湄合作主题AI短片上线",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756424.shtml",
-        "publishedAt": "2026-12-29T10:14:24.000+08:00"
-      },
-      {
-        "title": "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756422.shtml",
-        "publishedAt": "2026-12-29T10:12:30.000+08:00"
-      },
-      {
-        "title": "美企高管：中国成为企业全球创新策源地 规划新一轮在华投资",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
-        "publishedAt": "2026-12-29T10:08:48.000+08:00"
-      },
-      {
-        "title": "投资加码网架升级 长春新型电网建设筑牢城市能源底座",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756405.shtml",
-        "publishedAt": "2026-12-29T10:07:18.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T10:30:03.007+08:00",
+    "fetchedAt": "2026-12-29T10:40:03.393+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T10:30:06.385+08:00",
+      "fetchedAt": "2026-12-29T10:40:07.865+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T10:30:06.391+08:00",
+      "fetchedAt": "2026-12-29T10:40:07.873+08:00",
       "error": null
     }
   }
