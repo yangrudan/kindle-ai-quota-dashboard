@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T17:10:09.208+08:00",
+  "updatedAt": "2026-12-29T17:20:09.714+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9,
-    "feelsLikeC": 5.7,
+    "tempC": 8.5,
+    "feelsLikeC": 5.1,
     "humidity": 58,
-    "windKph": 9.6,
+    "windKph": 9.8,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T17:10:09.208+08:00",
+    "observedAt": "2026-12-29T17:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T17:20:09.715+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "一张防贫网 如何兜住千家万户的好日子？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756703.shtml",
-        "publishedAt": "2026-12-29T17:01:40.000+08:00"
+        "title": "广西将推动十大现代化支柱产业向海集聚",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756727.shtml",
+        "publishedAt": "2026-12-29T17:11:17.000+08:00"
       },
       {
-        "title": "广西以科技创新深化澜湄务实合作",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-29/10756718.shtml",
-        "publishedAt": "2026-12-29T17:01:04.000+08:00"
+        "title": "到2028年上海拟推动2万台具身智能机器人实景应用",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756726.shtml",
+        "publishedAt": "2026-12-29T17:10:55.000+08:00"
       },
       {
-        "title": "海南省委原常委、秘书长倪强受贿案一审宣判",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756721.shtml",
-        "publishedAt": "2026-12-29T17:01:02.000+08:00"
+        "title": "全球首例 医学具身智能体在渝参与PIPAC治疗并独立“值守”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756725.shtml",
+        "publishedAt": "2026-12-29T17:10:51.000+08:00"
       },
       {
-        "title": "九三学社社员程维明谈履职：要沉到基层提管用之策",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756717.shtml",
-        "publishedAt": "2026-12-29T17:00:06.000+08:00"
+        "title": "中新网评：方向盘加热也要收费？车企吃相未免太难看",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756728.shtml",
+        "publishedAt": "2026-12-29T17:08:42.000+08:00"
       },
       {
-        "title": "天津新春消费嘉年华将推出超千场活动 30余家商场跨年夜延时营业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756716.shtml",
-        "publishedAt": "2026-12-29T16:59:38.000+08:00"
+        "title": "西藏规划推进建设雅江国家卓越工程师学院",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756724.shtml",
+        "publishedAt": "2026-12-29T17:07:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T17:10:03.552+08:00",
+    "fetchedAt": "2026-12-29T17:20:03.182+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 58,
+          "usedPct": 60,
           "resetAt": "2026-12-29T19:27:48.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T17:10:07.889+08:00",
+      "fetchedAt": "2026-12-29T17:20:08.486+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T17:10:07.893+08:00",
+      "fetchedAt": "2026-12-29T17:20:08.494+08:00",
       "error": null
     }
   }
