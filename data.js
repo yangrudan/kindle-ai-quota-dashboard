@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T20:30:09.656+08:00",
+  "updatedAt": "2026-12-29T20:40:07.171+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:30:09.656+08:00",
+    "fetchedAt": "2026-12-29T20:40:07.171+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "【好评中国】冬日文旅，何以南北同“热”？",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756853.shtml",
+        "publishedAt": "2026-12-29T20:30:13.000+08:00"
+      },
+      {
+        "title": "铁靴所踏之处，只有废墟，何来人权？｜新漫评",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756841.shtml",
+        "publishedAt": "2026-12-29T20:26:27.000+08:00"
+      },
       {
         "title": "好评中国丨“时光进度条”上新突破镌刻中国奋进步伐",
         "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756842.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "山西高平非遗彩灯绽放北大校园",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756838.shtml",
         "publishedAt": "2026-12-29T20:08:56.000+08:00"
-      },
-      {
-        "title": "福州助力台资企业增资扩产、拓内销市场",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756807.shtml",
-        "publishedAt": "2026-12-29T20:06:24.000+08:00"
-      },
-      {
-        "title": "报告：2026年全国一般公共预算安排职业教育经费超4200亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756804.shtml",
-        "publishedAt": "2026-12-29T20:06:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:30:03.621+08:00",
+    "fetchedAt": "2026-12-29T20:40:02.725+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T01:30:09.000+08:00"
+          "resetAt": "2026-12-30T01:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:30:08.199+08:00",
+      "fetchedAt": "2026-12-29T20:40:06.097+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T20:30:08.207+08:00",
+      "fetchedAt": "2026-12-29T20:40:06.102+08:00",
       "error": null
     }
   }
