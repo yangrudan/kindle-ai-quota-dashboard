@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T10:40:08.984+08:00",
+  "updatedAt": "2026-12-29T10:50:08.901+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.7,
-    "feelsLikeC": 5.5,
-    "humidity": 66,
-    "windKph": 2.6,
+    "tempC": 8.2,
+    "feelsLikeC": 6,
+    "humidity": 65,
+    "windKph": 2.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T10:40:08.984+08:00",
+    "observedAt": "2026-12-29T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T10:50:08.901+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "“坚持以上率下”的科学内涵、价值意义与实践要求",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756441.shtml",
+        "publishedAt": "2026-12-29T10:42:00.000+08:00"
+      },
+      {
+        "title": "盐碱地里何以长出“世界最佳”？解码三亚博后村的振兴之路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756444.shtml",
+        "publishedAt": "2026-12-29T10:37:34.000+08:00"
+      },
+      {
+        "title": "涉及电动自行车、童车等领域 35家实验室3C指定资格被注销",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756443.shtml",
+        "publishedAt": "2026-12-29T10:35:00.000+08:00"
+      },
+      {
+        "title": "聚焦商标民事纠纷等法律适用问题 最高法发布司法解释",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-29/10756436.shtml",
+        "publishedAt": "2026-12-29T10:33:15.000+08:00"
+      },
+      {
         "title": "违规收集个人信息、窗口乱跳转……41款APP及SDK被通报",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756433.shtml",
         "publishedAt": "2026-12-29T10:31:35.000+08:00"
-      },
-      {
-        "title": "河南省南阳市委原副书记、市政府原市长路红卫被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756423.shtml",
-        "publishedAt": "2026-12-29T10:30:07.000+08:00"
-      },
-      {
-        "title": "超半数美国人反对军事打击古巴，民众在白宫外举行抗议集会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756427.shtml",
-        "publishedAt": "2026-12-29T10:27:47.000+08:00"
-      },
-      {
-        "title": "单抗类药物联盟集采开标 可用于治疗癌症、感染性疾病等",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756437.shtml",
-        "publishedAt": "2026-12-29T10:27:11.000+08:00"
-      },
-      {
-        "title": "单抗类药物联盟集采今天开标",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756429.shtml",
-        "publishedAt": "2026-12-29T10:19:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T10:40:03.393+08:00",
+    "fetchedAt": "2026-12-29T10:50:03.448+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 26,
+          "usedPct": 27,
           "resetAt": "2026-12-29T14:23:06.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T10:40:07.865+08:00",
+      "fetchedAt": "2026-12-29T10:50:07.897+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T10:40:07.873+08:00",
+      "fetchedAt": "2026-12-29T10:50:07.900+08:00",
       "error": null
     }
   }
