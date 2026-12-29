@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T19:40:09.016+08:00",
+  "updatedAt": "2026-12-29T19:50:08.834+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 5.5,
     "feelsLikeC": 2,
-    "humidity": 68,
-    "windKph": 9.6,
+    "humidity": 70,
+    "windKph": 9.5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T19:40:09.016+08:00",
+    "observedAt": "2026-12-29T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T19:50:08.835+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "东西问丨专访中亚三记者：如何用影像增进贵州与中亚人文交流？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-29/10756797.shtml",
-        "publishedAt": "2026-12-29T19:33:12.000+08:00"
+        "title": "雄安新区“15分钟生活圈”文体场景广泛覆盖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756810.shtml",
+        "publishedAt": "2026-12-29T19:44:30.000+08:00"
       },
       {
-        "title": "“榕台同心·工创未来”榕台职工2027年迎新交流活动在福州举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756801.shtml",
-        "publishedAt": "2026-12-29T19:22:41.000+08:00"
+        "title": "探访浙江海宁“无声”烧饼摊：“一只烧饼”温暖冬日",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756809.shtml",
+        "publishedAt": "2026-12-29T19:44:00.000+08:00"
       },
       {
-        "title": "美国袭击古巴，就凭几张“航模”照片？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756802.shtml",
-        "publishedAt": "2026-12-29T19:22:35.000+08:00"
+        "title": "河北阜城：冬日嫁接西瓜苗 集约育苗助增收",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756822.shtml",
+        "publishedAt": "2026-12-29T19:43:18.000+08:00"
       },
       {
-        "title": "吉乌两国落实边界协议 逾千人获新国籍",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756785.shtml",
-        "publishedAt": "2026-12-29T19:22:13.000+08:00"
+        "title": "（年终特稿）海外设备排队来华“问诊” 中国维修服务拓新赛道",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756816.shtml",
+        "publishedAt": "2026-12-29T19:42:40.000+08:00"
       },
       {
-        "title": "国内首艘LNG动力沥青运输船在扬州成功试航",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756803.shtml",
-        "publishedAt": "2026-12-29T19:21:47.000+08:00"
+        "title": "广州港货物吞吐量突破7亿吨 商品汽车出口超120万辆",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756789.shtml",
+        "publishedAt": "2026-12-29T19:37:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T19:40:03.328+08:00",
+    "fetchedAt": "2026-12-29T19:50:03.292+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T00:40:09.000+08:00"
+          "resetAt": "2026-12-30T00:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T19:40:07.997+08:00",
+      "fetchedAt": "2026-12-29T19:50:07.546+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T19:40:08.006+08:00",
+      "fetchedAt": "2026-12-29T19:50:07.549+08:00",
       "error": null
     }
   }
