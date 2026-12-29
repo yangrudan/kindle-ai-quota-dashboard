@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T23:30:09.230+08:00",
+  "updatedAt": "2026-12-29T23:40:08.714+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T23:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T23:30:09.230+08:00",
+    "fetchedAt": "2026-12-29T23:40:08.714+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "江西企业家畅谈社会责任：以实干护民生 以责任促发展",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml",
+        "publishedAt": "2026-12-29T23:35:05.000+08:00"
+      },
+      {
+        "title": "贵州“村字号”赛事搭台，非遗“唱”了什么戏？",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756941.shtml",
+        "publishedAt": "2026-12-29T23:32:37.000+08:00"
+      },
+      {
+        "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
+        "publishedAt": "2026-12-29T23:31:35.000+08:00"
+      },
+      {
+        "title": "2026中国跨境电商行业蓝皮书在深首发",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756939.shtml",
+        "publishedAt": "2026-12-29T23:30:12.000+08:00"
+      },
+      {
         "title": "评论：C919见证9000万人次，广州白云机场写下开放新刻度",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756937.shtml",
         "publishedAt": "2026-12-29T23:24:32.000+08:00"
-      },
-      {
-        "title": "宁夏电网统调装机突破1亿千瓦 新能源装机占比超65%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756938.shtml",
-        "publishedAt": "2026-12-29T23:24:26.000+08:00"
-      },
-      {
-        "title": "马来西亚警方查获逾300公斤疑似冰毒",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml",
-        "publishedAt": "2026-12-29T23:22:52.000+08:00"
-      },
-      {
-        "title": "世界看南昌，春晚只是一个开场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756935.shtml",
-        "publishedAt": "2026-12-29T23:21:12.000+08:00"
-      },
-      {
-        "title": "黑龙江发布道路结冰预报 多地将出现结冰或积雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756934.shtml",
-        "publishedAt": "2026-12-29T23:20:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T23:30:03.407+08:00",
+    "fetchedAt": "2026-12-29T23:40:03.231+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T04:30:09.000+08:00"
+          "resetAt": "2026-12-30T04:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T23:30:07.886+08:00",
+      "fetchedAt": "2026-12-29T23:40:07.523+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T23:30:07.895+08:00",
+      "fetchedAt": "2026-12-29T23:40:07.527+08:00",
       "error": null
     }
   }
