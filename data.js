@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T12:10:10.123+08:00",
+  "updatedAt": "2026-12-29T12:20:10.025+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10,
-    "feelsLikeC": 7.9,
-    "humidity": 60,
-    "windKph": 3.7,
+    "tempC": 10.3,
+    "feelsLikeC": 8.2,
+    "humidity": 58,
+    "windKph": 4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T12:10:10.123+08:00",
+    "observedAt": "2026-12-29T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T12:20:10.025+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml",
-        "publishedAt": "2026-12-29T12:02:41.000+08:00"
+        "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
+        "publishedAt": "2026-12-29T12:11:24.000+08:00"
       },
       {
-        "title": "“大陆是最好的出口市场”——走访台湾台东果农",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756419.shtml",
-        "publishedAt": "2026-12-29T12:02:21.000+08:00"
+        "title": "AI影视的分发与传播生态：好内容如何“被看见”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756491.shtml",
+        "publishedAt": "2026-12-29T12:10:44.000+08:00"
       },
       {
-        "title": "大看台｜“城超”：“成”在何处，“超”向何方",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756420.shtml",
-        "publishedAt": "2026-12-29T12:00:19.000+08:00"
+        "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml",
+        "publishedAt": "2026-12-29T12:08:15.000+08:00"
       },
       {
-        "title": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
-        "publishedAt": "2026-12-29T11:58:37.000+08:00"
+        "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
+        "publishedAt": "2026-12-29T12:05:57.000+08:00"
       },
       {
-        "title": "读懂中国的“稳实力”",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756395.shtml",
-        "publishedAt": "2026-12-29T11:57:11.000+08:00"
+        "title": "一张供应网跨越南北 冬日鲜货如何做到不断档？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756426.shtml",
+        "publishedAt": "2026-12-29T12:05:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T12:10:03.565+08:00",
+    "fetchedAt": "2026-12-29T12:20:03.445+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T12:10:08.644+08:00",
+      "fetchedAt": "2026-12-29T12:20:08.791+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T12:10:08.653+08:00",
+      "fetchedAt": "2026-12-29T12:20:08.800+08:00",
       "error": null
     }
   }
