@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T06:50:12.635+08:00",
+  "updatedAt": "2026-12-30T07:00:09.887+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 1.6,
-    "feelsLikeC": -0.7,
+    "feelsLikeC": -0.8,
     "humidity": 98,
-    "windKph": 2.6,
+    "windKph": 2.8,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-30T06:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T06:50:12.636+08:00",
+    "observedAt": "2026-12-30T07:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T07:00:09.888+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "冬季血压别降得太狠 脑梗复发或与“降过头”有关",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10756957.shtml",
+        "publishedAt": "2026-12-30T06:47:58.000+08:00"
+      },
       {
         "title": "中方在安理会强烈谴责美国军事打击古巴",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美国AI公司Anthropic遭全球开发者社区抵制",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
         "publishedAt": "2026-12-30T01:36:50.000+08:00"
-      },
-      {
-        "title": "隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
-        "publishedAt": "2026-12-30T01:27:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T06:50:03.417+08:00",
+    "fetchedAt": "2026-12-30T07:00:03.934+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T11:50:11.000+08:00"
+          "resetAt": "2026-12-30T12:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T06:50:07.900+08:00",
+      "fetchedAt": "2026-12-30T07:00:07.558+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T06:50:07.909+08:00",
+      "fetchedAt": "2026-12-30T07:00:07.563+08:00",
       "error": null
     }
   }
