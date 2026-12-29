@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T21:30:12.243+08:00",
+  "updatedAt": "2026-12-29T21:40:10.789+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-29T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T21:30:12.244+08:00",
+    "fetchedAt": "2026-12-29T21:40:10.789+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "近镜头·总书记的2026｜步履所至 牵挂绵长",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756874.shtml",
+        "publishedAt": "2026-12-29T21:33:13.000+08:00"
+      },
+      {
+        "title": "二〇二六，世界目光里的中国商业力量",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756891.shtml",
+        "publishedAt": "2026-12-29T21:32:55.000+08:00"
+      },
       {
         "title": "四川彭州：彭π旱雪中心迎来首批体验者",
         "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756878.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "元旦假期广州边检口岸预计出入境旅客约19万人次",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756890.shtml",
         "publishedAt": "2026-12-29T21:20:26.000+08:00"
-      },
-      {
-        "title": "人工智能时代如何阅读？“我喜欢你读书的样子” 科学文化演讲举办",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756889.shtml",
-        "publishedAt": "2026-12-29T21:19:48.000+08:00"
-      },
-      {
-        "title": "宁夏失业保险政策直达 稳住就业基本盘",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756888.shtml",
-        "publishedAt": "2026-12-29T21:19:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T21:30:03.079+08:00",
+    "fetchedAt": "2026-12-29T21:40:03.575+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T02:30:12.000+08:00"
+          "resetAt": "2026-12-30T02:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T21:30:09.891+08:00",
+      "fetchedAt": "2026-12-29T21:40:07.969+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T21:30:09.898+08:00",
+      "fetchedAt": "2026-12-29T21:40:07.976+08:00",
       "error": null
     }
   }
