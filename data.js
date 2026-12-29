@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T00:20:10.039+08:00",
+  "updatedAt": "2026-12-30T00:30:10.098+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 3.8,
-    "feelsLikeC": 1.3,
-    "humidity": 90,
-    "windKph": 5.2,
+    "tempC": 3.7,
+    "feelsLikeC": 1.2,
+    "humidity": 91,
+    "windKph": 5.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T00:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T00:20:10.039+08:00",
+    "observedAt": "2026-12-30T00:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T00:30:10.098+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "企业利润增长14.8%，电子行业利润翻番",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+        "publishedAt": "2026-12-30T00:26:22.000+08:00"
+      },
+      {
+        "title": "今年这些民生政策直达家门口 呵护“一老一小”更暖心",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756946.shtml",
+        "publishedAt": "2026-12-30T00:23:02.000+08:00"
+      },
+      {
+        "title": "风好正扬帆——2026年澳门“三五”开局年终观察",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10756945.shtml",
+        "publishedAt": "2026-12-30T00:16:59.000+08:00"
+      },
       {
         "title": "普京与古巴国家主席通话",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756944.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "述评：“同心共富路”是条什么“路”？",
         "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756943.shtml",
         "publishedAt": "2026-12-29T23:37:25.000+08:00"
-      },
-      {
-        "title": "江西企业家畅谈社会责任：以实干护民生 以责任促发展",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756942.shtml",
-        "publishedAt": "2026-12-29T23:35:05.000+08:00"
-      },
-      {
-        "title": "贵州“村字号”赛事搭台，非遗“唱”了什么戏？",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756941.shtml",
-        "publishedAt": "2026-12-29T23:32:37.000+08:00"
-      },
-      {
-        "title": "（经济观察）“运单”变“信用”，郑州外贸企业“有单不敢接”能否破局？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756940.shtml",
-        "publishedAt": "2026-12-29T23:31:35.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T00:20:03.939+08:00",
+    "fetchedAt": "2026-12-30T00:30:04.421+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T05:20:09.000+08:00"
+          "resetAt": "2026-12-30T05:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T00:20:09.029+08:00",
+      "fetchedAt": "2026-12-30T00:30:08.615+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T00:20:09.035+08:00",
+      "fetchedAt": "2026-12-30T00:30:08.620+08:00",
       "error": null
     }
   }
