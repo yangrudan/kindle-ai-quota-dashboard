@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T13:20:09.429+08:00",
+  "updatedAt": "2026-12-29T13:30:09.215+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.3,
-    "feelsLikeC": 8.8,
-    "humidity": 53,
-    "windKph": 4.7,
+    "tempC": 11.5,
+    "feelsLikeC": 9,
+    "humidity": 52,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-29T13:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T13:20:09.430+08:00",
+    "observedAt": "2026-12-29T13:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T13:30:09.215+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "人人都是营商环境",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756439.shtml",
+        "publishedAt": "2026-12-29T13:21:56.000+08:00"
+      },
+      {
+        "title": "【好评中国】调图启新程，摁下幸福“快进键”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756435.shtml",
+        "publishedAt": "2026-12-29T13:20:00.000+08:00"
+      },
+      {
+        "title": "新年临近 节令产品产销两旺",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756434.shtml",
+        "publishedAt": "2026-12-29T13:18:32.000+08:00"
+      },
+      {
+        "title": "漫“说”2026 新规护航美好生活",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756430.shtml",
+        "publishedAt": "2026-12-29T13:17:12.000+08:00"
+      },
+      {
         "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
         "publishedAt": "2026-12-29T13:13:50.000+08:00"
-      },
-      {
-        "title": "汇丰报告：全球经济增长动能有望逐步拓宽",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756508.shtml",
-        "publishedAt": "2026-12-29T13:11:27.000+08:00"
-      },
-      {
-        "title": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756479.shtml",
-        "publishedAt": "2026-12-29T13:09:43.000+08:00"
-      },
-      {
-        "title": "卫星图像显示古巴遭遇美军袭击前后的景象",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215152.shtml",
-        "publishedAt": "2026-12-29T13:00:43.000+08:00"
-      },
-      {
-        "title": "中国财长：要解决钱从哪里来、钱该怎么用的问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756505.shtml",
-        "publishedAt": "2026-12-29T12:57:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T13:20:03.953+08:00",
+    "fetchedAt": "2026-12-29T13:30:03.277+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T13:20:08.341+08:00",
+      "fetchedAt": "2026-12-29T13:30:07.837+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T13:20:08.348+08:00",
+      "fetchedAt": "2026-12-29T13:30:07.842+08:00",
       "error": null
     }
   }
