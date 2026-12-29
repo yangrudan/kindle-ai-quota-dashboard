@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T08:20:09.346+08:00",
+  "updatedAt": "2026-12-29T08:30:08.539+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.5,
-    "feelsLikeC": -1.3,
-    "humidity": 81,
-    "windKph": 3.4,
+    "tempC": 2.5,
+    "feelsLikeC": -0.2,
+    "humidity": 78,
+    "windKph": 3.1,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-29T08:15:00.000+08:00",
-    "fetchedAt": "2026-12-29T08:20:09.346+08:00",
+    "observedAt": "2026-12-29T08:30:00.000+08:00",
+    "fetchedAt": "2026-12-29T08:30:08.539+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756361.shtml",
+        "publishedAt": "2026-12-29T08:20:01.000+08:00"
+      },
+      {
+        "title": "美国对古巴动武引发国内反弹！国会民主党人喊话：明年第一件事就是弹劾总统",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756360.shtml",
+        "publishedAt": "2026-12-29T08:19:01.000+08:00"
+      },
+      {
+        "title": "特朗普回怼马克龙：少管古巴，先管好法国！",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756359.shtml",
+        "publishedAt": "2026-12-29T08:16:35.000+08:00"
+      },
       {
         "title": "“过山车”行情放缓 机构看多2027年金价走势",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756358.shtml",
@@ -28,24 +43,9 @@
         "title": "从“人找车”到“车找人”：城际客运靠什么重聚客流",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756356.shtml",
         "publishedAt": "2026-12-29T08:02:04.000+08:00"
-      },
-      {
-        "title": "古巴领导人参加游行抗议美国军事袭击",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215132.shtml",
-        "publishedAt": "2026-12-29T08:01:07.000+08:00"
-      },
-      {
-        "title": "别点！这种类型的“年度报告”，可能有风险",
-        "url": "https://www.chinanews.com.cn/life/2026/12-29/10756354.shtml",
-        "publishedAt": "2026-12-29T07:52:01.000+08:00"
-      },
-      {
-        "title": "今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756353.shtml",
-        "publishedAt": "2026-12-29T07:48:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T08:20:02.998+08:00",
+    "fetchedAt": "2026-12-29T08:30:03.397+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T13:20:09.000+08:00"
+          "resetAt": "2026-12-29T13:30:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T08:20:09.000+08:00"
+          "resetAt": "2027-01-05T08:30:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T08:20:07.840+08:00",
+      "fetchedAt": "2026-12-29T08:30:07.491+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T08:20:07.845+08:00",
+      "fetchedAt": "2026-12-29T08:30:07.498+08:00",
       "error": null
     }
   }
