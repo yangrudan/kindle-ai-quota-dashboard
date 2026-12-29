@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T21:40:10.789+08:00",
+  "updatedAt": "2026-12-29T21:50:08.943+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.7,
+    "tempC": 4.6,
     "feelsLikeC": 1.5,
-    "humidity": 79,
-    "windKph": 8.8,
+    "humidity": 81,
+    "windKph": 8.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-29T21:40:10.789+08:00",
+    "observedAt": "2026-12-29T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-29T21:50:08.943+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "近镜头·总书记的2026｜步履所至 牵挂绵长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756874.shtml",
-        "publishedAt": "2026-12-29T21:33:13.000+08:00"
+        "title": "认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756899.shtml",
+        "publishedAt": "2026-12-29T21:46:10.000+08:00"
       },
       {
-        "title": "二〇二六，世界目光里的中国商业力量",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756891.shtml",
-        "publishedAt": "2026-12-29T21:32:55.000+08:00"
+        "title": "中国科研团队提取出高纯镭-226 为抗癌核药提供关键原料",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756895.shtml",
+        "publishedAt": "2026-12-29T21:46:06.000+08:00"
       },
       {
-        "title": "四川彭州：彭π旱雪中心迎来首批体验者",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756878.shtml",
-        "publishedAt": "2026-12-29T21:24:31.000+08:00"
+        "title": "香港将简化申请营办低轨卫星牌照审批 支持太空经济发展",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-29/10756897.shtml",
+        "publishedAt": "2026-12-29T21:45:46.000+08:00"
       },
       {
-        "title": "探访海南新盈红树林国家湿地公园：独特热带滨海风光",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-29/10756886.shtml",
-        "publishedAt": "2026-12-29T21:23:08.000+08:00"
+        "title": "香港试飞2吨级非传统航空器 布局低空跨境物流",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-29/10756896.shtml",
+        "publishedAt": "2026-12-29T21:45:10.000+08:00"
       },
       {
-        "title": "元旦假期广州边检口岸预计出入境旅客约19万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756890.shtml",
-        "publishedAt": "2026-12-29T21:20:26.000+08:00"
+        "title": "2026年广东游戏营收首破3000亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756894.shtml",
+        "publishedAt": "2026-12-29T21:43:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T21:40:03.575+08:00",
+    "fetchedAt": "2026-12-29T21:50:03.207+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T02:40:10.000+08:00"
+          "resetAt": "2026-12-30T02:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T21:40:07.969+08:00",
+      "fetchedAt": "2026-12-29T21:50:07.549+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T21:40:07.976+08:00",
+      "fetchedAt": "2026-12-29T21:50:07.554+08:00",
       "error": null
     }
   }
