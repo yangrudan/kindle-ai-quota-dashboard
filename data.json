@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T20:50:10.554+08:00",
+  "updatedAt": "2026-12-29T21:00:07.716+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.2,
+    "tempC": 5.1,
     "feelsLikeC": 1.9,
-    "humidity": 76,
-    "windKph": 9.6,
+    "humidity": 78,
+    "windKph": 9.4,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T20:50:10.554+08:00",
+    "observedAt": "2026-12-29T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T21:00:07.716+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2027年中国“两新”政策“上新” 突出精准化精细化要求",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
-        "publishedAt": "2026-12-29T20:45:08.000+08:00"
+        "title": "中哈合建哈萨克斯坦最大光储项目举行并网仪式",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml",
+        "publishedAt": "2026-12-29T20:50:12.000+08:00"
       },
       {
-        "title": "中央广播电视总台《2027年春节联欢晚会》四地分会场发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756847.shtml",
-        "publishedAt": "2026-12-29T20:44:52.000+08:00"
+        "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756837.shtml",
+        "publishedAt": "2026-12-29T20:49:38.000+08:00"
       },
       {
-        "title": "中国软件强认证纳入国际标准 原创密码成果破解全球身份认证困局",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756845.shtml",
-        "publishedAt": "2026-12-29T20:44:44.000+08:00"
+        "title": "“人生的赛道不止一条”：6位世赛获奖选手共话技能成才",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756858.shtml",
+        "publishedAt": "2026-12-29T20:48:40.000+08:00"
       },
       {
-        "title": "西安市港澳台侨人士及归国留学人员迎新年联谊会举行",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756863.shtml",
-        "publishedAt": "2026-12-29T20:44:22.000+08:00"
+        "title": "台湾歌手吴克群再赴贵阳卖菜：村民把他当自家人",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-29/10756854.shtml",
+        "publishedAt": "2026-12-29T20:48:36.000+08:00"
       },
       {
-        "title": "四川等九省市消协组织联手追责“友米淘”刷单炒信",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756836.shtml",
-        "publishedAt": "2026-12-29T20:43:58.000+08:00"
+        "title": "国务院报告：2025年全国公立医院卫生人员总数达717万人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756849.shtml",
+        "publishedAt": "2026-12-29T20:45:40.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T20:50:03.044+08:00",
+    "fetchedAt": "2026-12-29T21:00:03.276+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T01:50:10.000+08:00"
+          "resetAt": "2026-12-30T02:00:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T20:50:08.908+08:00",
+      "fetchedAt": "2026-12-29T21:00:06.614+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T20:50:08.917+08:00",
+      "fetchedAt": "2026-12-29T21:00:06.619+08:00",
       "error": null
     }
   }
