@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T07:50:10.227+08:00",
+  "updatedAt": "2026-12-29T08:00:09.121+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.1,
-    "feelsLikeC": -2.8,
-    "humidity": 85,
-    "windKph": 3.2,
+    "tempC": 0.7,
+    "feelsLikeC": -2.2,
+    "humidity": 84,
+    "windKph": 3.4,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-29T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-29T07:50:10.228+08:00",
+    "observedAt": "2026-12-29T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-29T08:00:09.122+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "别点！这种类型的“年度报告”，可能有风险",
+        "url": "https://www.chinanews.com.cn/life/2026/12-29/10756354.shtml",
+        "publishedAt": "2026-12-29T07:52:01.000+08:00"
+      },
+      {
+        "title": "今天北京晴最高气温6℃ 明后天冷空气来袭或重启全天冰冻模式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756353.shtml",
+        "publishedAt": "2026-12-29T07:48:23.000+08:00"
+      },
       {
         "title": "一颗“小豆子”，凭啥硬控年轻人",
         "url": "https://www.chinanews.com.cn/cul/2026/12-29/10756352.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
         "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
         "publishedAt": "2026-12-29T07:33:56.000+08:00"
-      },
-      {
-        "title": "“十五五”期间我国汽车行业将制修订超1000项标准",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756349.shtml",
-        "publishedAt": "2026-12-29T07:30:32.000+08:00"
-      },
-      {
-        "title": "零下20℃也能吃上鲜 解锁冬日餐桌“新鲜密码”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756348.shtml",
-        "publishedAt": "2026-12-29T07:28:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T07:50:03.048+08:00",
+    "fetchedAt": "2026-12-29T08:00:03.384+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T12:50:09.000+08:00"
+          "resetAt": "2026-12-29T13:00:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T07:50:09.000+08:00"
+          "resetAt": "2027-01-05T08:00:08.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T07:50:08.903+08:00",
+      "fetchedAt": "2026-12-29T08:00:06.909+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T07:50:08.906+08:00",
+      "fetchedAt": "2026-12-29T08:00:06.916+08:00",
       "error": null
     }
   }
