@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T18:10:09.360+08:00",
+  "updatedAt": "2026-12-29T18:20:08.990+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 3.4,
-    "humidity": 56,
+    "tempC": 6.7,
+    "feelsLikeC": 3,
+    "humidity": 58,
     "windKph": 9.6,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T18:10:09.360+08:00",
+    "observedAt": "2026-12-29T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T18:20:08.990+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中央军委表彰全军军事训练先进单位和先进个人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756756.shtml",
+        "publishedAt": "2026-12-29T18:14:41.000+08:00"
+      },
       {
         "title": "阁僚年末辞职，日本在野党痛批高市责任重大：大错特错",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756665.shtml",
@@ -38,14 +43,9 @@
         "title": "“武力胁迫”打不垮古巴，国际谴责、民众抗议、国会制衡在即，特朗普政府又尴尬了？",
         "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756754.shtml",
         "publishedAt": "2026-12-29T17:58:34.000+08:00"
-      },
-      {
-        "title": "中国古代丝织品特展吸引观众参观",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215188.shtml",
-        "publishedAt": "2026-12-29T17:56:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T18:10:03.293+08:00",
+    "fetchedAt": "2026-12-29T18:20:03.322+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T18:10:07.388+08:00",
+      "fetchedAt": "2026-12-29T18:20:07.886+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T18:10:07.396+08:00",
+      "fetchedAt": "2026-12-29T18:20:07.889+08:00",
       "error": null
     }
   }
