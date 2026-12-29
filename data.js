@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-29T22:10:09.179+08:00",
+  "updatedAt": "2026-12-29T22:20:09.363+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.5,
+    "tempC": 4.4,
     "feelsLikeC": 1.5,
-    "humidity": 82,
-    "windKph": 7.7,
+    "humidity": 84,
+    "windKph": 7.3,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-29T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T22:10:09.179+08:00",
+    "observedAt": "2026-12-29T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-29T22:20:09.363+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "那拉提雪场开板！新疆冰雪产业深度融合 迸发新活力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756914.shtml",
+        "publishedAt": "2026-12-29T22:10:33.000+08:00"
+      },
+      {
+        "title": "欢迎来中餐馆｜中国味道 融入各国民众烟火日常",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756913.shtml",
+        "publishedAt": "2026-12-29T22:07:19.000+08:00"
+      },
+      {
+        "title": "联合国官员：这些新指数可见证中国绿色发展新进阶",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756911.shtml",
+        "publishedAt": "2026-12-29T22:04:17.000+08:00"
+      },
       {
         "title": "外交部介绍澜沧江－湄公河合作第五次领导人会议相关情况",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756907.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中方谴责美国对古巴发动打击 专家：中国站在公平正义一边",
         "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756900.shtml",
         "publishedAt": "2026-12-29T21:50:14.000+08:00"
-      },
-      {
-        "title": "一“卖”一“买”，读懂中国外贸的两个超级角色",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756903.shtml",
-        "publishedAt": "2026-12-29T21:49:56.000+08:00"
-      },
-      {
-        "title": "大国外交2026｜大国关系",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756873.shtml",
-        "publishedAt": "2026-12-29T21:48:18.000+08:00"
-      },
-      {
-        "title": "认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-29/10756899.shtml",
-        "publishedAt": "2026-12-29T21:46:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T22:10:03.718+08:00",
+    "fetchedAt": "2026-12-29T22:20:03.361+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T03:10:09.000+08:00"
+          "resetAt": "2026-12-30T03:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T22:10:07.879+08:00",
+      "fetchedAt": "2026-12-29T22:20:08.051+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T22:10:07.888+08:00",
+      "fetchedAt": "2026-12-29T22:20:08.060+08:00",
       "error": null
     }
   }
