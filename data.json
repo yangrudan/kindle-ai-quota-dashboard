@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:00:09.455+08:00",
+  "updatedAt": "2026-12-29T09:10:16.007+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": 4.3,
     "feelsLikeC": 1.8,
     "humidity": 73,
-    "windKph": 2.4,
+    "windKph": 2.3,
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-29T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-29T09:00:09.455+08:00",
+    "fetchedAt": "2026-12-29T09:10:16.007+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "CBA常规赛：北京控股队战胜广东东阳光队",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-29/1215137.shtml",
+        "publishedAt": "2026-12-29T09:02:19.000+08:00"
+      },
+      {
+        "title": "这一年，人工智能“走”到哪了",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756372.shtml",
+        "publishedAt": "2026-12-29T09:00:11.000+08:00"
+      },
       {
         "title": "小伤口也会感染破伤风？这些处理细节别忽视",
         "url": "https://www.chinanews.com.cn/jk/2026/12-29/10756368.shtml",
@@ -33,19 +43,9 @@
         "title": "中东部将先回暖后迎寒潮 明天南北方多地迎雨雪天气",
         "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756364.shtml",
         "publishedAt": "2026-12-29T08:40:40.000+08:00"
-      },
-      {
-        "title": "雷挺婕获得2026女子快棋世界冠军",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-29/10756363.shtml",
-        "publishedAt": "2026-12-29T08:35:26.000+08:00"
-      },
-      {
-        "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756357.shtml",
-        "publishedAt": "2026-12-29T08:29:48.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-29T09:00:03.885+08:00",
+    "fetchedAt": "2026-12-29T09:10:04.216+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T14:00:09.000+08:00"
+          "resetAt": "2026-12-29T14:10:15.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T09:00:09.000+08:00"
+          "resetAt": "2027-01-05T09:10:15.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T09:00:08.204+08:00",
+      "fetchedAt": "2026-12-29T09:10:11.341+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-29T09:00:08.213+08:00",
+      "fetchedAt": "2026-12-29T09:10:11.346+08:00",
       "error": null
     }
   }
