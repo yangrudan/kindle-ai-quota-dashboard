@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:00:09.334+08:00",
+  "updatedAt": "2026-12-30T13:10:09.128+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-30T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T13:00:09.334+08:00",
+    "fetchedAt": "2026-12-30T13:10:09.128+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国气象局：2025年二氧化碳年平均近地面浓度年增量明显回落",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757144.shtml",
-        "publishedAt": "2026-12-30T12:55:47.000+08:00"
+        "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757181.shtml",
+        "publishedAt": "2026-12-30T13:07:22.000+08:00"
       },
       {
-        "title": "金正恩称对美强硬基调未变 强烈谴责美军事攻击古巴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757178.shtml",
-        "publishedAt": "2026-12-30T12:53:13.000+08:00"
+        "title": "香江观澜：从实验室到产业场，香港创科蓄势新程",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757174.shtml",
+        "publishedAt": "2026-12-30T13:07:06.000+08:00"
       },
       {
-        "title": "比利时警方新年前夕挫败枪击及爆炸图谋 逮捕未成年人等嫌犯",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757169.shtml",
-        "publishedAt": "2026-12-30T12:52:39.000+08:00"
+        "title": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757172.shtml",
+        "publishedAt": "2026-12-30T13:05:58.000+08:00"
       },
       {
-        "title": "中国气象局：明年1月将有6次冷空气过程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757130.shtml",
-        "publishedAt": "2026-12-30T12:52:37.000+08:00"
+        "title": "中国气象局发布多项气象智库成果",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757163.shtml",
+        "publishedAt": "2026-12-30T13:05:12.000+08:00"
       },
       {
-        "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
-        "publishedAt": "2026-12-30T12:52:23.000+08:00"
+        "title": "项飙：不给鸡汤，给鸡肉",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757179.shtml",
+        "publishedAt": "2026-12-30T12:58:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T13:00:03.856+08:00",
+    "fetchedAt": "2026-12-30T13:10:02.823+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:00:07.918+08:00",
+      "fetchedAt": "2026-12-30T13:10:07.681+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T13:00:07.932+08:00",
+      "fetchedAt": "2026-12-30T13:10:07.685+08:00",
       "error": null
     }
   }
