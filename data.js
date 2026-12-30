@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T17:40:11.217+08:00",
+  "updatedAt": "2026-12-30T17:50:12.358+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 11.5,
-    "feelsLikeC": 10.2,
-    "humidity": 80,
+    "tempC": 11.1,
+    "feelsLikeC": 9.8,
+    "humidity": 81,
     "windKph": 5.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T17:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T17:40:11.217+08:00",
+    "observedAt": "2026-12-30T17:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T17:50:12.359+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "广东省能源集团原纪委书记李辉被开除党籍和公职",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757409.shtml",
+        "publishedAt": "2026-12-30T17:36:17.000+08:00"
+      },
+      {
+        "title": "新疆“90后”新农人在戈壁滩上种出“科技菜”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757407.shtml",
+        "publishedAt": "2026-12-30T17:35:23.000+08:00"
+      },
+      {
+        "title": "中电联第八次会员代表大会召开 张智刚当选新一届理事会理事长",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757403.shtml",
+        "publishedAt": "2026-12-30T17:34:47.000+08:00"
+      },
+      {
+        "title": "民建会员杨成长：于市井深处观大势 以专业履职献良策",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757400.shtml",
+        "publishedAt": "2026-12-30T17:34:35.000+08:00"
+      },
+      {
         "title": "中国环境记协主席：环境新闻是绿色转型重要推动力量",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757397.shtml",
         "publishedAt": "2026-12-30T17:34:03.000+08:00"
-      },
-      {
-        "title": "云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757406.shtml",
-        "publishedAt": "2026-12-30T17:32:46.000+08:00"
-      },
-      {
-        "title": "中国提出到2030年抽水蓄能装机规模达1.6亿千瓦左右",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757399.shtml",
-        "publishedAt": "2026-12-30T17:32:46.000+08:00"
-      },
-      {
-        "title": "新疆文物修复师：希望能带动更多年轻人愿意参与这个行业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757408.shtml",
-        "publishedAt": "2026-12-30T17:32:18.000+08:00"
-      },
-      {
-        "title": "嘉禾大地，“共富之花”何以遍及城乡？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757396.shtml",
-        "publishedAt": "2026-12-30T17:31:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T17:40:04.308+08:00",
+    "fetchedAt": "2026-12-30T17:50:03.717+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T17:40:08.549+08:00",
+      "fetchedAt": "2026-12-30T17:50:08.981+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T17:40:08.559+08:00",
+      "fetchedAt": "2026-12-30T17:50:08.985+08:00",
       "error": null
     }
   }
