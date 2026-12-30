@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T18:50:10.538+08:00",
+  "updatedAt": "2026-12-30T19:00:11.161+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.3,
-    "feelsLikeC": 9.2,
+    "tempC": 10.2,
+    "feelsLikeC": 9.1,
     "humidity": 83,
-    "windKph": 3.2,
+    "windKph": 2.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T18:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T18:50:10.538+08:00",
+    "observedAt": "2026-12-30T19:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T19:00:11.162+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "上海虹桥机场启用“浦东机场值机中心” 实现双向跨场值机",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757439.shtml",
+        "publishedAt": "2026-12-30T18:48:45.000+08:00"
+      },
+      {
+        "title": "国家呼吸区域医疗中心落地哈尔滨 筑起“家门口”的呼吸健康屏障",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757435.shtml",
+        "publishedAt": "2026-12-30T18:44:57.000+08:00"
+      },
       {
         "title": "2026，世界从中国“空箱而来，满载而归”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757434.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“雪漂”来了！年轻人正扎堆前往阿勒泰",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757436.shtml",
         "publishedAt": "2026-12-30T18:35:52.000+08:00"
-      },
-      {
-        "title": "吴克群协助护送抗日老兵骨灰返乡遭嘲讽 国台办回应",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757428.shtml",
-        "publishedAt": "2026-12-30T18:32:28.000+08:00"
-      },
-      {
-        "title": "第19届全国3D大赛多元探索 展现数智时代创新成果",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757431.shtml",
-        "publishedAt": "2026-12-30T18:21:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T18:50:03.798+08:00",
+    "fetchedAt": "2026-12-30T19:00:03.030+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T18:50:09.177+08:00",
+      "fetchedAt": "2026-12-30T19:00:09.590+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T18:50:09.182+08:00",
+      "fetchedAt": "2026-12-30T19:00:09.599+08:00",
       "error": null
     }
   }
