@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T10:20:08.299+08:00",
+  "updatedAt": "2026-12-30T10:30:09.194+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.5,
-    "feelsLikeC": 6.9,
-    "humidity": 72,
+    "tempC": 9.1,
+    "feelsLikeC": 7.5,
+    "humidity": 70,
     "windKph": 0.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-30T10:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T10:20:08.300+08:00",
+    "observedAt": "2026-12-30T10:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T10:30:09.194+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“直播陪跑”未达预期效果，能否主张退费？法院判了",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757049.shtml",
-        "publishedAt": "2026-12-30T10:11:55.000+08:00"
+        "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757059.shtml",
+        "publishedAt": "2026-12-30T10:20:21.000+08:00"
       },
       {
-        "title": "入境游升温，“中国服务”开始赢得世界瞩目",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757045.shtml",
-        "publishedAt": "2026-12-30T10:11:43.000+08:00"
+        "title": "高质量中国制造让世界共享更多“红利”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757041.shtml",
+        "publishedAt": "2026-12-30T10:19:51.000+08:00"
       },
       {
-        "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml",
-        "publishedAt": "2026-12-30T10:11:03.000+08:00"
+        "title": "收获省钱与寻宝的双重快乐 二手消费融入年轻人日常",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757058.shtml",
+        "publishedAt": "2026-12-30T10:19:25.000+08:00"
       },
       {
-        "title": "民建大连市委会举办2026年度新会员培训班",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757044.shtml",
-        "publishedAt": "2026-12-30T10:10:35.000+08:00"
+        "title": "民进党当局歪曲抹黑“一国两制” 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757054.shtml",
+        "publishedAt": "2026-12-30T10:15:51.000+08:00"
       },
       {
-        "title": "国家主席习近平将发表二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757039.shtml",
-        "publishedAt": "2026-12-30T10:01:46.000+08:00"
+        "title": "科龙发布无音感磁悬浮技术，引领家用空调进入静音时代",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757048.shtml",
+        "publishedAt": "2026-12-30T10:14:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T10:20:03.360+08:00",
+    "fetchedAt": "2026-12-30T10:30:03.278+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T10:20:06.889+08:00",
+      "fetchedAt": "2026-12-30T10:30:08.138+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T10:20:06.897+08:00",
+      "fetchedAt": "2026-12-30T10:30:08.145+08:00",
       "error": null
     }
   }
