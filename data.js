@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T13:30:09.347+08:00",
+  "updatedAt": "2026-12-30T13:40:09.099+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T13:30:09.347+08:00",
+    "fetchedAt": "2026-12-30T13:40:09.099+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "纪录片丨《新疆之治》第四集《昆仑神话成真记》",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757180.shtml",
+        "publishedAt": "2026-12-30T13:31:49.000+08:00"
+      },
+      {
+        "title": "邕州海关2027年1月份“关领导接待日”公告",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757186.shtml",
+        "publishedAt": "2026-12-30T13:23:07.000+08:00"
+      },
       {
         "title": "（年终特稿）港澳2026：与国家同行，拓发展新页",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757176.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "台官员以“罄竹难书”夸耀政绩 国台办发言人：确实罄竹难书",
         "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757175.shtml",
         "publishedAt": "2026-12-30T13:07:50.000+08:00"
-      },
-      {
-        "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757181.shtml",
-        "publishedAt": "2026-12-30T13:07:22.000+08:00"
-      },
-      {
-        "title": "香江观澜：从实验室到产业场，香港创科蓄势新程",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757174.shtml",
-        "publishedAt": "2026-12-30T13:07:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T13:30:03.616+08:00",
+    "fetchedAt": "2026-12-30T13:40:03.745+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:30:07.858+08:00",
+      "fetchedAt": "2026-12-30T13:40:07.626+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T13:30:07.864+08:00",
+      "fetchedAt": "2026-12-30T13:40:07.634+08:00",
       "error": null
     }
   }
