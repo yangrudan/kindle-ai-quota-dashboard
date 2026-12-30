@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T10:30:09.194+08:00",
+  "updatedAt": "2026-12-30T10:40:07.855+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2026-12-30T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T10:30:09.194+08:00",
+    "fetchedAt": "2026-12-30T10:40:07.855+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国台办：大陆在台湾岛以东海域专项执法是正义之举",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757059.shtml",
-        "publishedAt": "2026-12-30T10:20:21.000+08:00"
+        "title": "从有房住到住好房，“好房子”激活消费新动能",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757046.shtml",
+        "publishedAt": "2026-12-30T10:34:14.000+08:00"
       },
       {
-        "title": "高质量中国制造让世界共享更多“红利”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757041.shtml",
-        "publishedAt": "2026-12-30T10:19:51.000+08:00"
+        "title": "出现这个情况，警惕阿尔茨海默病",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757074.shtml",
+        "publishedAt": "2026-12-30T10:33:46.000+08:00"
       },
       {
-        "title": "收获省钱与寻宝的双重快乐 二手消费融入年轻人日常",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757058.shtml",
-        "publishedAt": "2026-12-30T10:19:25.000+08:00"
+        "title": "国台办：民进党政客刻薄评论台湾同胞善举，毫无人性",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757071.shtml",
+        "publishedAt": "2026-12-30T10:32:08.000+08:00"
       },
       {
-        "title": "民进党当局歪曲抹黑“一国两制” 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757054.shtml",
-        "publishedAt": "2026-12-30T10:15:51.000+08:00"
+        "title": "国台办：民进党当局所作所为确实罄竹难书",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757070.shtml",
+        "publishedAt": "2026-12-30T10:30:54.000+08:00"
       },
       {
-        "title": "科龙发布无音感磁悬浮技术，引领家用空调进入静音时代",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757048.shtml",
-        "publishedAt": "2026-12-30T10:14:05.000+08:00"
+        "title": "民进党当局指责特朗普发表“错误言论” 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757069.shtml",
+        "publishedAt": "2026-12-30T10:30:10.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T10:30:03.278+08:00",
+    "fetchedAt": "2026-12-30T10:40:03.046+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 5,
+          "usedPct": 10,
           "resetAt": "2026-12-30T14:57:23.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T10:30:08.138+08:00",
+      "fetchedAt": "2026-12-30T10:40:06.686+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T10:30:08.145+08:00",
+      "fetchedAt": "2026-12-30T10:40:06.689+08:00",
       "error": null
     }
   }
