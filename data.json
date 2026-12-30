@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T06:40:09.310+08:00",
+  "updatedAt": "2026-12-31T06:50:08.667+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.8,
+    "tempC": 7.9,
     "feelsLikeC": 6.2,
-    "humidity": 90,
-    "windKph": 4.4,
+    "humidity": 89,
+    "windKph": 4.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T06:40:09.310+08:00",
+    "observedAt": "2026-12-31T06:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T06:50:08.667+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+        "publishedAt": "2026-12-31T06:44:00.000+08:00"
+      },
+      {
+        "title": "CBA常规赛：迪亚洛绝平三分球助山西加时赢下“卡位战”",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757625.shtml",
+        "publishedAt": "2026-12-31T06:43:22.000+08:00"
+      },
       {
         "title": "欧盟《反森林砍伐条例》正式实施",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
@@ -33,19 +43,9 @@
         "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
         "publishedAt": "2026-12-31T00:42:47.000+08:00"
-      },
-      {
-        "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
-        "publishedAt": "2026-12-31T00:09:11.000+08:00"
-      },
-      {
-        "title": "App生成个人年度报告会否泄露隐私？背后是怎样的互动策略？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757620.shtml",
-        "publishedAt": "2026-12-31T00:02:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T06:40:03.547+08:00",
+    "fetchedAt": "2026-12-31T06:50:03.316+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T11:40:09.000+08:00"
+          "resetAt": "2026-12-31T11:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T06:40:07.774+08:00",
+      "fetchedAt": "2026-12-31T06:50:07.644+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T06:40:07.779+08:00",
+      "fetchedAt": "2026-12-31T06:50:07.652+08:00",
       "error": null
     }
   }
