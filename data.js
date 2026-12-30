@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T19:40:08.034+08:00",
+  "updatedAt": "2026-12-30T19:50:09.647+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.9,
-    "feelsLikeC": 8.7,
-    "humidity": 83,
-    "windKph": 2.8,
+    "tempC": 9.7,
+    "feelsLikeC": 8.5,
+    "humidity": 84,
+    "windKph": 3.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T19:40:08.035+08:00",
+    "observedAt": "2026-12-30T19:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T19:50:09.648+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757474.shtml",
+        "publishedAt": "2026-12-30T19:40:16.000+08:00"
+      },
       {
         "title": "元旦假期上海口岸出入境客流预计达32.8万人次",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757460.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "云南跨境电力贸易规模稳居全国第一",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757454.shtml",
         "publishedAt": "2026-12-30T19:27:12.000+08:00"
-      },
-      {
-        "title": "西藏2026年落实水利投资91.5亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757453.shtml",
-        "publishedAt": "2026-12-30T19:27:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T19:40:02.960+08:00",
+    "fetchedAt": "2026-12-30T19:50:03.555+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T19:40:06.997+08:00",
+      "fetchedAt": "2026-12-30T19:50:07.707+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T19:40:07.006+08:00",
+      "fetchedAt": "2026-12-30T19:50:07.713+08:00",
       "error": null
     }
   }
