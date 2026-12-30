@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T17:00:08.834+08:00",
+  "updatedAt": "2026-12-30T17:10:10.479+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T17:00:08.834+08:00",
+    "fetchedAt": "2026-12-30T17:10:10.479+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全国总工会与“两高”发布典型案例强化劳动者权益保障",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757381.shtml",
-        "publishedAt": "2026-12-30T16:58:10.000+08:00"
+        "title": "视频大模型竞争升级谁是赢家",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757298.shtml",
+        "publishedAt": "2026-12-30T17:02:05.000+08:00"
       },
       {
-        "title": "“十五五”时期 河北公路通车里程将突破22.5万公里",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757380.shtml",
-        "publishedAt": "2026-12-30T16:58:02.000+08:00"
+        "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757395.shtml",
+        "publishedAt": "2026-12-30T17:01:37.000+08:00"
       },
       {
-        "title": "欢迎来中餐馆丨多国食客：“中国菜是最棒的美食”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757319.shtml",
-        "publishedAt": "2026-12-30T16:58:02.000+08:00"
+        "title": "宁夏出台规划构建现代化消防安全治理新格局",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757388.shtml",
+        "publishedAt": "2026-12-30T17:01:35.000+08:00"
       },
       {
-        "title": "广西梧州“一会两节”启幕 力推六堡茶与宝石产业链接东盟",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757379.shtml",
-        "publishedAt": "2026-12-30T16:57:30.000+08:00"
+        "title": "山西修订地名管理办法 深化地名文化保护",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757387.shtml",
+        "publishedAt": "2026-12-30T17:01:21.000+08:00"
       },
       {
-        "title": "宁夏将重点实施平安建设“五项工程”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757384.shtml",
-        "publishedAt": "2026-12-30T16:56:56.000+08:00"
+        "title": "芬兰总统：普京就俄导弹误入芬兰领空道歉，“这很罕见”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757394.shtml",
+        "publishedAt": "2026-12-30T17:01:14.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T17:00:03.308+08:00",
+    "fetchedAt": "2026-12-30T17:10:03.103+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T17:00:07.372+08:00",
+      "fetchedAt": "2026-12-30T17:10:09.429+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T17:00:07.377+08:00",
+      "fetchedAt": "2026-12-30T17:10:09.436+08:00",
       "error": null
     }
   }
