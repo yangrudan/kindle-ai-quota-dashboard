@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T12:00:10.271+08:00",
+  "updatedAt": "2026-12-30T12:10:10.782+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东南风",
     "place": "杭州",
     "observedAt": "2026-12-30T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T12:00:10.271+08:00",
+    "fetchedAt": "2026-12-30T12:10:10.782+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "法国一高速列车故障滞留导致铁路客运服务受影响",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757128.shtml",
-        "publishedAt": "2026-12-30T11:48:25.000+08:00"
+        "title": "山东民企踏浪“闯三关” 潮起处见儒商底色",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757156.shtml",
+        "publishedAt": "2026-12-30T12:04:56.000+08:00"
       },
       {
-        "title": "2026 不容易 了不起丨路在脚下 以后的路更宽了",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757068.shtml",
-        "publishedAt": "2026-12-30T11:48:11.000+08:00"
+        "title": "广西A超联赛架起中国—东盟数字桥 AI成果出海东盟",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757152.shtml",
+        "publishedAt": "2026-12-30T12:04:46.000+08:00"
       },
       {
-        "title": "《咸宁港总体规划（2035年）》获湖北省政府批复",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757139.shtml",
-        "publishedAt": "2026-12-30T11:44:55.000+08:00"
+        "title": "AI时代 影视创作者的“护城河”在哪里？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757151.shtml",
+        "publishedAt": "2026-12-30T12:02:08.000+08:00"
       },
       {
-        "title": "何以中国·纹样里的中国｜第八集：《纹连山河 多彩绘黔章》",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757096.shtml",
-        "publishedAt": "2026-12-30T11:44:45.000+08:00"
+        "title": "特朗普错失“大结果”，内塔尼亚胡有了新“退展”，黄仁勋打赢“复活赛”……2026国际面孔大盘点",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757148.shtml",
+        "publishedAt": "2026-12-30T11:59:41.000+08:00"
       },
       {
-        "title": "金观平：做强先进制造业这个骨干",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757067.shtml",
-        "publishedAt": "2026-12-30T11:43:33.000+08:00"
+        "title": "《中国年鉴》创刊45周年图片展暨宣介会在莫斯科举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757147.shtml",
+        "publishedAt": "2026-12-30T11:59:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T12:00:04.472+08:00",
+    "fetchedAt": "2026-12-30T12:10:03.686+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T12:00:08.384+08:00",
+      "fetchedAt": "2026-12-30T12:10:09.424+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T12:00:08.393+08:00",
+      "fetchedAt": "2026-12-30T12:10:09.429+08:00",
       "error": null
     }
   }
