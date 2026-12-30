@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T21:20:08.675+08:00",
+  "updatedAt": "2026-12-30T21:30:08.866+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 6.5,
-    "humidity": 87,
-    "windKph": 4.2,
-    "windDir": "北风",
+    "tempC": 7.9,
+    "feelsLikeC": 6.2,
+    "humidity": 88,
+    "windKph": 4.3,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T21:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T21:20:08.675+08:00",
+    "observedAt": "2026-12-30T21:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T21:30:08.867+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国经济圆桌会丨专家：明年财政政策既要加力又要提效",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757538.shtml",
-        "publishedAt": "2026-12-30T21:12:26.000+08:00"
+        "title": "杭州市属高校第七届科技成果推介会召开",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757542.shtml",
+        "publishedAt": "2026-12-30T21:24:31.000+08:00"
       },
       {
-        "title": "中国经济圆桌会丨专家：把超大规模市场潜力转化为发展势能",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757534.shtml",
-        "publishedAt": "2026-12-30T21:10:54.000+08:00"
+        "title": "天更蓝、水更清、土更净 河南制定“十五五”美丽目标",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757540.shtml",
+        "publishedAt": "2026-12-30T21:24:17.000+08:00"
       },
       {
-        "title": "在逐月抬升的数字里，看见中国科技加速度",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757528.shtml",
-        "publishedAt": "2026-12-30T21:09:24.000+08:00"
+        "title": "西藏琼结县实现自来水普及率100%",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757539.shtml",
+        "publishedAt": "2026-12-30T21:24:03.000+08:00"
       },
       {
-        "title": "12月30日新闻夜读",
-        "url": "https://www.chinanews.com.cn/iframe/2026/12-30/10757524.shtml",
-        "publishedAt": "2026-12-30T20:58:25.000+08:00"
+        "title": "天津北辰举办人才发展交流会 发布八条措施打造全链条人才生态",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757537.shtml",
+        "publishedAt": "2026-12-30T21:23:19.000+08:00"
       },
       {
-        "title": "报告认为，比利时智利联合申办《海洋生物多样性协定》秘书处与协定制度设计不相容",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757515.shtml",
-        "publishedAt": "2026-12-30T20:56:39.000+08:00"
+        "title": "南京上元门过江通道隧道段江南侧盾构始发",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757535.shtml",
+        "publishedAt": "2026-12-30T21:23:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T21:20:03.067+08:00",
+    "fetchedAt": "2026-12-30T21:30:03.543+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T02:20:08.000+08:00"
+          "resetAt": "2026-12-31T02:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:07.462+08:00",
+      "fetchedAt": "2026-12-30T21:30:07.624+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T21:20:07.471+08:00",
+      "fetchedAt": "2026-12-30T21:30:07.630+08:00",
       "error": null
     }
   }
