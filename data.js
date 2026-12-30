@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T23:20:08.120+08:00",
+  "updatedAt": "2026-12-30T23:30:08.368+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.5,
-    "feelsLikeC": 5.6,
+    "tempC": 7.6,
+    "feelsLikeC": 5.7,
     "humidity": 88,
-    "windKph": 5.5,
+    "windKph": 5.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T23:20:08.121+08:00",
+    "observedAt": "2026-12-30T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T23:30:08.368+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757611.shtml",
-        "publishedAt": "2026-12-30T23:12:28.000+08:00"
+        "title": "新年将至 多地年宵花热销 监管护航安心购",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
+        "publishedAt": "2026-12-30T23:21:56.000+08:00"
       },
       {
-        "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
-        "publishedAt": "2026-12-30T23:08:53.000+08:00"
+        "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+        "publishedAt": "2026-12-30T23:20:28.000+08:00"
       },
       {
-        "title": "数字之光，照亮“她”的共富路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757605.shtml",
-        "publishedAt": "2026-12-30T23:06:23.000+08:00"
+        "title": "潮起香江启新程——2026年香港书写由治及兴新答卷",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757615.shtml",
+        "publishedAt": "2026-12-30T23:18:26.000+08:00"
       },
       {
-        "title": "“祥羊呈彩”生肖贺岁版画暨名师作品展在北京启幕",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215277.shtml",
-        "publishedAt": "2026-12-30T23:06:20.000+08:00"
+        "title": "应对气候变化 中国以务实行动引领全球绿色转型发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml",
+        "publishedAt": "2026-12-30T23:15:32.000+08:00"
       },
       {
-        "title": "舟岱大桥通车五年：飞虹贯浙东 山海共富启新程",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757604.shtml",
-        "publishedAt": "2026-12-30T23:05:25.000+08:00"
+        "title": "景德镇宋元青白瓷展在北京开幕 431件（套）展品诠释“唯我青白”",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215281.shtml",
+        "publishedAt": "2026-12-30T23:15:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T23:20:02.853+08:00",
+    "fetchedAt": "2026-12-30T23:30:03.092+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T04:20:08.000+08:00"
+          "resetAt": "2026-12-31T04:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T23:20:07.086+08:00",
+      "fetchedAt": "2026-12-30T23:30:07.142+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T23:20:07.092+08:00",
+      "fetchedAt": "2026-12-30T23:30:07.147+08:00",
       "error": null
     }
   }
