@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T07:50:11.374+08:00",
+  "updatedAt": "2026-12-30T08:00:12.829+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.6,
-    "feelsLikeC": 0.2,
-    "humidity": 95,
-    "windKph": 3.9,
+    "tempC": 3.1,
+    "feelsLikeC": 0.7,
+    "humidity": 94,
+    "windKph": 4.1,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2026-12-30T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T07:50:11.374+08:00",
+    "observedAt": "2026-12-30T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T08:00:12.830+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756966.shtml",
-        "publishedAt": "2026-12-30T07:39:11.000+08:00"
+        "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756972.shtml",
+        "publishedAt": "2026-12-30T07:51:52.000+08:00"
       },
       {
-        "title": "香港飞鹅山塌坡夺命案，工人被活埋当场死亡，17人被捕",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10756965.shtml",
-        "publishedAt": "2026-12-30T07:38:15.000+08:00"
+        "title": "元旦要冻透，雨雪冻雨冰粒落区看这里→",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml",
+        "publishedAt": "2026-12-30T07:47:56.000+08:00"
       },
       {
-        "title": "2027年“国补”政策来了！买哪些消费品有补贴？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756964.shtml",
-        "publishedAt": "2026-12-30T07:34:27.000+08:00"
+        "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml",
+        "publishedAt": "2026-12-30T07:47:28.000+08:00"
       },
       {
-        "title": "联合国安理会举行古巴局势紧急公开会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215207.shtml",
-        "publishedAt": "2026-12-30T07:30:16.000+08:00"
+        "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
+        "publishedAt": "2026-12-30T07:46:24.000+08:00"
       },
       {
-        "title": "2026年度字词 为何指向“人工智能”？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756962.shtml",
-        "publishedAt": "2026-12-30T07:29:41.000+08:00"
+        "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
+        "publishedAt": "2026-12-30T07:43:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T07:50:03.350+08:00",
+    "fetchedAt": "2026-12-30T08:00:03.736+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T12:50:11.000+08:00"
+          "resetAt": "2026-12-30T13:00:12.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T07:50:10.060+08:00",
+      "fetchedAt": "2026-12-30T08:00:10.813+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T07:50:10.064+08:00",
+      "fetchedAt": "2026-12-30T08:00:10.822+08:00",
       "error": null
     }
   }
