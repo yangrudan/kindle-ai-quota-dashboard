@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T16:40:09.151+08:00",
+  "updatedAt": "2026-12-30T16:50:15.058+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.2,
-    "feelsLikeC": 12,
-    "humidity": 72,
-    "windKph": 4.7,
+    "tempC": 12.7,
+    "feelsLikeC": 11.5,
+    "humidity": 75,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T16:40:09.152+08:00",
+    "observedAt": "2026-12-30T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T16:50:15.058+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "土防长告知美防长：俄制S-400防空系统已被运出土耳其",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757366.shtml",
-        "publishedAt": "2026-12-30T16:35:47.000+08:00"
+        "title": "克罗地亚总理称赞中企是可靠合作伙伴",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757292.shtml",
+        "publishedAt": "2026-12-30T16:46:54.000+08:00"
       },
       {
-        "title": "【好评中国】我们的2026|科技向上向善，生活向新向好",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757252.shtml",
-        "publishedAt": "2026-12-30T16:34:23.000+08:00"
+        "title": "2026 不容易 了不起丨养老新赛道 青春大有可为",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757293.shtml",
+        "publishedAt": "2026-12-30T16:45:31.000+08:00"
       },
       {
-        "title": "国家卫生健康委：全国能够提供儿科诊疗服务的基层机构占比超95%",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757343.shtml",
-        "publishedAt": "2026-12-30T16:32:59.000+08:00"
+        "title": "中国展现出宝贵的稳定性与务实感",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757287.shtml",
+        "publishedAt": "2026-12-30T16:44:31.000+08:00"
       },
       {
-        "title": "理响中国·一笔一画｜算好“三本账”，激活文艺创新创造澎湃动能",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757250.shtml",
-        "publishedAt": "2026-12-30T16:28:14.000+08:00"
+        "title": "光影迎新春！2026贺岁档2027元旦档电影片单发布",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757274.shtml",
+        "publishedAt": "2026-12-30T16:41:45.000+08:00"
       },
       {
-        "title": "文旅新探｜2026新探：山河有信，阅见中国",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757246.shtml",
-        "publishedAt": "2026-12-30T16:26:30.000+08:00"
+        "title": "浙江：互助性养老探索照见共同富裕“温度”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757367.shtml",
+        "publishedAt": "2026-12-30T16:40:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T16:40:03.765+08:00",
+    "fetchedAt": "2026-12-30T16:50:03.414+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:40:08.012+08:00",
+      "fetchedAt": "2026-12-30T16:50:13.011+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T16:40:08.020+08:00",
+      "fetchedAt": "2026-12-30T16:50:13.018+08:00",
       "error": null
     }
   }
