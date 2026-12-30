@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T07:00:08.849+08:00",
+  "updatedAt": "2026-12-31T07:10:10.938+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-31T07:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T07:00:08.850+08:00",
+    "fetchedAt": "2026-12-31T07:10:10.939+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "12月31日新闻早报",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10757631.shtml",
+        "publishedAt": "2026-12-31T07:04:45.000+08:00"
+      },
+      {
+        "title": "金正恩：2027年要更加重视发展同中国的关系",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+        "publishedAt": "2026-12-31T07:00:15.000+08:00"
+      },
       {
         "title": "事关收入，今天截止！个税专项附加扣除热点问题一文看懂",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757629.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
         "publishedAt": "2026-12-31T06:44:00.000+08:00"
-      },
-      {
-        "title": "CBA常规赛：迪亚洛绝平三分球助山西加时赢下“卡位战”",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757625.shtml",
-        "publishedAt": "2026-12-31T06:43:22.000+08:00"
-      },
-      {
-        "title": "欧盟《反森林砍伐条例》正式实施",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
-        "publishedAt": "2026-12-31T06:33:22.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T07:00:02.767+08:00",
+    "fetchedAt": "2026-12-31T07:10:03.663+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T12:00:08.000+08:00"
+          "resetAt": "2026-12-31T12:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T07:00:07.430+08:00",
+      "fetchedAt": "2026-12-31T07:10:08.190+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T07:00:07.437+08:00",
+      "fetchedAt": "2026-12-31T07:10:08.195+08:00",
       "error": null
     }
   }
