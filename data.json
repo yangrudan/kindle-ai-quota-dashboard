@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:30:09.086+08:00",
+  "updatedAt": "2026-12-30T12:40:08.910+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "东风",
     "place": "杭州",
     "observedAt": "2026-12-30T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T12:30:09.086+08:00",
+    "fetchedAt": "2026-12-30T12:40:08.910+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "日本4445种食品饮料计划涨价 物价走高引发民众对高市不满",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757167.shtml",
+        "publishedAt": "2026-12-30T12:32:24.000+08:00"
+      },
       {
         "title": "公安锅盔师：一炉酥香飞楚地 万家烟火系营生",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757166.shtml",
@@ -38,14 +43,9 @@
         "title": "乐启新程 2027辽宁省新年音乐会在沈阳上演",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757162.shtml",
         "publishedAt": "2026-12-30T12:12:00.000+08:00"
-      },
-      {
-        "title": "福建泉州：游客沉浸式体验闽南文化",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757131.shtml",
-        "publishedAt": "2026-12-30T12:11:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T12:30:02.946+08:00",
+    "fetchedAt": "2026-12-30T12:40:03.403+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:07.622+08:00",
+      "fetchedAt": "2026-12-30T12:40:07.678+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T12:30:07.630+08:00",
+      "fetchedAt": "2026-12-30T12:40:07.686+08:00",
       "error": null
     }
   }
