@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:30:13.341+08:00",
+  "updatedAt": "2026-12-30T14:40:09.393+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T14:30:13.341+08:00",
+    "fetchedAt": "2026-12-30T14:40:09.393+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国地震科学实验场红河断裂科学钻探工程主孔顺利钻达3000米",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757222.shtml",
-        "publishedAt": "2026-12-30T14:19:04.000+08:00"
+        "title": "武汉沉湖湿地：十万飞羽至 人鸟两相安",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
+        "publishedAt": "2026-12-30T14:34:03.000+08:00"
       },
       {
-        "title": "日本青森县突发4.9级地震 多地有震感",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757221.shtml",
-        "publishedAt": "2026-12-30T14:14:42.000+08:00"
+        "title": "助企纾困聚力共富 杭州市工商联多维度促进“两个健康”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757227.shtml",
+        "publishedAt": "2026-12-30T14:33:25.000+08:00"
       },
       {
-        "title": "福建泉州：科研院所市场化产业化改革焕发新活力",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757216.shtml",
-        "publishedAt": "2026-12-30T14:14:26.000+08:00"
+        "title": "直播间悲惨故事可能是剧本！“卖惨式”直播带货套路曝光",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757230.shtml",
+        "publishedAt": "2026-12-30T14:32:19.000+08:00"
       },
       {
-        "title": "报告：“十四五”时期中国卫生健康资金投入力度持续加大",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757219.shtml",
-        "publishedAt": "2026-12-30T14:12:38.000+08:00"
+        "title": "SpaceX拟部署605颗卫星打造“月链”地月通信网络，马斯克发声",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757228.shtml",
+        "publishedAt": "2026-12-30T14:27:39.000+08:00"
       },
       {
-        "title": "（年终特稿）天津成工业机器人“练兵场” “上岗”全球工厂",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757213.shtml",
-        "publishedAt": "2026-12-30T14:07:50.000+08:00"
+        "title": "民革河北中山书画院召开2027年度工作谋划座谈会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757225.shtml",
+        "publishedAt": "2026-12-30T14:26:39.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T14:30:04.806+08:00",
+    "fetchedAt": "2026-12-30T14:40:03.166+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T14:30:09.960+08:00",
+      "fetchedAt": "2026-12-30T14:40:07.591+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T14:30:09.970+08:00",
+      "fetchedAt": "2026-12-30T14:40:07.597+08:00",
       "error": null
     }
   }
