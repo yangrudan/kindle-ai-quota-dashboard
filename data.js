@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T15:00:09.412+08:00",
+  "updatedAt": "2026-12-30T15:10:08.297+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T15:00:09.413+08:00",
+    "fetchedAt": "2026-12-30T15:10:08.297+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "舞剧《我是一个兵》昆明首演 以文艺礼赞英雄",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757251.shtml",
+        "publishedAt": "2026-12-30T15:03:41.000+08:00"
+      },
+      {
+        "title": "广东2026年新开工改造老旧小区2000个",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757254.shtml",
+        "publishedAt": "2026-12-30T15:02:39.000+08:00"
+      },
+      {
+        "title": "“不要对古巴动武！”多国民众走上街头，抗议美国军事行动",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757256.shtml",
+        "publishedAt": "2026-12-30T15:02:13.000+08:00"
+      },
+      {
+        "title": "“不止有山水风光”——多国Z世代创客探访重庆“智造”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757245.shtml",
+        "publishedAt": "2026-12-30T14:59:11.000+08:00"
+      },
+      {
         "title": "江门：未来五年瞄准万亿工业产值 奋力打造五大“名城”",
         "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757244.shtml",
         "publishedAt": "2026-12-30T14:55:05.000+08:00"
-      },
-      {
-        "title": "G1816乌海至玛沁国家高速公路合作至碌曲段建成通车",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757242.shtml",
-        "publishedAt": "2026-12-30T14:49:42.000+08:00"
-      },
-      {
-        "title": "法治在线丨直播间悲惨故事可能是剧本！“卖惨式”直播带货套路曝光",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757236.shtml",
-        "publishedAt": "2026-12-30T14:44:00.000+08:00"
-      },
-      {
-        "title": "武汉沉湖湿地：十万飞羽至 人鸟两相安",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757232.shtml",
-        "publishedAt": "2026-12-30T14:34:03.000+08:00"
-      },
-      {
-        "title": "助企纾困聚力共富 杭州市工商联多维度促进“两个健康”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757227.shtml",
-        "publishedAt": "2026-12-30T14:33:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T15:00:03.541+08:00",
+    "fetchedAt": "2026-12-30T15:10:02.864+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-30T20:00:09.000+08:00"
+          "usedPct": 2,
+          "resetAt": "2026-12-30T20:02:13.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:00:07.931+08:00",
+      "fetchedAt": "2026-12-30T15:10:07.244+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T15:00:07.940+08:00",
+      "fetchedAt": "2026-12-30T15:10:07.253+08:00",
       "error": null
     }
   }
