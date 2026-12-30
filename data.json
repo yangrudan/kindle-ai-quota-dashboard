@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T15:10:08.297+08:00",
+  "updatedAt": "2026-12-30T15:20:09.536+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 14.4,
-    "feelsLikeC": 13.3,
-    "humidity": 62,
-    "windKph": 3.2,
+    "feelsLikeC": 13.2,
+    "humidity": 63,
+    "windKph": 3.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T15:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T15:10:08.297+08:00",
+    "observedAt": "2026-12-30T15:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T15:20:09.536+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "舞剧《我是一个兵》昆明首演 以文艺礼赞英雄",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757251.shtml",
-        "publishedAt": "2026-12-30T15:03:41.000+08:00"
+        "title": "三部门联合发布2026年劳动法律监督“一函两书”典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757260.shtml",
+        "publishedAt": "2026-12-30T15:09:45.000+08:00"
       },
       {
-        "title": "广东2026年新开工改造老旧小区2000个",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757254.shtml",
-        "publishedAt": "2026-12-30T15:02:39.000+08:00"
+        "title": "服务粤港澳、辐射全国 广东出台新政提升自然教育品质",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757258.shtml",
+        "publishedAt": "2026-12-30T15:09:05.000+08:00"
       },
       {
-        "title": "“不要对古巴动武！”多国民众走上街头，抗议美国军事行动",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757256.shtml",
-        "publishedAt": "2026-12-30T15:02:13.000+08:00"
+        "title": "云南昆明连续141个月未发生重大及以上生产安全事故",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757259.shtml",
+        "publishedAt": "2026-12-30T15:08:09.000+08:00"
       },
       {
-        "title": "“不止有山水风光”——多国Z世代创客探访重庆“智造”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757245.shtml",
-        "publishedAt": "2026-12-30T14:59:11.000+08:00"
+        "title": "冰岛总理弗罗斯塔多蒂尔将访华",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757262.shtml",
+        "publishedAt": "2026-12-30T15:08:03.000+08:00"
       },
       {
-        "title": "江门：未来五年瞄准万亿工业产值 奋力打造五大“名城”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757244.shtml",
-        "publishedAt": "2026-12-30T14:55:05.000+08:00"
+        "title": "烟台港2026年货物吞吐量突破5亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757257.shtml",
+        "publishedAt": "2026-12-30T15:07:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T15:10:02.864+08:00",
+    "fetchedAt": "2026-12-30T15:20:04.214+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 2,
+          "usedPct": 18,
           "resetAt": "2026-12-30T20:02:13.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 5,
+          "usedPct": 8,
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:10:07.244+08:00",
+      "fetchedAt": "2026-12-30T15:20:08.480+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T15:10:07.253+08:00",
+      "fetchedAt": "2026-12-30T15:20:08.484+08:00",
       "error": null
     }
   }
