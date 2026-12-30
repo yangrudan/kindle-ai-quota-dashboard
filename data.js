@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T19:00:11.161+08:00",
+  "updatedAt": "2026-12-30T19:10:08.821+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T19:00:11.162+08:00",
+    "fetchedAt": "2026-12-30T19:10:08.821+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "长三角铁路2027年寒假学生票预售期外预约服务上线",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757442.shtml",
+        "publishedAt": "2026-12-30T19:00:22.000+08:00"
+      },
       {
         "title": "上海虹桥机场启用“浦东机场值机中心” 实现双向跨场值机",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757439.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "景德镇宋元青白瓷展在北京开幕 431件（套）展品诠释“唯我青白”",
         "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757433.shtml",
         "publishedAt": "2026-12-30T18:37:08.000+08:00"
-      },
-      {
-        "title": "“雪漂”来了！年轻人正扎堆前往阿勒泰",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757436.shtml",
-        "publishedAt": "2026-12-30T18:35:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T19:00:03.030+08:00",
+    "fetchedAt": "2026-12-30T19:10:03.496+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 9,
-          "resetAt": "2027-01-06T09:57:23.000+08:00"
+          "resetAt": "2027-01-06T09:57:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T19:00:09.590+08:00",
+      "fetchedAt": "2026-12-30T19:10:07.734+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T19:00:09.599+08:00",
+      "fetchedAt": "2026-12-30T19:10:07.743+08:00",
       "error": null
     }
   }
