@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T18:00:10.802+08:00",
+  "updatedAt": "2026-12-30T18:10:12.253+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T18:00:10.802+08:00",
+    "fetchedAt": "2026-12-30T18:10:12.253+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "演员赵露思耳机品牌方回应产品质量问题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757414.shtml",
-        "publishedAt": "2026-12-30T17:50:14.000+08:00"
+        "title": "同心聚合力 蝶变暖民心 ——统一战线打造赫章罗家坝“同心街区”侧记",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757416.shtml",
+        "publishedAt": "2026-12-30T18:01:44.000+08:00"
       },
       {
-        "title": "甘肃“新三样”出口连续三年倍增 前11个月外贸增速17.1%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757412.shtml",
-        "publishedAt": "2026-12-30T17:48:23.000+08:00"
+        "title": "广东将受新冷空气影响 部分山区将出现冰（霜）冻",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757417.shtml",
+        "publishedAt": "2026-12-30T17:59:48.000+08:00"
       },
       {
-        "title": "新疆兵团法院持续推进“枫桥式人民法庭”建设",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757410.shtml",
-        "publishedAt": "2026-12-30T17:36:53.000+08:00"
+        "title": "郑州航空港区成立AI多媒体OPC产业联盟 千部AI短剧订单落地",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757418.shtml",
+        "publishedAt": "2026-12-30T17:59:00.000+08:00"
       },
       {
-        "title": "广东省能源集团原纪委书记李辉被开除党籍和公职",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757409.shtml",
-        "publishedAt": "2026-12-30T17:36:17.000+08:00"
+        "title": "上海东站站本体主体结构基本建成 计划2027年7月建成投运",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757415.shtml",
+        "publishedAt": "2026-12-30T17:57:28.000+08:00"
       },
       {
-        "title": "新疆“90后”新农人在戈壁滩上种出“科技菜”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757407.shtml",
-        "publishedAt": "2026-12-30T17:35:23.000+08:00"
+        "title": "美国AI开始“烧书” 谁在向知识“逃单”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757413.shtml",
+        "publishedAt": "2026-12-30T17:56:54.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T18:00:03.569+08:00",
+    "fetchedAt": "2026-12-30T18:10:02.852+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 25,
+          "usedPct": 26,
           "resetAt": "2026-12-30T20:02:13.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T18:00:09.079+08:00",
+      "fetchedAt": "2026-12-30T18:10:08.013+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T18:00:09.088+08:00",
+      "fetchedAt": "2026-12-30T18:10:08.020+08:00",
       "error": null
     }
   }
