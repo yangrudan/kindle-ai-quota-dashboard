@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T15:40:09.196+08:00",
+  "updatedAt": "2026-12-30T15:50:09.682+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.3,
-    "feelsLikeC": 13.1,
-    "humidity": 64,
-    "windKph": 3.7,
+    "tempC": 14.2,
+    "feelsLikeC": 13,
+    "humidity": 65,
+    "windKph": 3.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T15:40:09.196+08:00",
+    "observedAt": "2026-12-30T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T15:50:09.682+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "江西庐山迎来首趟香港直达高铁列车 香港至庐山实现高铁直通",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757289.shtml",
-        "publishedAt": "2026-12-30T15:36:11.000+08:00"
+        "title": "粤港澳大湾区统一调解员资格资历评审标准 282名调解员名单发布",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757301.shtml",
+        "publishedAt": "2026-12-30T15:43:46.000+08:00"
       },
       {
-        "title": "河南全面启用新版营业执照 经营主体信息“一码可查”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
-        "publishedAt": "2026-12-30T15:35:37.000+08:00"
+        "title": "元旦假期中国中东部将现大风降温 局地降温12℃以上",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757303.shtml",
+        "publishedAt": "2026-12-30T15:43:00.000+08:00"
       },
       {
-        "title": "湖南江华培育新质生产力 湘南瑶山崛起“新兴工业县”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757282.shtml",
-        "publishedAt": "2026-12-30T15:32:23.000+08:00"
+        "title": "中国—东盟本土青年中文教师能力提升训练营在曼谷举办",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757284.shtml",
+        "publishedAt": "2026-12-30T15:38:09.000+08:00"
       },
       {
-        "title": "施普林格·自然在网络安全事件后恢复科研内容访问",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757215.shtml",
-        "publishedAt": "2026-12-30T15:32:19.000+08:00"
+        "title": "国家卫生健康委：全国范围内已实现常住人口6万人以上的县均能提供血透服务",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757296.shtml",
+        "publishedAt": "2026-12-30T15:37:41.000+08:00"
       },
       {
-        "title": "多家国际机构上调全年中国经济增速预期 外交部回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757288.shtml",
-        "publishedAt": "2026-12-30T15:30:45.000+08:00"
+        "title": "2027年元旦假期运输南铁预计发送旅客559万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757290.shtml",
+        "publishedAt": "2026-12-30T15:37:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T15:40:03.323+08:00",
+    "fetchedAt": "2026-12-30T15:50:03.729+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:40:07.862+08:00",
+      "fetchedAt": "2026-12-30T15:50:08.562+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T15:40:07.871+08:00",
+      "fetchedAt": "2026-12-30T15:50:08.571+08:00",
       "error": null
     }
   }
