@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:30:09.027+08:00",
+  "updatedAt": "2026-12-30T22:40:09.333+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-30T22:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T22:30:09.027+08:00",
+    "fetchedAt": "2026-12-30T22:40:09.333+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "当非遗“住”进千年书院 “非遗在校园”系列活动在岳麓书院启幕",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757574.shtml",
-        "publishedAt": "2026-12-30T22:11:26.000+08:00"
+        "title": "“五羊献瑞”生肖文创在京亮相",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757587.shtml",
+        "publishedAt": "2026-12-30T22:31:05.000+08:00"
       },
       {
-        "title": "陕西召开全省侨务工作会议",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757577.shtml",
-        "publishedAt": "2026-12-30T22:10:08.000+08:00"
+        "title": "香港金管局发布刊物协助金融业加强网络防卫韧性",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757585.shtml",
+        "publishedAt": "2026-12-30T22:30:25.000+08:00"
       },
       {
-        "title": "新年戏曲晚会在京举行 习近平等出席观看",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757573.shtml",
-        "publishedAt": "2026-12-30T22:09:06.000+08:00"
+        "title": "少年志｜我们的足球梦",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757551.shtml",
+        "publishedAt": "2026-12-30T22:30:11.000+08:00"
       },
       {
-        "title": "2026年广东省职工职业技能大赛带动超23万人参赛",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757576.shtml",
-        "publishedAt": "2026-12-30T22:08:36.000+08:00"
+        "title": "时习之丨重温习近平主席新年贺词，句句暖心!",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757550.shtml",
+        "publishedAt": "2026-12-30T22:29:53.000+08:00"
       },
       {
-        "title": "两家国有资本运营公司：坚定看好中国资本市场发展前景",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757572.shtml",
-        "publishedAt": "2026-12-30T22:01:25.000+08:00"
+        "title": "一见·从“全年主要目标”到“百年奋斗目标”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757554.shtml",
+        "publishedAt": "2026-12-30T22:29:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T22:30:03.248+08:00",
+    "fetchedAt": "2026-12-30T22:40:03.389+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T03:30:08.000+08:00"
+          "resetAt": "2026-12-31T03:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T22:30:07.753+08:00",
+      "fetchedAt": "2026-12-30T22:40:08.226+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T22:30:07.759+08:00",
+      "fetchedAt": "2026-12-30T22:40:08.235+08:00",
       "error": null
     }
   }
