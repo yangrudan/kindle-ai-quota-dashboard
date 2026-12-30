@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T17:50:12.358+08:00",
+  "updatedAt": "2026-12-30T18:00:10.802+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 11.1,
-    "feelsLikeC": 9.8,
-    "humidity": 81,
-    "windKph": 5.1,
+    "tempC": 10.8,
+    "feelsLikeC": 9.5,
+    "humidity": 82,
+    "windKph": 4.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T17:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T17:50:12.359+08:00",
+    "observedAt": "2026-12-30T18:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T18:00:10.802+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "演员赵露思耳机品牌方回应产品质量问题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757414.shtml",
+        "publishedAt": "2026-12-30T17:50:14.000+08:00"
+      },
+      {
+        "title": "甘肃“新三样”出口连续三年倍增 前11个月外贸增速17.1%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757412.shtml",
+        "publishedAt": "2026-12-30T17:48:23.000+08:00"
+      },
+      {
+        "title": "新疆兵团法院持续推进“枫桥式人民法庭”建设",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757410.shtml",
+        "publishedAt": "2026-12-30T17:36:53.000+08:00"
+      },
       {
         "title": "广东省能源集团原纪委书记李辉被开除党籍和公职",
         "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757409.shtml",
@@ -28,24 +43,9 @@
         "title": "新疆“90后”新农人在戈壁滩上种出“科技菜”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757407.shtml",
         "publishedAt": "2026-12-30T17:35:23.000+08:00"
-      },
-      {
-        "title": "中电联第八次会员代表大会召开 张智刚当选新一届理事会理事长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757403.shtml",
-        "publishedAt": "2026-12-30T17:34:47.000+08:00"
-      },
-      {
-        "title": "民建会员杨成长：于市井深处观大势 以专业履职献良策",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757400.shtml",
-        "publishedAt": "2026-12-30T17:34:35.000+08:00"
-      },
-      {
-        "title": "中国环境记协主席：环境新闻是绿色转型重要推动力量",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757397.shtml",
-        "publishedAt": "2026-12-30T17:34:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T17:50:03.717+08:00",
+    "fetchedAt": "2026-12-30T18:00:03.569+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T17:50:08.981+08:00",
+      "fetchedAt": "2026-12-30T18:00:09.079+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T17:50:08.985+08:00",
+      "fetchedAt": "2026-12-30T18:00:09.088+08:00",
       "error": null
     }
   }
