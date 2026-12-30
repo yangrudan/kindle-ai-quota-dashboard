@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T23:50:09.299+08:00",
+  "updatedAt": "2026-12-31T00:00:20.843+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.7,
     "feelsLikeC": 5.8,
     "humidity": 87,
-    "windKph": 5.9,
+    "windKph": 6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T23:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T23:50:09.299+08:00",
+    "observedAt": "2026-12-31T00:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T00:00:20.843+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+        "publishedAt": "2026-12-30T23:49:26.000+08:00"
+      },
       {
         "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
         "publishedAt": "2026-12-30T23:20:28.000+08:00"
-      },
-      {
-        "title": "潮起香江启新程——2026年香港书写由治及兴新答卷",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757615.shtml",
-        "publishedAt": "2026-12-30T23:18:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T23:50:03.453+08:00",
+    "fetchedAt": "2026-12-31T00:00:03.682+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T04:50:09.000+08:00"
+          "resetAt": "2026-12-31T05:00:20.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T23:50:08.284+08:00",
+      "fetchedAt": "2026-12-31T00:00:19.608+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T23:50:08.292+08:00",
+      "fetchedAt": "2026-12-31T00:00:19.616+08:00",
       "error": null
     }
   }
