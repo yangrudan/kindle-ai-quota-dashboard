@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T20:10:09.302+08:00",
+  "updatedAt": "2026-12-30T20:20:09.118+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.5,
-    "feelsLikeC": 8.2,
-    "humidity": 84,
-    "windKph": 3.4,
+    "tempC": 9.3,
+    "feelsLikeC": 8,
+    "humidity": 85,
+    "windKph": 3.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T20:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T20:10:09.302+08:00",
+    "observedAt": "2026-12-30T20:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T20:20:09.118+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "海南构建与自贸港建设相匹配的防震减灾治理体系",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757488.shtml",
-        "publishedAt": "2026-12-30T20:01:18.000+08:00"
+        "title": "谁架空了韩国股市",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757508.shtml",
+        "publishedAt": "2026-12-30T20:10:56.000+08:00"
       },
       {
-        "title": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757499.shtml",
-        "publishedAt": "2026-12-30T20:01:04.000+08:00"
+        "title": "法国老牌百货经营170年后关门",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757507.shtml",
+        "publishedAt": "2026-12-30T20:09:16.000+08:00"
       },
       {
-        "title": "“风自洛来——洛阳博物馆藏文物精品展”预展在福州举行",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757464.shtml",
-        "publishedAt": "2026-12-30T20:00:28.000+08:00"
+        "title": "广西南宁：冬闲田种出好“丰”景",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757486.shtml",
+        "publishedAt": "2026-12-30T20:07:38.000+08:00"
       },
       {
-        "title": "中国团队研发出自进化元求解器 AI新范式将求解性能推向极致",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757487.shtml",
-        "publishedAt": "2026-12-30T19:59:20.000+08:00"
+        "title": "广西侗乡工匠新建风雨桥迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757484.shtml",
+        "publishedAt": "2026-12-30T20:06:28.000+08:00"
       },
       {
-        "title": "聚焦航空发展与低温计量 “科学与中国”举办专题科普报告活动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757485.shtml",
-        "publishedAt": "2026-12-30T19:59:10.000+08:00"
+        "title": "“中国黄酒之都” 浙江绍兴：老中青三代比拼酿酒技艺",
+        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757468.shtml",
+        "publishedAt": "2026-12-30T20:05:44.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T20:10:03.440+08:00",
+    "fetchedAt": "2026-12-30T20:20:03.120+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T01:10:09.000+08:00"
+          "resetAt": "2026-12-31T01:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T20:10:07.885+08:00",
+      "fetchedAt": "2026-12-30T20:20:07.952+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T20:10:07.891+08:00",
+      "fetchedAt": "2026-12-30T20:20:07.956+08:00",
       "error": null
     }
   }
