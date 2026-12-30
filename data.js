@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T19:50:09.647+08:00",
+  "updatedAt": "2026-12-30T20:00:15.044+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 9.7,
-    "feelsLikeC": 8.5,
+    "tempC": 9.5,
+    "feelsLikeC": 8.2,
     "humidity": 84,
-    "windKph": 3.1,
+    "windKph": 3.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T19:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T19:50:09.648+08:00",
+    "observedAt": "2026-12-30T20:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T20:00:15.044+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "李强签署国务院令 公布《中华人民共和国反间谍法实施条例》",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757474.shtml",
-        "publishedAt": "2026-12-30T19:40:16.000+08:00"
+        "title": "走进中央戏剧学院 2026青葱校园行收官",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757476.shtml",
+        "publishedAt": "2026-12-30T19:55:55.000+08:00"
       },
       {
-        "title": "元旦假期上海口岸出入境客流预计达32.8万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757460.shtml",
-        "publishedAt": "2026-12-30T19:33:18.000+08:00"
+        "title": "2026浦江医学人工智能大会举行 医学人工智能评测联盟虚拟验证工作组成立",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757475.shtml",
+        "publishedAt": "2026-12-30T19:55:49.000+08:00"
       },
       {
-        "title": "（文化中国行）从展柜到旷野 七千年河姆渡“活”在当下",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757458.shtml",
-        "publishedAt": "2026-12-30T19:32:16.000+08:00"
+        "title": "中欧班列（武汉）连续四年开行破千列",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757478.shtml",
+        "publishedAt": "2026-12-30T19:55:33.000+08:00"
       },
       {
-        "title": "各地陆续推出新政 住房公积金惠民红利不断释放",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757445.shtml",
-        "publishedAt": "2026-12-30T19:30:58.000+08:00"
+        "title": "一条轨道牵双城 浙江德清如何书写“同城”文章？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757473.shtml",
+        "publishedAt": "2026-12-30T19:55:19.000+08:00"
       },
       {
-        "title": "云南跨境电力贸易规模稳居全国第一",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757454.shtml",
-        "publishedAt": "2026-12-30T19:27:12.000+08:00"
+        "title": "跨年科普：多领域专家发布跨年10大健康提示",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757472.shtml",
+        "publishedAt": "2026-12-30T19:55:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T19:50:03.555+08:00",
+    "fetchedAt": "2026-12-30T20:00:02.822+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T19:50:07.707+08:00",
+      "fetchedAt": "2026-12-30T20:00:13.773+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T19:50:07.713+08:00",
+      "fetchedAt": "2026-12-30T20:00:13.782+08:00",
       "error": null
     }
   }
