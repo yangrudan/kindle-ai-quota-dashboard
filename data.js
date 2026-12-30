@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T21:00:08.391+08:00",
+  "updatedAt": "2026-12-30T21:10:10.134+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-30T21:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T21:00:08.391+08:00",
+    "fetchedAt": "2026-12-30T21:10:10.134+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "马航明年元旦起禁带逾100瓦时充电宝登机",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757497.shtml",
-        "publishedAt": "2026-12-30T20:46:57.000+08:00"
+        "title": "12月30日新闻夜读",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-30/10757524.shtml",
+        "publishedAt": "2026-12-30T20:58:25.000+08:00"
       },
       {
-        "title": "医养结合进社区 老百姓在家门口就能得到靠谱诊疗",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757521.shtml",
-        "publishedAt": "2026-12-30T20:39:52.000+08:00"
+        "title": "报告认为，比利时智利联合申办《海洋生物多样性协定》秘书处与协定制度设计不相容",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757515.shtml",
+        "publishedAt": "2026-12-30T20:56:39.000+08:00"
       },
       {
-        "title": "（年终特稿）一件快递里的中国经济动能之变",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757513.shtml",
-        "publishedAt": "2026-12-30T20:28:51.000+08:00"
+        "title": "（年终特稿）年内金价大起大落 短期承压与长期配置价值并存",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
+        "publishedAt": "2026-12-30T20:54:47.000+08:00"
       },
       {
-        "title": "专家：慢病人群需警惕带状疱疹 早防是关键",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757511.shtml",
-        "publishedAt": "2026-12-30T20:17:57.000+08:00"
+        "title": "中国—东盟自贸区3.0版中的广西：走向跨境 “产业共生”前沿",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757522.shtml",
+        "publishedAt": "2026-12-30T20:54:21.000+08:00"
       },
       {
-        "title": "述评：共富融“烟火”，最抚凡人心",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757510.shtml",
-        "publishedAt": "2026-12-30T20:17:05.000+08:00"
+        "title": "汇智聚力 党外人士为地方经济工作建言献策",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757518.shtml",
+        "publishedAt": "2026-12-30T20:53:43.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T21:00:03.292+08:00",
+    "fetchedAt": "2026-12-30T21:10:03.599+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T02:00:08.000+08:00"
+          "resetAt": "2026-12-31T02:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T21:00:07.187+08:00",
+      "fetchedAt": "2026-12-30T21:10:08.488+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T21:00:07.196+08:00",
+      "fetchedAt": "2026-12-30T21:10:08.497+08:00",
       "error": null
     }
   }
