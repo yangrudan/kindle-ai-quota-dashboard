@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T01:00:09.702+08:00",
+  "updatedAt": "2026-12-31T01:10:08.786+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T01:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T01:00:09.702+08:00",
+    "fetchedAt": "2026-12-31T01:10:08.787+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
+        "publishedAt": "2026-12-31T01:02:27.000+08:00"
+      },
       {
         "title": "梅艳芳骨灰尚未找回，挚友与徒弟最新发文",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757622.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "元旦高速不免费 三个短时出行高峰要注意→",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
         "publishedAt": "2026-12-31T00:02:25.000+08:00"
-      },
-      {
-        "title": "乌官员称乌俄预计1月7日再交换被俘人员",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
-        "publishedAt": "2026-12-30T23:49:26.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T01:00:03.550+08:00",
+    "fetchedAt": "2026-12-31T01:10:02.905+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T06:00:09.000+08:00"
+          "resetAt": "2026-12-31T06:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T01:00:08.198+08:00",
+      "fetchedAt": "2026-12-31T01:10:07.624+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T01:00:08.204+08:00",
+      "fetchedAt": "2026-12-31T01:10:07.629+08:00",
       "error": null
     }
   }
