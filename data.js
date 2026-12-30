@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T15:50:09.682+08:00",
+  "updatedAt": "2026-12-30T16:00:09.395+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 14.2,
-    "feelsLikeC": 13,
-    "humidity": 65,
-    "windKph": 3.9,
+    "tempC": 14,
+    "feelsLikeC": 12.8,
+    "humidity": 67,
+    "windKph": 4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T15:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T15:50:09.682+08:00",
+    "observedAt": "2026-12-30T16:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T16:00:09.395+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤港澳大湾区统一调解员资格资历评审标准 282名调解员名单发布",
-        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757301.shtml",
-        "publishedAt": "2026-12-30T15:43:46.000+08:00"
+        "title": "民进党当局称特朗普发表“错误言论” 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757302.shtml",
+        "publishedAt": "2026-12-30T15:56:44.000+08:00"
       },
       {
-        "title": "元旦假期中国中东部将现大风降温 局地降温12℃以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757303.shtml",
-        "publishedAt": "2026-12-30T15:43:00.000+08:00"
+        "title": "广州白云国际氢能产业集聚区启动：从“政策扶持”走向“生态运营”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757320.shtml",
+        "publishedAt": "2026-12-30T15:55:48.000+08:00"
       },
       {
-        "title": "中国—东盟本土青年中文教师能力提升训练营在曼谷举办",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757284.shtml",
-        "publishedAt": "2026-12-30T15:38:09.000+08:00"
+        "title": "国家卫生健康委：全国建成早孕门诊12589个",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757317.shtml",
+        "publishedAt": "2026-12-30T15:55:22.000+08:00"
       },
       {
-        "title": "国家卫生健康委：全国范围内已实现常住人口6万人以上的县均能提供血透服务",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757296.shtml",
-        "publishedAt": "2026-12-30T15:37:41.000+08:00"
+        "title": "国家卫健委：全国县级心理门诊覆盖率已超过90%",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757299.shtml",
+        "publishedAt": "2026-12-30T15:54:50.000+08:00"
       },
       {
-        "title": "2027年元旦假期运输南铁预计发送旅客559万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757290.shtml",
-        "publishedAt": "2026-12-30T15:37:03.000+08:00"
+        "title": "黑龙江漠河：冷水鱼冬捕季启幕 冰湖欢腾乐享渔猎风情",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757315.shtml",
+        "publishedAt": "2026-12-30T15:54:02.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T15:50:03.729+08:00",
+    "fetchedAt": "2026-12-30T16:00:03.777+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:50:08.562+08:00",
+      "fetchedAt": "2026-12-30T16:00:08.198+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T15:50:08.571+08:00",
+      "fetchedAt": "2026-12-30T16:00:08.207+08:00",
       "error": null
     }
   }
