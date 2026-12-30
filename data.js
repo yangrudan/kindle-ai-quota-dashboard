@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T08:00:12.829+08:00",
+  "updatedAt": "2026-12-30T08:10:09.277+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2026-12-30T08:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T08:00:12.830+08:00",
+    "fetchedAt": "2026-12-30T08:10:09.277+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "党的二十届五中全会主要文件外文版和民族文版出版发行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756972.shtml",
-        "publishedAt": "2026-12-30T07:51:52.000+08:00"
+        "title": "北京冰场陆续开放 冰面为啥滑？多厚才安全？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756977.shtml",
+        "publishedAt": "2026-12-30T08:02:33.000+08:00"
       },
       {
-        "title": "元旦要冻透，雨雪冻雨冰粒落区看这里→",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756971.shtml",
-        "publishedAt": "2026-12-30T07:47:56.000+08:00"
+        "title": "人脑蛋白质研究新发现或为抑郁症治疗提供思路",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10756976.shtml",
+        "publishedAt": "2026-12-30T08:00:43.000+08:00"
       },
       {
-        "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml",
-        "publishedAt": "2026-12-30T07:47:28.000+08:00"
+        "title": "“以旧换新”新目录来了！看看哪些能省钱？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756975.shtml",
+        "publishedAt": "2026-12-30T07:56:52.000+08:00"
       },
       {
-        "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
-        "publishedAt": "2026-12-30T07:46:24.000+08:00"
+        "title": "规则藏在小字里、清零不提醒 消费积分到底谁说了算？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756974.shtml",
+        "publishedAt": "2026-12-30T07:55:42.000+08:00"
       },
       {
-        "title": "今明天北京有大风降温天气 今夜部分地区或现弱降雪",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756968.shtml",
-        "publishedAt": "2026-12-30T07:43:29.000+08:00"
+        "title": "关税调整从哪些方面惠及产业和居民？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756973.shtml",
+        "publishedAt": "2026-12-30T07:53:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T08:00:03.736+08:00",
+    "fetchedAt": "2026-12-30T08:10:03.225+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T13:00:12.000+08:00"
+          "resetAt": "2026-12-30T13:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T08:00:10.813+08:00",
+      "fetchedAt": "2026-12-30T08:10:07.639+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T08:00:10.822+08:00",
+      "fetchedAt": "2026-12-30T08:10:07.643+08:00",
       "error": null
     }
   }
