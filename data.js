@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T21:40:08.224+08:00",
+  "updatedAt": "2026-12-30T21:50:08.569+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
-    "feelsLikeC": 6.2,
+    "tempC": 7.7,
+    "feelsLikeC": 6.1,
     "humidity": 88,
     "windKph": 4.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T21:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T21:40:08.224+08:00",
+    "observedAt": "2026-12-30T21:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T21:50:08.569+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "一年内发动三次战争，美国强权底牌被看穿",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757549.shtml",
+        "publishedAt": "2026-12-30T21:37:10.000+08:00"
+      },
       {
         "title": "国铁沈阳局2027年元旦假期预计发送旅客338万人次 临客投入创历年同期新高",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757543.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "西藏琼结县实现自来水普及率100%",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757539.shtml",
         "publishedAt": "2026-12-30T21:24:03.000+08:00"
-      },
-      {
-        "title": "天津北辰举办人才发展交流会 发布八条措施打造全链条人才生态",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757537.shtml",
-        "publishedAt": "2026-12-30T21:23:19.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T21:40:02.901+08:00",
+    "fetchedAt": "2026-12-30T21:50:03.020+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T02:40:08.000+08:00"
+          "resetAt": "2026-12-31T02:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T21:40:07.152+08:00",
+      "fetchedAt": "2026-12-30T21:50:07.017+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T21:40:07.161+08:00",
+      "fetchedAt": "2026-12-30T21:50:07.025+08:00",
       "error": null
     }
   }
