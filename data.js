@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T16:00:09.395+08:00",
+  "updatedAt": "2026-12-30T16:10:09.220+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T16:00:09.395+08:00",
+    "fetchedAt": "2026-12-30T16:10:09.220+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民进党当局称特朗普发表“错误言论” 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757302.shtml",
-        "publishedAt": "2026-12-30T15:56:44.000+08:00"
+        "title": "元旦假期深圳铁路预计发送旅客近115万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757328.shtml",
+        "publishedAt": "2026-12-30T16:06:33.000+08:00"
       },
       {
-        "title": "广州白云国际氢能产业集聚区启动：从“政策扶持”走向“生态运营”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757320.shtml",
-        "publishedAt": "2026-12-30T15:55:48.000+08:00"
+        "title": "国家卫生健康委：基层医疗卫生机构普遍提供周末疫苗接种服务",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757345.shtml",
+        "publishedAt": "2026-12-30T16:03:53.000+08:00"
       },
       {
-        "title": "国家卫生健康委：全国建成早孕门诊12589个",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757317.shtml",
-        "publishedAt": "2026-12-30T15:55:22.000+08:00"
+        "title": "福建省委原常委、省纪委原书记魏晓奎被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757335.shtml",
+        "publishedAt": "2026-12-30T16:00:59.000+08:00"
       },
       {
-        "title": "国家卫健委：全国县级心理门诊覆盖率已超过90%",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10757299.shtml",
-        "publishedAt": "2026-12-30T15:54:50.000+08:00"
+        "title": "武汉至台南航线复航 国台办：欢迎台湾南部乡亲多来走走看看",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757305.shtml",
+        "publishedAt": "2026-12-30T16:00:49.000+08:00"
       },
       {
-        "title": "黑龙江漠河：冷水鱼冬捕季启幕 冰湖欢腾乐享渔猎风情",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757315.shtml",
-        "publishedAt": "2026-12-30T15:54:02.000+08:00"
+        "title": "场景应用分类落地 人工智能赋能江西国企高质量发展",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757326.shtml",
+        "publishedAt": "2026-12-30T15:59:29.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T16:00:03.777+08:00",
+    "fetchedAt": "2026-12-30T16:10:03.864+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:00:08.198+08:00",
+      "fetchedAt": "2026-12-30T16:10:08.006+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T16:00:08.207+08:00",
+      "fetchedAt": "2026-12-30T16:10:08.011+08:00",
       "error": null
     }
   }
