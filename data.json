@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T12:40:08.910+08:00",
+  "updatedAt": "2026-12-30T12:50:09.829+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 12.8,
-    "feelsLikeC": 11.6,
-    "humidity": 61,
-    "windKph": 0.6,
+    "tempC": 13.1,
+    "feelsLikeC": 11.9,
+    "humidity": 60,
+    "windKph": 0.5,
     "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2026-12-30T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T12:40:08.910+08:00",
+    "observedAt": "2026-12-30T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-30T12:50:09.829+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "金正恩：朝鲜为应对美国敌视政策所采取的最强硬基调未变",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757173.shtml",
+        "publishedAt": "2026-12-30T12:45:14.000+08:00"
+      },
+      {
+        "title": "天津港年货物吞吐量首次突破6亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757171.shtml",
+        "publishedAt": "2026-12-30T12:42:54.000+08:00"
+      },
+      {
+        "title": "中国支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间的直连付款通道",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757170.shtml",
+        "publishedAt": "2026-12-30T12:37:10.000+08:00"
+      },
       {
         "title": "日本4445种食品饮料计划涨价 物价走高引发民众对高市不满",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757167.shtml",
@@ -28,24 +43,9 @@
         "title": "公安锅盔师：一炉酥香飞楚地 万家烟火系营生",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757166.shtml",
         "publishedAt": "2026-12-30T12:17:51.000+08:00"
-      },
-      {
-        "title": "一座襄阳城 半部三国史 湖北襄阳赓续三国文脉",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757165.shtml",
-        "publishedAt": "2026-12-30T12:15:16.000+08:00"
-      },
-      {
-        "title": "打造城市美学新空间 南京MOMA艺术街区对外开放",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-30/10757134.shtml",
-        "publishedAt": "2026-12-30T12:12:58.000+08:00"
-      },
-      {
-        "title": "乐启新程 2027辽宁省新年音乐会在沈阳上演",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757162.shtml",
-        "publishedAt": "2026-12-30T12:12:00.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T12:40:03.403+08:00",
+    "fetchedAt": "2026-12-30T12:50:03.561+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T12:40:07.678+08:00",
+      "fetchedAt": "2026-12-30T12:50:07.852+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T12:40:07.686+08:00",
+      "fetchedAt": "2026-12-30T12:50:07.861+08:00",
       "error": null
     }
   }
