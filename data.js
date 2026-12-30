@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T11:10:09.495+08:00",
+  "updatedAt": "2026-12-30T11:20:08.845+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 10.1,
-    "feelsLikeC": 8.6,
-    "humidity": 66,
-    "windKph": 0.7,
-    "windDir": "南风",
+    "tempC": 10.6,
+    "feelsLikeC": 9.1,
+    "humidity": 65,
+    "windKph": 0.8,
+    "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-30T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T11:10:09.495+08:00",
+    "observedAt": "2026-12-30T11:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T11:20:08.845+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "台当局称吴克群“戏子”引岛内舆论哗然 国台办回应",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757099.shtml",
-        "publishedAt": "2026-12-30T11:02:04.000+08:00"
+        "title": "国台办发言人朱凤莲用闽南话客家话送2027新年祝福",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757115.shtml",
+        "publishedAt": "2026-12-30T11:13:51.000+08:00"
       },
       {
-        "title": "重农爱农强农，推进农业农村现代化",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757094.shtml",
-        "publishedAt": "2026-12-30T11:00:52.000+08:00"
+        "title": "解放军南部战区位中国黄岩岛领海领空及周边区域组织战备警巡",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757104.shtml",
+        "publishedAt": "2026-12-30T11:12:17.000+08:00"
       },
       {
-        "title": "第一届民主党派、无党派人士“四新”“三好”表彰 内蒙古受表彰对象事迹摘登",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757053.shtml",
-        "publishedAt": "2026-12-30T11:00:04.000+08:00"
+        "title": "民进党政客欲将中药草改名为“台草药” 国台办回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757109.shtml",
+        "publishedAt": "2026-12-30T11:11:04.000+08:00"
       },
       {
-        "title": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757085.shtml",
-        "publishedAt": "2026-12-30T10:59:50.000+08:00"
+        "title": "西藏资本市场举行合规廉洁文化知识竞赛活动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757101.shtml",
+        "publishedAt": "2026-12-30T11:09:04.000+08:00"
       },
       {
-        "title": "国台办回应武汉台南航线停飞10年后复航",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757080.shtml",
-        "publishedAt": "2026-12-30T10:58:40.000+08:00"
+        "title": "国台办回应特朗普表态称台湾属中国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757106.shtml",
+        "publishedAt": "2026-12-30T11:08:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T11:10:03.400+08:00",
+    "fetchedAt": "2026-12-30T11:20:03.508+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 24,
+          "usedPct": 26,
           "resetAt": "2026-12-30T14:57:23.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T11:10:08.116+08:00",
+      "fetchedAt": "2026-12-30T11:20:07.686+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T11:10:08.126+08:00",
+      "fetchedAt": "2026-12-30T11:20:07.697+08:00",
       "error": null
     }
   }
