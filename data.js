@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T15:30:08.471+08:00",
+  "updatedAt": "2026-12-30T15:40:09.196+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2026-12-30T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T15:30:08.471+08:00",
+    "fetchedAt": "2026-12-30T15:40:09.196+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "驻名古屋总领馆提醒领区中国公民注意防范强降雪等恶劣天气",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-30/10757226.shtml",
-        "publishedAt": "2026-12-30T15:26:12.000+08:00"
+        "title": "江西庐山迎来首趟香港直达高铁列车 香港至庐山实现高铁直通",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757289.shtml",
+        "publishedAt": "2026-12-30T15:36:11.000+08:00"
       },
       {
-        "title": "2027年元旦、春节将至 京津冀三地市场监管部门发布广告合规提示",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757220.shtml",
-        "publishedAt": "2026-12-30T15:26:00.000+08:00"
+        "title": "河南全面启用新版营业执照 经营主体信息“一码可查”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757283.shtml",
+        "publishedAt": "2026-12-30T15:35:37.000+08:00"
       },
       {
-        "title": "关于育儿补贴，各级财政拨付资金超过1900亿元",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757281.shtml",
-        "publishedAt": "2026-12-30T15:25:10.000+08:00"
+        "title": "湖南江华培育新质生产力 湘南瑶山崛起“新兴工业县”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757282.shtml",
+        "publishedAt": "2026-12-30T15:32:23.000+08:00"
       },
       {
-        "title": "2026“亲情中华·中国寻根之旅”冬令营内蒙古营闭营",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-30/10757277.shtml",
-        "publishedAt": "2026-12-30T15:24:30.000+08:00"
+        "title": "施普林格·自然在网络安全事件后恢复科研内容访问",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757215.shtml",
+        "publishedAt": "2026-12-30T15:32:19.000+08:00"
       },
       {
-        "title": "粤见先进制造：从“跟跑”走向“定义”，一块晶体里的产业跃升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757269.shtml",
-        "publishedAt": "2026-12-30T15:23:58.000+08:00"
+        "title": "多家国际机构上调全年中国经济增速预期 外交部回应",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757288.shtml",
+        "publishedAt": "2026-12-30T15:30:45.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T15:30:02.967+08:00",
+    "fetchedAt": "2026-12-30T15:40:03.323+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 19,
+          "usedPct": 20,
           "resetAt": "2026-12-30T20:02:13.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:30:07.357+08:00",
+      "fetchedAt": "2026-12-30T15:40:07.862+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T15:30:07.367+08:00",
+      "fetchedAt": "2026-12-30T15:40:07.871+08:00",
       "error": null
     }
   }
