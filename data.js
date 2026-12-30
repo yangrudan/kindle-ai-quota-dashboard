@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T09:50:09.693+08:00",
+  "updatedAt": "2026-12-30T10:00:09.242+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.4,
-    "feelsLikeC": 5.7,
-    "humidity": 77,
-    "windKph": 1.4,
+    "tempC": 8,
+    "feelsLikeC": 6.3,
+    "humidity": 74,
+    "windKph": 1.2,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-30T09:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T09:50:09.693+08:00",
+    "observedAt": "2026-12-30T10:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T10:00:09.242+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "前11个月移动互联网流量达4187亿GB",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757011.shtml",
-        "publishedAt": "2026-12-30T09:42:43.000+08:00"
+        "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757030.shtml",
+        "publishedAt": "2026-12-30T09:52:46.000+08:00"
       },
       {
-        "title": "12月30日人民币对美元中间价报6.6998 上调4个基点",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757005.shtml",
-        "publishedAt": "2026-12-30T09:42:11.000+08:00"
+        "title": "国资委健全央企常态化稳市机制",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757033.shtml",
+        "publishedAt": "2026-12-30T09:51:05.000+08:00"
       },
       {
-        "title": "中国驻突尼斯使馆提醒中国公民元旦、春节期间注意出行安全",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-30/10756996.shtml",
-        "publishedAt": "2026-12-30T09:41:59.000+08:00"
+        "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
+        "publishedAt": "2026-12-30T09:47:41.000+08:00"
       },
       {
-        "title": "中国驻科特迪瓦使馆提醒在科中国公民和企业节假日注意加强安全防范",
-        "url": "https://www.chinanews.com.cn/hr/2026/12-30/10756995.shtml",
-        "publishedAt": "2026-12-30T09:41:49.000+08:00"
+        "title": "支付破题：商保创新药目录纾解高值药“用不起”困境",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757027.shtml",
+        "publishedAt": "2026-12-30T09:44:45.000+08:00"
       },
       {
-        "title": "网聚冰雪力量 共迎大冬盛会——长春网络代表人士助力大冬会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757019.shtml",
-        "publishedAt": "2026-12-30T09:41:43.000+08:00"
+        "title": "【这一年·同心同行】港澳工作篇",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757022.shtml",
+        "publishedAt": "2026-12-30T09:44:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T09:50:02.871+08:00",
+    "fetchedAt": "2026-12-30T10:00:03.862+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-30T14:50:09.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2026-12-30T14:57:23.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-06T09:50:09.000+08:00"
+          "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T09:50:08.271+08:00",
+      "fetchedAt": "2026-12-30T10:00:08.002+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T09:50:08.278+08:00",
+      "fetchedAt": "2026-12-30T10:00:08.008+08:00",
       "error": null
     }
   }
