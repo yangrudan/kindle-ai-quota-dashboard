@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T13:10:09.128+08:00",
+  "updatedAt": "2026-12-30T13:20:08.609+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 13.4,
-    "feelsLikeC": 12.2,
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 13.6,
+    "feelsLikeC": 12.5,
     "humidity": 60,
     "windKph": 0.6,
-    "windDir": "东风",
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T13:10:09.128+08:00",
+    "observedAt": "2026-12-30T13:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T13:20:08.609+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "（年终特稿）港澳2026：与国家同行，拓发展新页",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757176.shtml",
+        "publishedAt": "2026-12-30T13:09:28.000+08:00"
+      },
+      {
+        "title": "青海省委统战部原副部长高静宇被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757155.shtml",
+        "publishedAt": "2026-12-30T13:09:02.000+08:00"
+      },
+      {
+        "title": "台官员以“罄竹难书”夸耀政绩 国台办发言人：确实罄竹难书",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757175.shtml",
+        "publishedAt": "2026-12-30T13:07:50.000+08:00"
+      },
       {
         "title": "政策延长优化 六大行明确个人消费贷财政贴息细则",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757181.shtml",
@@ -28,24 +43,9 @@
         "title": "香江观澜：从实验室到产业场，香港创科蓄势新程",
         "url": "https://www.chinanews.com.cn/dwq/2026/12-30/10757174.shtml",
         "publishedAt": "2026-12-30T13:07:06.000+08:00"
-      },
-      {
-        "title": "中国2027年首批设备更新项目清单和消费品以旧换新资金已下达",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757172.shtml",
-        "publishedAt": "2026-12-30T13:05:58.000+08:00"
-      },
-      {
-        "title": "中国气象局发布多项气象智库成果",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757163.shtml",
-        "publishedAt": "2026-12-30T13:05:12.000+08:00"
-      },
-      {
-        "title": "项飙：不给鸡汤，给鸡肉",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757179.shtml",
-        "publishedAt": "2026-12-30T12:58:15.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T13:10:02.823+08:00",
+    "fetchedAt": "2026-12-30T13:20:02.775+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:10:07.681+08:00",
+      "fetchedAt": "2026-12-30T13:20:07.054+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T13:10:07.685+08:00",
+      "fetchedAt": "2026-12-30T13:20:07.065+08:00",
       "error": null
     }
   }
