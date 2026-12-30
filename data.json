@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T11:50:09.125+08:00",
+  "updatedAt": "2026-12-30T12:00:10.271+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 11.6,
-    "feelsLikeC": 10.2,
-    "humidity": 63,
-    "windKph": 0.9,
+    "tempC": 12.1,
+    "feelsLikeC": 10.8,
+    "humidity": 62,
+    "windKph": 0.8,
     "windDir": "东南风",
     "place": "杭州",
-    "observedAt": "2026-12-30T11:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T11:50:09.126+08:00",
+    "observedAt": "2026-12-30T12:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T12:00:10.271+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "法国一高速列车故障滞留导致铁路客运服务受影响",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757128.shtml",
+        "publishedAt": "2026-12-30T11:48:25.000+08:00"
+      },
+      {
+        "title": "2026 不容易 了不起丨路在脚下 以后的路更宽了",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757068.shtml",
+        "publishedAt": "2026-12-30T11:48:11.000+08:00"
+      },
       {
         "title": "《咸宁港总体规划（2035年）》获湖北省政府批复",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757139.shtml",
@@ -33,19 +43,9 @@
         "title": "金观平：做强先进制造业这个骨干",
         "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757067.shtml",
         "publishedAt": "2026-12-30T11:43:33.000+08:00"
-      },
-      {
-        "title": "黄河湾·白天鹅·零碳村——人与自然和谐共生的黄土高原样本",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757062.shtml",
-        "publishedAt": "2026-12-30T11:42:24.000+08:00"
-      },
-      {
-        "title": "台湾青年张志宏：让公益成为连接两岸的“微光”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757140.shtml",
-        "publishedAt": "2026-12-30T11:42:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T11:50:02.932+08:00",
+    "fetchedAt": "2026-12-30T12:00:04.472+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T11:50:07.609+08:00",
+      "fetchedAt": "2026-12-30T12:00:08.384+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T11:50:07.612+08:00",
+      "fetchedAt": "2026-12-30T12:00:08.393+08:00",
       "error": null
     }
   }
