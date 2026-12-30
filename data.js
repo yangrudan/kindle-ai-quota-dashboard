@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T22:50:08.748+08:00",
+  "updatedAt": "2026-12-30T23:00:08.445+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 7.4,
     "feelsLikeC": 5.6,
     "humidity": 89,
-    "windKph": 5.1,
+    "windKph": 5.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T22:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T22:50:08.748+08:00",
+    "observedAt": "2026-12-30T23:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T23:00:08.445+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "云南推动标准融入产业链创新链 四类产业各有一把“标尺”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757600.shtml",
+        "publishedAt": "2026-12-30T22:45:02.000+08:00"
+      },
+      {
+        "title": "四川“蜀里安逸·百县迎春”消费季在眉山市仁寿县启幕",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757601.shtml",
+        "publishedAt": "2026-12-30T22:44:06.000+08:00"
+      },
+      {
+        "title": "纪念孙中山先生诞辰160周年专题活动在穗举办",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757598.shtml",
+        "publishedAt": "2026-12-30T22:42:48.000+08:00"
+      },
       {
         "title": "琼州海峡海口“三港”或将于31日凌晨因雾停运",
         "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757595.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "6N氦气破垄断 山西兴县加快资源型经济转型",
         "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757594.shtml",
         "publishedAt": "2026-12-30T22:34:27.000+08:00"
-      },
-      {
-        "title": "广东预判元旦假期车流高峰 高速日均约848.23万车次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757593.shtml",
-        "publishedAt": "2026-12-30T22:33:37.000+08:00"
-      },
-      {
-        "title": "“十五五”陕西力争省属企业资产总额达4万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757591.shtml",
-        "publishedAt": "2026-12-30T22:32:41.000+08:00"
-      },
-      {
-        "title": "“五羊献瑞”生肖文创在京亮相",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757587.shtml",
-        "publishedAt": "2026-12-30T22:31:05.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T22:50:03.259+08:00",
+    "fetchedAt": "2026-12-30T23:00:03.335+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T03:50:08.000+08:00"
+          "resetAt": "2026-12-31T04:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T22:50:07.481+08:00",
+      "fetchedAt": "2026-12-30T23:00:07.147+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T22:50:07.487+08:00",
+      "fetchedAt": "2026-12-30T23:00:07.154+08:00",
       "error": null
     }
   }
