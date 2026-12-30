@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T16:20:08.267+08:00",
+  "updatedAt": "2026-12-30T16:30:09.873+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 13.6,
-    "feelsLikeC": 12.5,
-    "humidity": 69,
-    "windKph": 4.3,
+    "tempC": 13.2,
+    "feelsLikeC": 12,
+    "humidity": 72,
+    "windKph": 4.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T16:15:00.000+08:00",
-    "fetchedAt": "2026-12-30T16:20:08.267+08:00",
+    "observedAt": "2026-12-30T16:30:00.000+08:00",
+    "fetchedAt": "2026-12-30T16:30:09.873+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "大陆渔民救起6名遇险台湾船员 国台办：展现两岸手足情谊",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757314.shtml",
-        "publishedAt": "2026-12-30T16:16:38.000+08:00"
+        "title": "文旅新探｜2026新探：山河有信，阅见中国",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757246.shtml",
+        "publishedAt": "2026-12-30T16:26:30.000+08:00"
       },
       {
-        "title": "山西左权县一体构建全域水电气“三网”建设",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757337.shtml",
-        "publishedAt": "2026-12-30T16:15:40.000+08:00"
+        "title": "受厄尔尼诺影响 今冬明春中国多地阶段性强降温、强降雪偏多",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757342.shtml",
+        "publishedAt": "2026-12-30T16:25:16.000+08:00"
       },
       {
-        "title": "进一步整治“心机商标”等乱象 新修订的商标法明年施行",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757353.shtml",
-        "publishedAt": "2026-12-30T16:14:38.000+08:00"
+        "title": "贵州县域特色产业加速出海",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757341.shtml",
+        "publishedAt": "2026-12-30T16:25:12.000+08:00"
       },
       {
-        "title": "“同心奋进，共话未来”第四届宜春民建企业家研讨会顺利召开",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757332.shtml",
-        "publishedAt": "2026-12-30T16:12:11.000+08:00"
+        "title": "美国费城男童合唱团艺术总监：冀以音乐为媒促美中友谊",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757339.shtml",
+        "publishedAt": "2026-12-30T16:24:20.000+08:00"
       },
       {
-        "title": "天津新增绿电通道 海晶盐光互补项目500千伏线路送电",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757336.shtml",
-        "publishedAt": "2026-12-30T16:11:55.000+08:00"
+        "title": "中国西域研究中心派员参加“千年丝路·睦邻友好：历史视域下的中哈命运共同体构建”国际研讨会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757355.shtml",
+        "publishedAt": "2026-12-30T16:22:42.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T16:20:02.752+08:00",
+    "fetchedAt": "2026-12-30T16:30:03.572+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:20:07.139+08:00",
+      "fetchedAt": "2026-12-30T16:30:08.642+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T16:20:07.147+08:00",
+      "fetchedAt": "2026-12-30T16:30:08.651+08:00",
       "error": null
     }
   }
