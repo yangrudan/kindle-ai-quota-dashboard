@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T16:50:15.058+08:00",
+  "updatedAt": "2026-12-30T17:00:08.834+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.7,
-    "feelsLikeC": 11.5,
-    "humidity": 75,
-    "windKph": 4.8,
+    "tempC": 12.2,
+    "feelsLikeC": 11,
+    "humidity": 77,
+    "windKph": 5.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2026-12-30T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-30T16:50:15.058+08:00",
+    "observedAt": "2026-12-30T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-30T17:00:08.834+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "克罗地亚总理称赞中企是可靠合作伙伴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757292.shtml",
-        "publishedAt": "2026-12-30T16:46:54.000+08:00"
+        "title": "全国总工会与“两高”发布典型案例强化劳动者权益保障",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757381.shtml",
+        "publishedAt": "2026-12-30T16:58:10.000+08:00"
       },
       {
-        "title": "2026 不容易 了不起丨养老新赛道 青春大有可为",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757293.shtml",
-        "publishedAt": "2026-12-30T16:45:31.000+08:00"
+        "title": "“十五五”时期 河北公路通车里程将突破22.5万公里",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757380.shtml",
+        "publishedAt": "2026-12-30T16:58:02.000+08:00"
       },
       {
-        "title": "中国展现出宝贵的稳定性与务实感",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757287.shtml",
-        "publishedAt": "2026-12-30T16:44:31.000+08:00"
+        "title": "欢迎来中餐馆丨多国食客：“中国菜是最棒的美食”",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757319.shtml",
+        "publishedAt": "2026-12-30T16:58:02.000+08:00"
       },
       {
-        "title": "光影迎新春！2026贺岁档2027元旦档电影片单发布",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-30/10757274.shtml",
-        "publishedAt": "2026-12-30T16:41:45.000+08:00"
+        "title": "广西梧州“一会两节”启幕 力推六堡茶与宝石产业链接东盟",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-30/10757379.shtml",
+        "publishedAt": "2026-12-30T16:57:30.000+08:00"
       },
       {
-        "title": "浙江：互助性养老探索照见共同富裕“温度”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757367.shtml",
-        "publishedAt": "2026-12-30T16:40:29.000+08:00"
+        "title": "宁夏将重点实施平安建设“五项工程”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757384.shtml",
+        "publishedAt": "2026-12-30T16:56:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T16:50:03.414+08:00",
+    "fetchedAt": "2026-12-30T17:00:03.308+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 20,
+          "usedPct": 21,
           "resetAt": "2026-12-30T20:02:13.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:50:13.011+08:00",
+      "fetchedAt": "2026-12-30T17:00:07.372+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T16:50:13.018+08:00",
+      "fetchedAt": "2026-12-30T17:00:07.377+08:00",
       "error": null
     }
   }
