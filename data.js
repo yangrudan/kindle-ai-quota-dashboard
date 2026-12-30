@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T09:10:10.588+08:00",
+  "updatedAt": "2026-12-30T09:20:09.690+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.7,
-    "feelsLikeC": 3.9,
-    "humidity": 86,
-    "windKph": 1.5,
-    "windDir": "西风",
+    "tempC": 6.3,
+    "feelsLikeC": 4.6,
+    "humidity": 83,
+    "windKph": 1.4,
+    "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2026-12-30T09:00:00.000+08:00",
-    "fetchedAt": "2026-12-30T09:10:10.588+08:00",
+    "observedAt": "2026-12-30T09:15:00.000+08:00",
+    "fetchedAt": "2026-12-30T09:20:09.690+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "明后天寒潮影响多地 出行注意防风保暖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756997.shtml",
+        "publishedAt": "2026-12-30T09:10:41.000+08:00"
+      },
+      {
+        "title": "血管堵不堵，看脸和腿就能发现！这6个症状，千万别忽视→",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-30/10756994.shtml",
+        "publishedAt": "2026-12-30T09:07:29.000+08:00"
+      },
+      {
+        "title": "“地算”不如“天算”？",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756993.shtml",
+        "publishedAt": "2026-12-30T09:04:11.000+08:00"
+      },
       {
         "title": "【这个城市有点潮】河北藁城：“中国宫灯第一村”以一抹中国红，照见万家迎新",
         "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-30/1215209.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "特朗普称鲁比奥正与古巴代表谈判",
         "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
         "publishedAt": "2026-12-30T08:53:46.000+08:00"
-      },
-      {
-        "title": "2027年1月起，这些新规将影响你我生活！",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756988.shtml",
-        "publishedAt": "2026-12-30T08:44:59.000+08:00"
-      },
-      {
-        "title": "河南新野通报在编教师吃空饷：涉事教师被解聘 两校长被立案",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10756985.shtml",
-        "publishedAt": "2026-12-30T08:42:43.000+08:00"
-      },
-      {
-        "title": "AI电子产品有何新特征？如何跨过“尝鲜期”？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756987.shtml",
-        "publishedAt": "2026-12-30T08:41:55.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T09:10:02.675+08:00",
+    "fetchedAt": "2026-12-30T09:20:02.940+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2026-12-30T14:10:09.000+08:00"
+          "usedPct": 6,
+          "resetAt": "2026-12-30T14:12:01.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 15,
+          "usedPct": 16,
           "resetAt": "2027-01-05T09:23:06.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T09:10:07.525+08:00",
+      "fetchedAt": "2026-12-30T09:20:07.461+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T09:10:07.532+08:00",
+      "fetchedAt": "2026-12-30T09:20:07.470+08:00",
       "error": null
     }
   }
