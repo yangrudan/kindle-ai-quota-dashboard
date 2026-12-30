@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:30:12.859+08:00",
+  "updatedAt": "2026-12-30T19:40:08.034+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-30T19:30:00.000+08:00",
-    "fetchedAt": "2026-12-30T19:30:12.859+08:00",
+    "fetchedAt": "2026-12-30T19:40:08.035+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国海警位中国台湾岛以东海域依法开展常态化执法巡查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757451.shtml",
-        "publishedAt": "2026-12-30T19:25:16.000+08:00"
+        "title": "元旦假期上海口岸出入境客流预计达32.8万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757460.shtml",
+        "publishedAt": "2026-12-30T19:33:18.000+08:00"
       },
       {
-        "title": "国铁广州局元旦假期预计送客1230万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757450.shtml",
-        "publishedAt": "2026-12-30T19:25:12.000+08:00"
+        "title": "（文化中国行）从展柜到旷野 七千年河姆渡“活”在当下",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757458.shtml",
+        "publishedAt": "2026-12-30T19:32:16.000+08:00"
       },
       {
-        "title": "好评中国丨一组岁末数据，读懂大国稳健向上之势",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-30/10757456.shtml",
-        "publishedAt": "2026-12-30T19:24:19.000+08:00"
+        "title": "各地陆续推出新政 住房公积金惠民红利不断释放",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757445.shtml",
+        "publishedAt": "2026-12-30T19:30:58.000+08:00"
       },
       {
-        "title": "2026年9月末中国外债余额为25731亿美元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757448.shtml",
-        "publishedAt": "2026-12-30T19:23:29.000+08:00"
+        "title": "云南跨境电力贸易规模稳居全国第一",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757454.shtml",
+        "publishedAt": "2026-12-30T19:27:12.000+08:00"
       },
       {
-        "title": "多国公布年度汉字 一字折射一岁世情",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-30/10757452.shtml",
-        "publishedAt": "2026-12-30T19:21:57.000+08:00"
+        "title": "西藏2026年落实水利投资91.5亿元",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757453.shtml",
+        "publishedAt": "2026-12-30T19:27:08.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-30T19:30:03.407+08:00",
+    "fetchedAt": "2026-12-30T19:40:02.960+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T19:30:11.665+08:00",
+      "fetchedAt": "2026-12-30T19:40:06.997+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-30T19:30:11.671+08:00",
+      "fetchedAt": "2026-12-30T19:40:07.006+08:00",
       "error": null
     }
   }
