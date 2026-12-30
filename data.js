@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T06:30:08.775+08:00",
+  "updatedAt": "2026-12-31T06:40:09.310+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T06:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T06:30:08.775+08:00",
+    "fetchedAt": "2026-12-31T06:40:09.310+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "欧盟《反森林砍伐条例》正式实施",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
+        "publishedAt": "2026-12-31T06:33:22.000+08:00"
+      },
       {
         "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "App生成个人年度报告会否泄露隐私？背后是怎样的互动策略？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757620.shtml",
         "publishedAt": "2026-12-31T00:02:45.000+08:00"
-      },
-      {
-        "title": "元旦高速不免费 三个短时出行高峰要注意→",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757619.shtml",
-        "publishedAt": "2026-12-31T00:02:25.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T06:30:03.456+08:00",
+    "fetchedAt": "2026-12-31T06:40:03.547+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T11:30:08.000+08:00"
+          "resetAt": "2026-12-31T11:40:09.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 9,
-          "resetAt": "2027-01-06T09:57:22.000+08:00"
+          "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T06:30:07.704+08:00",
+      "fetchedAt": "2026-12-31T06:40:07.774+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T06:30:07.711+08:00",
+      "fetchedAt": "2026-12-31T06:40:07.779+08:00",
       "error": null
     }
   }
