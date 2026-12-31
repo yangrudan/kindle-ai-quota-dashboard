@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T11:00:09.915+08:00",
+  "updatedAt": "2026-12-31T11:10:08.429+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T11:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T11:00:09.915+08:00",
+    "fetchedAt": "2026-12-31T11:10:08.430+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "印尼爪哇岛南部海域发生6.0级地震",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml",
-        "publishedAt": "2026-12-31T10:51:40.000+08:00"
+        "title": "金观平：发展新质生产力关键在因地制宜",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10757744.shtml",
+        "publishedAt": "2026-12-31T11:01:56.000+08:00"
       },
       {
-        "title": "比亚迪天神之眼C 城市领航（视觉版）重磅发布，海洋网多款车型OTA",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757759.shtml",
-        "publishedAt": "2026-12-31T10:51:36.000+08:00"
+        "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757786.shtml",
+        "publishedAt": "2026-12-31T11:00:56.000+08:00"
       },
       {
-        "title": "A股三大指数集体翻红，超3400只个股上涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757781.shtml",
-        "publishedAt": "2026-12-31T10:49:56.000+08:00"
+        "title": "合上日历，拓开新途",
+        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10757741.shtml",
+        "publishedAt": "2026-12-31T11:00:16.000+08:00"
       },
       {
-        "title": "两部门督导车企规范账期 助力供应商及时回款",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757777.shtml",
-        "publishedAt": "2026-12-31T10:48:50.000+08:00"
+        "title": "中越运动员齐聚云南文山开展民族体育交流赛",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757776.shtml",
+        "publishedAt": "2026-12-31T10:58:36.000+08:00"
       },
       {
-        "title": "中越职业教育标准研讨会暨合作成果发布会在南宁举行",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757770.shtml",
-        "publishedAt": "2026-12-31T10:47:16.000+08:00"
+        "title": "深化澜湄环境合作 共绘绿色发展新篇章",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml",
+        "publishedAt": "2026-12-31T10:58:36.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T11:00:04.843+08:00",
+    "fetchedAt": "2026-12-31T11:10:03.004+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 53,
+          "usedPct": 55,
           "resetAt": "2026-12-31T14:19:09.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T11:00:08.962+08:00",
+      "fetchedAt": "2026-12-31T11:10:07.279+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T11:00:08.970+08:00",
+      "fetchedAt": "2026-12-31T11:10:07.289+08:00",
       "error": null
     }
   }
