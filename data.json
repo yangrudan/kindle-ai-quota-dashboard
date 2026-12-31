@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T11:40:08.812+08:00",
+  "updatedAt": "2026-12-31T11:50:08.378+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 11.1,
     "feelsLikeC": 6.9,
-    "humidity": 52,
-    "windKph": 15.8,
+    "humidity": 51,
+    "windKph": 15.9,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T11:40:08.812+08:00",
+    "observedAt": "2026-12-31T11:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T11:50:08.378+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "2026“中国大学生自强之星”分享会举行 新东方19年累计助力1.6万余名青年榜样",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757816.shtml",
+        "publishedAt": "2026-12-31T11:46:19.000+08:00"
+      },
+      {
+        "title": "A股午评：小奇迹日，三大指数集体收涨，超4500只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757817.shtml",
+        "publishedAt": "2026-12-31T11:45:05.000+08:00"
+      },
+      {
+        "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757814.shtml",
+        "publishedAt": "2026-12-31T11:44:27.000+08:00"
+      },
+      {
+        "title": "从长征到运载火箭“长征”续写信仰华章 2026中国航天交出亮眼答卷",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757815.shtml",
+        "publishedAt": "2026-12-31T11:40:59.000+08:00"
+      },
+      {
         "title": "阿联酋检方将迪拜航空行凶副驾驶移交法院",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757813.shtml",
         "publishedAt": "2026-12-31T11:32:38.000+08:00"
-      },
-      {
-        "title": "“明粤”盲明文互译智能体成果发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757808.shtml",
-        "publishedAt": "2026-12-31T11:30:32.000+08:00"
-      },
-      {
-        "title": "CBA常规赛第20轮：北京队客场胜广州队 豪取十连胜",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757805.shtml",
-        "publishedAt": "2026-12-31T11:29:54.000+08:00"
-      },
-      {
-        "title": "科学认识沐浴油 理性看待“以油养肤”",
-        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757810.shtml",
-        "publishedAt": "2026-12-31T11:29:12.000+08:00"
-      },
-      {
-        "title": "特朗普称已就军事打击古巴致函美国会",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757807.shtml",
-        "publishedAt": "2026-12-31T11:26:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T11:40:03.370+08:00",
+    "fetchedAt": "2026-12-31T11:50:03.020+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T11:40:07.597+08:00",
+      "fetchedAt": "2026-12-31T11:50:07.344+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T11:40:07.602+08:00",
+      "fetchedAt": "2026-12-31T11:50:07.351+08:00",
       "error": null
     }
   }
