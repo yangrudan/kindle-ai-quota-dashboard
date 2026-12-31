@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T20:30:08.943+08:00",
+  "updatedAt": "2026-12-31T20:40:13.320+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-31T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T20:30:08.943+08:00",
+    "fetchedAt": "2026-12-31T20:40:13.320+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“来越秀过羊年”系列活动广州启幕",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758153.shtml",
-        "publishedAt": "2026-12-31T20:26:24.000+08:00"
+        "title": "中小企业创新技术首发暨产业场景对接活动在杭州拱墅举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758168.shtml",
+        "publishedAt": "2026-12-31T20:36:58.000+08:00"
       },
       {
-        "title": "浙江科创破局之道：打通“关键一公里”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758151.shtml",
-        "publishedAt": "2026-12-31T20:25:50.000+08:00"
+        "title": "37万字长篇小说《寸土不让》再现左宗棠抬棺西征收复新疆史诗",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758164.shtml",
+        "publishedAt": "2026-12-31T20:36:54.000+08:00"
       },
       {
-        "title": "惠州携4440个优质岗位赴广州招才引智",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758148.shtml",
-        "publishedAt": "2026-12-31T20:25:34.000+08:00"
+        "title": "印尼经济增长提速 多季度保持5%以上增长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml",
+        "publishedAt": "2026-12-31T20:34:08.000+08:00"
       },
       {
-        "title": "中国人民大学马克思主义学院成立三十周年学术研讨会举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758167.shtml",
-        "publishedAt": "2026-12-31T20:25:06.000+08:00"
+        "title": "南非报告寨卡病毒感染病例 患者曾赴越南旅行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758182.shtml",
+        "publishedAt": "2026-12-31T20:33:26.000+08:00"
       },
       {
-        "title": "好评中国丨田埂上的2026：耕耘希望田野 厚植民生情怀",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10758191.shtml",
-        "publishedAt": "2026-12-31T20:24:22.000+08:00"
+        "title": "内塔尼亚胡不愿搬离临时官邸，以色列新总理上任三周仍住酒店",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758196.shtml",
+        "publishedAt": "2026-12-31T20:32:52.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T20:30:03.151+08:00",
+    "fetchedAt": "2026-12-31T20:40:02.884+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T01:30:08.000+08:00"
+          "resetAt": "2027-01-01T01:40:13.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T20:30:08.002+08:00",
+      "fetchedAt": "2026-12-31T20:40:12.095+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T20:30:08.011+08:00",
+      "fetchedAt": "2026-12-31T20:40:12.102+08:00",
       "error": null
     }
   }
