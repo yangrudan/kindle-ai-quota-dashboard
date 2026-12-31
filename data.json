@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:00:09.361+08:00",
+  "updatedAt": "2026-12-31T17:10:09.159+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T17:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T17:00:09.362+08:00",
+    "fetchedAt": "2026-12-31T17:10:09.159+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国交通建设集团原党委副书记、总经理王海怀被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758014.shtml",
-        "publishedAt": "2026-12-31T16:53:47.000+08:00"
+        "title": "财经老王丨“最严”芯片禁令？损人害己！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758011.shtml",
+        "publishedAt": "2026-12-31T17:05:15.000+08:00"
       },
       {
-        "title": "《重庆市城市综合治理条例》于2027年1月1日施行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758024.shtml",
-        "publishedAt": "2026-12-31T16:52:47.000+08:00"
+        "title": "聚焦硬实力扎根长周期 中星微端边云一体化接受科创板检验",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758025.shtml",
+        "publishedAt": "2026-12-31T17:04:51.000+08:00"
       },
       {
-        "title": "“NPC经济” 勃兴 大众解锁实景互动新体验",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758022.shtml",
-        "publishedAt": "2026-12-31T16:52:15.000+08:00"
+        "title": "全球媒体聚焦|外媒热议中国AI发展路径与竞争优势",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758007.shtml",
+        "publishedAt": "2026-12-31T17:04:23.000+08:00"
       },
       {
-        "title": "暖冬护桑榆，山东消防志愿服务暖冬行动守护农村老人消防安全",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758020.shtml",
-        "publishedAt": "2026-12-31T16:51:22.000+08:00"
+        "title": "算好稻田“四季账” 湖南安仁多元轮作释放土地增效潜力",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758023.shtml",
+        "publishedAt": "2026-12-31T17:04:11.000+08:00"
       },
       {
-        "title": "WCBA常规赛：广东队胜四川队 结束两连败",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758019.shtml",
-        "publishedAt": "2026-12-31T16:50:50.000+08:00"
+        "title": "宁夏实施乳制品深加工优先战略 打造高附加值现代乳品制造强区",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758034.shtml",
+        "publishedAt": "2026-12-31T17:03:37.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T17:00:03.302+08:00",
+    "fetchedAt": "2026-12-31T17:10:03.623+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T17:00:07.669+08:00",
+      "fetchedAt": "2026-12-31T17:10:07.960+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T17:00:07.677+08:00",
+      "fetchedAt": "2026-12-31T17:10:07.965+08:00",
       "error": null
     }
   }
