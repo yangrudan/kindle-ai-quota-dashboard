@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T22:10:12.321+08:00",
+  "updatedAt": "2026-12-31T22:20:10.991+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.2,
-    "feelsLikeC": 1.7,
+    "tempC": 6,
+    "feelsLikeC": 1.6,
     "humidity": 76,
-    "windKph": 18.3,
+    "windKph": 18,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T22:10:12.321+08:00",
+    "observedAt": "2026-12-31T22:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T22:20:10.991+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "聚焦“数智孪生·人机共生” 专家学者建言医防融合全程管理",
+        "url": "https://www.chinanews.com.cn/jk/2026/12-31/10758247.shtml",
+        "publishedAt": "2026-12-31T22:13:07.000+08:00"
+      },
+      {
+        "title": "当学位开始“潮汐” 浙江探路均衡教育动态解法",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758248.shtml",
+        "publishedAt": "2026-12-31T22:12:47.000+08:00"
+      },
+      {
+        "title": "中国速度，世界共享！四个关键词回望中国AI这一年",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758254.shtml",
+        "publishedAt": "2026-12-31T22:11:52.000+08:00"
+      },
       {
         "title": "年轮2026丨这一年，外国人眼中的我们什么样？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758242.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
         "publishedAt": "2026-12-31T22:04:16.000+08:00"
-      },
-      {
-        "title": "北京：民众白塔寺聆听多元民族音乐辞旧迎新",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215355.shtml",
-        "publishedAt": "2026-12-31T21:58:33.000+08:00"
-      },
-      {
-        "title": "一块屏幕，两地课堂：湖南高职把中药鉴别课送进老挝药厂",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758243.shtml",
-        "publishedAt": "2026-12-31T21:57:07.000+08:00"
-      },
-      {
-        "title": "北京海淀与海南儋州签署合作备忘录 推进价格认定跨区域业务合作",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml",
-        "publishedAt": "2026-12-31T21:56:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T22:10:03.630+08:00",
+    "fetchedAt": "2026-12-31T22:20:05.195+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T03:10:12.000+08:00"
+          "resetAt": "2027-01-01T03:20:10.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 25,
-          "resetAt": "2027-01-06T09:57:23.000+08:00"
+          "resetAt": "2027-01-06T09:57:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T22:10:11.115+08:00",
+      "fetchedAt": "2026-12-31T22:20:09.638+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T22:10:11.123+08:00",
+      "fetchedAt": "2026-12-31T22:20:09.644+08:00",
       "error": null
     }
   }
