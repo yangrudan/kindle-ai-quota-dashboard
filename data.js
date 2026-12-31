@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T23:20:09.049+08:00",
+  "updatedAt": "2026-12-31T23:30:09.051+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5.3,
-    "feelsLikeC": 0.9,
+    "tempC": 5.1,
+    "feelsLikeC": 0.6,
     "humidity": 77,
     "windKph": 17.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T23:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T23:20:09.050+08:00",
+    "observedAt": "2026-12-31T23:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T23:30:09.051+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【外链】通栏图：学习贯彻党的二十届五中全会精神",
-        "url": "https://www.chinanews.com.cn/iframe/2026/10-27/10721721.shtml",
-        "publishedAt": "2026-12-31T23:09:28.000+08:00"
+        "title": "中国人民解放军驻香港部队完成第二十八批军官轮换",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758275.shtml",
+        "publishedAt": "2026-12-31T23:24:29.000+08:00"
       },
       {
-        "title": "元旦临近 大江南北装扮一新喜迎新年",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758266.shtml",
-        "publishedAt": "2026-12-31T23:01:14.000+08:00"
+        "title": "李家超展望2027：推进香港第一个五年规划落实到位 巩固发展动能",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10758274.shtml",
+        "publishedAt": "2026-12-31T23:24:27.000+08:00"
       },
       {
-        "title": "2027年全国民政工作会议召开",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758251.shtml",
-        "publishedAt": "2026-12-31T22:53:27.000+08:00"
+        "title": "国产商用飞机C909和C919载客超5000万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
+        "publishedAt": "2026-12-31T23:21:27.000+08:00"
       },
       {
-        "title": "专访 | 中非携手70载 合作底气从何来？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml",
-        "publishedAt": "2026-12-31T22:49:51.000+08:00"
+        "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
+        "publishedAt": "2026-12-31T23:20:03.000+08:00"
       },
       {
-        "title": "南非兰特汇率跌破18关口 创2021年以来最大年度跌幅",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml",
-        "publishedAt": "2026-12-31T22:36:14.000+08:00"
+        "title": "受权发布丨全国人民代表大会常务委员会任免名单",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml",
+        "publishedAt": "2026-12-31T23:19:03.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T23:20:03.618+08:00",
+    "fetchedAt": "2026-12-31T23:30:03.165+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T04:20:09.000+08:00"
+          "resetAt": "2027-01-01T04:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T23:20:07.683+08:00",
+      "fetchedAt": "2026-12-31T23:30:08.101+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T23:20:07.692+08:00",
+      "fetchedAt": "2026-12-31T23:30:08.104+08:00",
       "error": null
     }
   }
