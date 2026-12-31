@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T20:40:13.320+08:00",
+  "updatedAt": "2026-12-31T20:50:08.748+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 2.7,
+    "tempC": 6.9,
+    "feelsLikeC": 2.4,
     "humidity": 74,
-    "windKph": 18.4,
+    "windKph": 18.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T20:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T20:40:13.320+08:00",
+    "observedAt": "2026-12-31T20:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T20:50:08.748+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中小企业创新技术首发暨产业场景对接活动在杭州拱墅举办",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758168.shtml",
-        "publishedAt": "2026-12-31T20:36:58.000+08:00"
+        "title": "京东与海尔启动“暖冬洗衣房”公益行动 为河南石林镇村民解决大件洗涤难题",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758135.shtml",
+        "publishedAt": "2026-12-31T20:41:47.000+08:00"
       },
       {
-        "title": "37万字长篇小说《寸土不让》再现左宗棠抬棺西征收复新疆史诗",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758164.shtml",
-        "publishedAt": "2026-12-31T20:36:54.000+08:00"
+        "title": "“草原敦煌”阿尔寨石窟艺术展在内蒙古博物院开展",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
+        "publishedAt": "2026-12-31T20:39:33.000+08:00"
       },
       {
-        "title": "印尼经济增长提速 多季度保持5%以上增长",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml",
-        "publishedAt": "2026-12-31T20:34:08.000+08:00"
+        "title": "台达集团创办人郑崇华离世",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758183.shtml",
+        "publishedAt": "2026-12-31T20:39:07.000+08:00"
       },
       {
-        "title": "南非报告寨卡病毒感染病例 患者曾赴越南旅行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758182.shtml",
-        "publishedAt": "2026-12-31T20:33:26.000+08:00"
+        "title": "宁夏发布“十五五”体育发展规划 到2030年人均体育场地面积达4平方米",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758176.shtml",
+        "publishedAt": "2026-12-31T20:39:05.000+08:00"
       },
       {
-        "title": "内塔尼亚胡不愿搬离临时官邸，以色列新总理上任三周仍住酒店",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758196.shtml",
-        "publishedAt": "2026-12-31T20:32:52.000+08:00"
+        "title": "宁夏煤业煤制油装置油化品产量连续六年突破400万吨",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758175.shtml",
+        "publishedAt": "2026-12-31T20:38:17.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T20:40:02.884+08:00",
+    "fetchedAt": "2026-12-31T20:50:03.238+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T01:40:13.000+08:00"
+          "resetAt": "2027-01-01T01:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T20:40:12.095+08:00",
+      "fetchedAt": "2026-12-31T20:50:07.764+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T20:40:12.102+08:00",
+      "fetchedAt": "2026-12-31T20:50:07.767+08:00",
       "error": null
     }
   }
