@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T12:20:08.064+08:00",
+  "updatedAt": "2026-12-31T12:30:09.524+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.3,
-    "feelsLikeC": 7.1,
-    "humidity": 49,
-    "windKph": 15.8,
+    "tempC": 11.5,
+    "feelsLikeC": 7.3,
+    "humidity": 48,
+    "windKph": 15.3,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T12:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T12:20:08.064+08:00",
+    "observedAt": "2026-12-31T12:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T12:30:09.525+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中国造船业延续全球领跑态势 2026年中国船都有哪些“惊喜”？先睹为快↓",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757827.shtml",
+        "publishedAt": "2026-12-31T12:20:27.000+08:00"
+      },
       {
         "title": "元旦假期全国水路预计发送旅客225万人次 城市游海岛游成热门之选",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757826.shtml",
@@ -35,17 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2026-12-31T12:06:06.000+08:00"
       },
       {
-        "title": "2026年法国影院观影人次达1.9亿 创2019年以来新高",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757794.shtml",
-        "publishedAt": "2026-12-31T11:58:54.000+08:00"
-      },
-      {
-        "title": "中国援莱索托医疗队获当地民众赞誉",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757790.shtml",
-        "publishedAt": "2026-12-31T11:58:18.000+08:00"
+        "title": "时政微观察丨重温习主席新年贺词，感悟欣欣向荣的中国",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757819.shtml",
+        "publishedAt": "2026-12-31T12:04:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T12:20:03.256+08:00",
+    "fetchedAt": "2026-12-31T12:30:03.560+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T12:20:06.631+08:00",
+      "fetchedAt": "2026-12-31T12:30:08.022+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T12:20:06.639+08:00",
+      "fetchedAt": "2026-12-31T12:30:08.029+08:00",
       "error": null
     }
   }
