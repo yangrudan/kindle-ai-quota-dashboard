@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T00:20:18.997+08:00",
+  "updatedAt": "2027-01-01T00:30:08.000+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.6,
-    "feelsLikeC": 0,
-    "humidity": 76,
-    "windKph": 17.8,
+    "tempC": 4.3,
+    "feelsLikeC": -0.5,
+    "humidity": 75,
+    "windKph": 18.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T00:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T00:20:18.998+08:00",
+    "observedAt": "2027-01-01T00:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T00:30:08.000+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
+        "publishedAt": "2027-01-01T00:24:07.000+08:00"
+      },
+      {
+        "title": "2027，来签到！",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758283.shtml",
+        "publishedAt": "2027-01-01T00:22:13.000+08:00"
+      },
+      {
+        "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
+        "publishedAt": "2027-01-01T00:21:55.000+08:00"
+      },
       {
         "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758281.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758280.shtml",
         "publishedAt": "2027-01-01T00:06:20.000+08:00"
-      },
-      {
-        "title": "从这些数字，看2026年健康“账本”里的民生温度",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758279.shtml",
-        "publishedAt": "2027-01-01T00:02:49.000+08:00"
-      },
-      {
-        "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
-        "publishedAt": "2027-01-01T00:01:33.000+08:00"
-      },
-      {
-        "title": "回眸2026 中国人的文化生活蒸蒸日上",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758276.shtml",
-        "publishedAt": "2026-12-31T23:31:11.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T00:20:12.666+08:00",
+    "fetchedAt": "2027-01-01T00:30:02.849+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T05:20:18.000+08:00"
+          "resetAt": "2027-01-01T05:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T00:20:17.856+08:00",
+      "fetchedAt": "2027-01-01T00:30:06.875+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T00:20:17.863+08:00",
+      "fetchedAt": "2027-01-01T00:30:06.883+08:00",
       "error": null
     }
   }
