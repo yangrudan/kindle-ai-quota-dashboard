@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T09:40:10.154+08:00",
+  "updatedAt": "2026-12-31T09:50:10.207+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10,
-    "feelsLikeC": 6.5,
-    "humidity": 58,
-    "windKph": 11.9,
+    "tempC": 10.2,
+    "feelsLikeC": 6.6,
+    "humidity": 57,
+    "windKph": 12.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T09:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T09:40:10.154+08:00",
+    "observedAt": "2026-12-31T09:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T09:50:10.207+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "儿童呼吸道感染高发！判断病情别只看发烧 用药避开这些误区",
-        "url": "https://www.chinanews.com.cn/jk/2026/12-31/10757695.shtml",
-        "publishedAt": "2026-12-31T09:36:31.000+08:00"
+        "title": "铁路元旦假期运输今日启动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757703.shtml",
+        "publishedAt": "2026-12-31T09:47:58.000+08:00"
       },
       {
-        "title": "A股开盘：超3000只个股飘绿，三大指数集体低开",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757692.shtml",
-        "publishedAt": "2026-12-31T09:34:39.000+08:00"
+        "title": "12月31日央行开展9935亿元隔夜逆回购操作",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757687.shtml",
+        "publishedAt": "2026-12-31T09:43:14.000+08:00"
       },
       {
-        "title": "四川统战人说统战事｜曾蓉：发挥专业所长 实干回应民声",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757684.shtml",
-        "publishedAt": "2026-12-31T09:34:25.000+08:00"
+        "title": "12月31日人民币对美元中间价报6.6988 上调10个基点",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757685.shtml",
+        "publishedAt": "2026-12-31T09:43:06.000+08:00"
       },
       {
-        "title": "跨年寒潮大风明显 元旦假期天气早知道",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757694.shtml",
-        "publishedAt": "2026-12-31T09:33:39.000+08:00"
+        "title": "北方多地将在寒冷中跨年 东北局地降温将超过18℃",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757665.shtml",
+        "publishedAt": "2026-12-31T09:42:58.000+08:00"
       },
       {
-        "title": "东江源头一声“家人们”，喊出3000多斤脐橙销量",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757683.shtml",
-        "publishedAt": "2026-12-31T09:33:25.000+08:00"
+        "title": "我国牵头修订的锰矿铁含量测定国际标准发布",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757698.shtml",
+        "publishedAt": "2026-12-31T09:42:11.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T09:40:03.345+08:00",
+    "fetchedAt": "2026-12-31T09:50:03.972+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 16,
+          "usedPct": 26,
           "resetAt": "2026-12-31T14:19:09.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 11,
+          "usedPct": 13,
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T09:40:08.538+08:00",
+      "fetchedAt": "2026-12-31T09:50:08.837+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T09:40:08.545+08:00",
+      "fetchedAt": "2026-12-31T09:50:08.846+08:00",
       "error": null
     }
   }
