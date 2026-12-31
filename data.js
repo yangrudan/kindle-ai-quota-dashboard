@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T12:10:09.294+08:00",
+  "updatedAt": "2026-12-31T12:20:08.064+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.2,
-    "feelsLikeC": 6.9,
-    "humidity": 51,
-    "windKph": 16,
+    "tempC": 11.3,
+    "feelsLikeC": 7.1,
+    "humidity": 49,
+    "windKph": 15.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T12:10:09.294+08:00",
+    "observedAt": "2026-12-31T12:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T12:20:08.064+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "元旦假期全国水路预计发送旅客225万人次 城市游海岛游成热门之选",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757826.shtml",
+        "publishedAt": "2026-12-31T12:14:21.000+08:00"
+      },
+      {
+        "title": "医保钱包2.0共济近38亿元 代缴居民医保费超267万人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757825.shtml",
+        "publishedAt": "2026-12-31T12:09:21.000+08:00"
+      },
+      {
+        "title": "回归民法基础 厘清打赏返还的对价与信赖",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757823.shtml",
+        "publishedAt": "2026-12-31T12:06:06.000+08:00"
+      },
       {
         "title": "2026年法国影院观影人次达1.9亿 创2019年以来新高",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757794.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国援莱索托医疗队获当地民众赞誉",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757790.shtml",
         "publishedAt": "2026-12-31T11:58:18.000+08:00"
-      },
-      {
-        "title": "2026“中国大学生自强之星”分享会举行 新东方19年累计助力1.6万余名青年榜样",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757816.shtml",
-        "publishedAt": "2026-12-31T11:46:19.000+08:00"
-      },
-      {
-        "title": "A股午评：小奇迹日，三大指数集体收涨，超4500只个股飘红",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757817.shtml",
-        "publishedAt": "2026-12-31T11:45:05.000+08:00"
-      },
-      {
-        "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757814.shtml",
-        "publishedAt": "2026-12-31T11:44:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T12:10:02.913+08:00",
+    "fetchedAt": "2026-12-31T12:20:03.256+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T12:10:08.013+08:00",
+      "fetchedAt": "2026-12-31T12:20:06.631+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T12:10:08.022+08:00",
+      "fetchedAt": "2026-12-31T12:20:06.639+08:00",
       "error": null
     }
   }
