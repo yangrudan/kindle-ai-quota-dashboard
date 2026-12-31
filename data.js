@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T13:00:09.754+08:00",
+  "updatedAt": "2026-12-31T13:10:09.959+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T13:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T13:00:09.754+08:00",
+    "fetchedAt": "2026-12-31T13:10:09.959+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "纪录片丨《新疆之治》第五集《绿色传奇》",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757831.shtml",
+        "publishedAt": "2026-12-31T13:01:46.000+08:00"
+      },
+      {
+        "title": "土耳其一大巴坠崖致23人死亡25人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757833.shtml",
+        "publishedAt": "2026-12-31T13:01:14.000+08:00"
+      },
       {
         "title": "日本宫崎县拟设外国人“监视员”？ 民众猛批：赤裸裸的歧视",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757832.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "寒潮登场！全国跨年夜穿衣指数地图出炉，外出该如何穿衣？",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757830.shtml",
         "publishedAt": "2026-12-31T12:37:30.000+08:00"
-      },
-      {
-        "title": "美国民主党拟下周着手阻止政府继续对古巴动武",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml",
-        "publishedAt": "2026-12-31T12:34:14.000+08:00"
-      },
-      {
-        "title": "中国造船业延续全球领跑态势 2026年中国船都有哪些“惊喜”？先睹为快↓",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757827.shtml",
-        "publishedAt": "2026-12-31T12:20:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T13:00:03.654+08:00",
+    "fetchedAt": "2026-12-31T13:10:03.805+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T13:00:08.649+08:00",
+      "fetchedAt": "2026-12-31T13:10:08.838+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T13:00:08.658+08:00",
+      "fetchedAt": "2026-12-31T13:10:08.846+08:00",
       "error": null
     }
   }
