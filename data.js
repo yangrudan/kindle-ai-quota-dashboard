@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T18:40:08.486+08:00",
+  "updatedAt": "2026-12-31T18:50:08.930+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 9.2,
-    "feelsLikeC": 5.1,
+    "feelsLikeC": 5,
     "humidity": 63,
-    "windKph": 16.7,
+    "windKph": 17.4,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T18:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T18:40:08.486+08:00",
+    "observedAt": "2026-12-31T18:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T18:50:08.930+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "广西医科大学逾7600斤“幸福鱼”端上食堂餐桌 免费为师生“加餐”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758100.shtml",
-        "publishedAt": "2026-12-31T18:28:46.000+08:00"
+        "title": "刚果（布）总统萨苏将访华",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758103.shtml",
+        "publishedAt": "2026-12-31T18:43:45.000+08:00"
       },
       {
-        "title": "艺绽芳华 沈阳音乐学院民族声乐新年音乐会唱响民族之声",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758096.shtml",
-        "publishedAt": "2026-12-31T18:27:22.000+08:00"
+        "title": "国家发展改革委：深化广州南沙与粤港澳全面合作",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758106.shtml",
+        "publishedAt": "2026-12-31T18:39:51.000+08:00"
       },
       {
-        "title": "广西启动“助残暖冬 桂在行动”走访慰问困难残疾人活动",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758086.shtml",
-        "publishedAt": "2026-12-31T18:26:44.000+08:00"
+        "title": "2027年1月1日起，一批国家标准将实施",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758105.shtml",
+        "publishedAt": "2026-12-31T18:37:23.000+08:00"
       },
       {
-        "title": "拉萨车站多措并举保障2027年元旦假期运输",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758085.shtml",
-        "publishedAt": "2026-12-31T18:26:40.000+08:00"
+        "title": "2026年前11个月上海口岸进出口货值突破13万亿元",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758101.shtml",
+        "publishedAt": "2026-12-31T18:36:35.000+08:00"
       },
       {
-        "title": "广西2026年实施超1万个农网巩固提升项目 驱动乡村产业“加速跑”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758084.shtml",
-        "publishedAt": "2026-12-31T18:25:56.000+08:00"
+        "title": "海峡两岸（漳州）美食文化嘉年华启幕",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758102.shtml",
+        "publishedAt": "2026-12-31T18:36:27.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T18:40:02.882+08:00",
+    "fetchedAt": "2026-12-31T18:50:03.529+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T18:40:07.420+08:00",
+      "fetchedAt": "2026-12-31T18:50:07.894+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T18:40:07.427+08:00",
+      "fetchedAt": "2026-12-31T18:50:07.901+08:00",
       "error": null
     }
   }
