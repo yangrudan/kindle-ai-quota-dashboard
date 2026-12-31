@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T16:50:09.051+08:00",
+  "updatedAt": "2026-12-31T17:00:09.361+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.2,
-    "feelsLikeC": 5.7,
-    "humidity": 57,
-    "windKph": 18.2,
+    "tempC": 9.9,
+    "feelsLikeC": 5.5,
+    "humidity": 58,
+    "windKph": 17.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T16:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T16:50:09.051+08:00",
+    "observedAt": "2026-12-31T17:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T17:00:09.362+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新胜塘水库被附近养殖场污染？广西灵山通报",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758006.shtml",
-        "publishedAt": "2026-12-31T16:44:50.000+08:00"
+        "title": "中国交通建设集团原党委副书记、总经理王海怀被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758014.shtml",
+        "publishedAt": "2026-12-31T16:53:47.000+08:00"
       },
       {
-        "title": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟新空间",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758000.shtml",
-        "publishedAt": "2026-12-31T16:43:16.000+08:00"
+        "title": "《重庆市城市综合治理条例》于2027年1月1日施行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758024.shtml",
+        "publishedAt": "2026-12-31T16:52:47.000+08:00"
       },
       {
-        "title": "四部门部署“两节”期间“菜篮子”产品稳产保供",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757985.shtml",
-        "publishedAt": "2026-12-31T16:42:00.000+08:00"
+        "title": "“NPC经济” 勃兴 大众解锁实景互动新体验",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758022.shtml",
+        "publishedAt": "2026-12-31T16:52:15.000+08:00"
       },
       {
-        "title": "2026中国科技答卷：敢问、肯等、终有所得",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757981.shtml",
-        "publishedAt": "2026-12-31T16:40:32.000+08:00"
+        "title": "暖冬护桑榆，山东消防志愿服务暖冬行动守护农村老人消防安全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758020.shtml",
+        "publishedAt": "2026-12-31T16:51:22.000+08:00"
       },
       {
-        "title": "2026山东外事工作纪实：架桥、通商、连心",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758015.shtml",
-        "publishedAt": "2026-12-31T16:39:50.000+08:00"
+        "title": "WCBA常规赛：广东队胜四川队 结束两连败",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758019.shtml",
+        "publishedAt": "2026-12-31T16:50:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T16:50:03.646+08:00",
+    "fetchedAt": "2026-12-31T17:00:03.302+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 41,
+          "usedPct": 42,
           "resetAt": "2026-12-31T20:18:18.000+08:00"
         },
         {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T16:50:08.011+08:00",
+      "fetchedAt": "2026-12-31T17:00:07.669+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T16:50:08.018+08:00",
+      "fetchedAt": "2026-12-31T17:00:07.677+08:00",
       "error": null
     }
   }
