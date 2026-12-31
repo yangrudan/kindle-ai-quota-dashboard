@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T19:20:08.366+08:00",
+  "updatedAt": "2026-12-31T19:30:18.532+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T19:20:08.366+08:00",
+    "fetchedAt": "2026-12-31T19:30:18.533+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "全国政协举行新年茶话会",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215340.shtml",
+        "publishedAt": "2026-12-31T19:19:43.000+08:00"
+      },
       {
         "title": "国家主席习近平发表二〇二七年新年贺词",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758121.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "打造民生服务综合体 漳州将幸福生活送到民众“家门口”",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758114.shtml",
         "publishedAt": "2026-12-31T19:02:07.000+08:00"
-      },
-      {
-        "title": "山东整合年节文旅资源 2000余项产品点燃“贺年烟火气”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758113.shtml",
-        "publishedAt": "2026-12-31T19:00:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T19:20:03.052+08:00",
+    "fetchedAt": "2026-12-31T19:30:12.563+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T19:20:07.060+08:00",
+      "fetchedAt": "2026-12-31T19:30:17.250+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T19:20:07.070+08:00",
+      "fetchedAt": "2026-12-31T19:30:17.260+08:00",
       "error": null
     }
   }
