@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T19:10:10.089+08:00",
+  "updatedAt": "2026-12-31T19:20:08.366+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 9.1,
-    "feelsLikeC": 4.9,
-    "humidity": 64,
+    "description": "雨",
+    "iconKey": "rain",
+    "tempC": 8.9,
+    "feelsLikeC": 4.7,
+    "humidity": 67,
     "windKph": 17.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T19:10:10.089+08:00",
+    "observedAt": "2026-12-31T19:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T19:20:08.366+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国家主席习近平发表二〇二七年新年贺词",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758121.shtml",
+        "publishedAt": "2026-12-31T19:06:37.000+08:00"
+      },
+      {
+        "title": "2026年青藏集团公司货运量同比增长4.3%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758119.shtml",
+        "publishedAt": "2026-12-31T19:05:35.000+08:00"
+      },
       {
         "title": "“十五五”期间北京将建成开放多个重大文化设施 打造新型公共文化空间",
         "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758117.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "山东整合年节文旅资源 2000余项产品点燃“贺年烟火气”",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758113.shtml",
         "publishedAt": "2026-12-31T19:00:46.000+08:00"
-      },
-      {
-        "title": "周秦故里迎新年 陕西宝鸡万人联动健步行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758112.shtml",
-        "publishedAt": "2026-12-31T18:59:22.000+08:00"
-      },
-      {
-        "title": "山东推出六大系列活动 持续激发节日消费活力",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758111.shtml",
-        "publishedAt": "2026-12-31T18:58:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T19:10:03.526+08:00",
+    "fetchedAt": "2026-12-31T19:20:03.052+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 25,
-          "resetAt": "2027-01-06T09:57:22.000+08:00"
+          "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T19:10:07.815+08:00",
+      "fetchedAt": "2026-12-31T19:20:07.060+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T19:10:07.824+08:00",
+      "fetchedAt": "2026-12-31T19:20:07.070+08:00",
       "error": null
     }
   }
