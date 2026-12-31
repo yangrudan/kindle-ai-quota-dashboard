@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T12:00:09.469+08:00",
+  "updatedAt": "2026-12-31T12:10:09.294+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T12:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T12:00:09.469+08:00",
+    "fetchedAt": "2026-12-31T12:10:09.294+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年法国影院观影人次达1.9亿 创2019年以来新高",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757794.shtml",
+        "publishedAt": "2026-12-31T11:58:54.000+08:00"
+      },
       {
         "title": "中国援莱索托医疗队获当地民众赞誉",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757790.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757814.shtml",
         "publishedAt": "2026-12-31T11:44:27.000+08:00"
-      },
-      {
-        "title": "从长征到运载火箭“长征”续写信仰华章 2026中国航天交出亮眼答卷",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757815.shtml",
-        "publishedAt": "2026-12-31T11:40:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T12:00:03.179+08:00",
+    "fetchedAt": "2026-12-31T12:10:02.913+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T12:00:08.320+08:00",
+      "fetchedAt": "2026-12-31T12:10:08.013+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T12:00:08.326+08:00",
+      "fetchedAt": "2026-12-31T12:10:08.022+08:00",
       "error": null
     }
   }
