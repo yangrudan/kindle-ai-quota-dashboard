@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T20:50:08.748+08:00",
+  "updatedAt": "2026-12-31T21:00:08.465+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.9,
-    "feelsLikeC": 2.4,
+    "tempC": 6.7,
+    "feelsLikeC": 2.2,
     "humidity": 74,
-    "windKph": 18.9,
+    "windKph": 19.1,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T20:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T20:50:08.748+08:00",
+    "observedAt": "2026-12-31T21:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T21:00:08.465+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "京东与海尔启动“暖冬洗衣房”公益行动 为河南石林镇村民解决大件洗涤难题",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758135.shtml",
-        "publishedAt": "2026-12-31T20:41:47.000+08:00"
+        "title": "十四届全国人大常委会第二十六次会议在北京闭幕",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215348.shtml",
+        "publishedAt": "2026-12-31T20:52:44.000+08:00"
       },
       {
-        "title": "“草原敦煌”阿尔寨石窟艺术展在内蒙古博物院开展",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758157.shtml",
-        "publishedAt": "2026-12-31T20:39:33.000+08:00"
+        "title": "东西问丨郭红卫：中国古代马术运动何以映射东西方文明交流？",
+        "url": "https://www.chinanews.com.cn/dxw/2026/12-31/10758200.shtml",
+        "publishedAt": "2026-12-31T20:52:34.000+08:00"
       },
       {
-        "title": "台达集团创办人郑崇华离世",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758183.shtml",
-        "publishedAt": "2026-12-31T20:39:07.000+08:00"
+        "title": "【有理有句】从职高到人民大会堂，职业教育也能立起天地",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758160.shtml",
+        "publishedAt": "2026-12-31T20:47:01.000+08:00"
       },
       {
-        "title": "宁夏发布“十五五”体育发展规划 到2030年人均体育场地面积达4平方米",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758176.shtml",
-        "publishedAt": "2026-12-31T20:39:05.000+08:00"
+        "title": "古鱼类学中国学派奠基人和开拓者张弥曼院士逝世",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758198.shtml",
+        "publishedAt": "2026-12-31T20:47:01.000+08:00"
       },
       {
-        "title": "宁夏煤业煤制油装置油化品产量连续六年突破400万吨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758175.shtml",
-        "publishedAt": "2026-12-31T20:38:17.000+08:00"
+        "title": "好戏暖人心 杭州启动2027“我们的中国梦——文化进万家”活动",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758156.shtml",
+        "publishedAt": "2026-12-31T20:46:57.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T20:50:03.238+08:00",
+    "fetchedAt": "2026-12-31T21:00:03.466+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T01:50:08.000+08:00"
+          "resetAt": "2027-01-01T02:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T20:50:07.764+08:00",
+      "fetchedAt": "2026-12-31T21:00:07.325+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T20:50:07.767+08:00",
+      "fetchedAt": "2026-12-31T21:00:07.330+08:00",
       "error": null
     }
   }
