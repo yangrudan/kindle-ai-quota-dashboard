@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T10:30:09.830+08:00",
+  "updatedAt": "2026-12-31T10:40:08.715+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T10:30:09.830+08:00",
+    "fetchedAt": "2026-12-31T10:40:08.715+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国际锐评丨认清日本海外“洗脑”工程的深层图谋",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757723.shtml",
-        "publishedAt": "2026-12-31T10:21:52.000+08:00"
+        "title": "第33届世界大冬会火炬传递活动将于元旦举行",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757751.shtml",
+        "publishedAt": "2026-12-31T10:32:49.000+08:00"
       },
       {
-        "title": "新华时评｜化解全球经济失衡需携手共答",
-        "url": "https://www.chinanews.com.cn/ll/2026/12-31/10757720.shtml",
-        "publishedAt": "2026-12-31T10:18:58.000+08:00"
+        "title": "中央气象台发布寒潮黄色预警 部分地区降温16℃以上",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757746.shtml",
+        "publishedAt": "2026-12-31T10:32:31.000+08:00"
       },
       {
-        "title": "各地节日市场供应量足价稳 满足群众消费需求",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757709.shtml",
-        "publishedAt": "2026-12-31T10:16:30.000+08:00"
+        "title": "国家发改委等五部门印发《节水型社会建设行动方案》",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757739.shtml",
+        "publishedAt": "2026-12-31T10:32:23.000+08:00"
       },
       {
-        "title": "叮咚！2027 心愿卡已送达！全球友人都在期待什么？",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757718.shtml",
-        "publishedAt": "2026-12-31T10:13:47.000+08:00"
+        "title": "黑龙江省鹤岗市政府原副市长周长友被“双开”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757738.shtml",
+        "publishedAt": "2026-12-31T10:32:11.000+08:00"
       },
       {
-        "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757731.shtml",
-        "publishedAt": "2026-12-31T10:13:09.000+08:00"
+        "title": "广西壮族自治区桂林市政协副主席谢立品接受审查调查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757719.shtml",
+        "publishedAt": "2026-12-31T10:31:59.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T10:30:04.192+08:00",
+    "fetchedAt": "2026-12-31T10:40:03.405+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T10:30:08.511+08:00",
+      "fetchedAt": "2026-12-31T10:40:07.447+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T10:30:08.521+08:00",
+      "fetchedAt": "2026-12-31T10:40:07.455+08:00",
       "error": null
     }
   }
