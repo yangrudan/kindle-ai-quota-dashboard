@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T14:10:13.853+08:00",
+  "updatedAt": "2026-12-31T14:20:12.690+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 12.6,
-    "feelsLikeC": 8.2,
+    "feelsLikeC": 8.1,
     "humidity": 44,
-    "windKph": 16.7,
+    "windKph": 17.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T14:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:10:13.854+08:00",
+    "observedAt": "2026-12-31T14:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T14:20:12.690+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "到2030年 我国智能化煤矿产能比例将达到75%以上",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757812.shtml",
-        "publishedAt": "2026-12-31T13:59:34.000+08:00"
+        "title": "全国铁路元旦假期运输启动 预计发送旅客7800万人次",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215324.shtml",
+        "publishedAt": "2026-12-31T14:10:54.000+08:00"
       },
       {
-        "title": "河南安阳举办2027年“新年甲骨文字”揭晓盛典",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215315.shtml",
-        "publishedAt": "2026-12-31T13:49:10.000+08:00"
+        "title": "小蘑菇拓展大市场 湖南安仁山村做活特色产业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757866.shtml",
+        "publishedAt": "2026-12-31T14:09:56.000+08:00"
       },
       {
-        "title": "甘肃省侨联工会举办“凝心聚力 快乐运动”迎新趣味运动会",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757859.shtml",
-        "publishedAt": "2026-12-31T13:43:33.000+08:00"
+        "title": "湖北首条零碳公路运输通道建成",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757864.shtml",
+        "publishedAt": "2026-12-31T14:08:18.000+08:00"
       },
       {
-        "title": "回望2026年搜索“中国AI”会看到什么？四个答案见证技术创新“加速度”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757857.shtml",
-        "publishedAt": "2026-12-31T13:41:12.000+08:00"
+        "title": "三亚开通首条连接吉尔吉斯斯坦客运航线",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757862.shtml",
+        "publishedAt": "2026-12-31T14:07:32.000+08:00"
       },
       {
-        "title": "国务院批准推广自贸试验区第八批改革试点经验",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
-        "publishedAt": "2026-12-31T13:40:28.000+08:00"
+        "title": "总投资6.2亿元 湖北嘉鱼簰洲湾堤整险加固提速",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757861.shtml",
+        "publishedAt": "2026-12-31T14:05:20.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:10:08.243+08:00",
+    "fetchedAt": "2026-12-31T14:20:04.016+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 61,
-          "resetAt": "2026-12-31T14:19:09.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-31T19:20:12.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:10:12.722+08:00",
+      "fetchedAt": "2026-12-31T14:20:11.527+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T14:10:12.732+08:00",
+      "fetchedAt": "2026-12-31T14:20:11.536+08:00",
       "error": null
     }
   }
