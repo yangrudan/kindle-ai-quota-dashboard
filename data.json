@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T11:20:10.244+08:00",
+  "updatedAt": "2026-12-31T11:30:08.219+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 11.1,
-    "feelsLikeC": 7,
+    "feelsLikeC": 6.9,
     "humidity": 52,
-    "windKph": 15.4,
+    "windKph": 15.8,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T11:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T11:20:10.244+08:00",
+    "observedAt": "2026-12-31T11:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T11:30:08.219+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年“宁夏好人”“新时代好少年”先进事迹发布",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757798.shtml",
-        "publishedAt": "2026-12-31T11:17:07.000+08:00"
+        "title": "沐曦股份CTO杨建：国产算力的下一场竞争，在开发者生态",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757804.shtml",
+        "publishedAt": "2026-12-31T11:22:58.000+08:00"
       },
       {
-        "title": "事关儿童手表安全 这一强制性国家标准发布",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757802.shtml",
-        "publishedAt": "2026-12-31T11:16:45.000+08:00"
+        "title": "台湾青年宓欣怡：让四川好物走向更广阔的市场",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757801.shtml",
+        "publishedAt": "2026-12-31T11:22:24.000+08:00"
       },
       {
-        "title": "防洪供水生态一体推进 长春加快织密现代化水网",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757799.shtml",
-        "publishedAt": "2026-12-31T11:16:05.000+08:00"
+        "title": "习近平致中国国际电视台开播10周年的贺信",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757803.shtml",
+        "publishedAt": "2026-12-31T11:21:08.000+08:00"
       },
       {
-        "title": "108里！这一走，就是31年",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757772.shtml",
-        "publishedAt": "2026-12-31T11:15:55.000+08:00"
+        "title": "从小村样本到乡村样板——首个“中国零碳村镇示范村”走出示范路",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757785.shtml",
+        "publishedAt": "2026-12-31T11:20:36.000+08:00"
       },
       {
-        "title": "云南发布2027年赛事“全年赛历” 四季山河皆为赛场",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757796.shtml",
-        "publishedAt": "2026-12-31T11:15:43.000+08:00"
+        "title": "甘肃老牌国企“同心向新”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757800.shtml",
+        "publishedAt": "2026-12-31T11:18:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T11:20:03.788+08:00",
+    "fetchedAt": "2026-12-31T11:30:03.245+08:00",
     "error": null
   },
   "sources": {
@@ -70,7 +70,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 59,
+          "usedPct": 60,
           "resetAt": "2026-12-31T14:19:09.000+08:00"
         },
         {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T11:20:09.084+08:00",
+      "fetchedAt": "2026-12-31T11:30:06.844+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T11:20:09.093+08:00",
+      "fetchedAt": "2026-12-31T11:30:06.851+08:00",
       "error": null
     }
   }
