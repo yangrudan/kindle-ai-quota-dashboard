@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T12:40:09.287+08:00",
+  "updatedAt": "2026-12-31T12:50:09.800+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.5,
-    "feelsLikeC": 7.3,
-    "humidity": 48,
-    "windKph": 15.3,
+    "tempC": 11.7,
+    "feelsLikeC": 7.5,
+    "humidity": 47,
+    "windKph": 15,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T12:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T12:40:09.287+08:00",
+    "observedAt": "2026-12-31T12:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T12:50:09.800+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "寒潮登场！全国跨年夜穿衣指数地图出炉，外出该如何穿衣？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757830.shtml",
+        "publishedAt": "2026-12-31T12:37:30.000+08:00"
+      },
       {
         "title": "美国民主党拟下周着手阻止政府继续对古巴动武",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml",
@@ -38,14 +43,9 @@
         "title": "医保钱包2.0共济近38亿元 代缴居民医保费超267万人",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757825.shtml",
         "publishedAt": "2026-12-31T12:09:21.000+08:00"
-      },
-      {
-        "title": "回归民法基础 厘清打赏返还的对价与信赖",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757823.shtml",
-        "publishedAt": "2026-12-31T12:06:06.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T12:40:03.645+08:00",
+    "fetchedAt": "2026-12-31T12:50:04.663+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T12:40:08.010+08:00",
+      "fetchedAt": "2026-12-31T12:50:08.700+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T12:40:08.018+08:00",
+      "fetchedAt": "2026-12-31T12:50:08.703+08:00",
       "error": null
     }
   }
