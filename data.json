@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T07:50:09.405+08:00",
+  "updatedAt": "2026-12-31T08:00:09.175+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.6,
+    "tempC": 8.8,
     "feelsLikeC": 6.2,
-    "humidity": 78,
-    "windKph": 7.7,
+    "humidity": 74,
+    "windKph": 8.6,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T07:45:00.000+08:00",
-    "fetchedAt": "2026-12-31T07:50:09.405+08:00",
+    "observedAt": "2026-12-31T08:00:00.000+08:00",
+    "fetchedAt": "2026-12-31T08:00:09.176+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "大风降温！北京今日最高气温-2℃ 阵风可达7至8级",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757645.shtml",
+        "publishedAt": "2026-12-31T07:55:07.000+08:00"
+      },
+      {
+        "title": "十四届全国人大常委会举行第七十八次委员长会议 听取有关草案和议案审议情况汇报 赵乐际主持",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757644.shtml",
+        "publishedAt": "2026-12-31T07:51:36.000+08:00"
+      },
       {
         "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
         "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
@@ -33,19 +43,9 @@
         "title": "学会这样呼吸，睡眠质量都悄悄变好了！但3类人不适合",
         "url": "https://www.chinanews.com.cn/jk/2026/12-31/10757639.shtml",
         "publishedAt": "2026-12-31T07:34:23.000+08:00"
-      },
-      {
-        "title": "金饰克价一天降20元 这类产品销量大增",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
-        "publishedAt": "2026-12-31T07:30:45.000+08:00"
-      },
-      {
-        "title": "冬季买保暖衣必看！分清各类 “绒” 不花冤枉钱",
-        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757637.shtml",
-        "publishedAt": "2026-12-31T07:26:51.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T07:50:03.519+08:00",
+    "fetchedAt": "2026-12-31T08:00:03.434+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T12:50:08.000+08:00"
+          "resetAt": "2026-12-31T13:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T07:50:07.518+08:00",
+      "fetchedAt": "2026-12-31T08:00:07.922+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T07:50:07.523+08:00",
+      "fetchedAt": "2026-12-31T08:00:07.929+08:00",
       "error": null
     }
   }
