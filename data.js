@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T19:00:08.281+08:00",
+  "updatedAt": "2026-12-31T19:10:10.089+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T19:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T19:00:08.282+08:00",
+    "fetchedAt": "2026-12-31T19:10:10.089+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国家主席习近平即将发表二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758109.shtml",
-        "publishedAt": "2026-12-31T18:47:32.000+08:00"
+        "title": "“十五五”期间北京将建成开放多个重大文化设施 打造新型公共文化空间",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758117.shtml",
+        "publishedAt": "2026-12-31T19:02:51.000+08:00"
       },
       {
-        "title": "刚果（布）总统萨苏将访华",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758103.shtml",
-        "publishedAt": "2026-12-31T18:43:45.000+08:00"
+        "title": "打造民生服务综合体 漳州将幸福生活送到民众“家门口”",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758114.shtml",
+        "publishedAt": "2026-12-31T19:02:07.000+08:00"
       },
       {
-        "title": "国家发展改革委：深化广州南沙与粤港澳全面合作",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758106.shtml",
-        "publishedAt": "2026-12-31T18:39:51.000+08:00"
+        "title": "山东整合年节文旅资源 2000余项产品点燃“贺年烟火气”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758113.shtml",
+        "publishedAt": "2026-12-31T19:00:46.000+08:00"
       },
       {
-        "title": "2027年1月1日起，一批国家标准将实施",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758105.shtml",
-        "publishedAt": "2026-12-31T18:37:23.000+08:00"
+        "title": "周秦故里迎新年 陕西宝鸡万人联动健步行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758112.shtml",
+        "publishedAt": "2026-12-31T18:59:22.000+08:00"
       },
       {
-        "title": "2026年前11个月上海口岸进出口货值突破13万亿元",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758101.shtml",
-        "publishedAt": "2026-12-31T18:36:35.000+08:00"
+        "title": "山东推出六大系列活动 持续激发节日消费活力",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758111.shtml",
+        "publishedAt": "2026-12-31T18:58:24.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T19:00:02.948+08:00",
+    "fetchedAt": "2026-12-31T19:10:03.526+08:00",
     "error": null
   },
   "sources": {
@@ -76,10 +76,10 @@ window.DASH_DATA = {
         {
           "name": "周",
           "usedPct": 25,
-          "resetAt": "2027-01-06T09:57:23.000+08:00"
+          "resetAt": "2027-01-06T09:57:22.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T19:00:06.765+08:00",
+      "fetchedAt": "2026-12-31T19:10:07.815+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T19:00:06.770+08:00",
+      "fetchedAt": "2026-12-31T19:10:07.824+08:00",
       "error": null
     }
   }
