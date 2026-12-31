@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T10:40:08.715+08:00",
+  "updatedAt": "2026-12-31T10:50:09.364+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.8,
+    "tempC": 10.9,
     "feelsLikeC": 6.9,
-    "humidity": 54,
-    "windKph": 14.2,
+    "humidity": 53,
+    "windKph": 14.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T10:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T10:40:08.715+08:00",
+    "observedAt": "2026-12-31T10:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T10:50:09.364+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第33届世界大冬会火炬传递活动将于元旦举行",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757751.shtml",
-        "publishedAt": "2026-12-31T10:32:49.000+08:00"
+        "title": "中越职业教育标准研讨会暨合作成果发布会在南宁举行",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757770.shtml",
+        "publishedAt": "2026-12-31T10:47:16.000+08:00"
       },
       {
-        "title": "中央气象台发布寒潮黄色预警 部分地区降温16℃以上",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757746.shtml",
-        "publishedAt": "2026-12-31T10:32:31.000+08:00"
+        "title": "甘肃定西冬日温度：燃冰雪激情 享温泉康养",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757769.shtml",
+        "publishedAt": "2026-12-31T10:46:11.000+08:00"
       },
       {
-        "title": "国家发改委等五部门印发《节水型社会建设行动方案》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757739.shtml",
-        "publishedAt": "2026-12-31T10:32:23.000+08:00"
+        "title": "中消协发布助听器比较试验结果 五成样品关键参数标注不全",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757773.shtml",
+        "publishedAt": "2026-12-31T10:45:31.000+08:00"
       },
       {
-        "title": "黑龙江省鹤岗市政府原副市长周长友被“双开”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757738.shtml",
-        "publishedAt": "2026-12-31T10:32:11.000+08:00"
+        "title": "陕西推进黄河流域生态保护和高质量发展民主监督工作落地见效",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757757.shtml",
+        "publishedAt": "2026-12-31T10:45:03.000+08:00"
       },
       {
-        "title": "广西壮族自治区桂林市政协副主席谢立品接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757719.shtml",
-        "publishedAt": "2026-12-31T10:31:59.000+08:00"
+        "title": "广东省继教项目《儿童脑机接口临床应用中的伦理规范》培训班在深圳蓝生脑科医院举办",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757768.shtml",
+        "publishedAt": "2026-12-31T10:44:49.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T10:40:03.405+08:00",
+    "fetchedAt": "2026-12-31T10:50:03.485+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T10:40:07.447+08:00",
+      "fetchedAt": "2026-12-31T10:50:08.214+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T10:40:07.455+08:00",
+      "fetchedAt": "2026-12-31T10:50:08.221+08:00",
       "error": null
     }
   }
