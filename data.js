@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T11:30:08.219+08:00",
+  "updatedAt": "2026-12-31T11:40:08.812+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T11:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T11:30:08.219+08:00",
+    "fetchedAt": "2026-12-31T11:40:08.812+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "沐曦股份CTO杨建：国产算力的下一场竞争，在开发者生态",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757804.shtml",
-        "publishedAt": "2026-12-31T11:22:58.000+08:00"
+        "title": "阿联酋检方将迪拜航空行凶副驾驶移交法院",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757813.shtml",
+        "publishedAt": "2026-12-31T11:32:38.000+08:00"
       },
       {
-        "title": "台湾青年宓欣怡：让四川好物走向更广阔的市场",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757801.shtml",
-        "publishedAt": "2026-12-31T11:22:24.000+08:00"
+        "title": "“明粤”盲明文互译智能体成果发布",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757808.shtml",
+        "publishedAt": "2026-12-31T11:30:32.000+08:00"
       },
       {
-        "title": "习近平致中国国际电视台开播10周年的贺信",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757803.shtml",
-        "publishedAt": "2026-12-31T11:21:08.000+08:00"
+        "title": "CBA常规赛第20轮：北京队客场胜广州队 豪取十连胜",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757805.shtml",
+        "publishedAt": "2026-12-31T11:29:54.000+08:00"
       },
       {
-        "title": "从小村样本到乡村样板——首个“中国零碳村镇示范村”走出示范路",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757785.shtml",
-        "publishedAt": "2026-12-31T11:20:36.000+08:00"
+        "title": "科学认识沐浴油 理性看待“以油养肤”",
+        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757810.shtml",
+        "publishedAt": "2026-12-31T11:29:12.000+08:00"
       },
       {
-        "title": "甘肃老牌国企“同心向新”",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757800.shtml",
-        "publishedAt": "2026-12-31T11:18:51.000+08:00"
+        "title": "特朗普称已就军事打击古巴致函美国会",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757807.shtml",
+        "publishedAt": "2026-12-31T11:26:28.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T11:30:03.245+08:00",
+    "fetchedAt": "2026-12-31T11:40:03.370+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T11:30:06.844+08:00",
+      "fetchedAt": "2026-12-31T11:40:07.597+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T11:30:06.851+08:00",
+      "fetchedAt": "2026-12-31T11:40:07.602+08:00",
       "error": null
     }
   }
