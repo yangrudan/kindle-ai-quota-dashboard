@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T18:10:08.946+08:00",
+  "updatedAt": "2026-12-31T18:20:08.580+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 9.3,
+    "tempC": 9.2,
     "feelsLikeC": 5.2,
     "humidity": 62,
-    "windKph": 15.7,
+    "windKph": 16,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T18:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T18:10:08.946+08:00",
+    "observedAt": "2026-12-31T18:15:00.000+08:00",
+    "fetchedAt": "2026-12-31T18:20:08.580+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "受权发布丨习近平：在全国政协新年茶话会上的讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758062.shtml",
-        "publishedAt": "2026-12-31T17:51:02.000+08:00"
+        "title": "广州北部供水能力提升30万立方米/日 增强民生用水保障",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758069.shtml",
+        "publishedAt": "2026-12-31T18:11:33.000+08:00"
       },
       {
-        "title": "那些让你红了眼眶的热搜，都在这份2026年度报告里",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758056.shtml",
-        "publishedAt": "2026-12-31T17:37:07.000+08:00"
+        "title": "从世博会举办地到“世界会客厅” 上海浦东世博区域将加快集聚国际组织",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758067.shtml",
+        "publishedAt": "2026-12-31T18:10:25.000+08:00"
       },
       {
-        "title": "广电总局：加强现实生活和传统文化主题微短剧创作",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758061.shtml",
-        "publishedAt": "2026-12-31T17:34:43.000+08:00"
+        "title": "（年终特稿）A股2026年红盘收官 机构看好明年走势",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758066.shtml",
+        "publishedAt": "2026-12-31T18:08:37.000+08:00"
       },
       {
-        "title": "全国政协举行新年茶话会 习近平发表重要讲话",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758059.shtml",
-        "publishedAt": "2026-12-31T17:34:39.000+08:00"
+        "title": "中国国防部：决不能让军国主义卷土重来",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758063.shtml",
+        "publishedAt": "2026-12-31T18:07:39.000+08:00"
       },
       {
-        "title": "受权发布丨中华人民共和国国务院令 第854号",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758060.shtml",
-        "publishedAt": "2026-12-31T17:32:31.000+08:00"
+        "title": "福马“小三通”客运航线2026年客流量破12.6万人次 同比增近三成",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758065.shtml",
+        "publishedAt": "2026-12-31T18:07:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T18:10:03.153+08:00",
+    "fetchedAt": "2026-12-31T18:20:03.342+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T18:10:07.411+08:00",
+      "fetchedAt": "2026-12-31T18:20:07.588+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T18:10:07.419+08:00",
+      "fetchedAt": "2026-12-31T18:20:07.593+08:00",
       "error": null
     }
   }
