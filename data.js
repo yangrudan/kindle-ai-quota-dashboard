@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T22:00:09.279+08:00",
+  "updatedAt": "2026-12-31T22:10:12.321+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-31T22:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T22:00:09.279+08:00",
+    "fetchedAt": "2026-12-31T22:10:12.321+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "年轮2026丨这一年，外国人眼中的我们什么样？",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758242.shtml",
+        "publishedAt": "2026-12-31T22:06:10.000+08:00"
+      },
+      {
+        "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
+        "publishedAt": "2026-12-31T22:04:16.000+08:00"
+      },
       {
         "title": "北京：民众白塔寺聆听多元民族音乐辞旧迎新",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215355.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "北京海淀与海南儋州签署合作备忘录 推进价格认定跨区域业务合作",
         "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml",
         "publishedAt": "2026-12-31T21:56:57.000+08:00"
-      },
-      {
-        "title": "黑龙江多地迎新年：冰雪里的烟火与远方",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758239.shtml",
-        "publishedAt": "2026-12-31T21:56:49.000+08:00"
-      },
-      {
-        "title": "从秀场到工厂 山东机器人加速“打卡上班”",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
-        "publishedAt": "2026-12-31T21:56:01.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T22:00:04.378+08:00",
+    "fetchedAt": "2026-12-31T22:10:03.630+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T03:00:09.000+08:00"
+          "resetAt": "2027-01-01T03:10:12.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T22:00:08.232+08:00",
+      "fetchedAt": "2026-12-31T22:10:11.115+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T22:00:08.238+08:00",
+      "fetchedAt": "2026-12-31T22:10:11.123+08:00",
       "error": null
     }
   }
