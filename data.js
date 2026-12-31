@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T13:30:09.042+08:00",
+  "updatedAt": "2026-12-31T13:40:08.810+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T13:30:09.043+08:00",
+    "fetchedAt": "2026-12-31T13:40:08.810+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "元旦假期铁路运输今天启动 “白天看景、夜里赶路”成新玩法",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757845.shtml",
-        "publishedAt": "2026-12-31T13:25:13.000+08:00"
+        "title": "话剧《较量》探班：张歆艺、耿乐同台演绎人心深处的交锋",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757854.shtml",
+        "publishedAt": "2026-12-31T13:32:14.000+08:00"
       },
       {
-        "title": "直播海报：四海同迎崭新岁 接力共赴2027",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757835.shtml",
-        "publishedAt": "2026-12-31T13:06:04.000+08:00"
+        "title": "多位美国总统嘴上叼着的雪茄，可能是古巴最后的“救命稻草”",
+        "url": "https://www.chinanews.com.cn/gsztc/2026/12-31/10757843.shtml",
+        "publishedAt": "2026-12-31T13:30:10.000+08:00"
       },
       {
-        "title": "“预约购票”和“候补购票”区别在哪？铁路出行提前理清",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757834.shtml",
-        "publishedAt": "2026-12-31T13:05:02.000+08:00"
+        "title": "上海市获“四新”、“三好”表彰的履职尽责优秀成果创作者事迹",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757838.shtml",
+        "publishedAt": "2026-12-31T13:30:06.000+08:00"
       },
       {
-        "title": "纪录片丨《新疆之治》第五集《绿色传奇》",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757831.shtml",
-        "publishedAt": "2026-12-31T13:01:46.000+08:00"
+        "title": "2026年四季度中国非制造业景气平稳趋升",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757848.shtml",
+        "publishedAt": "2026-12-31T13:28:50.000+08:00"
       },
       {
-        "title": "土耳其一大巴坠崖致23人死亡25人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757833.shtml",
-        "publishedAt": "2026-12-31T13:01:14.000+08:00"
+        "title": "河口口岸跨境文旅热度持续攀升——独特魅力吸引游客纷至沓来",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757851.shtml",
+        "publishedAt": "2026-12-31T13:27:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T13:30:03.191+08:00",
+    "fetchedAt": "2026-12-31T13:40:03.171+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T13:30:07.403+08:00",
+      "fetchedAt": "2026-12-31T13:40:06.948+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T13:30:07.412+08:00",
+      "fetchedAt": "2026-12-31T13:40:06.951+08:00",
       "error": null
     }
   }
