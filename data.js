@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T15:30:09.719+08:00",
+  "updatedAt": "2026-12-31T15:40:07.924+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T15:30:09.720+08:00",
+    "fetchedAt": "2026-12-31T15:40:07.924+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "民进早期的助学和尊师运动",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757956.shtml",
-        "publishedAt": "2026-12-31T15:28:03.000+08:00"
+        "title": "第40届非盟峰会定档2027年1月末在亚的斯亚贝巴举行",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757954.shtml",
+        "publishedAt": "2026-12-31T15:37:22.000+08:00"
       },
       {
-        "title": "中国出台国家消防救援人员法 自2027年1月1日起施行",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757955.shtml",
-        "publishedAt": "2026-12-31T15:27:21.000+08:00"
+        "title": "宁夏“十五五”深耕文旅 写好“山、酒、沙、河”四篇文章",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757963.shtml",
+        "publishedAt": "2026-12-31T15:36:48.000+08:00"
       },
       {
-        "title": "宁夏“十五五”打造城市“10分钟健身圈”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757938.shtml",
-        "publishedAt": "2026-12-31T15:27:07.000+08:00"
+        "title": "2026-2027中国手球超级联赛男子联赛佛山赛区收官",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757960.shtml",
+        "publishedAt": "2026-12-31T15:36:44.000+08:00"
       },
       {
-        "title": "上海外滩、豫园均无迎新倒计时活动 部分地铁站将封站跳停",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757937.shtml",
-        "publishedAt": "2026-12-31T15:26:39.000+08:00"
+        "title": "外交部：中俄在航天领域保持密切合作，为国际航天事业作出积极贡献",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757965.shtml",
+        "publishedAt": "2026-12-31T15:36:16.000+08:00"
       },
       {
-        "title": "“烟台-阿联酋”件杂货国际航线开通",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757936.shtml",
-        "publishedAt": "2026-12-31T15:26:37.000+08:00"
+        "title": "第二十届台商论坛在淮安开幕 聚力“融通两岸 承启数智”",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757953.shtml",
+        "publishedAt": "2026-12-31T15:34:56.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T15:30:03.243+08:00",
+    "fetchedAt": "2026-12-31T15:40:02.642+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 18,
+          "usedPct": 27,
           "resetAt": "2026-12-31T20:18:18.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 21,
+          "usedPct": 22,
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T15:30:08.599+08:00",
+      "fetchedAt": "2026-12-31T15:40:06.952+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T15:30:08.604+08:00",
+      "fetchedAt": "2026-12-31T15:40:06.960+08:00",
       "error": null
     }
   }
