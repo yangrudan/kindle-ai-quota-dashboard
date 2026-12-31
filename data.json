@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:00:09.349+08:00",
+  "updatedAt": "2026-12-31T16:10:09.277+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T16:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T16:00:09.349+08:00",
+    "fetchedAt": "2026-12-31T16:10:09.278+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "国防部：美方应当立即停止对古巴的军事行动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757979.shtml",
-        "publishedAt": "2026-12-31T15:46:50.000+08:00"
+        "title": "致力同行 共守健康——致公党福建省委会积极探索助力健康社区建设路径",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757993.shtml",
+        "publishedAt": "2026-12-31T16:07:04.000+08:00"
       },
       {
-        "title": "受厄尔尼诺现象影响 巴拉圭河水位上涨淹没房屋",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215332.shtml",
-        "publishedAt": "2026-12-31T15:46:18.000+08:00"
+        "title": "中国音乐学院献演《茶花女》 以剧目实践贯通人才培养",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757990.shtml",
+        "publishedAt": "2026-12-31T16:03:41.000+08:00"
       },
       {
-        "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757975.shtml",
-        "publishedAt": "2026-12-31T15:41:48.000+08:00"
+        "title": "承中山宏愿 聚奋进同心——黑龙江民革组织开展纪念孙中山先生诞辰160周年活动纪实",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757992.shtml",
+        "publishedAt": "2026-12-31T16:03:11.000+08:00"
       },
       {
-        "title": "湖北巴东土店子：青瓦泥墙焕新颜 烟火气里见和美",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757969.shtml",
-        "publishedAt": "2026-12-31T15:40:20.000+08:00"
+        "title": "国防部：任何阻挠中国实现统一的图谋都不会得逞",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757991.shtml",
+        "publishedAt": "2026-12-31T16:02:49.000+08:00"
       },
       {
-        "title": "四川：铁路成都车站元旦假期预计发送旅客209.2万人次",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757970.shtml",
-        "publishedAt": "2026-12-31T15:40:16.000+08:00"
+        "title": "学向深处聚力 干在实处惠民——九三学社上海市委会“参政为公、实干为民”主题教育工作亮点撷英",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757988.shtml",
+        "publishedAt": "2026-12-31T16:00:21.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T16:00:03.354+08:00",
+    "fetchedAt": "2026-12-31T16:10:02.708+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T16:00:08.210+08:00",
+      "fetchedAt": "2026-12-31T16:10:07.869+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T16:00:08.220+08:00",
+      "fetchedAt": "2026-12-31T16:10:07.875+08:00",
       "error": null
     }
   }
