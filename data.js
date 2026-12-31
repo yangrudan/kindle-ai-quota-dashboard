@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T15:40:07.924+08:00",
+  "updatedAt": "2026-12-31T15:50:09.049+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 11.9,
-    "feelsLikeC": 7,
-    "humidity": 48,
-    "windKph": 20.4,
+    "tempC": 11.6,
+    "feelsLikeC": 6.7,
+    "humidity": 49,
+    "windKph": 20,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T15:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T15:40:07.924+08:00",
+    "observedAt": "2026-12-31T15:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T15:50:09.049+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "第40届非盟峰会定档2027年1月末在亚的斯亚贝巴举行",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757954.shtml",
-        "publishedAt": "2026-12-31T15:37:22.000+08:00"
+        "title": "国防部：美方应当立即停止对古巴的军事行动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757979.shtml",
+        "publishedAt": "2026-12-31T15:46:50.000+08:00"
       },
       {
-        "title": "宁夏“十五五”深耕文旅 写好“山、酒、沙、河”四篇文章",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757963.shtml",
-        "publishedAt": "2026-12-31T15:36:48.000+08:00"
+        "title": "受厄尔尼诺现象影响 巴拉圭河水位上涨淹没房屋",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215332.shtml",
+        "publishedAt": "2026-12-31T15:46:18.000+08:00"
       },
       {
-        "title": "2026-2027中国手球超级联赛男子联赛佛山赛区收官",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757960.shtml",
-        "publishedAt": "2026-12-31T15:36:44.000+08:00"
+        "title": "国防部：爱好和平的国家要用坚决有力的行动遏阻日本“新型军国主义”妄动",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757975.shtml",
+        "publishedAt": "2026-12-31T15:41:48.000+08:00"
       },
       {
-        "title": "外交部：中俄在航天领域保持密切合作，为国际航天事业作出积极贡献",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757965.shtml",
-        "publishedAt": "2026-12-31T15:36:16.000+08:00"
+        "title": "湖北巴东土店子：青瓦泥墙焕新颜 烟火气里见和美",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757969.shtml",
+        "publishedAt": "2026-12-31T15:40:20.000+08:00"
       },
       {
-        "title": "第二十届台商论坛在淮安开幕 聚力“融通两岸 承启数智”",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757953.shtml",
-        "publishedAt": "2026-12-31T15:34:56.000+08:00"
+        "title": "四川：铁路成都车站元旦假期预计发送旅客209.2万人次",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757970.shtml",
+        "publishedAt": "2026-12-31T15:40:16.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T15:40:02.642+08:00",
+    "fetchedAt": "2026-12-31T15:50:03.484+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 27,
+          "usedPct": 33,
           "resetAt": "2026-12-31T20:18:18.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 22,
+          "usedPct": 23,
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T15:40:06.952+08:00",
+      "fetchedAt": "2026-12-31T15:50:08.023+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T15:40:06.960+08:00",
+      "fetchedAt": "2026-12-31T15:50:08.028+08:00",
       "error": null
     }
   }
