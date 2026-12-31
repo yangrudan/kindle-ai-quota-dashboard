@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:30:10.646+08:00",
+  "updatedAt": "2026-12-31T14:40:18.281+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2026-12-31T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:30:10.646+08:00",
+    "fetchedAt": "2026-12-31T14:40:18.281+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "止咳祛痰、抗氧化，这颗小酸果竟是“维生素C宝库”！但这些人不适合吃→",
-        "url": "https://www.chinanews.com.cn/life/2026/12-31/10757908.shtml",
-        "publishedAt": "2026-12-31T14:24:59.000+08:00"
+        "title": "从中国首演到第100场 法语音乐剧《莫里哀》重返上海",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757876.shtml",
+        "publishedAt": "2026-12-31T14:31:50.000+08:00"
       },
       {
-        "title": "元旦假期运输启动 中国国家铁路预计发送旅客7800万人次",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757882.shtml",
-        "publishedAt": "2026-12-31T14:24:11.000+08:00"
+        "title": "黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml",
+        "publishedAt": "2026-12-31T14:30:54.000+08:00"
       },
       {
-        "title": "中国发布黄岩岛国家级自然保护区首份生态调查报告",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757902.shtml",
-        "publishedAt": "2026-12-31T14:24:07.000+08:00"
+        "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
+        "publishedAt": "2026-12-31T14:29:41.000+08:00"
       },
       {
-        "title": "多家银企直联账户遭AI攻击，我们的钱还安全吗？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757901.shtml",
-        "publishedAt": "2026-12-31T14:17:21.000+08:00"
+        "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
+        "publishedAt": "2026-12-31T14:28:29.000+08:00"
       },
       {
-        "title": "虚假汽车召回短信暗藏陷阱 多地车主接连中招",
-        "url": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml",
-        "publishedAt": "2026-12-31T14:14:00.000+08:00"
+        "title": "京广高铁、京广铁路新增火车票预约购票服务",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml",
+        "publishedAt": "2026-12-31T14:28:23.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:30:03.376+08:00",
+    "fetchedAt": "2026-12-31T14:40:12.653+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T19:30:10.000+08:00"
+          "resetAt": "2026-12-31T19:40:18.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:30:09.006+08:00",
+      "fetchedAt": "2026-12-31T14:40:17.065+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T14:30:09.012+08:00",
+      "fetchedAt": "2026-12-31T14:40:17.070+08:00",
       "error": null
     }
   }
