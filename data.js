@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T08:30:08.306+08:00",
+  "updatedAt": "2026-12-31T08:40:09.056+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-31T08:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T08:30:08.306+08:00",
+    "fetchedAt": "2026-12-31T08:40:09.056+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "元旦假期出行 哪些物品不能带上火车？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757651.shtml",
-        "publishedAt": "2026-12-31T08:21:52.000+08:00"
+        "title": "跨年寒潮发力！未来三天中东部迎明显降温 南方阴雨天气频繁",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757656.shtml",
+        "publishedAt": "2026-12-31T08:29:27.000+08:00"
       },
       {
-        "title": "5000架无人机点亮香港夜空 展现“中华文化瑰宝”",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215288.shtml",
-        "publishedAt": "2026-12-31T08:19:28.000+08:00"
+        "title": "人民币跨境支付系统在莱索托启动",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757655.shtml",
+        "publishedAt": "2026-12-31T08:26:17.000+08:00"
       },
       {
-        "title": "国之重器，加速奔跑！2026年大科学装置交出亮眼答卷",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757649.shtml",
-        "publishedAt": "2026-12-31T08:11:32.000+08:00"
+        "title": "俄国防部：新年期间特别军事行动全线临时停火",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757654.shtml",
+        "publishedAt": "2026-12-31T08:25:45.000+08:00"
       },
       {
-        "title": "寒潮将影响我国中东部",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757646.shtml",
-        "publishedAt": "2026-12-31T08:10:52.000+08:00"
+        "title": "全国已建成覆盖城乡的老年助餐点超8万个——助老食堂里三笔民生账",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757653.shtml",
+        "publishedAt": "2026-12-31T08:24:59.000+08:00"
       },
       {
-        "title": "重庆市荣昌区委原常委李皓接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757640.shtml",
-        "publishedAt": "2026-12-31T08:09:18.000+08:00"
+        "title": "外媒：特朗普召开内阁级会议 讨论是否重启对伊朗空袭",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
+        "publishedAt": "2026-12-31T08:24:13.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T08:30:02.901+08:00",
+    "fetchedAt": "2026-12-31T08:40:03.260+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T13:30:08.000+08:00"
+          "resetAt": "2026-12-31T13:40:08.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 9,
-          "resetAt": "2027-01-06T09:57:22.000+08:00"
+          "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T08:30:07.282+08:00",
+      "fetchedAt": "2026-12-31T08:40:07.678+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T08:30:07.287+08:00",
+      "fetchedAt": "2026-12-31T08:40:07.682+08:00",
       "error": null
     }
   }
