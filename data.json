@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T16:40:08.607+08:00",
+  "updatedAt": "2026-12-31T16:50:09.051+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 10.5,
-    "feelsLikeC": 5.9,
-    "humidity": 54,
-    "windKph": 18.7,
+    "tempC": 10.2,
+    "feelsLikeC": 5.7,
+    "humidity": 57,
+    "windKph": 18.2,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T16:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T16:40:08.607+08:00",
+    "observedAt": "2026-12-31T16:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T16:50:09.051+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "奋发进取战收官——12月全国各地经济社会发展观察",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757961.shtml",
-        "publishedAt": "2026-12-31T16:33:43.000+08:00"
+        "title": "新胜塘水库被附近养殖场污染？广西灵山通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758006.shtml",
+        "publishedAt": "2026-12-31T16:44:50.000+08:00"
       },
       {
-        "title": "国防部：“台独”是绝路，外人靠不住，统一挡不住",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758012.shtml",
-        "publishedAt": "2026-12-31T16:33:41.000+08:00"
+        "title": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟新空间",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758000.shtml",
+        "publishedAt": "2026-12-31T16:43:16.000+08:00"
       },
       {
-        "title": "交通银行云南省分行原高级专家古勇坚接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758009.shtml",
-        "publishedAt": "2026-12-31T16:33:31.000+08:00"
+        "title": "四部门部署“两节”期间“菜篮子”产品稳产保供",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757985.shtml",
+        "publishedAt": "2026-12-31T16:42:00.000+08:00"
       },
       {
-        "title": "广西南宁落羽杉迎来最佳观赏期",
-        "url": "https://www.chinanews.com.cn/tp/2026/12-31/10758004.shtml",
-        "publishedAt": "2026-12-31T16:33:21.000+08:00"
+        "title": "2026中国科技答卷：敢问、肯等、终有所得",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757981.shtml",
+        "publishedAt": "2026-12-31T16:40:32.000+08:00"
       },
       {
-        "title": "中国国防部回应孟加拉国宣布采购歼-10CE战机",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758010.shtml",
-        "publishedAt": "2026-12-31T16:32:57.000+08:00"
+        "title": "2026山东外事工作纪实：架桥、通商、连心",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758015.shtml",
+        "publishedAt": "2026-12-31T16:39:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T16:40:02.621+08:00",
+    "fetchedAt": "2026-12-31T16:50:03.646+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T16:40:07.439+08:00",
+      "fetchedAt": "2026-12-31T16:50:08.011+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T16:40:07.444+08:00",
+      "fetchedAt": "2026-12-31T16:50:08.018+08:00",
       "error": null
     }
   }
