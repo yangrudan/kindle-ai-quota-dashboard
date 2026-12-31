@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T23:00:07.978+08:00",
+  "updatedAt": "2026-12-31T23:10:08.262+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2026-12-31T23:00:00.000+08:00",
-    "fetchedAt": "2026-12-31T23:00:07.978+08:00",
+    "fetchedAt": "2026-12-31T23:10:08.262+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "元旦临近 大江南北装扮一新喜迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758266.shtml",
+        "publishedAt": "2026-12-31T23:01:14.000+08:00"
+      },
       {
         "title": "2027年全国民政工作会议召开",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758251.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习近平：让我们带着热爱和期许，一起奔赴2027",
         "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758218.shtml",
         "publishedAt": "2026-12-31T22:31:14.000+08:00"
-      },
-      {
-        "title": "中柬合作共赢 湄公河流域茶胶省“借水而兴”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758250.shtml",
-        "publishedAt": "2026-12-31T22:31:12.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T23:00:03.461+08:00",
+    "fetchedAt": "2026-12-31T23:10:02.918+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T04:00:07.000+08:00"
+          "resetAt": "2027-01-01T04:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T23:00:06.775+08:00",
+      "fetchedAt": "2026-12-31T23:10:07.035+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T23:00:06.782+08:00",
+      "fetchedAt": "2026-12-31T23:10:07.040+08:00",
       "error": null
     }
   }
