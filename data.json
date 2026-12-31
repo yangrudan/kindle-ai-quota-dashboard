@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T14:40:18.281+08:00",
+  "updatedAt": "2026-12-31T14:50:09.000+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": 12.5,
-    "feelsLikeC": 7.8,
-    "humidity": 45,
-    "windKph": 19,
+    "feelsLikeC": 7.7,
+    "humidity": 46,
+    "windKph": 20,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T14:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T14:40:18.281+08:00",
+    "observedAt": "2026-12-31T14:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T14:50:09.000+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "从中国首演到第100场 法语音乐剧《莫里哀》重返上海",
-        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757876.shtml",
-        "publishedAt": "2026-12-31T14:31:50.000+08:00"
+        "title": "跨越山海的中国温度，哈啰国际爱心单车捐赠已覆盖六国",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757911.shtml",
+        "publishedAt": "2026-12-31T14:40:40.000+08:00"
       },
       {
-        "title": "黑龙江元旦假期晴冷少雪 “赏冰乐雪”正当时",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757877.shtml",
-        "publishedAt": "2026-12-31T14:30:54.000+08:00"
+        "title": "2027年元旦假期西安机场预计运送旅客30.2万人次",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757867.shtml",
+        "publishedAt": "2026-12-31T14:39:14.000+08:00"
       },
       {
-        "title": "2026中国汽车场地越野锦标赛总决赛排位赛在山东邹城举行",
-        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10757878.shtml",
-        "publishedAt": "2026-12-31T14:29:41.000+08:00"
+        "title": "上海工业博物馆A馆主体钢结构全面完工",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757868.shtml",
+        "publishedAt": "2026-12-31T14:38:42.000+08:00"
       },
       {
-        "title": "“哈铁”今冬首趟东北民俗主题列车“焕新”启程",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757879.shtml",
-        "publishedAt": "2026-12-31T14:28:29.000+08:00"
+        "title": "“客娘·新韵”2027年河源市新年晚会奏响新年乐章",
+        "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757869.shtml",
+        "publishedAt": "2026-12-31T14:38:38.000+08:00"
       },
       {
-        "title": "京广高铁、京广铁路新增火车票预约购票服务",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10757909.shtml",
-        "publishedAt": "2026-12-31T14:28:23.000+08:00"
+        "title": "从“冷资源”到“热体验” 海外华裔青少年辽宁寻根",
+        "url": "https://www.chinanews.com.cn/hr/2026/12-31/10757871.shtml",
+        "publishedAt": "2026-12-31T14:37:30.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T14:40:12.653+08:00",
+    "fetchedAt": "2026-12-31T14:50:03.104+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T19:40:18.000+08:00"
+          "resetAt": "2026-12-31T19:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T14:40:17.065+08:00",
+      "fetchedAt": "2026-12-31T14:50:07.730+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T14:40:17.070+08:00",
+      "fetchedAt": "2026-12-31T14:50:07.736+08:00",
       "error": null
     }
   }
