@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T13:40:08.810+08:00",
+  "updatedAt": "2026-12-31T13:50:10.797+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 12.3,
-    "feelsLikeC": 8,
-    "humidity": 45,
-    "windKph": 15.5,
+    "tempC": 12.5,
+    "feelsLikeC": 8.2,
+    "humidity": 44,
+    "windKph": 16,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T13:30:00.000+08:00",
-    "fetchedAt": "2026-12-31T13:40:08.810+08:00",
+    "observedAt": "2026-12-31T13:45:00.000+08:00",
+    "fetchedAt": "2026-12-31T13:50:10.797+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "甘肃省侨联工会举办“凝心聚力 快乐运动”迎新趣味运动会",
+        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757859.shtml",
+        "publishedAt": "2026-12-31T13:43:33.000+08:00"
+      },
+      {
+        "title": "回望2026年搜索“中国AI”会看到什么？四个答案见证技术创新“加速度”",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757857.shtml",
+        "publishedAt": "2026-12-31T13:41:12.000+08:00"
+      },
+      {
+        "title": "国务院批准推广自贸试验区第八批改革试点经验",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
+        "publishedAt": "2026-12-31T13:40:28.000+08:00"
+      },
+      {
+        "title": "李家超发表新年寄语：三十而立 由治及兴启新程",
+        "url": "https://www.chinanews.com.cn/dwq/2026/12-31/10757855.shtml",
+        "publishedAt": "2026-12-31T13:34:44.000+08:00"
+      },
+      {
         "title": "话剧《较量》探班：张歆艺、耿乐同台演绎人心深处的交锋",
         "url": "https://www.chinanews.com.cn/cul/2026/12-31/10757854.shtml",
         "publishedAt": "2026-12-31T13:32:14.000+08:00"
-      },
-      {
-        "title": "多位美国总统嘴上叼着的雪茄，可能是古巴最后的“救命稻草”",
-        "url": "https://www.chinanews.com.cn/gsztc/2026/12-31/10757843.shtml",
-        "publishedAt": "2026-12-31T13:30:10.000+08:00"
-      },
-      {
-        "title": "上海市获“四新”、“三好”表彰的履职尽责优秀成果创作者事迹",
-        "url": "https://www.chinanews.com.cn/txy/2026/12-31/10757838.shtml",
-        "publishedAt": "2026-12-31T13:30:06.000+08:00"
-      },
-      {
-        "title": "2026年四季度中国非制造业景气平稳趋升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757848.shtml",
-        "publishedAt": "2026-12-31T13:28:50.000+08:00"
-      },
-      {
-        "title": "河口口岸跨境文旅热度持续攀升——独特魅力吸引游客纷至沓来",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-31/10757851.shtml",
-        "publishedAt": "2026-12-31T13:27:50.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T13:40:03.171+08:00",
+    "fetchedAt": "2026-12-31T13:50:02.741+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T13:40:06.948+08:00",
+      "fetchedAt": "2026-12-31T13:50:06.054+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T13:40:06.951+08:00",
+      "fetchedAt": "2026-12-31T13:50:06.057+08:00",
       "error": null
     }
   }
