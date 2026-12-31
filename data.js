@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-31T19:30:18.532+08:00",
+  "updatedAt": "2026-12-31T19:40:09.229+08:00",
   "weather": {
     "ok": true,
     "description": "雨",
     "iconKey": "rain",
-    "tempC": 8.9,
-    "feelsLikeC": 4.7,
-    "humidity": 67,
-    "windKph": 17.8,
-    "windDir": "西北风",
+    "tempC": 8.5,
+    "feelsLikeC": 4.4,
+    "humidity": 71,
+    "windKph": 17.7,
+    "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2026-12-31T19:15:00.000+08:00",
-    "fetchedAt": "2026-12-31T19:30:18.533+08:00",
+    "observedAt": "2026-12-31T19:30:00.000+08:00",
+    "fetchedAt": "2026-12-31T19:40:09.229+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "全国政协举行新年茶话会",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-31/1215340.shtml",
-        "publishedAt": "2026-12-31T19:19:43.000+08:00"
+        "title": "直播：四海同迎崭新岁 接力共赴2027",
+        "url": "https://www.chinanews.com.cn/iframe/2026/12-31/10758137.shtml",
+        "publishedAt": "2026-12-31T19:29:40.000+08:00"
+      },
+      {
+        "title": "新冷空气影响广东 粤北市县将有5℃以下低温天气",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758126.shtml",
+        "publishedAt": "2026-12-31T19:29:12.000+08:00"
+      },
+      {
+        "title": "中国男足公布2027年第一期集训名单",
+        "url": "https://www.chinanews.com.cn/ty/2026/12-31/10758123.shtml",
+        "publishedAt": "2026-12-31T19:28:20.000+08:00"
+      },
+      {
+        "title": "前11月中国国有企业利润总额同比增长1.4%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml",
+        "publishedAt": "2026-12-31T19:28:18.000+08:00"
       },
       {
         "title": "国家主席习近平发表二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758121.shtml",
-        "publishedAt": "2026-12-31T19:06:37.000+08:00"
-      },
-      {
-        "title": "2026年青藏集团公司货运量同比增长4.3%",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758119.shtml",
-        "publishedAt": "2026-12-31T19:05:35.000+08:00"
-      },
-      {
-        "title": "“十五五”期间北京将建成开放多个重大文化设施 打造新型公共文化空间",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758117.shtml",
-        "publishedAt": "2026-12-31T19:02:51.000+08:00"
-      },
-      {
-        "title": "打造民生服务综合体 漳州将幸福生活送到民众“家门口”",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-31/10758114.shtml",
-        "publishedAt": "2026-12-31T19:02:07.000+08:00"
+        "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758129.shtml",
+        "publishedAt": "2026-12-31T19:23:46.000+08:00"
       }
     ],
-    "fetchedAt": "2026-12-31T19:30:12.563+08:00",
+    "fetchedAt": "2026-12-31T19:40:03.625+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-31T19:30:17.250+08:00",
+      "fetchedAt": "2026-12-31T19:40:08.060+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2026-12-31T19:30:17.260+08:00",
+      "fetchedAt": "2026-12-31T19:40:08.065+08:00",
       "error": null
     }
   }
