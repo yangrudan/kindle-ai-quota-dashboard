@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T12:00:09.829+08:00",
+  "updatedAt": "2027-01-01T12:10:09.560+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2027-01-01T12:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T12:00:09.830+08:00",
+    "fetchedAt": "2027-01-01T12:10:09.561+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758390.shtml",
+        "publishedAt": "2027-01-01T12:03:02.000+08:00"
+      },
+      {
+        "title": "北京天安门广场举行元旦升旗仪式",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215391.shtml",
+        "publishedAt": "2027-01-01T11:59:07.000+08:00"
+      },
+      {
+        "title": "三峡枢纽2026年通过量达1.64亿吨",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758381.shtml",
+        "publishedAt": "2027-01-01T11:55:48.000+08:00"
+      },
       {
         "title": "泉金客运航线2026年出入境旅客逾11.87万人次 创复航3年来新高",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758376.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "2026年上海浦东机场出入境外籍人员数占比创口岸历史新高",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758375.shtml",
         "publishedAt": "2027-01-01T11:32:05.000+08:00"
-      },
-      {
-        "title": "湖北宜来高速宜昌段通车",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml",
-        "publishedAt": "2027-01-01T11:31:27.000+08:00"
-      },
-      {
-        "title": "新年第一钟敲响 2027上海佘山元旦登高如约而至",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758368.shtml",
-        "publishedAt": "2027-01-01T11:30:22.000+08:00"
-      },
-      {
-        "title": "元旦假期第一天 全国铁路预计发送旅客1888万人次",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758374.shtml",
-        "publishedAt": "2027-01-01T11:29:14.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T12:00:03.668+08:00",
+    "fetchedAt": "2027-01-01T12:10:03.191+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T12:00:08.501+08:00",
+      "fetchedAt": "2027-01-01T12:10:08.359+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T12:00:08.506+08:00",
+      "fetchedAt": "2027-01-01T12:10:08.368+08:00",
       "error": null
     }
   }
