@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T09:30:07.763+08:00",
+  "updatedAt": "2027-01-01T09:40:07.439+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T09:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T09:30:07.763+08:00",
+    "fetchedAt": "2027-01-01T09:40:07.440+08:00",
     "error": null
   },
   "news": {
@@ -40,12 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2027-01-01T09:16:50.000+08:00"
       },
       {
-        "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
-        "publishedAt": "2027-01-01T08:56:27.000+08:00"
+        "title": "习言道｜习近平新年贺词中，这一词从未缺席",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758311.shtml",
+        "publishedAt": "2027-01-01T09:14:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T09:30:02.596+08:00",
+    "fetchedAt": "2027-01-01T09:40:02.953+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2027-01-01T14:30:07.000+08:00"
+          "usedPct": 6,
+          "resetAt": "2027-01-01T14:30:57.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 0,
-          "resetAt": "2027-01-08T09:30:07.000+08:00"
+          "usedPct": 1,
+          "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T09:30:06.781+08:00",
+      "fetchedAt": "2027-01-01T09:40:06.513+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T09:30:06.786+08:00",
+      "fetchedAt": "2027-01-01T09:40:06.517+08:00",
       "error": null
     }
   }
