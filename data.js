@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T17:00:07.566+08:00",
+  "updatedAt": "2027-01-01T17:10:09.124+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T17:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T17:00:07.567+08:00",
+    "fetchedAt": "2027-01-01T17:10:09.125+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "10000架无人机点亮跨年夜 璀璨光影迎接重庆直辖三十周年",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758417.shtml",
+        "publishedAt": "2027-01-01T16:57:07.000+08:00"
+      },
       {
         "title": "江苏扬州元旦迎新长跑鸣枪开跑 近万民众奔跑迎新年",
         "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758553.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "福建漳州口岸开辟至坦桑尼亚新航线",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758549.shtml",
         "publishedAt": "2027-01-01T16:48:03.000+08:00"
-      },
-      {
-        "title": "武铁元旦假期预计发送旅客超365万人次",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758517.shtml",
-        "publishedAt": "2027-01-01T16:47:16.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T17:00:02.960+08:00",
+    "fetchedAt": "2027-01-01T17:10:03.428+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T22:00:07.000+08:00"
+          "resetAt": "2027-01-01T22:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T17:00:06.601+08:00",
+      "fetchedAt": "2027-01-01T17:10:07.921+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T17:00:06.608+08:00",
+      "fetchedAt": "2027-01-01T17:10:07.925+08:00",
       "error": null
     }
   }
