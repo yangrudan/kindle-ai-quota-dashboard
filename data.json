@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T19:00:19.151+08:00",
+  "updatedAt": "2027-01-01T19:10:08.429+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1,
-    "feelsLikeC": -3.3,
-    "humidity": 50,
-    "windKph": 7.8,
+    "tempC": 0.7,
+    "feelsLikeC": -3.5,
+    "humidity": 52,
+    "windKph": 7.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T18:45:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:00:19.152+08:00",
+    "observedAt": "2027-01-01T19:00:00.000+08:00",
+    "fetchedAt": "2027-01-01T19:10:08.429+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "中国汽车工业协会：坚决反对美《2026年网联汽车安全法案》成法",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758616.shtml",
-        "publishedAt": "2027-01-01T18:54:49.000+08:00"
+        "title": "2026年累计5549万人次旅客到访香港 同比增11%",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758626.shtml",
+        "publishedAt": "2027-01-01T19:05:05.000+08:00"
       },
       {
-        "title": "大客流遇上强冷空气 杭州铁路公安多措并举护航元旦",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758612.shtml",
-        "publishedAt": "2027-01-01T18:51:26.000+08:00"
+        "title": "福州古厝元旦成亲子家庭“历史课堂”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758625.shtml",
+        "publishedAt": "2027-01-01T19:04:21.000+08:00"
       },
       {
-        "title": "烟花耀碧海 八方游客浙江洞头海岸跨年乐享“仪式感”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758611.shtml",
-        "publishedAt": "2027-01-01T18:51:02.000+08:00"
+        "title": "中国自主高参数中性束离子源关键技术实现重大突破",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758624.shtml",
+        "publishedAt": "2027-01-01T19:03:07.000+08:00"
       },
       {
-        "title": "第31届北京新年音乐会上演 世界名团与首都观众共赴新年之约",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758608.shtml",
-        "publishedAt": "2027-01-01T18:50:32.000+08:00"
+        "title": "海南跨境金融新规1月1日施行：EF账户、跨境资管等获法定支撑",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758621.shtml",
+        "publishedAt": "2027-01-01T19:02:23.000+08:00"
       },
       {
-        "title": "新疆五家渠市第四届冰雪风情节启幕",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758605.shtml",
-        "publishedAt": "2027-01-01T18:49:36.000+08:00"
+        "title": "台胞关注习近平新年贺词：大陆向新向优 融入更添信心",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758617.shtml",
+        "publishedAt": "2027-01-01T19:00:57.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:00:12.919+08:00",
+    "fetchedAt": "2027-01-01T19:10:02.629+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T00:00:19.000+08:00"
+          "resetAt": "2027-01-02T00:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:00:17.978+08:00",
+      "fetchedAt": "2027-01-01T19:10:07.291+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T19:00:17.984+08:00",
+      "fetchedAt": "2027-01-01T19:10:07.299+08:00",
       "error": null
     }
   }
