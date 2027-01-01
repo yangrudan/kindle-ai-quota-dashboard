@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T15:30:08.252+08:00",
+  "updatedAt": "2027-01-01T15:40:08.910+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T15:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T15:30:08.252+08:00",
+    "fetchedAt": "2027-01-01T15:40:08.910+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2026年西部陆海新通道班列发送货物142.8万标箱创历史新高",
+        "url": "https://www.chinanews.com.cn/ydyl/2027/01-01/10758460.shtml",
+        "publishedAt": "2027-01-01T15:29:54.000+08:00"
+      },
+      {
+        "title": "东西问丨黄卫昌：一株中国兰，如何把东方审美、科研保育与生态治理讲给世界听",
+        "url": "https://www.chinanews.com.cn/dxw/2027/01-01/10758459.shtml",
+        "publishedAt": "2027-01-01T15:28:23.000+08:00"
+      },
       {
         "title": "向梦想进发 为赶路加油",
         "url": "https://www.chinanews.com.cn/ll/2027/01-01/10758470.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "贵阳举行2027年元旦筑城广场升旗仪式",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758372.shtml",
         "publishedAt": "2027-01-01T15:16:21.000+08:00"
-      },
-      {
-        "title": "辽宁沈阳：冰雪游升温 国门暖服务",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758422.shtml",
-        "publishedAt": "2027-01-01T15:11:56.000+08:00"
-      },
-      {
-        "title": "浙江杭州：新年日出与橙红朝霞点亮城市清晨",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758382.shtml",
-        "publishedAt": "2027-01-01T15:04:04.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T15:30:02.713+08:00",
+    "fetchedAt": "2027-01-01T15:40:03.059+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T20:30:08.000+08:00"
+          "resetAt": "2027-01-01T20:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T15:30:07.326+08:00",
+      "fetchedAt": "2027-01-01T15:40:07.899+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T15:30:07.333+08:00",
+      "fetchedAt": "2027-01-01T15:40:07.904+08:00",
       "error": null
     }
   }
