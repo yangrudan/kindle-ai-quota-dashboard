@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T09:20:08.901+08:00",
+  "updatedAt": "2027-01-01T09:30:07.763+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.6,
-    "feelsLikeC": -3.8,
-    "humidity": 54,
-    "windKph": 16.2,
+    "tempC": 1.7,
+    "feelsLikeC": -3.7,
+    "humidity": 52,
+    "windKph": 16.3,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T09:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T09:20:08.902+08:00",
+    "observedAt": "2027-01-01T09:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T09:30:07.763+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "闽台乐韵共迎新年音乐会在福州举行",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758312.shtml",
+        "publishedAt": "2027-01-01T09:18:18.000+08:00"
+      },
+      {
+        "title": "沈阳冰雪梦工场欢乐启幕 千架无人机点亮棋盘山跨年夜",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758310.shtml",
+        "publishedAt": "2027-01-01T09:17:50.000+08:00"
+      },
+      {
+        "title": "北京白塔寺上演民族音乐会 民众在经典旋律中辞旧迎新",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758309.shtml",
+        "publishedAt": "2027-01-01T09:17:22.000+08:00"
+      },
+      {
+        "title": "广州铁路警方多措并举护航元旦旅客平安出行",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758308.shtml",
+        "publishedAt": "2027-01-01T09:16:50.000+08:00"
+      },
+      {
         "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
         "publishedAt": "2027-01-01T08:56:27.000+08:00"
-      },
-      {
-        "title": "逾5万枚烟花在香港维港绽放 迎接2027年",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215359.shtml",
-        "publishedAt": "2027-01-01T08:55:03.000+08:00"
-      },
-      {
-        "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
-        "publishedAt": "2027-01-01T08:40:58.000+08:00"
-      },
-      {
-        "title": "轻体育带动“顺便消费”",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
-        "publishedAt": "2027-01-01T08:35:25.000+08:00"
-      },
-      {
-        "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
-        "publishedAt": "2027-01-01T08:29:21.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T09:20:03.353+08:00",
+    "fetchedAt": "2027-01-01T09:30:02.596+08:00",
     "error": null
   },
   "sources": {
@@ -71,15 +71,15 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T14:20:08.000+08:00"
+          "resetAt": "2027-01-01T14:30:07.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-08T09:20:08.000+08:00"
+          "resetAt": "2027-01-08T09:30:07.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T09:20:07.767+08:00",
+      "fetchedAt": "2027-01-01T09:30:06.781+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T09:20:07.776+08:00",
+      "fetchedAt": "2027-01-01T09:30:06.786+08:00",
       "error": null
     }
   }
