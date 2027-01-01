@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T23:50:08.108+08:00",
+  "updatedAt": "2027-01-02T00:00:14.941+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -1.6,
-    "feelsLikeC": -5.3,
+    "tempC": -1.7,
+    "feelsLikeC": -5.4,
     "humidity": 61,
     "windKph": 4.2,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T23:45:00.000+08:00",
-    "fetchedAt": "2027-01-01T23:50:08.108+08:00",
+    "observedAt": "2027-01-02T00:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T00:00:14.941+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+        "publishedAt": "2027-01-01T23:48:13.000+08:00"
+      },
       {
         "title": "军属电子凭证让优待服务和实惠触手可及",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758789.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
         "publishedAt": "2027-01-01T22:27:06.000+08:00"
-      },
-      {
-        "title": "（走进中国乡村）飞天鳌鱼带火古村夜游 安徽唐模留住八方游客",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758784.shtml",
-        "publishedAt": "2027-01-01T22:19:01.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T23:50:03.359+08:00",
+    "fetchedAt": "2027-01-02T00:00:03.074+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T04:50:08.000+08:00"
+          "resetAt": "2027-01-02T05:00:14.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T23:50:06.815+08:00",
+      "fetchedAt": "2027-01-02T00:00:12.672+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T23:50:06.820+08:00",
+      "fetchedAt": "2027-01-02T00:00:12.679+08:00",
       "error": null
     }
   }
