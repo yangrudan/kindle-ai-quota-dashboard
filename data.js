@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T08:30:10.351+08:00",
+  "updatedAt": "2027-01-01T08:40:09.092+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T08:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T08:30:10.351+08:00",
+    "fetchedAt": "2027-01-01T08:40:09.092+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
+        "publishedAt": "2027-01-01T08:29:21.000+08:00"
+      },
+      {
+        "title": "送单路上突发车辆故障，谁来为骑手提供稳定应急救援？",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758299.shtml",
+        "publishedAt": "2027-01-01T08:26:45.000+08:00"
+      },
       {
         "title": "千亿消费补贴“续费”，如何释放更大效能？",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "在旅途中迎接新年",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758296.shtml",
         "publishedAt": "2027-01-01T08:13:32.000+08:00"
-      },
-      {
-        "title": "2026年小船偷渡抵英人数降至六年新低",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
-        "publishedAt": "2027-01-01T07:55:49.000+08:00"
-      },
-      {
-        "title": "1月1日新闻早报",
-        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
-        "publishedAt": "2027-01-01T06:58:53.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T08:30:02.699+08:00",
+    "fetchedAt": "2027-01-01T08:40:03.284+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T13:30:09.000+08:00"
+          "resetAt": "2027-01-01T13:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T08:30:09.003+08:00",
+      "fetchedAt": "2027-01-01T08:40:07.797+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T08:30:09.008+08:00",
+      "fetchedAt": "2027-01-01T08:40:07.800+08:00",
       "error": null
     }
   }
