@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T18:30:08.690+08:00",
+  "updatedAt": "2027-01-01T18:40:10.538+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T18:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T18:30:08.690+08:00",
+    "fetchedAt": "2027-01-01T18:40:10.539+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "百余醒狮金龙香港巡游迎新年",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758607.shtml",
+        "publishedAt": "2027-01-01T18:31:37.000+08:00"
+      },
       {
         "title": "新年首日 浙江绍兴山阴城隍庙会吸引民众",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758599.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "香港迪士尼跨年夜倒数 无人机烟火迎接2027",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758543.shtml",
         "publishedAt": "2027-01-01T18:14:02.000+08:00"
-      },
-      {
-        "title": "山东荣成：民众观赏新年海上日出",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758596.shtml",
-        "publishedAt": "2027-01-01T18:12:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T18:30:03.335+08:00",
+    "fetchedAt": "2027-01-01T18:40:03.605+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T23:30:08.000+08:00"
+          "resetAt": "2027-01-01T23:40:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T18:30:07.635+08:00",
+      "fetchedAt": "2027-01-01T18:40:09.543+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T18:30:07.644+08:00",
+      "fetchedAt": "2027-01-01T18:40:09.551+08:00",
       "error": null
     }
   }
