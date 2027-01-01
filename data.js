@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T14:30:08.994+08:00",
+  "updatedAt": "2027-01-01T14:40:09.134+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T14:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T14:30:08.995+08:00",
+    "fetchedAt": "2027-01-01T14:40:09.134+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "河南郑州：观众博物馆里共度跨年夜",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758373.shtml",
+        "publishedAt": "2027-01-01T14:33:26.000+08:00"
+      },
       {
         "title": "上海“延时营业+延时亮灯亮屏” 拉长岁末消费者停留时间",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758391.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "单位群里发“退税通知”？这些补贴类套路千万别信！",
         "url": "https://www.chinanews.com.cn/fz/2027/01-01/10758452.shtml",
         "publishedAt": "2027-01-01T14:09:34.000+08:00"
-      },
-      {
-        "title": "我国完成万米级浮空风电试验验证",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758450.shtml",
-        "publishedAt": "2027-01-01T14:05:26.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T14:30:03.647+08:00",
+    "fetchedAt": "2027-01-01T14:40:03.363+08:00",
     "error": null
   },
   "sources": {
@@ -70,8 +70,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 7,
-          "resetAt": "2027-01-01T14:30:57.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2027-01-01T19:40:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T14:30:07.905+08:00",
+      "fetchedAt": "2027-01-01T14:40:07.626+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T14:30:07.909+08:00",
+      "fetchedAt": "2027-01-01T14:40:07.631+08:00",
       "error": null
     }
   }
