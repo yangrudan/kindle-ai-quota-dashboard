@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T08:40:09.092+08:00",
+  "updatedAt": "2027-01-01T08:50:10.098+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1,
-    "feelsLikeC": -4.1,
-    "humidity": 61,
-    "windKph": 15,
+    "tempC": 1.2,
+    "feelsLikeC": -4,
+    "humidity": 59,
+    "windKph": 15.8,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T08:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T08:40:09.092+08:00",
+    "observedAt": "2027-01-01T08:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T08:50:10.098+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+        "publishedAt": "2027-01-01T08:40:58.000+08:00"
+      },
+      {
+        "title": "轻体育带动“顺便消费”",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
+        "publishedAt": "2027-01-01T08:35:25.000+08:00"
+      },
       {
         "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
         "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "千亿消费补贴“续费”，如何释放更大效能？",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
         "publishedAt": "2027-01-01T08:21:39.000+08:00"
-      },
-      {
-        "title": "AI，让养老更有“智”感",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
-        "publishedAt": "2027-01-01T08:18:18.000+08:00"
-      },
-      {
-        "title": "在旅途中迎接新年",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758296.shtml",
-        "publishedAt": "2027-01-01T08:13:32.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T08:40:03.284+08:00",
+    "fetchedAt": "2027-01-01T08:50:04.308+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T13:40:09.000+08:00"
+          "resetAt": "2027-01-01T13:50:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T08:40:07.797+08:00",
+      "fetchedAt": "2027-01-01T08:50:09.043+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T08:40:07.800+08:00",
+      "fetchedAt": "2027-01-01T08:50:09.050+08:00",
       "error": null
     }
   }
