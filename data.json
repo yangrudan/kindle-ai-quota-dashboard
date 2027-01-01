@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:30:09.301+08:00",
+  "updatedAt": "2027-01-02T07:40:10.159+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2027-01-02T07:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T07:30:09.301+08:00",
+    "fetchedAt": "2027-01-02T07:40:10.159+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普证实对伊朗发动新一轮军事打击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
+        "publishedAt": "2027-01-02T07:30:26.000+08:00"
+      },
+      {
+        "title": "消息称以色列试图刺杀伊朗最高领袖",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
+        "publishedAt": "2027-01-02T07:26:12.000+08:00"
+      },
       {
         "title": "伊朗武装部队已向敌方目标发射导弹",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
@@ -33,19 +43,9 @@
         "title": "“百万抗癌针”有了医保报销 患者能省多少钱？哪些人能用上？",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758805.shtml",
         "publishedAt": "2027-01-02T07:09:43.000+08:00"
-      },
-      {
-        "title": "耶路撒冷响起防空警报",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
-        "publishedAt": "2027-01-02T07:05:59.000+08:00"
-      },
-      {
-        "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
-        "publishedAt": "2027-01-02T07:01:04.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T07:30:03.039+08:00",
+    "fetchedAt": "2027-01-02T07:40:03.332+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T12:30:09.000+08:00"
+          "resetAt": "2027-01-02T12:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T07:30:08.133+08:00",
+      "fetchedAt": "2027-01-02T07:40:07.764+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T07:30:08.138+08:00",
+      "fetchedAt": "2027-01-02T07:40:07.769+08:00",
       "error": null
     }
   }
