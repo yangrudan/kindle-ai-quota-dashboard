@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T21:00:07.880+08:00",
+  "updatedAt": "2027-01-01T21:10:08.216+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T21:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T21:00:07.880+08:00",
+    "fetchedAt": "2027-01-01T21:10:08.217+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "1月1日中国跨区域人员流动量预计超2亿人次",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758709.shtml",
-        "publishedAt": "2027-01-01T20:52:26.000+08:00"
+        "title": "中国卓越工程热物理学家徐建中院士逝世",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml",
+        "publishedAt": "2027-01-01T21:01:37.000+08:00"
       },
       {
-        "title": "236件（套）展品齐聚安徽 呈现淮河文明图景",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758708.shtml",
-        "publishedAt": "2027-01-01T20:51:42.000+08:00"
+        "title": "【这一年·同心同行】侨务工作篇",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758737.shtml",
+        "publishedAt": "2027-01-01T21:01:15.000+08:00"
       },
       {
-        "title": "（走进中国乡村）闽北龙鸟小镇：史前“F4”唤醒深山古村",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758707.shtml",
-        "publishedAt": "2027-01-01T20:50:44.000+08:00"
+        "title": "【这一年·同心撷萃】巴彦淖尔市：“新阶层建设力”的生动回响",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758736.shtml",
+        "publishedAt": "2027-01-01T21:00:30.000+08:00"
       },
       {
-        "title": "尼泊尔2026年入境游客量创新高 中国游客增近四成",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758730.shtml",
-        "publishedAt": "2027-01-01T20:46:44.000+08:00"
+        "title": "金色沙舟画好“同心圆”——阿拉善右旗以驼为媒串起统战“连心链”",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758734.shtml",
+        "publishedAt": "2027-01-01T20:59:52.000+08:00"
       },
       {
-        "title": "美《2026年网联汽车安全法案》成法 中国机电商会：严重关切、坚决反对",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758732.shtml",
-        "publishedAt": "2027-01-01T20:43:31.000+08:00"
+        "title": "第一届民主党派、无党派人士“四新”“三好”表彰 内蒙古受表彰对象事迹",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758733.shtml",
+        "publishedAt": "2027-01-01T20:59:14.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T21:00:02.973+08:00",
+    "fetchedAt": "2027-01-01T21:10:02.902+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T02:00:07.000+08:00"
+          "resetAt": "2027-01-02T02:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T21:00:06.817+08:00",
+      "fetchedAt": "2027-01-01T21:10:06.779+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T21:00:06.827+08:00",
+      "fetchedAt": "2027-01-01T21:10:06.786+08:00",
       "error": null
     }
   }
