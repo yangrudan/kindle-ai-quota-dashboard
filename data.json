@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T12:40:09.237+08:00",
+  "updatedAt": "2027-01-01T12:50:08.584+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4,
+    "tempC": 4.1,
     "feelsLikeC": -1.1,
-    "humidity": 30,
-    "windKph": 13.8,
+    "humidity": 29,
+    "windKph": 13.7,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T12:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T12:40:09.237+08:00",
+    "observedAt": "2027-01-01T12:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T12:50:08.584+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
-        "publishedAt": "2027-01-01T12:17:15.000+08:00"
+        "title": "国家自然博物馆举办跨年活动",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215396.shtml",
+        "publishedAt": "2027-01-01T12:44:45.000+08:00"
       },
       {
-        "title": "2027第十一届粤澳杯男篮赛将开赛 粤澳两地相继开打",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758398.shtml",
-        "publishedAt": "2027-01-01T12:15:51.000+08:00"
+        "title": "民生总关情",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758423.shtml",
+        "publishedAt": "2027-01-01T12:42:25.000+08:00"
       },
       {
-        "title": "香港内地青少年同场竞技 体育精神唤起“青春共鸣”",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758392.shtml",
-        "publishedAt": "2027-01-01T12:15:03.000+08:00"
+        "title": "多连发：再见2026，你好2027！",
+        "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758419.shtml",
+        "publishedAt": "2027-01-01T12:41:39.000+08:00"
       },
       {
-        "title": "火树银花映新年 长沙铜官窑上演 “窑火国潮夜”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758393.shtml",
-        "publishedAt": "2027-01-01T12:14:59.000+08:00"
+        "title": "（机遇香港）GDP增速预期升至4.8%，2027年香港经济能否续写高增长？",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758402.shtml",
+        "publishedAt": "2027-01-01T12:38:31.000+08:00"
       },
       {
-        "title": "湖北武汉：民众在江汉关跨年迎新",
-        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215394.shtml#nextpage",
-        "publishedAt": "2027-01-01T12:14:29.000+08:00"
+        "title": "北京首列京内观光旅游列车正式开通",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758403.shtml",
+        "publishedAt": "2027-01-01T12:37:25.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T12:40:03.617+08:00",
+    "fetchedAt": "2027-01-01T12:50:03.267+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T12:40:08.122+08:00",
+      "fetchedAt": "2027-01-01T12:50:07.575+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T12:40:08.130+08:00",
+      "fetchedAt": "2027-01-01T12:50:07.582+08:00",
       "error": null
     }
   }
