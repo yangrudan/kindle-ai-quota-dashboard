@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T09:50:08.455+08:00",
+  "updatedAt": "2027-01-01T10:00:09.320+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 1.9,
-    "feelsLikeC": -3.5,
-    "humidity": 50,
+    "tempC": 2.1,
+    "feelsLikeC": -3.3,
+    "humidity": 48,
     "windKph": 16,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T09:45:00.000+08:00",
-    "fetchedAt": "2027-01-01T09:50:08.455+08:00",
+    "observedAt": "2027-01-01T10:00:00.000+08:00",
+    "fetchedAt": "2027-01-01T10:00:09.320+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "共赴冰雪之约！长春大冬会火种分发仪式举行",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758322.shtml",
-        "publishedAt": "2027-01-01T09:39:33.000+08:00"
+        "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
+        "publishedAt": "2027-01-01T09:57:05.000+08:00"
       },
       {
-        "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
-        "publishedAt": "2027-01-01T09:35:25.000+08:00"
+        "title": "雪场脚下的马队圈粉了",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758328.shtml",
+        "publishedAt": "2027-01-01T09:48:50.000+08:00"
       },
       {
-        "title": "闽台乐韵共迎新年音乐会在福州举行",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-01/10758312.shtml",
-        "publishedAt": "2027-01-01T09:18:18.000+08:00"
+        "title": "寒潮继续影响我国南方地区和黑龙江等地 元旦期间全国大部降水稀少",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758305.shtml",
+        "publishedAt": "2027-01-01T09:47:20.000+08:00"
       },
       {
-        "title": "沈阳冰雪梦工场欢乐启幕 千架无人机点亮棋盘山跨年夜",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758310.shtml",
-        "publishedAt": "2027-01-01T09:17:50.000+08:00"
+        "title": "特写：维港灯火迎新年",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758327.shtml",
+        "publishedAt": "2027-01-01T09:45:32.000+08:00"
       },
       {
-        "title": "北京白塔寺上演民族音乐会 民众在经典旋律中辞旧迎新",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758309.shtml",
-        "publishedAt": "2027-01-01T09:17:22.000+08:00"
+        "title": "一片茶叶背后的零关税机遇",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml",
+        "publishedAt": "2027-01-01T09:43:04.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T09:50:03.021+08:00",
+    "fetchedAt": "2027-01-01T10:00:03.688+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T09:50:07.227+08:00",
+      "fetchedAt": "2027-01-01T10:00:08.313+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T09:50:07.233+08:00",
+      "fetchedAt": "2027-01-01T10:00:08.322+08:00",
       "error": null
     }
   }
