@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:40:08.830+08:00",
+  "updatedAt": "2027-01-01T19:50:27.089+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T19:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:40:08.830+08:00",
+    "fetchedAt": "2027-01-01T19:50:27.089+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤港澳大湾区女子半程马拉松在广州增城开跑",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758666.shtml",
-        "publishedAt": "2027-01-01T19:26:07.000+08:00"
+        "title": "新时代AI驿站联盟成立 专家建言实现“场景经济，AI找人”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758686.shtml",
+        "publishedAt": "2027-01-01T19:44:50.000+08:00"
       },
       {
-        "title": "年轻人社交新玩法催生“手帐经济” 拓展新型消费场景",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758664.shtml",
-        "publishedAt": "2027-01-01T19:25:47.000+08:00"
+        "title": "新疆兵团第十师北屯市第六届“冰城”文化旅游节启幕",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758685.shtml",
+        "publishedAt": "2027-01-01T19:43:22.000+08:00"
       },
       {
-        "title": "悦己迎新！年轻人定义多元跨年“零点”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758662.shtml",
-        "publishedAt": "2027-01-01T19:25:12.000+08:00"
+        "title": "平台：大批外国游客将中国选为新年旅行首站",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml",
+        "publishedAt": "2027-01-01T19:42:50.000+08:00"
       },
       {
-        "title": "重庆：饶国模故居专题陈列焕新开展",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758659.shtml",
-        "publishedAt": "2027-01-01T19:24:42.000+08:00"
+        "title": "（经济观察）跨国企业加码本土研发 上海加速融入全球创新链",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758679.shtml",
+        "publishedAt": "2027-01-01T19:41:52.000+08:00"
       },
       {
-        "title": "全场景适配跨场景应变 国产超大直径盾构机装备形成“江河湖海”集群",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758658.shtml",
-        "publishedAt": "2027-01-01T19:24:20.000+08:00"
+        "title": "香港龙狮节开幕 138头醒狮和30条金龙巡游维港两岸贺新年",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758680.shtml",
+        "publishedAt": "2027-01-01T19:41:12.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:40:03.381+08:00",
+    "fetchedAt": "2027-01-01T19:50:21.981+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T00:40:08.000+08:00"
+          "resetAt": "2027-01-02T00:50:26.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:40:07.764+08:00",
+      "fetchedAt": "2027-01-01T19:50:25.649+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T19:40:07.770+08:00",
+      "fetchedAt": "2027-01-01T19:50:25.654+08:00",
       "error": null
     }
   }
