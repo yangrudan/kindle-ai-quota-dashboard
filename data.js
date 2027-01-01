@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T19:30:10.750+08:00",
+  "updatedAt": "2027-01-01T19:40:08.830+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T19:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:30:10.750+08:00",
+    "fetchedAt": "2027-01-01T19:40:08.830+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "粤港澳大湾区女子半程马拉松在广州增城开跑",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758666.shtml",
+        "publishedAt": "2027-01-01T19:26:07.000+08:00"
+      },
       {
         "title": "年轻人社交新玩法催生“手帐经济” 拓展新型消费场景",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758664.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "全场景适配跨场景应变 国产超大直径盾构机装备形成“江河湖海”集群",
         "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758658.shtml",
         "publishedAt": "2027-01-01T19:24:20.000+08:00"
-      },
-      {
-        "title": "今冬珠江枯水期补水7.6亿立方米 压制河口咸潮",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758654.shtml",
-        "publishedAt": "2027-01-01T19:23:50.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:30:03.586+08:00",
+    "fetchedAt": "2027-01-01T19:40:03.381+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T00:30:10.000+08:00"
+          "resetAt": "2027-01-02T00:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:30:09.522+08:00",
+      "fetchedAt": "2027-01-01T19:40:07.764+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T19:30:09.527+08:00",
+      "fetchedAt": "2027-01-01T19:40:07.770+08:00",
       "error": null
     }
   }
