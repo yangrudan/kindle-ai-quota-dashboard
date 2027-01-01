@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T11:10:08.159+08:00",
+  "updatedAt": "2027-01-01T11:20:09.378+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.8,
-    "feelsLikeC": -2.6,
-    "humidity": 39,
-    "windKph": 14.8,
+    "tempC": 3,
+    "feelsLikeC": -2.3,
+    "humidity": 38,
+    "windKph": 14.6,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T11:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T11:10:08.160+08:00",
+    "observedAt": "2027-01-01T11:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T11:20:09.378+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
+        "publishedAt": "2027-01-01T11:08:33.000+08:00"
+      },
       {
         "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
         "publishedAt": "2027-01-01T10:39:45.000+08:00"
-      },
-      {
-        "title": "外籍创业者逐梦海南自贸港",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
-        "publishedAt": "2027-01-01T10:39:27.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T11:10:03.199+08:00",
+    "fetchedAt": "2027-01-01T11:20:03.435+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T11:10:06.881+08:00",
+      "fetchedAt": "2027-01-01T11:20:08.099+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T11:10:06.890+08:00",
+      "fetchedAt": "2027-01-01T11:20:08.104+08:00",
       "error": null
     }
   }
