@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T16:10:09.486+08:00",
+  "updatedAt": "2027-01-01T16:20:07.981+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.4,
-    "feelsLikeC": -0.8,
-    "humidity": 32,
-    "windKph": 12.9,
+    "tempC": 4.1,
+    "feelsLikeC": -1,
+    "humidity": 33,
+    "windKph": 12.5,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T16:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T16:10:09.486+08:00",
+    "observedAt": "2027-01-01T16:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T16:20:07.981+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "黑龙江漠河：游客欢聚北极村 体验冰雪跨年夜",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758513.shtml",
-        "publishedAt": "2027-01-01T16:05:44.000+08:00"
+        "title": "学习笔记丨新年贺词里的这些金句，温暖又有力！",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758319.shtml",
+        "publishedAt": "2027-01-01T16:09:04.000+08:00"
       },
       {
-        "title": "守炭烘匠心 台企拓咖啡全产业链新局",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758507.shtml",
-        "publishedAt": "2027-01-01T16:05:34.000+08:00"
+        "title": "做动荡世界的稳定力量",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758333.shtml",
+        "publishedAt": "2027-01-01T16:08:04.000+08:00"
       },
       {
-        "title": "湖北五峰加快建设全国康养度假旅游目的地",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758506.shtml",
-        "publishedAt": "2027-01-01T16:05:12.000+08:00"
+        "title": "用新的奋斗书写新的华章（社论）",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758330.shtml",
+        "publishedAt": "2027-01-01T16:08:00.000+08:00"
       },
       {
-        "title": "黑龙江黑河：“跨江·跨国·跨年夜”燃爆冬夜",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758514.shtml",
-        "publishedAt": "2027-01-01T16:05:10.000+08:00"
+        "title": "总台海峡时评丨希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758326.shtml",
+        "publishedAt": "2027-01-01T16:07:58.000+08:00"
       },
       {
-        "title": "“东亚之窗”满洲里上演跨国联欢 中俄蒙万人共迎新年",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758504.shtml",
-        "publishedAt": "2027-01-01T16:04:46.000+08:00"
+        "title": "零下30摄氏度 大庆油田48口新井的跨年守护",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758512.shtml",
+        "publishedAt": "2027-01-01T16:07:50.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T16:10:03.514+08:00",
+    "fetchedAt": "2027-01-01T16:20:02.695+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T21:10:09.000+08:00"
+          "resetAt": "2027-01-01T21:20:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T16:10:08.127+08:00",
+      "fetchedAt": "2027-01-01T16:20:06.970+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T16:10:08.136+08:00",
+      "fetchedAt": "2027-01-01T16:20:06.977+08:00",
       "error": null
     }
   }
