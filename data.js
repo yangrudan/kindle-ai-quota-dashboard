@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T15:10:07.875+08:00",
+  "updatedAt": "2027-01-01T15:20:09.659+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 5,
-    "feelsLikeC": -0.2,
-    "humidity": 32,
-    "windKph": 13,
+    "tempC": 4.9,
+    "feelsLikeC": -0.3,
+    "humidity": 31,
+    "windKph": 12.9,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T15:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T15:10:07.876+08:00",
+    "observedAt": "2027-01-01T15:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T15:20:09.659+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "辽宁沈阳：冰雪游升温 国门暖服务",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758422.shtml",
+        "publishedAt": "2027-01-01T15:11:56.000+08:00"
+      },
       {
         "title": "浙江杭州：新年日出与橙红朝霞点亮城市清晨",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758382.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "河南郑州：观众博物馆里共度跨年夜",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758373.shtml",
         "publishedAt": "2027-01-01T14:33:26.000+08:00"
-      },
-      {
-        "title": "上海“延时营业+延时亮灯亮屏” 拉长岁末消费者停留时间",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758391.shtml",
-        "publishedAt": "2027-01-01T14:21:07.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T15:10:02.969+08:00",
+    "fetchedAt": "2027-01-01T15:20:03.648+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T20:10:07.000+08:00"
+          "resetAt": "2027-01-01T20:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T15:10:06.404+08:00",
+      "fetchedAt": "2027-01-01T15:20:08.303+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T15:10:06.413+08:00",
+      "fetchedAt": "2027-01-01T15:20:08.312+08:00",
       "error": null
     }
   }
