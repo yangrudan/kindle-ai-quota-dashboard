@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T14:40:09.134+08:00",
+  "updatedAt": "2027-01-01T14:50:07.314+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 4.5,
-    "feelsLikeC": -1,
-    "humidity": 27,
-    "windKph": 13.5,
+    "tempC": 5.1,
+    "feelsLikeC": -0.1,
+    "humidity": 32,
+    "windKph": 13,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T14:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T14:40:09.134+08:00",
+    "observedAt": "2027-01-01T14:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T14:50:07.314+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758456.shtml",
+        "publishedAt": "2027-01-01T14:43:13.000+08:00"
+      },
+      {
+        "title": "老人被骗、环境遭破坏 这部法律为“众人之事”撑腰",
+        "url": "https://www.chinanews.com.cn/fz/2027/01-01/10758457.shtml",
+        "publishedAt": "2027-01-01T14:41:28.000+08:00"
+      },
       {
         "title": "河南郑州：观众博物馆里共度跨年夜",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758373.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "厦门高崎国际机场迎来最后一个运营跨年夜",
         "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758355.shtml",
         "publishedAt": "2027-01-01T14:18:41.000+08:00"
-      },
-      {
-        "title": "退役军人事务部、中央军委政治工作部、全国双拥工作领导小组办公室印发《关于做好军人家属证发放和使用管理工作",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758453.shtml",
-        "publishedAt": "2027-01-01T14:14:15.000+08:00"
-      },
-      {
-        "title": "单位群里发“退税通知”？这些补贴类套路千万别信！",
-        "url": "https://www.chinanews.com.cn/fz/2027/01-01/10758452.shtml",
-        "publishedAt": "2027-01-01T14:09:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T14:40:03.363+08:00",
+    "fetchedAt": "2027-01-01T14:50:02.869+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T19:40:09.000+08:00"
+          "resetAt": "2027-01-01T19:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T14:40:07.626+08:00",
+      "fetchedAt": "2027-01-01T14:50:06.215+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T14:40:07.631+08:00",
+      "fetchedAt": "2027-01-01T14:50:06.220+08:00",
       "error": null
     }
   }
