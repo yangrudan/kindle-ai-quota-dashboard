@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T12:30:07.853+08:00",
+  "updatedAt": "2027-01-01T12:40:09.237+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T12:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T12:30:07.853+08:00",
+    "fetchedAt": "2027-01-01T12:40:09.237+08:00",
     "error": null
   },
   "news": {
@@ -40,12 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2027-01-01T12:14:59.000+08:00"
       },
       {
-        "title": "第38届中国·哈尔滨国际冰雪雕比赛组合冰雕比赛颁奖仪式举行",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758394.shtml",
-        "publishedAt": "2027-01-01T12:14:13.000+08:00"
+        "title": "湖北武汉：民众在江汉关跨年迎新",
+        "url": "https://www.chinanews.com.cnhttps://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215394.shtml#nextpage",
+        "publishedAt": "2027-01-01T12:14:29.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T12:30:02.873+08:00",
+    "fetchedAt": "2027-01-01T12:40:03.617+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T12:30:06.723+08:00",
+      "fetchedAt": "2027-01-01T12:40:08.122+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T12:30:06.728+08:00",
+      "fetchedAt": "2027-01-01T12:40:08.130+08:00",
       "error": null
     }
   }
