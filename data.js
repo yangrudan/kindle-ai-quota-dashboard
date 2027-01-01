@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T13:30:08.352+08:00",
+  "updatedAt": "2027-01-01T13:40:09.143+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T13:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T13:30:08.352+08:00",
+    "fetchedAt": "2027-01-01T13:40:09.143+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "中汽协会：坚决反对美《2026年网联汽车安全法案》成法",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758432.shtml",
+        "publishedAt": "2027-01-01T13:35:06.000+08:00"
+      },
+      {
+        "title": "安徽一女子每天定时出餐，为何却想“早点打烊”？",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758431.shtml",
+        "publishedAt": "2027-01-01T13:32:22.000+08:00"
+      },
       {
         "title": "国家自然博物馆举办跨年活动",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-01/1215396.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "多连发：再见2026，你好2027！",
         "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758419.shtml",
         "publishedAt": "2027-01-01T12:41:39.000+08:00"
-      },
-      {
-        "title": "（机遇香港）GDP增速预期升至4.8%，2027年香港经济能否续写高增长？",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758402.shtml",
-        "publishedAt": "2027-01-01T12:38:31.000+08:00"
-      },
-      {
-        "title": "北京首列京内观光旅游列车正式开通",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758403.shtml",
-        "publishedAt": "2027-01-01T12:37:25.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T13:30:02.928+08:00",
+    "fetchedAt": "2027-01-01T13:40:03.489+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T13:30:07.395+08:00",
+      "fetchedAt": "2027-01-01T13:40:08.007+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T13:30:07.403+08:00",
+      "fetchedAt": "2027-01-01T13:40:08.015+08:00",
       "error": null
     }
   }
