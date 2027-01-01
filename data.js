@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T16:00:09.393+08:00",
+  "updatedAt": "2027-01-01T16:10:09.486+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T16:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T16:00:09.393+08:00",
+    "fetchedAt": "2027-01-01T16:10:09.486+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "福州三坊七巷多彩活动迎新年",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758493.shtml",
-        "publishedAt": "2027-01-01T15:49:57.000+08:00"
+        "title": "黑龙江漠河：游客欢聚北极村 体验冰雪跨年夜",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758513.shtml",
+        "publishedAt": "2027-01-01T16:05:44.000+08:00"
       },
       {
-        "title": "云南昆明：民族风情点亮元旦假期",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-01/10758481.shtml",
-        "publishedAt": "2027-01-01T15:47:33.000+08:00"
+        "title": "守炭烘匠心 台企拓咖啡全产业链新局",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758507.shtml",
+        "publishedAt": "2027-01-01T16:05:34.000+08:00"
       },
       {
-        "title": "香港、澳门特区行政长官：习近平主席新年贺词激励港澳更好融入和服务国家发展大局",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758468.shtml",
-        "publishedAt": "2027-01-01T15:46:09.000+08:00"
+        "title": "湖北五峰加快建设全国康养度假旅游目的地",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758506.shtml",
+        "publishedAt": "2027-01-01T16:05:12.000+08:00"
       },
       {
-        "title": "跨年演出密集登场 澳门演艺经济为文旅市场注入活力",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758465.shtml",
-        "publishedAt": "2027-01-01T15:45:03.000+08:00"
+        "title": "黑龙江黑河：“跨江·跨国·跨年夜”燃爆冬夜",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758514.shtml",
+        "publishedAt": "2027-01-01T16:05:10.000+08:00"
       },
       {
-        "title": "2027年全国新年登高健身大会浙江江山主会场活动举行",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758478.shtml",
-        "publishedAt": "2027-01-01T15:43:40.000+08:00"
+        "title": "“东亚之窗”满洲里上演跨国联欢 中俄蒙万人共迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758504.shtml",
+        "publishedAt": "2027-01-01T16:04:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T16:00:03.694+08:00",
+    "fetchedAt": "2027-01-01T16:10:03.514+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T21:00:09.000+08:00"
+          "resetAt": "2027-01-01T21:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T16:00:08.317+08:00",
+      "fetchedAt": "2027-01-01T16:10:08.127+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T16:00:08.321+08:00",
+      "fetchedAt": "2027-01-01T16:10:08.136+08:00",
       "error": null
     }
   }
