@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T19:10:08.429+08:00",
+  "updatedAt": "2027-01-01T19:20:08.532+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.7,
-    "feelsLikeC": -3.5,
-    "humidity": 52,
-    "windKph": 7.5,
+    "tempC": 0.5,
+    "feelsLikeC": -3.7,
+    "humidity": 53,
+    "windKph": 7.4,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T19:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T19:10:08.429+08:00",
+    "observedAt": "2027-01-01T19:15:00.000+08:00",
+    "fetchedAt": "2027-01-01T19:20:08.532+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "2026年累计5549万人次旅客到访香港 同比增11%",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-01/10758626.shtml",
-        "publishedAt": "2027-01-01T19:05:05.000+08:00"
+        "title": "（粤港澳大湾区）跨年夜客流涌动 广深地铁客运量创新高",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758642.shtml",
+        "publishedAt": "2027-01-01T19:15:22.000+08:00"
       },
       {
-        "title": "福州古厝元旦成亲子家庭“历史课堂”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758625.shtml",
-        "publishedAt": "2027-01-01T19:04:21.000+08:00"
+        "title": "（神州写真）“银龄主理人”在杭州街区开启“第二人生”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758638.shtml",
+        "publishedAt": "2027-01-01T19:13:44.000+08:00"
       },
       {
-        "title": "中国自主高参数中性束离子源关键技术实现重大突破",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758624.shtml",
-        "publishedAt": "2027-01-01T19:03:07.000+08:00"
+        "title": "元旦采新芽 贵州早春茶抢“鲜”上市",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758636.shtml",
+        "publishedAt": "2027-01-01T19:12:32.000+08:00"
       },
       {
-        "title": "海南跨境金融新规1月1日施行：EF账户、跨境资管等获法定支撑",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758621.shtml",
-        "publishedAt": "2027-01-01T19:02:23.000+08:00"
+        "title": "“Z世代”迷上方寸造景 一张贴纸“贴”出亿元新赛道",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758635.shtml",
+        "publishedAt": "2027-01-01T19:10:56.000+08:00"
       },
       {
-        "title": "台胞关注习近平新年贺词：大陆向新向优 融入更添信心",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758617.shtml",
-        "publishedAt": "2027-01-01T19:00:57.000+08:00"
+        "title": "青藏高原铁路2026年旅客发送量创20年最高",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758634.shtml",
+        "publishedAt": "2027-01-01T19:10:24.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T19:10:02.629+08:00",
+    "fetchedAt": "2027-01-01T19:20:02.961+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T00:10:08.000+08:00"
+          "resetAt": "2027-01-02T00:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T19:10:07.291+08:00",
+      "fetchedAt": "2027-01-01T19:20:07.615+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T19:10:07.299+08:00",
+      "fetchedAt": "2027-01-01T19:20:07.620+08:00",
       "error": null
     }
   }
