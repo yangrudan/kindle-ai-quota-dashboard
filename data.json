@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:20:07.831+08:00",
+  "updatedAt": "2027-01-01T10:30:17.088+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2027-01-01T10:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T10:20:07.831+08:00",
+    "fetchedAt": "2027-01-01T10:30:17.088+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧-资讯",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758357.shtml",
-        "publishedAt": "2027-01-01T10:17:32.000+08:00"
+        "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
+        "publishedAt": "2027-01-01T10:26:26.000+08:00"
       },
       {
-        "title": "我国2026年电影总票房超341亿元",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758352.shtml",
-        "publishedAt": "2027-01-01T10:12:48.000+08:00"
+        "title": "2027北京新年倒计时活动举办 钟鼓齐鸣上演“时间接力”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
+        "publishedAt": "2027-01-01T10:25:00.000+08:00"
       },
       {
-        "title": "看中国经济三本账：读懂韧性与活力",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758341.shtml",
-        "publishedAt": "2027-01-01T10:02:41.000+08:00"
+        "title": "第十一届全国医务人员摄影大展在湘启幕",
+        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
+        "publishedAt": "2027-01-01T10:23:54.000+08:00"
       },
       {
-        "title": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
-        "publishedAt": "2027-01-01T09:57:05.000+08:00"
+        "title": "四川西昌至云南昭通高速公路正式通车试运行",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758335.shtml",
+        "publishedAt": "2027-01-01T10:23:00.000+08:00"
       },
       {
-        "title": "雪场脚下的马队圈粉了",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758328.shtml",
-        "publishedAt": "2027-01-01T09:48:50.000+08:00"
+        "title": "“新阶层建设力”何以在边疆基层回响",
+        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758354.shtml",
+        "publishedAt": "2027-01-01T10:22:20.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T10:20:03.182+08:00",
+    "fetchedAt": "2027-01-01T10:30:12.196+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T10:20:06.800+08:00",
+      "fetchedAt": "2027-01-01T10:30:16.087+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T10:20:06.806+08:00",
+      "fetchedAt": "2027-01-01T10:30:16.093+08:00",
       "error": null
     }
   }
