@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T23:00:09.653+08:00",
+  "updatedAt": "2027-01-01T23:10:09.062+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T23:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T23:00:09.653+08:00",
+    "fetchedAt": "2027-01-01T23:10:09.063+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "习言道｜2027，一起出发",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-01/news1079690.shtml",
+        "publishedAt": "2027-01-01T22:47:18.000+08:00"
+      },
       {
         "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
         "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "两名中国游客在尼泊尔费瓦湖落水 一人遇难",
         "url": "https://www.chinanews.com.cn/hr/2027/01-01/10758778.shtml",
         "publishedAt": "2027-01-01T22:12:07.000+08:00"
-      },
-      {
-        "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758756.shtml",
-        "publishedAt": "2027-01-01T21:59:30.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T23:00:03.953+08:00",
+    "fetchedAt": "2027-01-01T23:10:03.644+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T04:00:09.000+08:00"
+          "resetAt": "2027-01-02T04:10:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T23:00:08.627+08:00",
+      "fetchedAt": "2027-01-01T23:10:07.924+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T23:00:08.633+08:00",
+      "fetchedAt": "2027-01-01T23:10:07.930+08:00",
       "error": null
     }
   }
