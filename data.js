@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T08:20:09.675+08:00",
+  "updatedAt": "2027-01-01T08:30:10.351+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 0.8,
+    "tempC": 1,
     "feelsLikeC": -4.1,
-    "humidity": 63,
-    "windKph": 14.3,
+    "humidity": 61,
+    "windKph": 15,
     "windDir": "北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T08:15:00.000+08:00",
-    "fetchedAt": "2027-01-01T08:20:09.675+08:00",
+    "observedAt": "2027-01-01T08:30:00.000+08:00",
+    "fetchedAt": "2027-01-01T08:30:10.351+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "千亿消费补贴“续费”，如何释放更大效能？",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+        "publishedAt": "2027-01-01T08:21:39.000+08:00"
+      },
+      {
+        "title": "AI，让养老更有“智”感",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758297.shtml",
+        "publishedAt": "2027-01-01T08:18:18.000+08:00"
+      },
       {
         "title": "在旅途中迎接新年",
         "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758296.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "1月1日新闻早报",
         "url": "https://www.chinanews.com.cn/iframe/2027/01-01/10758294.shtml",
         "publishedAt": "2027-01-01T06:58:53.000+08:00"
-      },
-      {
-        "title": "5个健康提醒转给家人 出现这些症状需警惕",
-        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758293.shtml",
-        "publishedAt": "2027-01-01T05:30:38.000+08:00"
-      },
-      {
-        "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
-        "publishedAt": "2027-01-01T05:19:47.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T08:20:03.988+08:00",
+    "fetchedAt": "2027-01-01T08:30:02.699+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-01T13:20:09.000+08:00"
+          "resetAt": "2027-01-01T13:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T09:57:23.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T08:20:08.475+08:00",
+      "fetchedAt": "2027-01-01T08:30:09.003+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T08:20:08.480+08:00",
+      "fetchedAt": "2027-01-01T08:30:09.008+08:00",
       "error": null
     }
   }
