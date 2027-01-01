@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-01T10:40:08.342+08:00",
+  "updatedAt": "2027-01-01T10:50:08.562+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 2.4,
-    "feelsLikeC": -3,
-    "humidity": 43,
-    "windKph": 15.4,
+    "tempC": 2.6,
+    "feelsLikeC": -2.8,
+    "humidity": 41,
+    "windKph": 15.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-01T10:30:00.000+08:00",
-    "fetchedAt": "2027-01-01T10:40:08.342+08:00",
+    "observedAt": "2027-01-01T10:45:00.000+08:00",
+    "fetchedAt": "2027-01-01T10:50:08.563+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "沉浸式湖岛喜宴剧场《小乔初嫁了》在安徽舒城启幕",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758321.shtml",
-        "publishedAt": "2027-01-01T10:26:26.000+08:00"
+        "title": "这一年，中国的航天答卷",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml",
+        "publishedAt": "2027-01-01T10:40:31.000+08:00"
       },
       {
-        "title": "2027北京新年倒计时活动举办 钟鼓齐鸣上演“时间接力”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758325.shtml",
-        "publishedAt": "2027-01-01T10:25:00.000+08:00"
+        "title": "中国机遇清单",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml",
+        "publishedAt": "2027-01-01T10:40:15.000+08:00"
       },
       {
-        "title": "第十一届全国医务人员摄影大展在湘启幕",
-        "url": "https://www.chinanews.com.cn/jk/2027/01-01/10758329.shtml",
-        "publishedAt": "2027-01-01T10:23:54.000+08:00"
+        "title": "祝福祖国！天安门广场举行新年首场升旗仪式",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml",
+        "publishedAt": "2027-01-01T10:39:45.000+08:00"
       },
       {
-        "title": "四川西昌至云南昭通高速公路正式通车试运行",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758335.shtml",
-        "publishedAt": "2027-01-01T10:23:00.000+08:00"
+        "title": "外籍创业者逐梦海南自贸港",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml",
+        "publishedAt": "2027-01-01T10:39:27.000+08:00"
       },
       {
-        "title": "“新阶层建设力”何以在边疆基层回响",
-        "url": "https://www.chinanews.com.cn/txy/2027/01-01/10758354.shtml",
-        "publishedAt": "2027-01-01T10:22:20.000+08:00"
+        "title": "谈及古美对话，古巴国家主席最新发声",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+        "publishedAt": "2027-01-01T10:38:23.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T10:40:03.035+08:00",
+    "fetchedAt": "2027-01-01T10:50:02.908+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T10:40:07.349+08:00",
+      "fetchedAt": "2027-01-01T10:50:07.316+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T10:40:07.353+08:00",
+      "fetchedAt": "2027-01-01T10:50:07.323+08:00",
       "error": null
     }
   }
