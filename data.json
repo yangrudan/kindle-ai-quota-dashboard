@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:10:08.579+08:00",
+  "updatedAt": "2027-01-01T20:20:17.837+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "北风",
     "place": "杭州",
     "observedAt": "2027-01-01T20:00:00.000+08:00",
-    "fetchedAt": "2027-01-01T20:10:08.580+08:00",
+    "fetchedAt": "2027-01-01T20:20:17.838+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "元旦国铁广州局预计发送旅客296.7万人次",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758698.shtml",
-        "publishedAt": "2027-01-01T20:06:39.000+08:00"
+        "title": "免签红利持续释放 郑州迎来新年首批入境旅客",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758702.shtml",
+        "publishedAt": "2027-01-01T20:13:46.000+08:00"
       },
       {
-        "title": "2027年1月全国自然灾害风险形势发布 部分地区雪灾风险高",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml",
-        "publishedAt": "2027-01-01T19:59:51.000+08:00"
+        "title": "旺市大集华南首展登陆深圳 点亮深港跨年消费",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758703.shtml",
+        "publishedAt": "2027-01-01T20:13:34.000+08:00"
       },
       {
-        "title": "从毛乌素沙地到万里海疆 海警执法员的元旦值守",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758697.shtml",
-        "publishedAt": "2027-01-01T19:54:44.000+08:00"
+        "title": "珠海机场2026年旅客吞吐量达1323万人次",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758704.shtml",
+        "publishedAt": "2027-01-01T20:13:12.000+08:00"
       },
       {
-        "title": "珠海两大口岸客流车流创历史新高",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758696.shtml",
-        "publishedAt": "2027-01-01T19:53:34.000+08:00"
+        "title": "一起奔赴2027",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758486.shtml",
+        "publishedAt": "2027-01-01T20:13:08.000+08:00"
       },
       {
-        "title": "“小投入”何以撬动“大保护” 浙江云和考古的新探索",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758695.shtml",
-        "publishedAt": "2027-01-01T19:52:32.000+08:00"
+        "title": "拾光纪·新年贺词中，习主席一次次深情寄语台湾同胞",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758487.shtml",
+        "publishedAt": "2027-01-01T20:13:06.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-01T20:10:02.853+08:00",
+    "fetchedAt": "2027-01-01T20:20:12.271+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T01:10:08.000+08:00"
+          "resetAt": "2027-01-02T01:20:17.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-01T20:10:07.350+08:00",
+      "fetchedAt": "2027-01-01T20:20:16.834+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-01T20:10:07.353+08:00",
+      "fetchedAt": "2027-01-01T20:20:16.843+08:00",
       "error": null
     }
   }
