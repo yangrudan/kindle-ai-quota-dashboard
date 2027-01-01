@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T06:50:09.085+08:00",
+  "updatedAt": "2027-01-02T07:00:17.423+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2027-01-02T06:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T06:50:09.085+08:00",
+    "fetchedAt": "2027-01-02T07:00:17.424+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
+        "publishedAt": "2027-01-02T06:50:42.000+08:00"
+      },
       {
         "title": "“忽悠人”的医疗保健品广告真假难辨 律师建议：用AI等技术加强监测",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758800.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "长安一杆启新岁 斯诺克赛事东风渐盛",
         "url": "https://www.chinanews.com.cn/ty/2027/01-01/10758793.shtml",
         "publishedAt": "2027-01-01T23:59:34.000+08:00"
-      },
-      {
-        "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
-        "publishedAt": "2027-01-01T23:48:13.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T06:50:02.942+08:00",
+    "fetchedAt": "2027-01-02T07:00:12.239+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T11:50:08.000+08:00"
+          "resetAt": "2027-01-02T12:00:17.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T06:50:07.240+08:00",
+      "fetchedAt": "2027-01-02T07:00:16.326+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T06:50:07.248+08:00",
+      "fetchedAt": "2027-01-02T07:00:16.329+08:00",
       "error": null
     }
   }
