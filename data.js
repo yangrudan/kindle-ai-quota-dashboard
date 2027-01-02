@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T18:40:08.529+08:00",
+  "updatedAt": "2027-01-02T18:50:08.808+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.4,
-    "feelsLikeC": 0.5,
-    "humidity": 50,
-    "windKph": 8,
+    "tempC": 4.2,
+    "feelsLikeC": 0.3,
+    "humidity": 51,
+    "windKph": 7.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T18:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T18:40:08.529+08:00",
+    "observedAt": "2027-01-02T18:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T18:50:08.809+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【好评中国】假日消费花样上新，中国春潮激荡向上",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759030.shtml",
-        "publishedAt": "2027-01-02T18:34:52.000+08:00"
+        "title": "英媒称伊朗最高领袖未在袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
+        "publishedAt": "2027-01-02T18:43:46.000+08:00"
       },
       {
-        "title": "好评中国｜稳扎稳打，奋力书写中国式现代化优异答卷",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759028.shtml",
-        "publishedAt": "2027-01-02T18:32:04.000+08:00"
+        "title": "西藏首个国家级零碳园区将打造零碳招商“新名片”",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759029.shtml",
+        "publishedAt": "2027-01-02T18:42:58.000+08:00"
       },
       {
-        "title": "元旦假期“川超”再燃战火 赛事流量化作消费增量",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759019.shtml",
-        "publishedAt": "2027-01-02T18:21:47.000+08:00"
+        "title": "从卖设备到建微电网 湖南新能源企业抱团闯非洲",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759027.shtml",
+        "publishedAt": "2027-01-02T18:42:30.000+08:00"
       },
       {
-        "title": "甘南卓尼高原好物借“网”出海 藏族主播云端拓市场",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759018.shtml",
-        "publishedAt": "2027-01-02T18:20:51.000+08:00"
+        "title": "广州中心城区首条超大直径高铁隧道贯通",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759023.shtml",
+        "publishedAt": "2027-01-02T18:41:20.000+08:00"
       },
       {
-        "title": "新年贺词中的这些创新突破，有你有我！",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759020.shtml",
-        "publishedAt": "2027-01-02T18:17:55.000+08:00"
+        "title": "元旦假期首日三亚水上出行超5万人次",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759022.shtml",
+        "publishedAt": "2027-01-02T18:40:56.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T18:40:03.136+08:00",
+    "fetchedAt": "2027-01-02T18:50:03.179+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T23:40:08.000+08:00"
+          "resetAt": "2027-01-02T23:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T18:40:07.420+08:00",
+      "fetchedAt": "2027-01-02T18:50:07.830+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T18:40:07.425+08:00",
+      "fetchedAt": "2027-01-02T18:50:07.839+08:00",
       "error": null
     }
   }
