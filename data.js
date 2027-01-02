@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T18:20:08.424+08:00",
+  "updatedAt": "2027-01-02T18:30:18.210+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2027-01-02T18:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T18:20:08.424+08:00",
+    "fetchedAt": "2027-01-02T18:30:18.210+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "元旦假期“川超”再燃战火 赛事流量化作消费增量",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759019.shtml",
+        "publishedAt": "2027-01-02T18:21:47.000+08:00"
+      },
+      {
+        "title": "甘南卓尼高原好物借“网”出海 藏族主播云端拓市场",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759018.shtml",
+        "publishedAt": "2027-01-02T18:20:51.000+08:00"
+      },
+      {
+        "title": "新年贺词中的这些创新突破，有你有我！",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759020.shtml",
+        "publishedAt": "2027-01-02T18:17:55.000+08:00"
+      },
       {
         "title": "“生肖经济”持续升温 融入中国民众日常消费",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759010.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "中国外交部发言人就美国、以色列再次打击伊朗答记者问",
         "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml",
         "publishedAt": "2027-01-02T18:06:48.000+08:00"
-      },
-      {
-        "title": "学习时节｜习近平主席的新年贺词：温暖寄期许 奋进启新程",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758980.shtml",
-        "publishedAt": "2027-01-02T17:47:31.000+08:00"
-      },
-      {
-        "title": "视频丨立己达人美美与共 携手同行共创未来——国际人士高度评价习近平主席二〇二七年新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758962.shtml",
-        "publishedAt": "2027-01-02T17:47:13.000+08:00"
-      },
-      {
-        "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758958.shtml",
-        "publishedAt": "2027-01-02T17:46:57.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T18:20:03.071+08:00",
+    "fetchedAt": "2027-01-02T18:30:12.756+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T23:20:08.000+08:00"
+          "resetAt": "2027-01-02T23:30:18.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T18:20:07.178+08:00",
+      "fetchedAt": "2027-01-02T18:30:17.173+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T18:20:07.183+08:00",
+      "fetchedAt": "2027-01-02T18:30:17.180+08:00",
       "error": null
     }
   }
