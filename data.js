@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T16:20:10.138+08:00",
+  "updatedAt": "2027-01-02T16:30:09.128+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 8.1,
-    "feelsLikeC": 4.8,
-    "humidity": 30,
-    "windKph": 1.3,
+    "tempC": 7.6,
+    "feelsLikeC": 4.5,
+    "humidity": 34,
+    "windKph": 0.4,
     "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2027-01-02T16:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T16:20:10.138+08:00",
+    "observedAt": "2027-01-02T16:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T16:30:09.128+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "辞旧迎新时 山河入水墨",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758960.shtml",
+        "publishedAt": "2027-01-02T16:26:44.000+08:00"
+      },
+      {
+        "title": "突发：美国驻沙特大使馆、美国驻伊拉克大使馆遭袭",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758981.shtml",
+        "publishedAt": "2027-01-02T16:24:46.000+08:00"
+      },
       {
         "title": "云南湾塘小学的“零近视”密码：把课间、睡眠和阳光“还”给孩子",
         "url": "https://www.chinanews.com.cn/edu/2027/01-02/10758976.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "“跨海迎新”二十载 浙江洞头以“赛事热”点燃“文旅热”",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758973.shtml",
         "publishedAt": "2027-01-02T16:06:07.000+08:00"
-      },
-      {
-        "title": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758972.shtml",
-        "publishedAt": "2027-01-02T16:02:08.000+08:00"
-      },
-      {
-        "title": "特朗普：此次军事行动火力是“史诗怒火”的两倍 以军：打击“数百个”军事目标",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758974.shtml",
-        "publishedAt": "2027-01-02T15:59:38.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T16:20:03.162+08:00",
+    "fetchedAt": "2027-01-02T16:30:03.244+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T21:20:10.000+08:00"
+          "resetAt": "2027-01-02T21:30:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:20:08.881+08:00",
+      "fetchedAt": "2027-01-02T16:30:08.128+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T16:20:08.887+08:00",
+      "fetchedAt": "2027-01-02T16:30:08.136+08:00",
       "error": null
     }
   }
