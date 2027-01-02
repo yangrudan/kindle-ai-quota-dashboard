@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T19:00:18.863+08:00",
+  "updatedAt": "2027-01-02T19:10:07.655+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4.2,
-    "feelsLikeC": 0.3,
-    "humidity": 51,
-    "windKph": 7.7,
+    "tempC": 3.9,
+    "feelsLikeC": 0,
+    "humidity": 53,
+    "windKph": 7.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T18:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T19:00:18.864+08:00",
+    "observedAt": "2027-01-02T19:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T19:10:07.655+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "拉萨新年服饰秀亮相宗角禄康公园",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759021.shtml",
+        "publishedAt": "2027-01-02T18:56:03.000+08:00"
+      },
       {
         "title": "中东媒体称伊朗最高领袖穆杰塔巴在袭击中身亡",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759046.shtml",
@@ -38,14 +43,9 @@
         "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
         "publishedAt": "2027-01-02T18:46:07.000+08:00"
-      },
-      {
-        "title": "英媒称伊朗最高领袖未在袭击中身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
-        "publishedAt": "2027-01-02T18:43:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T19:00:12.002+08:00",
+    "fetchedAt": "2027-01-02T19:10:02.588+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T00:00:18.000+08:00"
+          "resetAt": "2027-01-03T00:10:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T19:00:17.186+08:00",
+      "fetchedAt": "2027-01-02T19:10:06.499+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T19:00:17.196+08:00",
+      "fetchedAt": "2027-01-02T19:10:06.503+08:00",
       "error": null
     }
   }
