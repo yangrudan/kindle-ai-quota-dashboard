@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T20:50:08.452+08:00",
+  "updatedAt": "2027-01-02T21:00:09.928+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2,
-    "feelsLikeC": -1.2,
+    "tempC": 1.8,
+    "feelsLikeC": -1.3,
     "humidity": 62,
-    "windKph": 3.1,
+    "windKph": 2.5,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T20:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T20:50:08.453+08:00",
+    "observedAt": "2027-01-02T21:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T21:00:09.928+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "伊朗军方：在最高领袖的领导下打击敌人",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759079.shtml",
-        "publishedAt": "2027-01-02T20:35:41.000+08:00"
+        "title": "拉萨新年服饰秀激活文旅产业活力",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759093.shtml",
+        "publishedAt": "2027-01-02T20:58:47.000+08:00"
       },
       {
-        "title": "伊朗革命卫队总司令回应最高领袖遇害说法",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759078.shtml",
-        "publishedAt": "2027-01-02T20:27:07.000+08:00"
+        "title": "从高原到大湾区：就业援藏巡回宣讲引导西藏籍青年多元择业",
+        "url": "https://www.chinanews.com.cn/mz/2027/01-02/10759091.shtml",
+        "publishedAt": "2027-01-02T20:58:13.000+08:00"
       },
       {
-        "title": "美以袭击已致伊朗97人死亡、389人受伤",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215498.shtml",
-        "publishedAt": "2027-01-02T20:25:39.000+08:00"
+        "title": "浙南山乡迎冬游热潮 文泰高速铺就生态富民通途",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759090.shtml",
+        "publishedAt": "2027-01-02T20:57:39.000+08:00"
       },
       {
-        "title": "《星辰大海·冼星海》表演人才培训开班",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759075.shtml",
-        "publishedAt": "2027-01-02T20:23:23.000+08:00"
+        "title": "中国新修订商标法施行首日 新增动态标志商标收到注册申请35件",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759088.shtml",
+        "publishedAt": "2027-01-02T20:57:35.000+08:00"
       },
       {
-        "title": "广西千年六堡茶加速布局新茶饮市场 瞄准年轻消费群体",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759074.shtml",
-        "publishedAt": "2027-01-02T20:23:21.000+08:00"
+        "title": "贵州水城青年农民画师：乡土入画绘“新业”",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759073.shtml",
+        "publishedAt": "2027-01-02T20:56:41.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T20:50:02.882+08:00",
+    "fetchedAt": "2027-01-02T21:00:04.332+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T01:50:08.000+08:00"
+          "resetAt": "2027-01-03T02:00:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T20:50:07.505+08:00",
+      "fetchedAt": "2027-01-02T21:00:08.888+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T20:50:07.511+08:00",
+      "fetchedAt": "2027-01-02T21:00:08.895+08:00",
       "error": null
     }
   }
