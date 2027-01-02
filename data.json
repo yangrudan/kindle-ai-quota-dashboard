@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T09:50:08.182+08:00",
+  "updatedAt": "2027-01-02T10:00:11.034+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3,
-    "feelsLikeC": -0.4,
-    "humidity": 47,
-    "windKph": 2.9,
+    "tempC": 3.5,
+    "feelsLikeC": 0,
+    "humidity": 45,
+    "windKph": 3.1,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2027-01-02T09:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T09:50:08.183+08:00",
+    "observedAt": "2027-01-02T10:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T10:00:11.034+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758847.shtml",
-        "publishedAt": "2027-01-02T09:42:10.000+08:00"
+        "title": "外媒：美官员称美军对伊朗使用“炸弹之母”",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758856.shtml",
+        "publishedAt": "2027-01-02T09:55:25.000+08:00"
       },
       {
-        "title": "江西首辆音乐主题巴士南昌发车 车厢成流动音乐客厅",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758836.shtml",
-        "publishedAt": "2027-01-02T09:40:20.000+08:00"
+        "title": "伊朗军方称已对该地区美军基地发动无人机打击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758854.shtml",
+        "publishedAt": "2027-01-02T09:54:43.000+08:00"
       },
       {
-        "title": "烟花映城堡 上海迪士尼上演新年烟花秀",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758833.shtml",
-        "publishedAt": "2027-01-02T09:37:42.000+08:00"
+        "title": "贵州石阡：九村众筹办刨汤宴 百桌千人热闹过元旦",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758850.shtml",
+        "publishedAt": "2027-01-02T09:53:19.000+08:00"
       },
       {
-        "title": "游客元旦假期游览哈尔滨兆麟公园冰灯游园会",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758832.shtml",
-        "publishedAt": "2027-01-02T09:35:28.000+08:00"
+        "title": "广东省青少年科技模型教育竞赛清远连南开赛",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758848.shtml",
+        "publishedAt": "2027-01-02T09:53:13.000+08:00"
       },
       {
-        "title": "雄安新区：多彩活动迎元旦 游客乐享假期",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758828.shtml",
-        "publishedAt": "2027-01-02T09:32:28.000+08:00"
+        "title": "2026年西双版纳“水陆空”三口岸出入境人员逾47万人次",
+        "url": "https://www.chinanews.com.cn/aseaninfo/2027/01-02/10758846.shtml",
+        "publishedAt": "2027-01-02T09:51:39.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T09:50:02.856+08:00",
+    "fetchedAt": "2027-01-02T10:00:03.535+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T09:50:07.135+08:00",
+      "fetchedAt": "2027-01-02T10:00:09.865+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T09:50:07.139+08:00",
+      "fetchedAt": "2027-01-02T10:00:09.872+08:00",
       "error": null
     }
   }
