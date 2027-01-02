@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T10:10:08.584+08:00",
+  "updatedAt": "2027-01-02T10:20:08.727+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.5,
-    "feelsLikeC": 0,
-    "humidity": 45,
-    "windKph": 3.1,
-    "windDir": "西南风",
+    "tempC": 3.9,
+    "feelsLikeC": 0.4,
+    "humidity": 43,
+    "windKph": 3.4,
+    "windDir": "西风",
     "place": "杭州",
-    "observedAt": "2027-01-02T10:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T10:10:08.584+08:00",
+    "observedAt": "2027-01-02T10:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T10:20:08.727+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
+        "publishedAt": "2027-01-02T10:16:51.000+08:00"
+      },
+      {
+        "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
+        "publishedAt": "2027-01-02T10:12:34.000+08:00"
+      },
+      {
+        "title": "四川泸州市泸县发生4.2级地震 暂未收到伤损报告",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758865.shtml",
+        "publishedAt": "2027-01-02T10:12:30.000+08:00"
+      },
+      {
+        "title": "地面低空太空三层布局 长春新一代通信网迭代成型",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758859.shtml",
+        "publishedAt": "2027-01-02T10:09:28.000+08:00"
+      },
+      {
         "title": "海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml",
         "publishedAt": "2027-01-02T10:06:14.000+08:00"
-      },
-      {
-        "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
-        "publishedAt": "2027-01-02T10:04:46.000+08:00"
-      },
-      {
-        "title": "美军称对伊朗发起“重大作战行动” 公布飞机行动画面",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758862.shtml",
-        "publishedAt": "2027-01-02T10:04:32.000+08:00"
-      },
-      {
-        "title": "安徽合肥：鱼灯起舞迎新岁 英歌踏来庆元旦",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758831.shtml",
-        "publishedAt": "2027-01-02T10:04:04.000+08:00"
-      },
-      {
-        "title": "特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758860.shtml",
-        "publishedAt": "2027-01-02T10:01:54.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T10:10:02.749+08:00",
+    "fetchedAt": "2027-01-02T10:20:03.341+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T10:10:07.120+08:00",
+      "fetchedAt": "2027-01-02T10:20:07.418+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T10:10:07.130+08:00",
+      "fetchedAt": "2027-01-02T10:20:07.425+08:00",
       "error": null
     }
   }
