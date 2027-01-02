@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T20:20:11.984+08:00",
+  "updatedAt": "2027-01-02T20:30:07.537+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.3,
-    "feelsLikeC": -1,
-    "humidity": 61,
-    "windKph": 3.9,
+    "tempC": 2.1,
+    "feelsLikeC": -1.2,
+    "humidity": 62,
+    "windKph": 3.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T20:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T20:20:11.984+08:00",
+    "observedAt": "2027-01-02T20:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T20:30:07.537+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "粤桂跨省自行车赛开赛 近半骑手来自粤港澳大湾区",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759071.shtml",
-        "publishedAt": "2027-01-02T20:16:42.000+08:00"
+        "title": "伊朗革命卫队总司令回应最高领袖遇害说法",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759078.shtml",
+        "publishedAt": "2027-01-02T20:27:07.000+08:00"
       },
       {
-        "title": "文蒙铁路安全风险最高隧道新寨隧道顺利贯通",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759068.shtml",
-        "publishedAt": "2027-01-02T20:16:38.000+08:00"
+        "title": "美以袭击已致伊朗97人死亡、389人受伤",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215498.shtml",
+        "publishedAt": "2027-01-02T20:25:39.000+08:00"
       },
       {
-        "title": "第38届中国·哈尔滨国际冰雪雕比赛冰雕项目开赛",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759067.shtml",
-        "publishedAt": "2027-01-02T20:15:36.000+08:00"
+        "title": "《星辰大海·冼星海》表演人才培训开班",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759075.shtml",
+        "publishedAt": "2027-01-02T20:23:23.000+08:00"
       },
       {
-        "title": "“冰超”2027林海雪原穿越赛在海林开赛",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10759066.shtml",
-        "publishedAt": "2027-01-02T20:15:14.000+08:00"
+        "title": "广西千年六堡茶加速布局新茶饮市场 瞄准年轻消费群体",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759074.shtml",
+        "publishedAt": "2027-01-02T20:23:21.000+08:00"
       },
       {
-        "title": "漆艺大师郑崇尧：七十余载守一艺",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759065.shtml",
-        "publishedAt": "2027-01-02T20:15:10.000+08:00"
+        "title": "让花成花，让树成树：唐山“00后”青年带孩子感受戏曲之美",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759072.shtml",
+        "publishedAt": "2027-01-02T20:17:12.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T20:20:06.828+08:00",
+    "fetchedAt": "2027-01-02T20:30:02.928+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T01:20:11.000+08:00"
+          "resetAt": "2027-01-03T01:30:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T20:20:10.984+08:00",
+      "fetchedAt": "2027-01-02T20:30:06.250+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T20:20:10.992+08:00",
+      "fetchedAt": "2027-01-02T20:30:06.255+08:00",
       "error": null
     }
   }
