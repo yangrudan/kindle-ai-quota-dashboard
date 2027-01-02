@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T11:30:09.909+08:00",
+  "updatedAt": "2027-01-02T11:40:09.545+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2027-01-02T11:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T11:30:09.909+08:00",
+    "fetchedAt": "2027-01-02T11:40:09.545+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "亚洲最大专业货运机场开通直飞迪拜货运航线",
+        "url": "https://www.chinanews.com.cn/ydyl/2027/01-02/10758887.shtml",
+        "publishedAt": "2027-01-02T11:29:59.000+08:00"
+      },
+      {
+        "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
+        "publishedAt": "2027-01-02T11:25:37.000+08:00"
+      },
       {
         "title": "伊朗媒体称伊朗福尔多核设施遭美以袭击",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
         "publishedAt": "2027-01-02T10:52:21.000+08:00"
-      },
-      {
-        "title": "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758879.shtml",
-        "publishedAt": "2027-01-02T10:52:17.000+08:00"
-      },
-      {
-        "title": "元旦升旗背后的南昌：一座“英雄城”的百年倒计时与青春奔赴",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758876.shtml",
-        "publishedAt": "2027-01-02T10:37:50.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T11:30:03.750+08:00",
+    "fetchedAt": "2027-01-02T11:40:03.303+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T11:30:08.920+08:00",
+      "fetchedAt": "2027-01-02T11:40:08.274+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T11:30:08.927+08:00",
+      "fetchedAt": "2027-01-02T11:40:08.279+08:00",
       "error": null
     }
   }
