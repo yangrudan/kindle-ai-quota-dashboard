@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T17:30:21.992+08:00",
+  "updatedAt": "2027-01-02T17:40:08.055+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 6.2,
-    "feelsLikeC": 2.9,
-    "humidity": 43,
-    "windKph": 2.7,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 5.8,
+    "feelsLikeC": 2.3,
+    "humidity": 45,
+    "windKph": 4.4,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T17:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T17:30:21.993+08:00",
+    "observedAt": "2027-01-02T17:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T17:40:08.055+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "新华网评·蒸蒸日上的中国丨光影品百味，荧屏映家国",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758997.shtml",
-        "publishedAt": "2027-01-02T17:18:11.000+08:00"
+        "title": "云南实施常态化防止返贫致贫产业帮扶到户奖补 每户每年最高2万元",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759008.shtml",
+        "publishedAt": "2027-01-02T17:33:52.000+08:00"
       },
       {
-        "title": "海外人士热议习近平新年贺词",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758993.shtml",
-        "publishedAt": "2027-01-02T17:10:57.000+08:00"
+        "title": "厦门高崎国际机场即将谢幕 飞机打卡点迎来热潮",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759006.shtml",
+        "publishedAt": "2027-01-02T17:32:46.000+08:00"
       },
       {
-        "title": "外交部发言人就美国、以色列再次打击伊朗答记者问",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758998.shtml",
-        "publishedAt": "2027-01-02T17:09:20.000+08:00"
+        "title": "伊朗前科学技术部长在美以袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759009.shtml",
+        "publishedAt": "2027-01-02T17:32:44.000+08:00"
       },
       {
-        "title": "伊朗最高领袖社媒账号更新动态",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758996.shtml",
-        "publishedAt": "2027-01-02T17:05:08.000+08:00"
+        "title": "《河南省市场监管现代化“十五五”规划》印发实施",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759005.shtml",
+        "publishedAt": "2027-01-02T17:30:36.000+08:00"
       },
       {
-        "title": "斯巴达勇士24小时飓风赛举行 34人完成24小时挑战",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758994.shtml",
-        "publishedAt": "2027-01-02T16:54:44.000+08:00"
+        "title": "长三角铁路1月2日计划增开旅客列车137列 全力保障假期旅客出行",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759004.shtml",
+        "publishedAt": "2027-01-02T17:30:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T17:30:12.704+08:00",
+    "fetchedAt": "2027-01-02T17:40:02.618+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T22:30:21.000+08:00"
+          "resetAt": "2027-01-02T22:40:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T17:30:20.376+08:00",
+      "fetchedAt": "2027-01-02T17:40:07.062+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T17:30:20.385+08:00",
+      "fetchedAt": "2027-01-02T17:40:07.071+08:00",
       "error": null
     }
   }
