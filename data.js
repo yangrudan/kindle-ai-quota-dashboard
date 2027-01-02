@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T11:50:18.390+08:00",
+  "updatedAt": "2027-01-02T12:00:07.400+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
-    "tempC": 5.8,
-    "feelsLikeC": 2.2,
-    "humidity": 35,
-    "windKph": 5,
-    "windDir": "西风",
+    "description": "多云",
+    "iconKey": "cloudy",
+    "tempC": 6.5,
+    "feelsLikeC": 2.8,
+    "humidity": 34,
+    "windKph": 5.8,
+    "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T11:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T11:50:18.390+08:00",
+    "observedAt": "2027-01-02T12:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T12:00:07.400+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
+        "publishedAt": "2027-01-02T11:49:28.000+08:00"
+      },
+      {
+        "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
+        "publishedAt": "2027-01-02T11:48:52.000+08:00"
+      },
+      {
+        "title": "法国2026年新车销量增长6.55%",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml",
+        "publishedAt": "2027-01-02T11:48:02.000+08:00"
+      },
+      {
+        "title": "美以对伊朗发动新一轮军事打击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
+        "publishedAt": "2027-01-02T11:46:52.000+08:00"
+      },
+      {
         "title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
         "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
         "publishedAt": "2027-01-02T11:41:02.000+08:00"
-      },
-      {
-        "title": "亚洲最大专业货运机场开通直飞迪拜货运航线",
-        "url": "https://www.chinanews.com.cn/ydyl/2027/01-02/10758887.shtml",
-        "publishedAt": "2027-01-02T11:29:59.000+08:00"
-      },
-      {
-        "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
-        "publishedAt": "2027-01-02T11:25:37.000+08:00"
-      },
-      {
-        "title": "伊朗媒体称伊朗福尔多核设施遭美以袭击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml",
-        "publishedAt": "2027-01-02T11:14:30.000+08:00"
-      },
-      {
-        "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
-        "publishedAt": "2027-01-02T11:07:30.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T11:50:12.472+08:00",
+    "fetchedAt": "2027-01-02T12:00:02.963+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T11:50:16.990+08:00",
+      "fetchedAt": "2027-01-02T12:00:06.425+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T11:50:17.000+08:00",
+      "fetchedAt": "2027-01-02T12:00:06.434+08:00",
       "error": null
     }
   }
