@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T12:20:08.882+08:00",
+  "updatedAt": "2027-01-02T12:30:08.554+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.8,
-    "feelsLikeC": 3.1,
-    "humidity": 33,
-    "windKph": 5.7,
+    "tempC": 7.1,
+    "feelsLikeC": 3.4,
+    "humidity": 32,
+    "windKph": 5.5,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T12:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T12:20:08.882+08:00",
+    "observedAt": "2027-01-02T12:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T12:30:08.554+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml",
-        "publishedAt": "2027-01-02T12:15:44.000+08:00"
+        "title": "团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758883.shtml",
+        "publishedAt": "2027-01-02T12:26:11.000+08:00"
       },
       {
-        "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
-        "publishedAt": "2027-01-02T12:11:56.000+08:00"
+        "title": "近镜头｜团结一心 拼搏进取",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
+        "publishedAt": "2027-01-02T12:25:49.000+08:00"
       },
       {
-        "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml",
-        "publishedAt": "2027-01-02T12:09:30.000+08:00"
+        "title": "一见·平陆运河，新年贺词为何提到这项工程",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758880.shtml",
+        "publishedAt": "2027-01-02T12:25:37.000+08:00"
       },
       {
-        "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
-        "publishedAt": "2027-01-02T12:09:06.000+08:00"
+        "title": "时政微纪录丨直抵人心的声音2027",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758873.shtml",
+        "publishedAt": "2027-01-02T12:25:21.000+08:00"
       },
       {
-        "title": "中使馆紧急提醒在以色列中国公民切实加强安全防范",
-        "url": "https://www.chinanews.com.cn/hr/2027/01-02/10758852.shtml",
-        "publishedAt": "2027-01-02T12:08:46.000+08:00"
+        "title": "全球跨入2027 世界各地民众有什么新年愿望？",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml",
+        "publishedAt": "2027-01-02T12:17:28.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T12:20:02.977+08:00",
+    "fetchedAt": "2027-01-02T12:30:02.770+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T12:20:07.799+08:00",
+      "fetchedAt": "2027-01-02T12:30:07.259+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T12:20:07.806+08:00",
+      "fetchedAt": "2027-01-02T12:30:07.262+08:00",
       "error": null
     }
   }
