@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T13:40:08.068+08:00",
+  "updatedAt": "2027-01-02T13:50:07.927+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.9,
-    "feelsLikeC": 4,
-    "humidity": 29,
+    "tempC": 8.1,
+    "feelsLikeC": 4.1,
+    "humidity": 28,
     "windKph": 5.1,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T13:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T13:40:08.068+08:00",
+    "observedAt": "2027-01-02T13:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T13:50:07.927+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "高铁串起冰雪廊道 伊春铁力打造冬季旅游新场景",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758908.shtml",
-        "publishedAt": "2027-01-02T13:38:23.000+08:00"
+        "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
+        "url": "https://www.chinanews.com.cn/hr/2027/01-02/10758910.shtml",
+        "publishedAt": "2027-01-02T13:40:25.000+08:00"
       },
       {
-        "title": "青海湟源：非遗灯组扮靓丹噶尔古城",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758894.shtml",
-        "publishedAt": "2027-01-02T13:34:39.000+08:00"
+        "title": "“中式美学”进入新年贺词，跨越山海走向世界",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758893.shtml",
+        "publishedAt": "2027-01-02T13:39:55.000+08:00"
       },
       {
-        "title": "（经济观察）福建古雷加快建设世界一流石化基地",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
-        "publishedAt": "2027-01-02T13:33:23.000+08:00"
+        "title": "经济日报评论员：积聚奋发向上的时代力量——学习习近平主席二〇二七年新年贺词",
+        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758915.shtml",
+        "publishedAt": "2027-01-02T13:39:37.000+08:00"
       },
       {
-        "title": "贵州省民族乐团2027新年音乐会上演",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758892.shtml",
-        "publishedAt": "2027-01-02T13:32:57.000+08:00"
+        "title": "理响中国·党校微讲堂（第四季） | 第十五讲：如何增强居民消费能力改善消费意愿？",
+        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758902.shtml",
+        "publishedAt": "2027-01-02T13:39:31.000+08:00"
       },
       {
-        "title": "（走进中国乡村）西塞山前“古道热” 历史文脉赋能中国乡村新文旅",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758919.shtml",
-        "publishedAt": "2027-01-02T13:29:37.000+08:00"
+        "title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
+        "publishedAt": "2027-01-02T13:39:15.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T13:40:02.800+08:00",
+    "fetchedAt": "2027-01-02T13:50:02.980+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T13:40:06.994+08:00",
+      "fetchedAt": "2027-01-02T13:50:06.869+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T13:40:07.002+08:00",
+      "fetchedAt": "2027-01-02T13:50:06.875+08:00",
       "error": null
     }
   }
