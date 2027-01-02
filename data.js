@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T21:10:08.556+08:00",
+  "updatedAt": "2027-01-02T21:20:09.573+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1.8,
+    "tempC": 1.7,
     "feelsLikeC": -1.3,
     "humidity": 62,
-    "windKph": 2.5,
+    "windKph": 1.7,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T21:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T21:10:08.556+08:00",
+    "observedAt": "2027-01-02T21:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T21:20:09.573+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "在雨林深处，赶摆跨年",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759098.shtml",
-        "publishedAt": "2027-01-02T21:09:06.000+08:00"
+        "title": "近镜头｜深情的牵挂",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759061.shtml",
+        "publishedAt": "2027-01-02T21:19:08.000+08:00"
       },
       {
-        "title": "东西问｜美以再袭已成废墟的米纳卜小学，“播种风的人，收获的将是风暴”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759097.shtml",
-        "publishedAt": "2027-01-02T21:08:13.000+08:00"
+        "title": "独家看点丨聆听习近平主席新年贺词 回眸我们共同走过的这一年",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759076.shtml",
+        "publishedAt": "2027-01-02T21:18:46.000+08:00"
       },
       {
-        "title": "意大利厂长扎根中国 牵起产业合作新纽带",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759094.shtml",
-        "publishedAt": "2027-01-02T21:00:11.000+08:00"
+        "title": "时政微观察丨聆听新年贺词，凝聚奋发向上的力量",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759070.shtml",
+        "publishedAt": "2027-01-02T21:18:26.000+08:00"
       },
       {
-        "title": "元旦凌晨四点的杭州，他们为城市守护者送早餐",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759095.shtml",
-        "publishedAt": "2027-01-02T21:00:07.000+08:00"
+        "title": "从尝鲜体验变日常刚需 “澳车北上”车辆较首年增30%",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759101.shtml",
+        "publishedAt": "2027-01-02T21:17:10.000+08:00"
       },
       {
-        "title": "巴基斯坦军方在开伯尔-普什图省开展反恐行动",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759064.shtml",
-        "publishedAt": "2027-01-02T21:00:01.000+08:00"
+        "title": "全球媒体聚焦 | 外媒：这项禁令最终损害的是美国消费者",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759099.shtml",
+        "publishedAt": "2027-01-02T21:14:00.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T21:10:02.712+08:00",
+    "fetchedAt": "2027-01-02T21:20:03.554+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T02:10:08.000+08:00"
+          "resetAt": "2027-01-03T02:20:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T21:10:07.497+08:00",
+      "fetchedAt": "2027-01-02T21:20:08.160+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T21:10:07.503+08:00",
+      "fetchedAt": "2027-01-02T21:20:08.169+08:00",
       "error": null
     }
   }
