@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T19:10:07.655+08:00",
+  "updatedAt": "2027-01-02T19:20:08.888+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.9,
-    "feelsLikeC": 0,
-    "humidity": 53,
-    "windKph": 7.4,
+    "tempC": 3.5,
+    "feelsLikeC": -0.3,
+    "humidity": 54,
+    "windKph": 6.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T19:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T19:10:07.655+08:00",
+    "observedAt": "2027-01-02T19:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T19:20:08.888+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "新年停火协议结束 俄军继续打击乌军目标",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml",
+        "publishedAt": "2027-01-02T19:07:30.000+08:00"
+      },
+      {
+        "title": "河南三门峡：“天鹅之城”新年上演芭蕾舞剧《天鹅湖》",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759026.shtml",
+        "publishedAt": "2027-01-02T19:00:09.000+08:00"
+      },
       {
         "title": "拉萨新年服饰秀亮相宗角禄康公园",
         "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759021.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "2027锡林郭勒千车万人冰雪大穿越汽车拉力赛启幕",
         "url": "https://www.chinanews.com.cn/ty/2027/01-02/10759031.shtml",
         "publishedAt": "2027-01-02T18:48:05.000+08:00"
-      },
-      {
-        "title": "2027拉萨新年服饰秀走进公园展演",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759034.shtml",
-        "publishedAt": "2027-01-02T18:47:35.000+08:00"
-      },
-      {
-        "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
-        "publishedAt": "2027-01-02T18:46:07.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T19:10:02.588+08:00",
+    "fetchedAt": "2027-01-02T19:20:03.312+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T00:10:07.000+08:00"
+          "resetAt": "2027-01-03T00:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T19:10:06.499+08:00",
+      "fetchedAt": "2027-01-02T19:20:07.582+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T19:10:06.503+08:00",
+      "fetchedAt": "2027-01-02T19:20:07.589+08:00",
       "error": null
     }
   }
