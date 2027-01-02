@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T11:40:09.545+08:00",
+  "updatedAt": "2027-01-02T11:50:18.390+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2027-01-02T11:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T11:40:09.545+08:00",
+    "fetchedAt": "2027-01-02T11:50:18.390+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
+        "publishedAt": "2027-01-02T11:41:02.000+08:00"
+      },
       {
         "title": "亚洲最大专业货运机场开通直飞迪拜货运航线",
         "url": "https://www.chinanews.com.cn/ydyl/2027/01-02/10758887.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
         "publishedAt": "2027-01-02T11:07:30.000+08:00"
-      },
-      {
-        "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
-        "publishedAt": "2027-01-02T10:52:21.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T11:40:03.303+08:00",
+    "fetchedAt": "2027-01-02T11:50:12.472+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T11:40:08.274+08:00",
+      "fetchedAt": "2027-01-02T11:50:16.990+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T11:40:08.279+08:00",
+      "fetchedAt": "2027-01-02T11:50:17.000+08:00",
       "error": null
     }
   }
