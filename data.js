@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T09:30:08.865+08:00",
+  "updatedAt": "2027-01-02T09:40:07.802+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2027-01-02T09:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T09:30:08.865+08:00",
+    "fetchedAt": "2027-01-02T09:40:07.802+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "雄安新区：多彩活动迎元旦 游客乐享假期",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758828.shtml",
+        "publishedAt": "2027-01-02T09:32:28.000+08:00"
+      },
+      {
+        "title": "元旦假期首日 市民深圳美术馆（新馆）赏画",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758827.shtml",
+        "publishedAt": "2027-01-02T09:28:44.000+08:00"
+      },
       {
         "title": "美官员称美军对伊朗使用“炸弹之母”",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758835.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
         "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
         "publishedAt": "2027-01-02T09:19:39.000+08:00"
-      },
-      {
-        "title": "以色列总理发声明 警告“以色列的敌人不要重蹈覆辙”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758829.shtml",
-        "publishedAt": "2027-01-02T09:18:57.000+08:00"
-      },
-      {
-        "title": "外媒：美以袭击已致伊朗至少两人死亡，另有20人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758826.shtml",
-        "publishedAt": "2027-01-02T09:17:05.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T09:30:03.448+08:00",
+    "fetchedAt": "2027-01-02T09:40:02.568+08:00",
     "error": null
   },
   "sources": {
@@ -70,16 +70,16 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 0,
-          "resetAt": "2027-01-02T14:30:08.000+08:00"
+          "usedPct": 5,
+          "resetAt": "2027-01-02T14:30:54.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T09:30:07.891+08:00",
+      "fetchedAt": "2027-01-02T09:40:05.851+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T09:30:07.897+08:00",
+      "fetchedAt": "2027-01-02T09:40:05.859+08:00",
       "error": null
     }
   }
