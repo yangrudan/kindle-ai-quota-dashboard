@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T18:10:08.002+08:00",
+  "updatedAt": "2027-01-02T18:20:08.424+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5,
-    "feelsLikeC": 1.2,
-    "humidity": 48,
-    "windKph": 7.3,
+    "tempC": 4.7,
+    "feelsLikeC": 0.8,
+    "humidity": 49,
+    "windKph": 7.8,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T18:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T18:10:08.003+08:00",
+    "observedAt": "2027-01-02T18:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T18:20:08.424+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "“生肖经济”持续升温 融入中国民众日常消费",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759010.shtml",
+        "publishedAt": "2027-01-02T18:09:26.000+08:00"
+      },
       {
         "title": "中国外交部发言人就美国、以色列再次打击伊朗答记者问",
         "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759013.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
         "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758958.shtml",
         "publishedAt": "2027-01-02T17:46:57.000+08:00"
-      },
-      {
-        "title": "近镜头 | 时光镌刻征途，奋斗成就梦想",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758955.shtml",
-        "publishedAt": "2027-01-02T17:46:37.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T18:10:02.788+08:00",
+    "fetchedAt": "2027-01-02T18:20:03.071+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T23:10:07.000+08:00"
+          "resetAt": "2027-01-02T23:20:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T18:10:06.819+08:00",
+      "fetchedAt": "2027-01-02T18:20:07.178+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T18:10:06.825+08:00",
+      "fetchedAt": "2027-01-02T18:20:07.183+08:00",
       "error": null
     }
   }
