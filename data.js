@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T16:40:08.830+08:00",
+  "updatedAt": "2027-01-02T16:50:10.313+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.6,
-    "feelsLikeC": 4.5,
-    "humidity": 34,
-    "windKph": 0.4,
-    "windDir": "西风",
+    "tempC": 7.1,
+    "feelsLikeC": 4.1,
+    "humidity": 37,
+    "windKph": 0.5,
+    "windDir": "东风",
     "place": "杭州",
-    "observedAt": "2027-01-02T16:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T16:40:08.830+08:00",
+    "observedAt": "2027-01-02T16:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T16:50:10.313+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "美军暂停在霍尔木兹海峡提供护航",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758986.shtml",
-        "publishedAt": "2027-01-02T16:31:58.000+08:00"
+        "title": "“村超”新年再启足球百县之约",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758987.shtml",
+        "publishedAt": "2027-01-02T16:46:13.000+08:00"
       },
       {
-        "title": "中国多地博物馆“上新” 羊元素成观展新亮点",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758977.shtml",
-        "publishedAt": "2027-01-02T16:27:08.000+08:00"
+        "title": "弦声迎新年 琵琶造型舞台亮相无锡古运河畔",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758984.shtml",
+        "publishedAt": "2027-01-02T16:46:03.000+08:00"
       },
       {
-        "title": "辞旧迎新时 山河入水墨",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758960.shtml",
-        "publishedAt": "2027-01-02T16:26:44.000+08:00"
+        "title": "特朗普称打击了伊朗27个省159个地点",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758992.shtml",
+        "publishedAt": "2027-01-02T16:45:03.000+08:00"
       },
       {
-        "title": "突发：美国驻沙特大使馆、美国驻伊拉克大使馆遭袭",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758981.shtml",
-        "publishedAt": "2027-01-02T16:24:46.000+08:00"
+        "title": "河南三门峡：元旦假期湿地公园迎来观鸟热",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758968.shtml",
+        "publishedAt": "2027-01-02T16:40:01.000+08:00"
       },
       {
-        "title": "云南湾塘小学的“零近视”密码：把课间、睡眠和阳光“还”给孩子",
-        "url": "https://www.chinanews.com.cn/edu/2027/01-02/10758976.shtml",
-        "publishedAt": "2027-01-02T16:14:51.000+08:00"
+        "title": "第39届哈尔滨太阳岛雪博会雪雕制作正酣",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758964.shtml",
+        "publishedAt": "2027-01-02T16:37:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T16:40:03.281+08:00",
+    "fetchedAt": "2027-01-02T16:50:03.634+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T21:40:08.000+08:00"
+          "resetAt": "2027-01-02T21:50:10.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:40:07.579+08:00",
+      "fetchedAt": "2027-01-02T16:50:08.258+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T16:40:07.587+08:00",
+      "fetchedAt": "2027-01-02T16:50:08.265+08:00",
       "error": null
     }
   }
