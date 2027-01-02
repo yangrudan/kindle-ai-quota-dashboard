@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T16:30:09.128+08:00",
+  "updatedAt": "2027-01-02T16:40:08.830+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西风",
     "place": "杭州",
     "observedAt": "2027-01-02T16:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T16:30:09.128+08:00",
+    "fetchedAt": "2027-01-02T16:40:08.830+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "美军暂停在霍尔木兹海峡提供护航",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758986.shtml",
+        "publishedAt": "2027-01-02T16:31:58.000+08:00"
+      },
+      {
+        "title": "中国多地博物馆“上新” 羊元素成观展新亮点",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758977.shtml",
+        "publishedAt": "2027-01-02T16:27:08.000+08:00"
+      },
       {
         "title": "辞旧迎新时 山河入水墨",
         "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758960.shtml",
@@ -33,19 +43,9 @@
         "title": "云南湾塘小学的“零近视”密码：把课间、睡眠和阳光“还”给孩子",
         "url": "https://www.chinanews.com.cn/edu/2027/01-02/10758976.shtml",
         "publishedAt": "2027-01-02T16:14:51.000+08:00"
-      },
-      {
-        "title": "千盏花灯点亮敦煌：千年文化携新兴科技探丝路冬旅新场景",
-        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10758975.shtml",
-        "publishedAt": "2027-01-02T16:14:49.000+08:00"
-      },
-      {
-        "title": "“跨海迎新”二十载 浙江洞头以“赛事热”点燃“文旅热”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758973.shtml",
-        "publishedAt": "2027-01-02T16:06:07.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T16:30:03.244+08:00",
+    "fetchedAt": "2027-01-02T16:40:03.281+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T21:30:09.000+08:00"
+          "resetAt": "2027-01-02T21:40:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:30:08.128+08:00",
+      "fetchedAt": "2027-01-02T16:40:07.579+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T16:30:08.136+08:00",
+      "fetchedAt": "2027-01-02T16:40:07.587+08:00",
       "error": null
     }
   }
