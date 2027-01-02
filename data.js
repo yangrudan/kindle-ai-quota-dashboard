@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T19:50:08.667+08:00",
+  "updatedAt": "2027-01-02T20:00:08.748+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.8,
-    "feelsLikeC": -0.8,
-    "humidity": 58,
-    "windKph": 5.6,
+    "tempC": 2.5,
+    "feelsLikeC": -1,
+    "humidity": 60,
+    "windKph": 4.9,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T19:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T19:50:08.667+08:00",
+    "observedAt": "2027-01-02T20:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T20:00:08.748+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "【光明网评】以拼搏之姿奔赴新征程",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759024.shtml",
-        "publishedAt": "2027-01-02T19:39:54.000+08:00"
+        "title": "具身智能融入文旅商业 江西首条机器人主题街区落地迎客",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759045.shtml",
+        "publishedAt": "2027-01-02T19:49:16.000+08:00"
       },
       {
-        "title": "新华鲜报｜高速通到大凉山深处的三河村",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759016.shtml",
-        "publishedAt": "2027-01-02T19:39:36.000+08:00"
+        "title": "外媒：美以袭击已致伊朗97人死亡、389人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759060.shtml",
+        "publishedAt": "2027-01-02T19:45:50.000+08:00"
       },
       {
-        "title": "迈向新一年 奔跑有底气——倾听来自新就业群体的心声",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759015.shtml",
-        "publishedAt": "2027-01-02T19:39:24.000+08:00"
+        "title": "江西南昌：具身智能机器人主题街区亮相 元旦假期人气旺",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759052.shtml",
+        "publishedAt": "2027-01-02T19:44:46.000+08:00"
       },
       {
-        "title": "尼泊尔启动全国水鸟调查",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759051.shtml",
-        "publishedAt": "2027-01-02T19:38:38.000+08:00"
+        "title": "外交部提醒中国公民暂勿前往伊朗",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759054.shtml",
+        "publishedAt": "2027-01-02T19:42:16.000+08:00"
       },
       {
-        "title": "焦点访谈｜以实干开创发展新局面 以奋斗奔赴美好新未来",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759014.shtml",
-        "publishedAt": "2027-01-02T19:38:34.000+08:00"
+        "title": "【好评中国】奔赴2027·追光的你：扎下根，生长出力量",
+        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759025.shtml",
+        "publishedAt": "2027-01-02T19:41:00.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T19:50:03.065+08:00",
+    "fetchedAt": "2027-01-02T20:00:03.252+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T00:50:08.000+08:00"
+          "resetAt": "2027-01-03T01:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T19:50:07.679+08:00",
+      "fetchedAt": "2027-01-02T20:00:07.766+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T19:50:07.686+08:00",
+      "fetchedAt": "2027-01-02T20:00:07.771+08:00",
       "error": null
     }
   }
