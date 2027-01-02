@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T12:10:19.710+08:00",
+  "updatedAt": "2027-01-02T12:20:08.882+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 6.5,
-    "feelsLikeC": 2.8,
-    "humidity": 34,
-    "windKph": 5.8,
+    "tempC": 6.8,
+    "feelsLikeC": 3.1,
+    "humidity": 33,
+    "windKph": 5.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T12:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T12:10:19.711+08:00",
+    "observedAt": "2027-01-02T12:15:00.000+08:00",
+    "fetchedAt": "2027-01-02T12:20:08.882+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
-        "publishedAt": "2027-01-02T11:49:28.000+08:00"
+        "title": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml",
+        "publishedAt": "2027-01-02T12:15:44.000+08:00"
       },
       {
-        "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
-        "publishedAt": "2027-01-02T11:48:52.000+08:00"
+        "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
+        "publishedAt": "2027-01-02T12:11:56.000+08:00"
       },
       {
-        "title": "法国2026年新车销量增长6.55%",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml",
-        "publishedAt": "2027-01-02T11:48:02.000+08:00"
+        "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml",
+        "publishedAt": "2027-01-02T12:09:30.000+08:00"
       },
       {
-        "title": "美以对伊朗发动新一轮军事打击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
-        "publishedAt": "2027-01-02T11:46:52.000+08:00"
+        "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
+        "publishedAt": "2027-01-02T12:09:06.000+08:00"
       },
       {
-        "title": "台胞扎根厦门同安 一株“发光草”探路农业新赛道",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml",
-        "publishedAt": "2027-01-02T11:41:02.000+08:00"
+        "title": "中使馆紧急提醒在以色列中国公民切实加强安全防范",
+        "url": "https://www.chinanews.com.cn/hr/2027/01-02/10758852.shtml",
+        "publishedAt": "2027-01-02T12:08:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T12:10:12.829+08:00",
+    "fetchedAt": "2027-01-02T12:20:02.977+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T12:10:18.273+08:00",
+      "fetchedAt": "2027-01-02T12:20:07.799+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T12:10:18.280+08:00",
+      "fetchedAt": "2027-01-02T12:20:07.806+08:00",
       "error": null
     }
   }
