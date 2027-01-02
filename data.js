@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T13:00:08.982+08:00",
+  "updatedAt": "2027-01-02T13:10:08.721+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2027-01-02T13:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T13:00:08.982+08:00",
+    "fetchedAt": "2027-01-02T13:10:08.721+08:00",
     "error": null
   },
   "news": {
@@ -20,7 +20,7 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "安徽合肥：多部门力量坚守岗位护航跨年夜",
+        "title": "跨年夜的合肥淮河路：多部门力量坚守岗位 平安有人托底",
         "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215457.shtml",
         "publishedAt": "2027-01-02T12:56:55.000+08:00"
       },
@@ -40,12 +40,12 @@ window.DASH_DATA = {
         "publishedAt": "2027-01-02T12:50:10.000+08:00"
       },
       {
-        "title": "新年首日宁波舟山港集装箱吞吐量近7万标准箱",
-        "url": "https://www.chinanews.com.cn/aseaninfo/2027/01-02/10758904.shtml",
-        "publishedAt": "2027-01-02T12:44:28.000+08:00"
+        "title": "习言道｜新年贺词里的创新中国：关键核心技术接连突破！",
+        "url": "http://www.chinanews.com.cn/gn/shipin/2027/01-02/news1079701.shtml",
+        "publishedAt": "2027-01-02T12:46:17.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T13:00:03.040+08:00",
+    "fetchedAt": "2027-01-02T13:10:03.175+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T13:00:07.175+08:00",
+      "fetchedAt": "2027-01-02T13:10:07.598+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T13:00:07.183+08:00",
+      "fetchedAt": "2027-01-02T13:10:07.605+08:00",
       "error": null
     }
   }
