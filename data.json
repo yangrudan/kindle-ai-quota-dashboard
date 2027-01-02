@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T23:00:12.670+08:00",
+  "updatedAt": "2027-01-02T23:10:09.474+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "杭州",
     "observedAt": "2027-01-02T23:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T23:00:12.670+08:00",
+    "fetchedAt": "2027-01-02T23:10:09.475+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "国旗升起，2027向我们走来",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759121.shtml",
+        "publishedAt": "2027-01-02T23:04:11.000+08:00"
+      },
+      {
+        "title": "元旦假期铁路客流高位运行 多地加密公交地铁衔接“最后一公里”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759119.shtml",
+        "publishedAt": "2027-01-02T22:59:50.000+08:00"
+      },
       {
         "title": "特朗普宣称美军将继续打击伊朗",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759118.shtml",
@@ -33,19 +43,9 @@
         "title": "中东局势升级波及中亚多国航空运输",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759110.shtml",
         "publishedAt": "2027-01-02T22:36:43.000+08:00"
-      },
-      {
-        "title": "俄外交部发表声明强烈谴责美以对伊朗军事打击",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759109.shtml",
-        "publishedAt": "2027-01-02T22:21:44.000+08:00"
-      },
-      {
-        "title": "美以袭击造成伊朗161人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759113.shtml",
-        "publishedAt": "2027-01-02T22:20:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T23:00:03.502+08:00",
+    "fetchedAt": "2027-01-02T23:10:03.477+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T03:50:08.000+08:00"
+          "resetAt": "2027-01-03T04:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,10 +79,8 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T22:50:07.946+08:00",
-      "error": "failed to fetch codex rate limits: error sending request for url (https://chatgpt.com/backend-api/wham/usage)",
-      "stale": true,
-      "lastAttemptAt": "2027-01-02T23:00:07.514+08:00"
+      "fetchedAt": "2027-01-02T23:10:08.079+08:00",
+      "error": null
     },
     "mimo": {
       "ok": true,
@@ -100,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T23:00:07.521+08:00",
+      "fetchedAt": "2027-01-02T23:10:08.082+08:00",
       "error": null
     }
   }
