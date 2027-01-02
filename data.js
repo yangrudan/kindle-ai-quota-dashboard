@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T19:40:09.143+08:00",
+  "updatedAt": "2027-01-02T19:50:08.667+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 3.1,
-    "feelsLikeC": -0.6,
-    "humidity": 57,
-    "windKph": 6.4,
+    "tempC": 2.8,
+    "feelsLikeC": -0.8,
+    "humidity": 58,
+    "windKph": 5.6,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T19:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T19:40:09.143+08:00",
+    "observedAt": "2027-01-02T19:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T19:50:08.667+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "日美同盟建立在天价“保护费”下",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759017.shtml",
-        "publishedAt": "2027-01-02T19:30:43.000+08:00"
+        "title": "【光明网评】以拼搏之姿奔赴新征程",
+        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759024.shtml",
+        "publishedAt": "2027-01-02T19:39:54.000+08:00"
       },
       {
-        "title": "西藏改则投放饲草料助羌塘野生动物越冬",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759038.shtml",
-        "publishedAt": "2027-01-02T19:21:09.000+08:00"
+        "title": "新华鲜报｜高速通到大凉山深处的三河村",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759016.shtml",
+        "publishedAt": "2027-01-02T19:39:36.000+08:00"
       },
       {
-        "title": "这一次，伊朗会屈服吗？",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759050.shtml",
-        "publishedAt": "2027-01-02T19:14:36.000+08:00"
+        "title": "迈向新一年 奔跑有底气——倾听来自新就业群体的心声",
+        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10759015.shtml",
+        "publishedAt": "2027-01-02T19:39:24.000+08:00"
       },
       {
-        "title": "新年停火协议结束 俄军继续打击乌军目标",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759042.shtml",
-        "publishedAt": "2027-01-02T19:07:30.000+08:00"
+        "title": "尼泊尔启动全国水鸟调查",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759051.shtml",
+        "publishedAt": "2027-01-02T19:38:38.000+08:00"
       },
       {
-        "title": "河南三门峡：“天鹅之城”新年上演芭蕾舞剧《天鹅湖》",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759026.shtml",
-        "publishedAt": "2027-01-02T19:00:09.000+08:00"
+        "title": "焦点访谈｜以实干开创发展新局面 以奋斗奔赴美好新未来",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759014.shtml",
+        "publishedAt": "2027-01-02T19:38:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T19:40:03.427+08:00",
+    "fetchedAt": "2027-01-02T19:50:03.065+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T00:40:09.000+08:00"
+          "resetAt": "2027-01-03T00:50:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T19:40:08.119+08:00",
+      "fetchedAt": "2027-01-02T19:50:07.679+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T19:40:08.123+08:00",
+      "fetchedAt": "2027-01-02T19:50:07.686+08:00",
       "error": null
     }
   }
