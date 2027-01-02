@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T18:50:08.808+08:00",
+  "updatedAt": "2027-01-02T19:00:18.863+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2027-01-02T18:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T18:50:08.809+08:00",
+    "fetchedAt": "2027-01-02T19:00:18.864+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中东媒体称伊朗最高领袖穆杰塔巴在袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759046.shtml",
+        "publishedAt": "2027-01-02T18:52:19.000+08:00"
+      },
+      {
+        "title": "2027锡林郭勒千车万人冰雪大穿越汽车拉力赛启幕",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10759031.shtml",
+        "publishedAt": "2027-01-02T18:48:05.000+08:00"
+      },
+      {
+        "title": "2027拉萨新年服饰秀走进公园展演",
+        "url": "https://www.chinanews.com.cn/cul/2027/01-02/10759034.shtml",
+        "publishedAt": "2027-01-02T18:47:35.000+08:00"
+      },
+      {
+        "title": "英国媒体称伊朗最高领袖未在袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759039.shtml",
+        "publishedAt": "2027-01-02T18:46:07.000+08:00"
+      },
+      {
         "title": "英媒称伊朗最高领袖未在袭击中身亡",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759035.shtml",
         "publishedAt": "2027-01-02T18:43:46.000+08:00"
-      },
-      {
-        "title": "西藏首个国家级零碳园区将打造零碳招商“新名片”",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759029.shtml",
-        "publishedAt": "2027-01-02T18:42:58.000+08:00"
-      },
-      {
-        "title": "从卖设备到建微电网 湖南新能源企业抱团闯非洲",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759027.shtml",
-        "publishedAt": "2027-01-02T18:42:30.000+08:00"
-      },
-      {
-        "title": "广州中心城区首条超大直径高铁隧道贯通",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759023.shtml",
-        "publishedAt": "2027-01-02T18:41:20.000+08:00"
-      },
-      {
-        "title": "元旦假期首日三亚水上出行超5万人次",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759022.shtml",
-        "publishedAt": "2027-01-02T18:40:56.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T18:50:03.179+08:00",
+    "fetchedAt": "2027-01-02T19:00:12.002+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T23:50:08.000+08:00"
+          "resetAt": "2027-01-03T00:00:18.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T18:50:07.830+08:00",
+      "fetchedAt": "2027-01-02T19:00:17.186+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T18:50:07.839+08:00",
+      "fetchedAt": "2027-01-02T19:00:17.196+08:00",
       "error": null
     }
   }
