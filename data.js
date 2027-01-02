@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T14:20:18.079+08:00",
+  "updatedAt": "2027-01-02T14:30:08.977+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": 8.2,
-    "feelsLikeC": 4.2,
-    "humidity": 28,
-    "windKph": 5.1,
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 8.4,
+    "feelsLikeC": 4.5,
+    "humidity": 27,
+    "windKph": 4.7,
     "windDir": "西北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T14:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T14:20:18.079+08:00",
+    "observedAt": "2027-01-02T14:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T14:30:08.977+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "分析人士称特朗普视重启伊朗战事为“最后一击”",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758942.shtml",
+        "publishedAt": "2027-01-02T14:19:24.000+08:00"
+      },
       {
         "title": "青春之火燃动冰雪双城——长春大冬会火炬传递活动侧记",
         "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758941.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "伊朗称将直接打击违规油轮及装载点",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
         "publishedAt": "2027-01-02T13:50:26.000+08:00"
-      },
-      {
-        "title": "伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
-        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215466.shtml",
-        "publishedAt": "2027-01-02T13:48:44.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T14:20:12.267+08:00",
+    "fetchedAt": "2027-01-02T14:30:03.168+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T14:20:16.801+08:00",
+      "fetchedAt": "2027-01-02T14:30:07.979+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T14:20:16.807+08:00",
+      "fetchedAt": "2027-01-02T14:30:07.989+08:00",
       "error": null
     }
   }
