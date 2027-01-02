@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T17:00:08.740+08:00",
+  "updatedAt": "2027-01-02T17:10:09.944+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "东北风",
     "place": "杭州",
     "observedAt": "2027-01-02T17:00:00.000+08:00",
-    "fetchedAt": "2027-01-02T17:00:08.741+08:00",
+    "fetchedAt": "2027-01-02T17:10:09.944+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,11 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗最高领袖社媒账号更新动态",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758996.shtml",
+        "publishedAt": "2027-01-02T17:05:08.000+08:00"
+      },
       {
         "title": "斯巴达勇士24小时飓风赛举行 34人完成24小时挑战",
         "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758994.shtml",
@@ -38,14 +43,9 @@ window.DASH_DATA = {
         "title": "沙特首都利雅得传出爆炸声",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758995.shtml",
         "publishedAt": "2027-01-02T16:50:27.000+08:00"
-      },
-      {
-        "title": "（机遇香港）去年吸金超4100亿港元居全球第二，2027年港股IPO将怎么“燃”？",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758989.shtml",
-        "publishedAt": "2027-01-02T16:49:09.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T17:00:03.148+08:00",
+    "fetchedAt": "2027-01-02T17:10:03.696+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T22:00:08.000+08:00"
+          "resetAt": "2027-01-02T22:10:09.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T17:00:07.536+08:00",
+      "fetchedAt": "2027-01-02T17:10:09.037+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T17:00:07.543+08:00",
+      "fetchedAt": "2027-01-02T17:10:09.045+08:00",
       "error": null
     }
   }
