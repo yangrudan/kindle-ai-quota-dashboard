@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T22:20:07.249+08:00",
+  "updatedAt": "2027-01-02T22:30:21.408+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "杭州",
     "observedAt": "2027-01-02T22:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T22:20:07.249+08:00",
+    "fetchedAt": "2027-01-02T22:30:21.408+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "俄外交部发表声明强烈谴责美以对伊朗军事打击",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759109.shtml",
+        "publishedAt": "2027-01-02T22:21:44.000+08:00"
+      },
+      {
+        "title": "美以袭击造成伊朗161人死亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759113.shtml",
+        "publishedAt": "2027-01-02T22:20:46.000+08:00"
+      },
       {
         "title": "美以伊战火重燃第一天 以色列评估伊最高领袖是否死亡 伊朗列出更多打击目标",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759108.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "两岸年礼市集杭州开市 宝岛好物“增色”大陆年味",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759106.shtml",
         "publishedAt": "2027-01-02T21:25:23.000+08:00"
-      },
-      {
-        "title": "香港导演唐季礼：AI时代更要产出能打动人、有艺术水准的内容",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759105.shtml",
-        "publishedAt": "2027-01-02T21:24:53.000+08:00"
-      },
-      {
-        "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕”",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759104.shtml",
-        "publishedAt": "2027-01-02T21:22:58.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T22:20:02.681+08:00",
+    "fetchedAt": "2027-01-02T22:30:12.456+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T03:20:07.000+08:00"
+          "resetAt": "2027-01-03T03:30:21.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T22:20:06.101+08:00",
+      "fetchedAt": "2027-01-02T22:30:20.417+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T22:20:06.108+08:00",
+      "fetchedAt": "2027-01-02T22:30:20.423+08:00",
       "error": null
     }
   }
