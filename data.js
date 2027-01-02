@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T16:50:10.313+08:00",
+  "updatedAt": "2027-01-02T17:00:08.740+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
-    "tempC": 7.1,
-    "feelsLikeC": 4.1,
-    "humidity": 37,
-    "windKph": 0.5,
-    "windDir": "东风",
+    "tempC": 6.6,
+    "feelsLikeC": 3.5,
+    "humidity": 41,
+    "windKph": 1.4,
+    "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T16:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T16:50:10.313+08:00",
+    "observedAt": "2027-01-02T17:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T17:00:08.741+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "“村超”新年再启足球百县之约",
-        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758987.shtml",
-        "publishedAt": "2027-01-02T16:46:13.000+08:00"
+        "title": "斯巴达勇士24小时飓风赛举行 34人完成24小时挑战",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758994.shtml",
+        "publishedAt": "2027-01-02T16:54:44.000+08:00"
       },
       {
-        "title": "弦声迎新年 琵琶造型舞台亮相无锡古运河畔",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758984.shtml",
-        "publishedAt": "2027-01-02T16:46:03.000+08:00"
+        "title": "2027海淀欢乐冰雪季启动 同步发放第二批免费冰雪体验券",
+        "url": "https://www.chinanews.com.cn/ty/2027/01-02/10758990.shtml",
+        "publishedAt": "2027-01-02T16:53:07.000+08:00"
       },
       {
-        "title": "特朗普称打击了伊朗27个省159个地点",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758992.shtml",
-        "publishedAt": "2027-01-02T16:45:03.000+08:00"
+        "title": "天津市智能医学会成立",
+        "url": "https://www.chinanews.com.cn/jk/2027/01-02/10758982.shtml",
+        "publishedAt": "2027-01-02T16:51:03.000+08:00"
       },
       {
-        "title": "河南三门峡：元旦假期湿地公园迎来观鸟热",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758968.shtml",
-        "publishedAt": "2027-01-02T16:40:01.000+08:00"
+        "title": "沙特首都利雅得传出爆炸声",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758995.shtml",
+        "publishedAt": "2027-01-02T16:50:27.000+08:00"
       },
       {
-        "title": "第39届哈尔滨太阳岛雪博会雪雕制作正酣",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758964.shtml",
-        "publishedAt": "2027-01-02T16:37:46.000+08:00"
+        "title": "（机遇香港）去年吸金超4100亿港元居全球第二，2027年港股IPO将怎么“燃”？",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10758989.shtml",
+        "publishedAt": "2027-01-02T16:49:09.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T16:50:03.634+08:00",
+    "fetchedAt": "2027-01-02T17:00:03.148+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T21:50:10.000+08:00"
+          "resetAt": "2027-01-02T22:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:50:08.258+08:00",
+      "fetchedAt": "2027-01-02T17:00:07.536+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T16:50:08.265+08:00",
+      "fetchedAt": "2027-01-02T17:00:07.543+08:00",
       "error": null
     }
   }
