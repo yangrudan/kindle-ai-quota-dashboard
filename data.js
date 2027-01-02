@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T17:40:08.055+08:00",
+  "updatedAt": "2027-01-02T17:50:07.273+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.8,
-    "feelsLikeC": 2.3,
-    "humidity": 45,
-    "windKph": 4.4,
+    "tempC": 5.4,
+    "feelsLikeC": 1.7,
+    "humidity": 47,
+    "windKph": 6.1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T17:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T17:40:08.055+08:00",
+    "observedAt": "2027-01-02T17:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T17:50:07.274+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,21 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗革命卫队总司令瓦希迪通过伊媒发声",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759012.shtml",
+        "publishedAt": "2027-01-02T17:43:47.000+08:00"
+      },
+      {
+        "title": "外媒：伊朗前科学技术部长在美以袭击中身亡",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759011.shtml",
+        "publishedAt": "2027-01-02T17:38:08.000+08:00"
+      },
+      {
+        "title": "上海：羊年主题新春狂欢吸引游客",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759007.shtml",
+        "publishedAt": "2027-01-02T17:33:58.000+08:00"
+      },
       {
         "title": "云南实施常态化防止返贫致贫产业帮扶到户奖补 每户每年最高2万元",
         "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759008.shtml",
@@ -28,24 +43,9 @@ window.DASH_DATA = {
         "title": "厦门高崎国际机场即将谢幕 飞机打卡点迎来热潮",
         "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759006.shtml",
         "publishedAt": "2027-01-02T17:32:46.000+08:00"
-      },
-      {
-        "title": "伊朗前科学技术部长在美以袭击中身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759009.shtml",
-        "publishedAt": "2027-01-02T17:32:44.000+08:00"
-      },
-      {
-        "title": "《河南省市场监管现代化“十五五”规划》印发实施",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759005.shtml",
-        "publishedAt": "2027-01-02T17:30:36.000+08:00"
-      },
-      {
-        "title": "长三角铁路1月2日计划增开旅客列车137列 全力保障假期旅客出行",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759004.shtml",
-        "publishedAt": "2027-01-02T17:30:34.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T17:40:02.618+08:00",
+    "fetchedAt": "2027-01-02T17:50:03.041+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T22:40:07.000+08:00"
+          "resetAt": "2027-01-02T22:50:07.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T17:40:07.062+08:00",
+      "fetchedAt": "2027-01-02T17:50:06.190+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T17:40:07.071+08:00",
+      "fetchedAt": "2027-01-02T17:50:06.198+08:00",
       "error": null
     }
   }
