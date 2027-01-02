@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T09:40:07.802+08:00",
+  "updatedAt": "2027-01-02T09:50:08.182+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2.6,
-    "feelsLikeC": -0.8,
-    "humidity": 49,
-    "windKph": 2.7,
+    "tempC": 3,
+    "feelsLikeC": -0.4,
+    "humidity": 47,
+    "windKph": 2.9,
     "windDir": "西南风",
     "place": "杭州",
-    "observedAt": "2027-01-02T09:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T09:40:07.802+08:00",
+    "observedAt": "2027-01-02T09:45:00.000+08:00",
+    "fetchedAt": "2027-01-02T09:50:08.183+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758847.shtml",
+        "publishedAt": "2027-01-02T09:42:10.000+08:00"
+      },
+      {
+        "title": "江西首辆音乐主题巴士南昌发车 车厢成流动音乐客厅",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758836.shtml",
+        "publishedAt": "2027-01-02T09:40:20.000+08:00"
+      },
+      {
+        "title": "烟花映城堡 上海迪士尼上演新年烟花秀",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758833.shtml",
+        "publishedAt": "2027-01-02T09:37:42.000+08:00"
+      },
+      {
+        "title": "游客元旦假期游览哈尔滨兆麟公园冰灯游园会",
+        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758832.shtml",
+        "publishedAt": "2027-01-02T09:35:28.000+08:00"
+      },
+      {
         "title": "雄安新区：多彩活动迎元旦 游客乐享假期",
         "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758828.shtml",
         "publishedAt": "2027-01-02T09:32:28.000+08:00"
-      },
-      {
-        "title": "元旦假期首日 市民深圳美术馆（新馆）赏画",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10758827.shtml",
-        "publishedAt": "2027-01-02T09:28:44.000+08:00"
-      },
-      {
-        "title": "美官员称美军对伊朗使用“炸弹之母”",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758835.shtml",
-        "publishedAt": "2027-01-02T09:25:07.000+08:00"
-      },
-      {
-        "title": "我国中东部多地晴朗干燥 气温将陆续回升",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758834.shtml",
-        "publishedAt": "2027-01-02T09:23:17.000+08:00"
-      },
-      {
-        "title": "1月1日起 个人消费贷等4类贷款延续享受财政贴息政策",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
-        "publishedAt": "2027-01-02T09:19:39.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T09:40:02.568+08:00",
+    "fetchedAt": "2027-01-02T09:50:02.856+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T09:40:05.851+08:00",
+      "fetchedAt": "2027-01-02T09:50:07.135+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T09:40:05.859+08:00",
+      "fetchedAt": "2027-01-02T09:50:07.139+08:00",
       "error": null
     }
   }
