@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T13:50:07.927+08:00",
+  "updatedAt": "2027-01-02T14:00:17.592+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2027-01-02T13:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T13:50:07.927+08:00",
+    "fetchedAt": "2027-01-02T14:00:17.592+08:00",
     "error": null
   },
   "news": {
@@ -19,6 +19,16 @@ window.DASH_DATA = {
     "source": "中国新闻网",
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
+      {
+        "title": "伊朗称将直接打击违规油轮及装载点",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
+        "publishedAt": "2027-01-02T13:50:26.000+08:00"
+      },
+      {
+        "title": "伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215466.shtml",
+        "publishedAt": "2027-01-02T13:48:44.000+08:00"
+      },
       {
         "title": "中国驻阿联酋使领馆提醒在阿中国公民注意加强安全防范",
         "url": "https://www.chinanews.com.cn/hr/2027/01-02/10758910.shtml",
@@ -33,19 +43,9 @@ window.DASH_DATA = {
         "title": "经济日报评论员：积聚奋发向上的时代力量——学习习近平主席二〇二七年新年贺词",
         "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758915.shtml",
         "publishedAt": "2027-01-02T13:39:37.000+08:00"
-      },
-      {
-        "title": "理响中国·党校微讲堂（第四季） | 第十五讲：如何增强居民消费能力改善消费意愿？",
-        "url": "https://www.chinanews.com.cn/ll/2027/01-02/10758902.shtml",
-        "publishedAt": "2027-01-02T13:39:31.000+08:00"
-      },
-      {
-        "title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
-        "publishedAt": "2027-01-02T13:39:15.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T13:50:02.980+08:00",
+    "fetchedAt": "2027-01-02T14:00:12.512+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T13:50:06.869+08:00",
+      "fetchedAt": "2027-01-02T14:00:16.369+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T13:50:06.875+08:00",
+      "fetchedAt": "2027-01-02T14:00:16.377+08:00",
       "error": null
     }
   }
