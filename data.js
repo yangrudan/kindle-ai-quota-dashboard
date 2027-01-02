@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T21:20:09.573+08:00",
+  "updatedAt": "2027-01-02T21:30:08.069+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 1.7,
-    "feelsLikeC": -1.3,
+    "feelsLikeC": -1.2,
     "humidity": 62,
-    "windKph": 1.7,
+    "windKph": 1,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T21:15:00.000+08:00",
-    "fetchedAt": "2027-01-02T21:20:09.573+08:00",
+    "observedAt": "2027-01-02T21:30:00.000+08:00",
+    "fetchedAt": "2027-01-02T21:30:08.069+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@ window.DASH_DATA = {
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
-        "title": "近镜头｜深情的牵挂",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759061.shtml",
-        "publishedAt": "2027-01-02T21:19:08.000+08:00"
+        "title": "连续多月保持两位数增长 我国区域外贸成绩亮眼",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml",
+        "publishedAt": "2027-01-02T21:27:15.000+08:00"
       },
       {
-        "title": "独家看点丨聆听习近平主席新年贺词 回眸我们共同走过的这一年",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759076.shtml",
-        "publishedAt": "2027-01-02T21:18:46.000+08:00"
+        "title": "两岸年礼市集杭州开市 宝岛好物“增色”大陆年味",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759106.shtml",
+        "publishedAt": "2027-01-02T21:25:23.000+08:00"
       },
       {
-        "title": "时政微观察丨聆听新年贺词，凝聚奋发向上的力量",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759070.shtml",
-        "publishedAt": "2027-01-02T21:18:26.000+08:00"
+        "title": "香港导演唐季礼：AI时代更要产出能打动人、有艺术水准的内容",
+        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759105.shtml",
+        "publishedAt": "2027-01-02T21:24:53.000+08:00"
       },
       {
-        "title": "从尝鲜体验变日常刚需 “澳车北上”车辆较首年增30%",
-        "url": "https://www.chinanews.com.cn/dwq/2027/01-02/10759101.shtml",
-        "publishedAt": "2027-01-02T21:17:10.000+08:00"
+        "title": "多彩活动庆新年 各地新年仪式感“溢出屏幕”",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759104.shtml",
+        "publishedAt": "2027-01-02T21:22:58.000+08:00"
       },
       {
-        "title": "全球媒体聚焦 | 外媒：这项禁令最终损害的是美国消费者",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759099.shtml",
-        "publishedAt": "2027-01-02T21:14:00.000+08:00"
+        "title": "让我们带着热爱和期许，一起奔赴2027（望海楼·共读新年贺词 汲取奋进力量）",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10759092.shtml",
+        "publishedAt": "2027-01-02T21:22:10.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T21:20:03.554+08:00",
+    "fetchedAt": "2027-01-02T21:30:03.486+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T02:20:09.000+08:00"
+          "resetAt": "2027-01-03T02:30:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@ window.DASH_DATA = {
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T21:20:08.160+08:00",
+      "fetchedAt": "2027-01-02T21:30:07.131+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@ window.DASH_DATA = {
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T21:20:08.169+08:00",
+      "fetchedAt": "2027-01-02T21:30:07.138+08:00",
       "error": null
     }
   }
