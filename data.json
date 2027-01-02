@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02T17:50:07.273+08:00",
+  "updatedAt": "2027-01-02T18:00:08.928+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 5.4,
-    "feelsLikeC": 1.7,
-    "humidity": 47,
-    "windKph": 6.1,
+    "tempC": 5,
+    "feelsLikeC": 1.2,
+    "humidity": 48,
+    "windKph": 7.3,
     "windDir": "东北风",
     "place": "杭州",
-    "observedAt": "2027-01-02T17:45:00.000+08:00",
-    "fetchedAt": "2027-01-02T17:50:07.274+08:00",
+    "observedAt": "2027-01-02T18:00:00.000+08:00",
+    "fetchedAt": "2027-01-02T18:00:08.928+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "学习时节｜习近平主席的新年贺词：温暖寄期许 奋进启新程",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758980.shtml",
+        "publishedAt": "2027-01-02T17:47:31.000+08:00"
+      },
+      {
+        "title": "视频丨立己达人美美与共 携手同行共创未来——国际人士高度评价习近平主席二〇二七年新年贺词",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758962.shtml",
+        "publishedAt": "2027-01-02T17:47:13.000+08:00"
+      },
+      {
+        "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758958.shtml",
+        "publishedAt": "2027-01-02T17:46:57.000+08:00"
+      },
+      {
+        "title": "近镜头 | 时光镌刻征途，奋斗成就梦想",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758955.shtml",
+        "publishedAt": "2027-01-02T17:46:37.000+08:00"
+      },
+      {
         "title": "伊朗革命卫队总司令瓦希迪通过伊媒发声",
         "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759012.shtml",
         "publishedAt": "2027-01-02T17:43:47.000+08:00"
-      },
-      {
-        "title": "外媒：伊朗前科学技术部长在美以袭击中身亡",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10759011.shtml",
-        "publishedAt": "2027-01-02T17:38:08.000+08:00"
-      },
-      {
-        "title": "上海：羊年主题新春狂欢吸引游客",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759007.shtml",
-        "publishedAt": "2027-01-02T17:33:58.000+08:00"
-      },
-      {
-        "title": "云南实施常态化防止返贫致贫产业帮扶到户奖补 每户每年最高2万元",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10759008.shtml",
-        "publishedAt": "2027-01-02T17:33:52.000+08:00"
-      },
-      {
-        "title": "厦门高崎国际机场即将谢幕 飞机打卡点迎来热潮",
-        "url": "https://www.chinanews.com.cn/tp/2027/01-02/10759006.shtml",
-        "publishedAt": "2027-01-02T17:32:46.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T17:50:03.041+08:00",
+    "fetchedAt": "2027-01-02T18:00:03.305+08:00",
     "error": null
   },
   "sources": {
@@ -71,7 +71,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T22:50:07.000+08:00"
+          "resetAt": "2027-01-02T23:00:08.000+08:00"
         },
         {
           "name": "周",
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T17:50:06.190+08:00",
+      "fetchedAt": "2027-01-02T18:00:07.787+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T17:50:06.198+08:00",
+      "fetchedAt": "2027-01-02T18:00:07.796+08:00",
       "error": null
     }
   }
