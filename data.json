@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:30:08.554+08:00",
+  "updatedAt": "2027-01-02T12:40:09.224+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -11,7 +11,7 @@
     "windDir": "西北风",
     "place": "杭州",
     "observedAt": "2027-01-02T12:30:00.000+08:00",
-    "fetchedAt": "2027-01-02T12:30:08.554+08:00",
+    "fetchedAt": "2027-01-02T12:40:09.225+08:00",
     "error": null
   },
   "news": {
@@ -20,32 +20,32 @@
     "sourceUrl": "https://www.chinanews.com.cn/rss/scroll-news.xml",
     "items": [
       {
+        "title": "中国共产党在奋斗中保持前行的活力（国际论坛）",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758891.shtml",
+        "publishedAt": "2027-01-02T12:36:11.000+08:00"
+      },
+      {
+        "title": "国际锐评丨勇毅前行的中国 为2027年的世界注入更多确定性",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758890.shtml",
+        "publishedAt": "2027-01-02T12:35:55.000+08:00"
+      },
+      {
+        "title": "一图知政｜新年贺词里提到哪些事",
+        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758885.shtml",
+        "publishedAt": "2027-01-02T12:35:25.000+08:00"
+      },
+      {
+        "title": "特拉维夫民众在地下停车场躲避导弹袭击",
+        "url": "http://www.chinanews.com.cn/tp/hd2011/2027/01-02/1215453.shtml",
+        "publishedAt": "2027-01-02T12:34:49.000+08:00"
+      },
+      {
         "title": "团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响",
         "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758883.shtml",
         "publishedAt": "2027-01-02T12:26:11.000+08:00"
-      },
-      {
-        "title": "近镜头｜团结一心 拼搏进取",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758881.shtml",
-        "publishedAt": "2027-01-02T12:25:49.000+08:00"
-      },
-      {
-        "title": "一见·平陆运河，新年贺词为何提到这项工程",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758880.shtml",
-        "publishedAt": "2027-01-02T12:25:37.000+08:00"
-      },
-      {
-        "title": "时政微纪录丨直抵人心的声音2027",
-        "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758873.shtml",
-        "publishedAt": "2027-01-02T12:25:21.000+08:00"
-      },
-      {
-        "title": "全球跨入2027 世界各地民众有什么新年愿望？",
-        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758886.shtml",
-        "publishedAt": "2027-01-02T12:17:28.000+08:00"
       }
     ],
-    "fetchedAt": "2027-01-02T12:30:02.770+08:00",
+    "fetchedAt": "2027-01-02T12:40:04.276+08:00",
     "error": null
   },
   "sources": {
@@ -79,7 +79,7 @@
           "resetAt": "2027-01-08T09:30:57.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T12:30:07.259+08:00",
+      "fetchedAt": "2027-01-02T12:40:07.999+08:00",
       "error": null
     },
     "mimo": {
@@ -98,7 +98,7 @@
       "balance": 5.46,
       "currency": "CNY",
       "detail": "余额 ¥5.46",
-      "fetchedAt": "2027-01-02T12:30:07.262+08:00",
+      "fetchedAt": "2027-01-02T12:40:08.008+08:00",
       "error": null
     }
   }
